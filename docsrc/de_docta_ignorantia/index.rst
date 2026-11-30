@@ -8,6 +8,9 @@
 :author: Nicholas of Cusa
 :year: 1440
 :book_theme: classical-serif
+:kicker: Primary Edition · 1440 · Books I & II · 4 Tracks
+:description: Cusa's landmark treatise completed at Kues on February 12, 1440: Book I (`Ch. 1–4, 11–23`) ascends from finite ratio to the infinite maximum where line, triangle, circle.
+:card_image: _static/figures/cusa_circle_line_pencil.svg
 
 .. _de-docta-ignorantia:
 

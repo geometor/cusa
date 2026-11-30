@@ -10,6 +10,9 @@
 :year: 1453
 :book_theme: classical-serif
 :excerpt: Nicholas of Cusa's constructive mathematical treatises on isoperimetric transmutations, Archimedes' spiral, circle quadrature, and the Golden Proposition.
+:kicker: Mathematical Opuscula · 1445–1459 · 4 Treatises · 4 Tracks
+:description: Cusa's four constructive treatises on geometric transmutation and circle rectification: De Geometricis Transmutationibus (1445), De Mathematicis Complementis (1453), De Mathematica Perfectione…
+:card_image: _static/figures/cusa_aurea_propositio_1459.svg
 
 .. _de-mathematicis-complementis:
 
