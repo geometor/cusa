@@ -52,4 +52,4 @@ Scholarly Apparatus & References:
 * :doc:`Biographical Register of Persons </people/index>`
 * :doc:`Systematic Bibliography </bibliography/index>`
 * :doc:`Glossary of Terms </glossary>`
-* :doc:`Corpus Concordance </concordance>`
+* :doc:`Corpus Concordance </concordance/index>`

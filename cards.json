@@ -495,12 +495,64 @@
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/durer-underweysung-1525": {
+      "id": "concordance/durer-underweysung-1525",
+      "docname": "concordance/durer-underweysung-1525",
+      "type": "reference",
+      "title": "Durer Underweysung 1525",
+      "url": "https://geometor.github.io/cusa/concordance/durer-underweysung-1525.html",
+      "kicker": "GEOMETOR • cusa",
+      "description": "Dürer, Albrecht — Underweysung der Messung, mit dem Zirckel und Richtscheyt (Nuremberg, 1525) (1525) Dürer, Albrecht — Underweysung der Messung, mit dem Zirckel und Richtscheyt (Nuremberg, 1525) - Citation…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
+      "image_alt": "Durer Underweysung 1525",
+      "facets": {
+        "year": "1525",
+        "year_sort": 1525,
+        "year_display": "1525",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "durer_underweysung_1525"
+      },
+      "labels": [
+        "cite-durer-underweysung-1525"
+      ]
+    },
+    "concordance/hoenen-noetica-1954": {
+      "id": "concordance/hoenen-noetica-1954",
+      "docname": "concordance/hoenen-noetica-1954",
+      "type": "reference",
+      "title": "Hoenen Noetica 1954",
+      "url": "https://geometor.github.io/cusa/concordance/hoenen-noetica-1954.html",
+      "kicker": "GEOMETOR • cusa",
+      "description": "Hoenen, Petrus H. J., S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis (Rome: Analecta Gregoriana 63, 1954) (1954) Hoenen, Petrus H. J., S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
+      "image_alt": "Hoenen Noetica 1954",
+      "facets": {
+        "year": "1954",
+        "year_sort": 1954,
+        "year_display": "1954",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hoenen_noetica_1954"
+      },
+      "labels": [
+        "cite-hoenen-noetica-1954"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "apparatus",
       "title": "Classical & Renaissance Concordance",
-      "url": "https://geometor.github.io/cusa/concordance.html",
+      "url": "https://geometor.github.io/cusa/concordance/",
       "kicker": "GEOMETOR • cusa",
       "description": "Systematic concordance of 15 canonical loci across De Docta Ignorantia and Cusa’s Scripta Mathematica, cross-referenced to plato, aristotle, euclid/elements, archimedes, proclus, aquinas, hoenen, pacioli, durer, kepler, casey, klein, and…",
       "description_source": "fallback",
@@ -522,12 +574,112 @@
         "cusa-ddi-ii.11-12",
         "cusa-transmut-1445-9-11",
         "cusa-compl-1453-1-10",
-        "cusa-aurea-1458-1459",
-        "cite-durer-underweysung-1525",
-        "cite-kepler-mysterium-1596",
-        "cite-snellius-huygens-1654",
-        "cite-klein-elementary-1908",
-        "cite-hoenen-noetica-1954",
+        "cusa-aurea-1458-1459"
+      ]
+    },
+    "concordance/kepler-mysterium-1596": {
+      "id": "concordance/kepler-mysterium-1596",
+      "docname": "concordance/kepler-mysterium-1596",
+      "type": "reference",
+      "title": "Kepler Mysterium 1596",
+      "url": "https://geometor.github.io/cusa/concordance/kepler-mysterium-1596.html",
+      "kicker": "GEOMETOR • cusa",
+      "description": "Kepler, Johannes — Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (Tübingen, 1596) & Ad (1596) Kepler, Johannes — Prodromus Dissertationum Cosmographicarum, continens Mysterium…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
+      "image_alt": "Kepler Mysterium 1596",
+      "facets": {
+        "year": "1596",
+        "year_sort": 1596,
+        "year_display": "1596",
+        "edition_year": "1604",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "kepler_mysterium_1596"
+      },
+      "labels": [
+        "cite-kepler-mysterium-1596"
+      ]
+    },
+    "concordance/klein-elementary-1908": {
+      "id": "concordance/klein-elementary-1908",
+      "docname": "concordance/klein-elementary-1908",
+      "type": "reference",
+      "title": "Klein Elementary 1908",
+      "url": "https://geometor.github.io/cusa/concordance/klein-elementary-1908.html",
+      "kicker": "GEOMETOR • cusa",
+      "description": "Klein, Felix — Elementarmathematik vom höheren Standpunkte aus, Bd. II: Geometrie (Leipzig: Teubner, 1908) (1908) Klein, Felix — Elementarmathematik vom höheren Standpunkte aus, Bd. II: Geometrie (Leipzig…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
+      "image_alt": "Klein Elementary 1908",
+      "facets": {
+        "year": "1908",
+        "year_sort": 1908,
+        "year_display": "1908",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "klein_elementary_1908"
+      },
+      "labels": [
+        "cite-klein-elementary-1908"
+      ]
+    },
+    "concordance/snellius-huygens-1654": {
+      "id": "concordance/snellius-huygens-1654",
+      "docname": "concordance/snellius-huygens-1654",
+      "type": "reference",
+      "title": "Snellius Huygens 1654",
+      "url": "https://geometor.github.io/cusa/concordance/snellius-huygens-1654.html",
+      "kicker": "GEOMETOR • cusa",
+      "description": "Snellius, Willebrord & Huygens, Christiaan — Cyclometricus (Leiden, 1621) & De Circuli Magnitudine Inventa (Leiden: Elzevier (1621) Snellius, Willebrord & Huygens, Christiaan — Cyclometricus (Leiden, 1621) &…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
+      "image_alt": "Snellius Huygens 1654",
+      "facets": {
+        "year": "1621",
+        "year_sort": 1621,
+        "year_display": "1621",
+        "edition_year": "1654",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "snellius_huygens_1654"
+      },
+      "labels": [
+        "cite-snellius-huygens-1654"
+      ]
+    },
+    "concordance/wildberger-divine-2005": {
+      "id": "concordance/wildberger-divine-2005",
+      "docname": "concordance/wildberger-divine-2005",
+      "type": "reference",
+      "title": "Wildberger Divine 2005",
+      "url": "https://geometor.github.io/cusa/concordance/wildberger-divine-2005.html",
+      "kicker": "GEOMETOR • cusa",
+      "description": "Wildberger, Norman J. — Divine Proportions: Rational Trigonometry to Universal Geometry (Sydney: Wild Egg, 2005) (2005) Wildberger, Norman J. — Divine Proportions: Rational Trigonometry to Universal Geometry…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
+      "image_alt": "Wildberger Divine 2005",
+      "facets": {
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "wildberger_divine_2005"
+      },
+      "labels": [
         "cite-wildberger-divine-2005"
       ]
     },
@@ -4128,6 +4280,9 @@
           "English"
         ]
       },
+      "bib": {
+        "citation_key": "cusa_1440_de_docta_ignorantia"
+      },
       "labels": [
         "source-cusa-1440-de-docta-ignorantia"
       ]
@@ -4280,28 +4435,28 @@
     "cite-plato-opera": "bibliography/plato-opera",
     "cite-proclus-in-euclidem": "bibliography/proclus-in-euclidem",
     "cite-regiomontanus-quadratura-1533": "bibliography/regiomontanus-quadratura-1533",
-    "concordance": "concordance",
-    "cusa-ddi-dedicatio": "concordance",
-    "cusa-ddi-i.1": "concordance",
-    "cusa-ddi-i.2-4": "concordance",
-    "cusa-ddi-i.3": "concordance",
-    "cusa-ddi-i.11": "concordance",
-    "cusa-ddi-i.12": "concordance",
-    "cusa-ddi-i.13": "concordance",
-    "cusa-ddi-i.14": "concordance",
-    "cusa-ddi-i.15": "concordance",
-    "cusa-ddi-i.16-18": "concordance",
-    "cusa-ddi-i.19-23": "concordance",
-    "cusa-ddi-ii.11-12": "concordance",
-    "cusa-transmut-1445-9-11": "concordance",
-    "cusa-compl-1453-1-10": "concordance",
-    "cusa-aurea-1458-1459": "concordance",
-    "cite-durer-underweysung-1525": "concordance",
-    "cite-kepler-mysterium-1596": "concordance",
-    "cite-snellius-huygens-1654": "concordance",
-    "cite-klein-elementary-1908": "concordance",
-    "cite-hoenen-noetica-1954": "concordance",
-    "cite-wildberger-divine-2005": "concordance",
+    "cite-durer-underweysung-1525": "concordance/durer-underweysung-1525",
+    "cite-hoenen-noetica-1954": "concordance/hoenen-noetica-1954",
+    "concordance": "concordance/index",
+    "cusa-ddi-dedicatio": "concordance/index",
+    "cusa-ddi-i.1": "concordance/index",
+    "cusa-ddi-i.2-4": "concordance/index",
+    "cusa-ddi-i.3": "concordance/index",
+    "cusa-ddi-i.11": "concordance/index",
+    "cusa-ddi-i.12": "concordance/index",
+    "cusa-ddi-i.13": "concordance/index",
+    "cusa-ddi-i.14": "concordance/index",
+    "cusa-ddi-i.15": "concordance/index",
+    "cusa-ddi-i.16-18": "concordance/index",
+    "cusa-ddi-i.19-23": "concordance/index",
+    "cusa-ddi-ii.11-12": "concordance/index",
+    "cusa-transmut-1445-9-11": "concordance/index",
+    "cusa-compl-1453-1-10": "concordance/index",
+    "cusa-aurea-1458-1459": "concordance/index",
+    "cite-kepler-mysterium-1596": "concordance/kepler-mysterium-1596",
+    "cite-klein-elementary-1908": "concordance/klein-elementary-1908",
+    "cite-snellius-huygens-1654": "concordance/snellius-huygens-1654",
+    "cite-wildberger-divine-2005": "concordance/wildberger-divine-2005",
     "de-docta-ignorantia": "de_docta_ignorantia/index",
     "cap_01": "de_docta_ignorantia/liber_i/cap_01/index",
     "cap_01-en": "de_docta_ignorantia/liber_i/cap_01/index",

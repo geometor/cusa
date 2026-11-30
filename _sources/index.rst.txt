@@ -46,7 +46,7 @@ Key Features
 
       **Cross-Corpus Concordance & Lexicon**
 
-      Trace **15 canonical Cusan loci** to Plato, Aristotle, Euclid, Archimedes, Proclus, Aquinas, Kepler, and Klein in the :doc:`Concordance <concordance>`, supported by **26 technical terms** in the :doc:`Glossary <glossary>`.
+      Trace **15 canonical Cusan loci** to Plato, Aristotle, Euclid, Archimedes, Proclus, Aquinas, Kepler, and Klein in the :doc:`Concordance </concordance/index>`, supported by **26 technical terms** in the :doc:`Glossary <glossary>`.
 
 Reference & Project
 -------------------
@@ -57,7 +57,7 @@ Reference & Project
 
       .. rubric:: Scholarly Apparatus
 
-      * :doc:`Concordance <concordance>` — 15 Cusan loci linked across the classical and modern GEOMETOR canon
+      * :doc:`Concordance </concordance/index>` — 15 Cusan loci linked across the classical and modern GEOMETOR canon
       * :doc:`Glossary <glossary>` — 26 Latin, Greek, and constructive Cusan concepts
       * :doc:`People <people/index>` & :doc:`Bibliography </bibliography/index>` — Biographical profiles and 28 primary/secondary editions
 
@@ -79,7 +79,7 @@ Reference & Project
    people/index
    bibliography/index
    glossary
-   concordance
+   concordance/index
    about/index
    usage/index
    demos/index
