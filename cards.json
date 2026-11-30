@@ -17,6 +17,7 @@
       "type": "article",
       "title": "Editions and Sources",
       "url": "https://geometor.github.io/cusa/about/editions-and-sources.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "All Latin texts in geometor/cusa (staged with SHA-256 checksums in resources/cusa/sources/ and resources/cusa/sources_manifest.json) derive exclusively from public-domain witnesses verified by multimodal archival scan inspection:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -31,6 +32,7 @@
       "type": "article",
       "title": "About",
       "url": "https://geometor.github.io/cusa/about/",
+      "kicker": "GEOMETOR • cusa",
       "description": "geometor/cusa establishes the authoritative Digital Scriptorium critical edition and exact symbolic geometry suite for Nicholas of Cusa’s (Nicolaus Cusanus, 1401–1464) foundational philosophical and mathematical writings. It unites the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -47,6 +49,7 @@
       "type": "apparatus",
       "title": "Bibliography",
       "url": "https://geometor.github.io/cusa/bibliography.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Authoritative Latin editions, classical mathematical treatises, and modern studies (28 entries) cited across geometor-cusa.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -89,6 +92,7 @@
       "type": "article",
       "title": "changelog",
       "url": "https://geometor.github.io/cusa/changelog.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Rebuilt codex documentation with photon-platform/publish v0.4.6 so every inline .euclid-graphic SVG carries explicit viewBox pixel dimensions, per-diagram scoped <style> rules, and Nocturnal Codex dark/light theme parity.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -100,6 +104,7 @@
       "type": "apparatus",
       "title": "Classical & Renaissance Concordance",
       "url": "https://geometor.github.io/cusa/concordance.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Systematic concordance of 15 canonical loci across De Docta Ignorantia and Cusa’s Scripta Mathematica, cross-referenced to plato, aristotle, euclid/elements, archimedes, proclus, aquinas, hoenen, pacioli, durer, kepler, casey, klein, and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -130,7 +135,7 @@
       "title": "On Learned Ignorance & Mathematical Writings (1440)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/",
       "subtitle": "Nicholas of Cusa (1401–1464) · Latin (1440 / 1514–1913) & Original GEOMETOR English Codex",
-      "kicker": "Primary Edition · 1440 · Books I & II · 4 Tracks",
+      "kicker": "GEOMETOR • cusa",
       "hero_kicker": "Primary Edition · 1440 · Books I & II · 4 Tracks",
       "description": "Cusa’s landmark treatise completed at Kues on February 12, 1440: Book I (Ch. 1–4, 11–23) ascends from finite ratio to the infinite maximum where line, triangle, circle.",
       "description_source": "meta",
@@ -141,7 +146,11 @@
         "author": "Nicholas of Cusa",
         "year": "1440",
         "year_sort": 1440,
-        "year_display": "1440"
+        "year_display": "1440",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "de-docta-ignorantia"
@@ -153,10 +162,17 @@
       "type": "section",
       "title": "How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_01/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Omnis igitur inquisitio in comparativa proportione facili vel difficili existit; propter quod infinitum ut infinitum, cum omnem proportionem aufugiat, ignotum est. Every inquiry, accordingly, consists in comparative proportion, whether…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_01",
         "cap_01-en",
@@ -172,10 +188,17 @@
       "type": "la",
       "title": "How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_01/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 2–4 · Paris 1514 fol. 1r–1v · Rotta 1913 pp. 2–4",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance — Latin (1440 / 1514–1913)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_01-la",
         "di-bk1-ch1-la",
@@ -189,10 +212,17 @@
       "type": "notes",
       "title": "How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_01/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "The Incommensurable Ratio of Infinite to Finite (`DI I.1 §1`): Cusa invokes the Euclidean principle that ratio exists only between homogeneous magnitudes (Euclid Elements V, Def. 4–5). Because the infinite exceeds every finite quantity…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_01-notes"
       ]
@@ -203,10 +233,17 @@
       "type": "summary",
       "title": "How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_01/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Comparative Proportion & the Inaccessibility of the Infinite (`DI I.1`): Every discursive investigation judges the unknown through comparative proportion to something already presupposed as certain, just as later geometric theorems reduce…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_01-summary"
       ]
@@ -217,10 +254,17 @@
       "type": "section",
       "title": "Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_02/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Maximum autem hoc dico, quo nihil maius esse potest. Abundantia vero uni convenit. Coincidit itaque maximitati unitas, quae est et entitas. Now I call ‘Maximum’ that than which nothing can be greater. Yet fullness belongs to the One.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_02",
         "cap_02-en",
@@ -238,10 +282,17 @@
       "type": "la",
       "title": "Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_02/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 5–8 · Paris 1514 fol. 1v–2r · Rotta 1913 pp. 5–6",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum — Latin (1440 / 1514–1913)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_02-la",
         "di-bk1-ch2-la",
@@ -257,10 +308,17 @@
       "type": "notes",
       "title": "Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_02/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Anselmian Maximum (`DI I.2 §1`): Cusa’s definition of the Absolute Maximum draws upon St. Anselm of Canterbury’s formula in the Proslogion (Cap. II): aliquid quo maius nihil cogitari potest.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_02-notes"
       ]
@@ -271,10 +329,17 @@
       "type": "summary",
       "title": "Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_02/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Threefold Architecture of the Maximum (`DI I.2`): Cusa defines the Maximum in Anselmian terms as quo nihil maius esse potest and outlines the three books of the treatise: Book I investigates the Absolute Maximum (God); Book II…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_02-summary"
       ]
@@ -285,11 +350,18 @@
       "type": "section",
       "title": "That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_03/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Intellectus igitur, qui non est veritas, numquam veritatem adeo praecise comprehendit, quin per infinitum praecisius comprehendi possit, habens se ad veritatem sicut polygonia ad circulum. The intellect, therefore, which is not truth…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_polygon_exhaustion.svg",
       "image_alt": "That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_03",
         "cap_03-en",
@@ -305,11 +377,18 @@
       "type": "la",
       "title": "That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_03/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 9–10 · Paris 1514 fol. 2r · Rotta 1913 pp. 7–8",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_polygon_exhaustion.svg",
       "image_alt": "That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_03-la",
         "di-bk1-ch3-la",
@@ -323,11 +402,18 @@
       "type": "notes",
       "title": "That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_03/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "In DI I.3 §2, Nicholas of Cusa elevates Archimedes’ method of exhaustion (archimedes:dimensio) into the foundational epistemological theorem of learned ignorance. For a regular n-gon inscribed in the unit circle x^2 + y^2 = 1:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_polygon_exhaustion.svg",
       "image_alt": "That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_03-notes"
       ]
@@ -338,11 +424,18 @@
       "type": "summary",
       "title": "That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_03/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Polygon Exhaustion & Ungraspable Precision (`DI I.3`): Among finite things equality is always gradual; between measure and measured an irreducible gap remains. Hence the finite intellect stands to truth as an inscribed polygon stands to a…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_polygon_exhaustion.svg",
       "image_alt": "That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_03-summary"
       ]
@@ -353,10 +446,17 @@
       "type": "section",
       "title": "The Absolute Maximum and the Coincidence of Maximum and Minimum",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_04/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Maximum itaque absolutum cum sit omne id quod esse potest, est penitus in actu; et sicut non potest esse maius, eadem ratione nec minus, cum sit omne id quod esse potest. Minimum autem est, quo minus esse non potest. Because the Absolute…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "The Absolute Maximum and the Coincidence of Maximum and Minimum",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_04",
         "cap_04-en",
@@ -374,10 +474,17 @@
       "type": "la",
       "title": "The Absolute Maximum and the Coincidence of Maximum and Minimum — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_04/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 11–12 · Paris 1514 fol. 2r–2v · Rotta 1913 pp. 9–11",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "The Absolute Maximum and the Coincidence of Maximum and Minimum — Latin (1440 / 1514–1913)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_04-la",
         "di-bk1-ch4-la",
@@ -393,10 +500,17 @@
       "type": "notes",
       "title": "The Absolute Maximum and the Coincidence of Maximum and Minimum — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_04/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Superlative Coincidence Beyond Opposition: Stripped of comparative quantity, the Absolute Maximum coincides with the Absolute Minimum, anticipating projective compactification where +\\infty and -\\infty meet as one ideal point on…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "The Absolute Maximum and the Coincidence of Maximum and Minimum — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_04-notes"
       ]
@@ -407,10 +521,17 @@
       "type": "summary",
       "title": "The Absolute Maximum and the Coincidence of Maximum and Minimum — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_04/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Coincidence of Maximum and Minimum (`DI I.4`): Because the Absolute Maximum admits neither exceeding nor exceeded, nothing can oppose it; stripped of quantitative contraction into “large” and “small,” superlative Maximum and superlative…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "The Absolute Maximum and the Coincidence of Maximum and Minimum — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_04-summary"
       ]
@@ -421,11 +542,18 @@
       "type": "section",
       "title": "Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_11/",
+      "kicker": "GEOMETOR • cusa",
       "description": "In rebus enim incorruptibilibus et certis mathematicis signis utimur, quoniam corporalia in quadam instabili possibilitate fluctuant, mathematicalia vero abstracta stabilissima nobis sunt. Therefore we employ mathematical signs, which are…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_transsumptio_ascent.svg",
       "image_alt": "Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_11",
         "cap_11-en",
@@ -447,11 +575,18 @@
       "type": "la",
       "title": "Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_11/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 30–32 · Paris 1514 fol. 4v–5r · Rotta 1913 pp. 23–25",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_transsumptio_ascent.svg",
       "image_alt": "Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_11-la",
         "cap_11_12-la",
@@ -469,11 +604,18 @@
       "type": "notes",
       "title": "Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_11/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "In DI I.11, Cusa situates mathematical demonstration at the epistemological nexus between impermanent sensory particulars and transcendent intellectual realities:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_transsumptio_ascent.svg",
       "image_alt": "Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_11-notes",
         "cap_11_12-notes",
@@ -486,11 +628,18 @@
       "type": "summary",
       "title": "Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_11/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Ontological Status of Mathematical Entities (`DI I.11`): Visible things are symbolic mirrors of invisible realities (1 Cor. 13:12), yet sensible bodies fluctuate continually owing to material possibility. Mathematical entities, abstracted…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_transsumptio_ascent.svg",
       "image_alt": "Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_11-summary",
         "cap_11_12-summary",
@@ -503,11 +652,18 @@
       "type": "section",
       "title": "The Three-Step Method of Mathematical Transsumption",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_12/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Primo necesse est figuras mathematicas finitas considerare cum suis passionibus et rationibus, et ipsas rationes correspondenter ad infinitas tales figuras transferre, post haec tertio adhuc altius ipsas rationes infinitarum figurarum…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_transsumptio_ascent.svg",
       "image_alt": "The Three-Step Method of Mathematical Transsumption",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_12",
         "cap_12-en",
@@ -523,11 +679,18 @@
       "type": "la",
       "title": "The Three-Step Method of Mathematical Transsumption — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_12/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 33–34 · Paris 1514 fol. 5r · Rotta 1913 pp. 25–27",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_transsumptio_ascent.svg",
       "image_alt": "The Three-Step Method of Mathematical Transsumption",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_12-la",
         "di-bk1-ch12-la",
@@ -541,11 +704,18 @@
       "type": "notes",
       "title": "The Three-Step Method of Mathematical Transsumption — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_12/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Three-Tier Transsumptive Ascent: Cusa codifies the formal jump from finite passiones et rationes through infinite geometric limit figures to the figure-free Simple Infinite—a method later echoed in Kepler’s Principle of Continuity (1604).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_transsumptio_ascent.svg",
       "image_alt": "The Three-Step Method of Mathematical Transsumption",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_12-notes"
       ]
@@ -556,11 +726,18 @@
       "type": "summary",
       "title": "The Three-Step Method of Mathematical Transsumption — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_12/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "The Three-Step Method of Transsumption (`DI I.12`): Since every imaginable figure is finite whereas the Absolute Maximum is figure-free, simple analogy fails; one must “leap beyond simple likeness” (simplicem similitudinem transilire)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_transsumptio_ascent.svg",
       "image_alt": "The Three-Step Method of Mathematical Transsumption",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_12-summary"
       ]
@@ -571,11 +748,18 @@
       "type": "section",
       "title": "Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_13/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Si esset linea infinita, illa esset recta, illa esset triangulus, illa esset circulus et esset sphaera; immo curvitas in ipsa maxima linea est rectitudo. If there were an infinite line, it would be a straight line, a triangle, a circle…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_circle_line_pencil.svg",
       "image_alt": "Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_13",
         "cap_13-en",
@@ -598,11 +782,18 @@
       "type": "la",
       "title": "Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_13/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 35–36 · Paris 1514 fol. 5r–5v · Rotta 1913 pp. 27–29 (restoring Klibansky’s collation on arc gh)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_circle_line_pencil.svg",
       "image_alt": "Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_13-la",
         "cap_13_15-la",
@@ -621,11 +812,18 @@
       "type": "notes",
       "title": "Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_13/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Let circles C_R of radius R > 0 be centered at (0, R) tangent to line y = 0 at the origin (0, 0). Along the vertical secant x = 1:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_circle_line_pencil.svg",
       "image_alt": "Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_13-notes",
         "cap_13_15-notes",
@@ -638,11 +836,18 @@
       "type": "summary",
       "title": "Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_13/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Coincidence of Infinite Circle and Straight Line (`DI I.13 §§1–2`): A circle’s circumference is less curved in proportion as its diameter is larger. In the tangent family along straight line A–B, arc cd of a larger circle recedes further…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_circle_line_pencil.svg",
       "image_alt": "Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_13-summary",
         "cap_13_15-summary",
@@ -655,11 +860,18 @@
       "type": "section",
       "title": "That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_14/",
+      "kicker": "GEOMETOR • cusa",
       "description": "In omni enim triangulo duo latera simul iuncta tertio sunt maiora; sed si unum latus est infinitum, cetera non possunt esse minora. In every triangle two sides joined together are greater than the third; yet if one side is infinite, the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_flattening_triangles.svg",
       "image_alt": "That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_14",
         "cap_14-en",
@@ -676,11 +888,18 @@
       "type": "la",
       "title": "That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_14/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 37–39 · Paris 1514 fol. 5v–6r · Rotta 1913 pp. 30–31 (restoring Klibansky’s collation on bd and dc)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_flattening_triangles.svg",
       "image_alt": "That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_14-la",
         "di-bk1-ch14-la",
@@ -695,11 +914,18 @@
       "type": "notes",
       "title": "That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_14/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "In geometor.cusa.coincidentia_triangle_line, fixed base B = (-1, 0), C = (1, 0) (Q_{\\text{base}} = 4) and descending apices A_n = (0, 1/n) satisfy Q_{\\text{leg}} = 1 + 1/n^2, apex spread s_A = \\frac{4n^2}{(n^2 + 1)^2} \\to 0, and Triple…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_flattening_triangles.svg",
       "image_alt": "That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_14-notes"
       ]
@@ -710,11 +936,18 @@
       "type": "summary",
       "title": "That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_14/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Coincidence of Infinite Triangle and Straight Line (`DI I.14`): Two independent proofs demonstrate that the infinite line is the maximal triangle: (a) Metric-cardinal proof: By the triangle inequality (Euclid Elements I.20), if one side…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_flattening_triangles.svg",
       "image_alt": "That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_14-summary"
       ]
@@ -725,11 +958,18 @@
       "type": "section",
       "title": "That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_15/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Et quoniam linea infinita est in actu id omne, quod in potentia est finita: sequitur eam esse triangulum, circulum et sphaeram. And since the infinite line is in act all that which the finite line is in potency, it follows that it is a…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_mobius_inversion.svg",
       "image_alt": "That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_15",
         "cap_15-en",
@@ -746,11 +986,18 @@
       "type": "la",
       "title": "That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_15/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 40–41 · Paris 1514 fol. 6r · Rotta 1913 pp. 31–32",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_mobius_inversion.svg",
       "image_alt": "That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_15-la",
         "di-bk1-ch15-la",
@@ -765,11 +1012,18 @@
       "type": "notes",
       "title": "That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_15/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Under unit-circle inversion at pole S = (0, -1), the unbounded tangent pencil maps to a compact family of rational circles centered at \\left(0, -\\frac{R}{2R+1}\\right) with radii \\frac{R}{2R+1}, whose limit circle at R \\to \\infty is…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_mobius_inversion.svg",
       "image_alt": "That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_15-notes"
       ]
@@ -780,11 +1034,18 @@
       "type": "summary",
       "title": "That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_15/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Coincidence with Infinite Circle and Sphere (`DI I.15`): Swinging infinite radius ab generates infinite arc bc, which is both straight and—since a part of the infinite equals the whole—the complete circumference; its return upon itself…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_mobius_inversion.svg",
       "image_alt": "That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_15-summary"
       ]
@@ -795,11 +1056,18 @@
       "type": "section",
       "title": "The Infinite Line as Universal Essence & Most Adequate Measure",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_16/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Ipsa igitur maxima linea est adaequatissima mensura omnium linearum, ita quod nec minor est, quia non exceditur ab aliqua, nec maior, quia nulla eam excedit. Therefore the maximal line itself is the most adequate measure of all lines…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "The Infinite Line as Universal Essence & Most Adequate Measure",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_16",
         "cap_16-en",
@@ -823,11 +1091,18 @@
       "type": "la",
       "title": "The Infinite Line as Universal Essence & Most Adequate Measure — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_16/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 42–46 · Paris 1514 fol. 6r–6v · Rotta 1913 pp. 32–35",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "The Infinite Line as Universal Essence & Most Adequate Measure",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_16-la",
         "cap_16_17-la",
@@ -847,11 +1122,18 @@
       "type": "notes",
       "title": "The Infinite Line as Universal Essence & Most Adequate Measure — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_16/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Dedekind-Style Infinite Bijection (`DI I.16 §5`): Four centuries before Bolzano, Dedekind, and Cantor defined infinite sets by equipollence with proper subsets, Nicholas of Cusa argues that an infinite line composed of \\infty one-foot…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "The Infinite Line as Universal Essence & Most Adequate Measure",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_16-notes",
         "cap_16_17-notes",
@@ -864,11 +1146,18 @@
       "type": "summary",
       "title": "The Infinite Line as Universal Essence & Most Adequate Measure — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_16/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "The Infinite Line as Essence & Most Adequate Measure (`DI I.16`): Translating I.13–15 to metaphysics (with explicit appeals to Pseudo-Dionysius and Maimonides), Nicholas of Cusa shows that just as an infinite line composed of one-foot…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "The Infinite Line as Universal Essence & Most Adequate Measure",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_16-summary",
         "cap_16_17-summary",
@@ -881,10 +1170,17 @@
       "type": "section",
       "title": "Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_17/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Linea finita est divisibilis et infinita indivisibilis, quia infinitum non habet partes, in quo maximum coincidit cum minimo. A finite line is divisible whereas the infinite line is indivisible, because the infinite—in which the Maximum…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_17",
         "cap_17-en",
@@ -903,10 +1199,17 @@
       "type": "la",
       "title": "Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_17/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 47–51 · Paris 1514 fol. 6v–7r · Rotta 1913 pp. 35–38",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure — Latin (1440 / 1514–1913)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_17-la",
         "di-bk1-ch17-la",
@@ -923,10 +1226,17 @@
       "type": "notes",
       "title": "Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_17/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Whole in Every Part Without Contraction: Because the infinite line has no parts, it is present whole in every finite line as its essence and measure without dividing or multiplying itself—illuminating Plato’s doctrine of participation in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_17-notes"
       ]
@@ -937,10 +1247,17 @@
       "type": "summary",
       "title": "Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_17/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Indivisibility & Universal Presence (`DI I.17`): Finite lines are divisible in magnitude yet indivisible in the intelligible ratio of “line”; the infinite line has no parts and is therefore whole in every finite line without being…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_17-summary"
       ]
@@ -951,10 +1268,17 @@
       "type": "section",
       "title": "Immediate and Mediate Participation in Rectitude and Beingness",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_18/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Rectitudo igitur infinita est mensura rectitudinis et curvitatis; sed recta linea immediatius participat rectitudinem, curva vero mediate. Infinite rectitude is therefore the measure both of straightness and of curvature; yet a straight…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Immediate and Mediate Participation in Rectitude and Beingness",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_18",
         "cap_18-en",
@@ -975,10 +1299,17 @@
       "type": "la",
       "title": "Immediate and Mediate Participation in Rectitude and Beingness — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_18/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 52–54 · Paris 1514 fol. 7r–7v · Rotta 1913 pp. 38–40",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Immediate and Mediate Participation in Rectitude and Beingness — Latin (1440 / 1514–1913)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_18-la",
         "cap_18_20-la",
@@ -996,10 +1327,17 @@
       "type": "notes",
       "title": "Immediate and Mediate Participation in Rectitude and Beingness — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_18/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Immediate vs. Mediate Participation: Grounded in Aristotle’s maxim rectum est iudex sui et obliqui (De Anima I.5, 411a5), straight lines mirror substantial forms (which admit no more or less), while curved lines mirror accidental…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Immediate and Mediate Participation in Rectitude and Beingness — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_18-notes",
         "cap_18_20-notes"
@@ -1011,10 +1349,17 @@
       "type": "summary",
       "title": "Immediate and Mediate Participation in Rectitude and Beingness — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_18/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Immediate vs. Mediate Participation (`DI I.18`): Finite straight lines participate in infinite rectitude more immediately (analogous to substances, which do not admit of more and less in their substantial ratio), whereas curves…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Immediate and Mediate Participation in Rectitude and Beingness — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_18-summary",
         "cap_18_20-summary"
@@ -1026,11 +1371,18 @@
       "type": "section",
       "title": "Transsumption of the Infinite Triangle to the Maximal Trinity",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_19/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Cum enim incipis numerare trinitatem, tunc exis veritatem. Unitas igitur est trinitas; et econverso trinitas unitas. For when you begin to count the Trinity, you step outside the truth. Unity, therefore, is Trinity, and conversely Trinity…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "Transsumption of the Infinite Triangle to the Maximal Trinity",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_19",
         "cap_19-en",
@@ -1049,11 +1401,18 @@
       "type": "la",
       "title": "Transsumption of the Infinite Triangle to the Maximal Trinity — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_19/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 55–58 · Paris 1514 fol. 7v–8r · Rotta 1913 pp. 40–42",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "Transsumption of the Infinite Triangle to the Maximal Trinity",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_19-la",
         "di-bk1-ch19-la",
@@ -1070,11 +1429,18 @@
       "type": "notes",
       "title": "Transsumption of the Infinite Triangle to the Maximal Trinity — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_19/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Non-Numerical Triunity: Drawing on St. Augustine (De Trinitate), Cusa shows that three infinite sides of one infinite line remain identically one essence, refuting tritheistic counting.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "Transsumption of the Infinite Triangle to the Maximal Trinity",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_19-notes"
       ]
@@ -1085,11 +1451,18 @@
       "type": "summary",
       "title": "Transsumption of the Infinite Triangle to the Maximal Trinity — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_19/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Transsumption of the Infinite Triangle to the Maximal Trinity (`DI I.19`): Because the maximal line is the maximal triangle without numerical multiplication (“when you begin to count the Trinity, you step outside the truth,” Augustine)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "Transsumption of the Infinite Triangle to the Maximal Trinity",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_19-summary"
       ]
@@ -1100,10 +1473,17 @@
       "type": "section",
       "title": "Why a Quaternity or More Is Impossible: Minimal Polygon Theorem",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_20/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Triangulus est minima figura polygonia, qua minor esse nequit; quadrangulus autem non est minima figura, quia componitur ex triangulis. The triangle is the minimal polygonal figure, than which none can be smaller; whereas a quadrangle is…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Why a Quaternity or More Is Impossible: Minimal Polygon Theorem",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_20",
         "cap_20-en",
@@ -1121,10 +1501,17 @@
       "type": "la",
       "title": "Why a Quaternity or More Is Impossible: Minimal Polygon Theorem — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_20/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 59–62 · Paris 1514 fol. 8r–8v · Rotta 1913 pp. 42–45",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Why a Quaternity or More Is Impossible: Minimal Polygon Theorem — Latin (1440 / 1514–1913)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_20-la",
         "di-bk1-ch20-la",
@@ -1140,10 +1527,17 @@
       "type": "notes",
       "title": "Why a Quaternity or More Is Impossible: Minimal Polygon Theorem — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_20/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Capitulum XX supplies a purely topological-combinatorial proof of why polygonal resolution halts at three: in two-dimensional simplicial decomposition, the triangle (n = 3) is the unique minimal polygon (minima figura polygonia, qua minor…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Why a Quaternity or More Is Impossible: Minimal Polygon Theorem — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_20-notes"
       ]
@@ -1154,10 +1548,17 @@
       "type": "summary",
       "title": "Why a Quaternity or More Is Impossible: Minimal Polygon Theorem — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_20/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Exclusion of Quaternity (`DI I.20`): I.20 proves geometrically why divine reality cannot be quaternary or higher: the triangle is the minimal polygon into which all polygons resolve, whereas a quadrangle is composite and larger than the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Why a Quaternity or More Is Impossible: Minimal Polygon Theorem — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_20-summary"
       ]
@@ -1168,11 +1569,18 @@
       "type": "section",
       "title": "The Infinite Circle Where Center, Diameter & Circumference Coincide",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_21/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Patet ergo centrum, diametrum et circumferentiam idem esse. Ex quo docetur ignorantia nostra incomprehensibile maximum esse, cui minimum non opponitur; sed centrum est in ipso circumferentia. Clearly, therefore, center, diameter, and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "The Infinite Circle Where Center, Diameter & Circumference Coincide",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_21",
         "cap_21-en",
@@ -1194,11 +1602,18 @@
       "type": "la",
       "title": "The Infinite Circle Where Center, Diameter & Circumference Coincide — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_21/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 63–66 · Paris 1514 fol. 8v–9r · Rotta 1913 pp. 45–47",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "The Infinite Circle Where Center, Diameter & Circumference Coincide",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_21-la",
         "cap_21_23-la",
@@ -1217,11 +1632,18 @@
       "type": "notes",
       "title": "The Infinite Circle Where Center, Diameter & Circumference Coincide — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_21/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "In DI I.21 §§3–4, Cusa demonstrates that in the infinite circle the distinction between interior center, spanning diameter, and bounding circumference vanishes. Mapping Aristotle’s four causes onto circular geometry (I.21 §4), Cusa…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "The Infinite Circle Where Center, Diameter & Circumference Coincide",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_21-notes",
         "cap_21_23-notes"
@@ -1233,11 +1655,18 @@
       "type": "summary",
       "title": "The Infinite Circle Where Center, Diameter & Circumference Coincide — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_21/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Circular Theology (`DI I.21`): In the infinite circle, center (efficient cause), diameter (formal cause), and circumference (final cause) are identical, grounding a “circular theology” in which divine attributes verify one another…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "The Infinite Circle Where Center, Diameter & Circumference Coincide",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_21-summary",
         "cap_21_23-summary"
@@ -1249,10 +1678,17 @@
       "type": "section",
       "title": "How Divine Providence Enfolds & Unites Contradictories",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_22/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Posita complicatione non ponitur res complicata, sed posita explicatione ponitur complicatio. When the enfolding is posited, the enfolded thing is not thereby posited, whereas when the unfolding is posited, the enfolding is necessarily…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "How Divine Providence Enfolds & Unites Contradictories",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_22",
         "cap_22-en",
@@ -1270,10 +1706,17 @@
       "type": "la",
       "title": "How Divine Providence Enfolds & Unites Contradictories — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_22/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 67–69 · Paris 1514 fol. 9r–9v · Rotta 1913 pp. 48–50",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "How Divine Providence Enfolds & Unites Contradictories — Latin (1440 / 1514–1913)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_22-la",
         "di-bk1-ch22-la",
@@ -1289,10 +1732,17 @@
       "type": "notes",
       "title": "How Divine Providence Enfolds & Unites Contradictories — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_22/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "In I.22, Cusa applies his signature pair complicatio et explicatio via the Asymmetric Implication Law (posita complicatione non ponitur res complicata, sed posita explicatione ponitur complicatio), preserving creaturely contingency within…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "How Divine Providence Enfolds & Unites Contradictories — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_22-notes"
       ]
@@ -1303,10 +1753,17 @@
       "type": "summary",
       "title": "How Divine Providence Enfolds & Unites Contradictories — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_22/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Divine Providence & Asymmetric Implication (`DI I.22`): Divine providence enfolds actuals, unactualized possibles, and contraries eternally without abrogating creaturely contingency, governed by the Asymmetric Implication Law (posita…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "How Divine Providence Enfolds & Unites Contradictories — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_22-summary"
       ]
@@ -1317,11 +1774,18 @@
       "type": "section",
       "title": "Transsumption of the Infinite Sphere to the Actual Existence of God",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_23/",
+      "kicker": "GEOMETOR • cusa",
       "description": "In sphaera infinita longitudo, latitudo et profunditas concurrunt in centro; centrum enim est ipsa sphaera, et ipsius sphaerae actus est omnium motuum quies. In the infinite sphere length, breadth, and depth concur in the center; for the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "Transsumption of the Infinite Sphere to the Actual Existence of God",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_23",
         "cap_23-en",
@@ -1339,11 +1803,18 @@
       "type": "la",
       "title": "Transsumption of the Infinite Sphere to the Actual Existence of God — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_23/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 70–73 · Paris 1514 fol. 9v–10r · Rotta 1913 pp. 50–52",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "Transsumption of the Infinite Sphere to the Actual Existence of God",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_23-la",
         "di-bk1-ch23-la",
@@ -1359,11 +1830,18 @@
       "type": "notes",
       "title": "Transsumption of the Infinite Sphere to the Actual Existence of God — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_23/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "In I.23 §1, length, breadth, and depth concur identically in the center of the infinite sphere—pure actuality and the immovable measure of all cosmic motions—echoed later in Kepler’s Harmonices Mundi (Book IV, Ch. 1).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "Transsumption of the Infinite Sphere to the Actual Existence of God",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_23-notes"
       ]
@@ -1374,11 +1852,18 @@
       "type": "summary",
       "title": "Transsumption of the Infinite Sphere to the Actual Existence of God — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/cap_23/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "The Infinite Sphere & Pure Actuality (`DI I.23`): In the infinite sphere, length, breadth, and depth concur identically in the center—pure actuality and maximal rest measuring all cosmic motions.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_line_unfolding_sphere.svg",
       "image_alt": "Transsumption of the Infinite Sphere to the Actual Existence of God",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap_23-summary"
       ]
@@ -1389,10 +1874,17 @@
       "type": "section",
       "title": "Dedicatory Prologue to Cardinal Julian Cesarini",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/dedicatio/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Ita recte puto admirari, propter quod philosophari, sciendi desiderium praevenire, ut intellectus, cuius intelligere est esse, studio veritatis perficiatur. In just this way I judge that wonder, on account of which philosophy begins, runs…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Dedicatory Prologue to Cardinal Julian Cesarini",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dedicatio",
         "dedicatio-en",
@@ -1412,10 +1904,17 @@
       "type": "la",
       "title": "Dedicatory Prologue to Cardinal Julian Cesarini — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/dedicatio/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, n. 1 · Paris 1514 fol. 1r · Rotta 1913 p. 1",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Dedicatory Prologue to Cardinal Julian Cesarini — Latin (1440 / 1514–1913)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dedicatio-la",
         "cap_01_04-la",
@@ -1431,10 +1930,17 @@
       "type": "notes",
       "title": "Dedicatory Prologue to Cardinal Julian Cesarini — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/dedicatio/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Wonder as Beginning of Philosophy (`DI Ded. §2`): Addressing Cardinal Julian Cesarini, Nicholas of Cusa invokes Aristotle’s Metaphysics I.2 (982b12, propter admirari philosophari) and Plato’s Theaetetus (155d), turning philosophical…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Dedicatory Prologue to Cardinal Julian Cesarini — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dedicatio-notes",
         "cap_01_04-notes",
@@ -1447,10 +1953,17 @@
       "type": "summary",
       "title": "Dedicatory Prologue to Cardinal Julian Cesarini — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/dedicatio/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Dedicatory Prologue (`DI Ded.`): Addressing his Paduan teacher Cardinal Julian Cesarini, Nicholas of Cusa echoes Aristotle’s dictum in Metaphysics I.2 (982b12) that philosophical inquiry begins in wonder (admiratio), framing the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Dedicatory Prologue to Cardinal Julian Cesarini — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dedicatio-summary",
         "cap_01_04-summary",
@@ -1463,10 +1976,17 @@
       "type": "section",
       "title": "Author’s Epistolary Colophon: The Sea-Voyage Illumination (1440)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/epistola/",
+      "kicker": "GEOMETOR • cusa",
       "description": "In mari me ex Graecia redeunte, credo superno dono a patre luminum, a quo omne datum optimum, ad hoc ductus sum, ut incomprehensibilia incomprehensibiliter amplecterer in docta ignorantia. While I was returning by sea from Greece, I was…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Author’s Epistolary Colophon: The Sea-Voyage Illumination (1440)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "epistola",
         "epistola-en",
@@ -1482,10 +2002,17 @@
       "type": "la",
       "title": "Author’s Epistolary Colophon: The Sea-Voyage Illumination (1440) — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/epistola/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 263–264 · Paris 1514 fol. 25v · Rotta 1913 pp. 188–189",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Author’s Epistolary Colophon: The Sea-Voyage Illumination (1440) — Latin (1440 / 1514–1913)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "epistola-la",
         "di-epistola-la",
@@ -1499,10 +2026,17 @@
       "type": "notes",
       "title": "Author’s Epistolary Colophon: The Sea-Voyage Illumination (1440) — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/epistola/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Constantinople Voyage (1437–1438) & Completion at Kues (Feb 12, 1440): Cusa’s colophon establishes the historical Genesis of De Docta Ignorantia during his return mission from Constantinople for the Council of Ferrara-Florence.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Author’s Epistolary Colophon: The Sea-Voyage Illumination (1440) — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "epistola-notes"
       ]
@@ -1513,10 +2047,17 @@
       "type": "summary",
       "title": "Author’s Epistolary Colophon: The Sea-Voyage Illumination (1440) — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/epistola/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Sea-Voyage Illumination & Kues Colophon (`DI Ep.`): Returning by sea from Constantinople in winter 1437/1438, Nicholas of Cusa received the guiding insight of learned ignorance—to embrace incomprehensible things incomprehensibly beyond…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Author’s Epistolary Colophon: The Sea-Voyage Illumination (1440) — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "epistola-summary"
       ]
@@ -1528,6 +2069,7 @@
       "title": "Liber I — De Maximo Absoluto",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_i/",
       "subtitle": "The Absolute Maximum & Geometric Transsumption (1440)",
+      "kicker": "GEOMETOR • cusa",
       "description": "Nicholas of Cusa’s investigations into the Absolute Maximum, polygon exhaustion, and the three-step method of mathematical transsumption.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -1549,11 +2091,18 @@
       "type": "section",
       "title": "Corollaries Concerning Motion: Impossibility of Fixed Center or Poles",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_ii/cap_11/",
+      "kicker": "GEOMETOR • cusa",
       "description": "In his enim non reperitur praecisa aequedistantia ad diversa, et propterea centrum mundi non potest esse terra aut aliqua sphaera. Among physical things no exact equidistance to diverse points is ever found, and therefore neither the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_cosmic_relativity.svg",
       "image_alt": "Corollaries Concerning Motion: Impossibility of Fixed Center or Poles",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "di_ii_cap_11",
         "di_ii_cap_11-en",
@@ -1577,11 +2126,18 @@
       "type": "la",
       "title": "Corollaries Concerning Motion: Impossibility of Fixed Center or Poles — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_ii/cap_11/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 156–161 · Paris 1514 fol. 18v–19r · Rotta 1913 pp. 113–116",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_cosmic_relativity.svg",
       "image_alt": "Corollaries Concerning Motion: Impossibility of Fixed Center or Poles",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "di_ii_cap_11-la",
         "di_liber_ii_cap_11_12-la",
@@ -1601,11 +2157,18 @@
       "type": "notes",
       "title": "Corollaries Concerning Motion: Impossibility of Fixed Center or Poles — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_ii/cap_11/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Over a century before Copernicus’s De revolutionibus (1543) and Galileo’s Dialogo (1632), DI II.11 deduces from learned ignorance that because physical positions, figures, and motions in the contracted cosmos always admit of more and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_cosmic_relativity.svg",
       "image_alt": "Corollaries Concerning Motion: Impossibility of Fixed Center or Poles",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "di_ii_cap_11-notes",
         "di_liber_ii_cap_11_12-notes",
@@ -1618,11 +2181,18 @@
       "type": "summary",
       "title": "Corollaries Concerning Motion: Impossibility of Fixed Center or Poles — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_ii/cap_11/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Impossibility of a Fixed Cosmic Center or Poles (`DI II.11`, 1440): Because no unqualified minimum of motion or exact physical equidistance can exist in the contracted universe, neither the earth nor any celestial body can occupy a fixed…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_cosmic_relativity.svg",
       "image_alt": "Corollaries Concerning Motion: Impossibility of Fixed Center or Poles",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "di_ii_cap_11-summary",
         "di_liber_ii_cap_11_12-summary",
@@ -1635,11 +2205,18 @@
       "type": "section",
       "title": "On the Conditions of the Earth: Kinematic Relativity & the Noble Star",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_ii/cap_12/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Unde erit machina mundi quasi habens undique centrum et nullibi circumferentiam, quoniam eius circumferentia et centrum est Deus, qui est undique et nullibi. Thus the fabric of the world will be as though having its center everywhere and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_cosmic_relativity.svg",
       "image_alt": "On the Conditions of the Earth: Kinematic Relativity & the Noble Star",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "di_ii_cap_12",
         "di_ii_cap_12-en",
@@ -1661,11 +2238,18 @@
       "type": "la",
       "title": "On the Conditions of the Earth: Kinematic Relativity & the Noble Star — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_ii/cap_12/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h I, nn. 162–174 · Paris 1514 fol. 19r–20v · Rotta 1913 pp. 116–122",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_cosmic_relativity.svg",
       "image_alt": "On the Conditions of the Earth: Kinematic Relativity & the Noble Star",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "di_ii_cap_12-la",
         "di-bk2-ch12-la",
@@ -1685,11 +2269,18 @@
       "type": "notes",
       "title": "On the Conditions of the Earth: Kinematic Relativity & the Noble Star — Notes",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_ii/cap_12/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Ship-in-Midstream Principle of Relative Motion (`II.12 §1`): Motion is detectable solely relative to a chosen reference point (Si enim quis ignoraret aquam fluere et ripas non videret existendo in navi in medio aquae, navem quomodo…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_cosmic_relativity.svg",
       "image_alt": "On the Conditions of the Earth: Kinematic Relativity & the Noble Star",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "di_ii_cap_12-notes"
       ]
@@ -1700,11 +2291,18 @@
       "type": "summary",
       "title": "On the Conditions of the Earth: Kinematic Relativity & the Noble Star — Summary",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_ii/cap_12/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Kinematic Relativity & the Noble Moving Earth (`DI II.12`, 1440): Like a passenger on a ship in midstream unable to see the riverbanks (II.12 §1), every observer—whether on earth, the sun, the moon, or Mars—judges himself to stand at a…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_cosmic_relativity.svg",
       "image_alt": "On the Conditions of the Earth: Kinematic Relativity & the Noble Star",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "di_ii_cap_12-summary"
       ]
@@ -1716,6 +2314,7 @@
       "title": "Liber II — De Universo et Cosmologia",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/liber_ii/",
       "subtitle": "Centerless Cosmology & the Fabric of the World (1440)",
+      "kicker": "GEOMETOR • cusa",
       "description": "Nicholas of Cusa’s revolutionary centerless cosmology: motion in the contracted universe, relativity of observers, and the moving Earth as a noble star.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -1738,12 +2337,17 @@
       "title": "De Docta Ignorantia Libri Tres",
       "url": "https://geometor.github.io/cusa/de_docta_ignorantia/title-la.html",
       "subtitle": "Nicolaus Cusanus (Cusae, XII Februarii MCCCCXL)",
+      "kicker": "GEOMETOR • cusa",
       "description": "Dedicatio: Latin · English",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "De Docta Ignorantia Libri Tres",
       "facets": {
-        "author": "Nicolaus Cusanus (1401–1464)"
+        "author": "Nicolaus Cusanus (1401–1464)",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "de-docta-ignorantia-title-la"
@@ -1755,11 +2359,18 @@
       "type": "section",
       "title": "Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/aurea_propositio_1459/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Ipsa est aurea propositio, in qua per rectam lineam rectificatur circuli circumferentia, manente summa trium radiorum aequali tribus semidiametris. This is the Golden Proposition, wherein through a straight line the circle’s circumference…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_aurea_propositio_1459.svg",
       "image_alt": "Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "aurea_propositio_1459",
         "aurea_propositio_1459-en",
@@ -1782,11 +2393,18 @@
       "type": "la",
       "title": "Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/aurea_propositio_1459/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h XX, Opuscula Mathematica · Basel 1565 pp. 1145–1146",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_aurea_propositio_1459.svg",
       "image_alt": "Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "aurea_propositio_1459-la",
         "scripta-aurea-prop-1459-la",
@@ -1807,11 +2425,18 @@
       "type": "notes",
       "title": "Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition — Notes",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/aurea_propositio_1459/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Both De Mathematica Perfectione and Aurea Propositio converge on the Cusa–Snellius–Huygens Law (cusa:perf:1458, cusa:aurea:1459, snellius:huygens:1654). Let rays at angles \\pm\\theta (0 < \\theta \\le \\frac{\\pi}{4}) and central ray 0 issue…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_aurea_propositio_1459.svg",
       "image_alt": "Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "aurea_propositio_1459-notes"
       ]
@@ -1822,11 +2447,18 @@
       "type": "summary",
       "title": "Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition — Summary",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/aurea_propositio_1459/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Three-Ray Sum Invariance (`Aurea Propositio in Mathematicis`, August 8, 1459): Cusa’s final mathematical gem reformulates his 1458 law as a symmetric three-ray conservation principle: when circular arc bdc is rectified into perpendicular…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_aurea_propositio_1459.svg",
       "image_alt": "Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "aurea_propositio_1459-summary"
       ]
@@ -1837,11 +2469,18 @@
       "type": "section",
       "title": "De Mathematicis Complementis — Inradius, Circumradius, and Archimedes’ Spiral",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/complementa_1453/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Prima linea est perpendicularis a centro ad latus polygoniae ducta; secunda linea est a centro ad angulum producta. Crescente numero angulorum prima et secunda linea coincidunt in radio circuli. The first line is the perpendicular drawn…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_polygon_exhaustion.svg",
       "image_alt": "De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "complementa_1453",
         "complementa_1453-en",
@@ -1865,11 +2504,18 @@
       "type": "la",
       "title": "De Mathematicis Complementis — Inradius, Circumradius, and Archimedes’ Spiral — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/complementa_1453/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h XX, Opuscula Mathematica · Paris 1514 vol. II · Basel 1565 pp. 1005–1010",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_polygon_exhaustion.svg",
       "image_alt": "De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "complementa_1453-la",
         "scripta-math-compl-1453-la",
@@ -1891,11 +2537,18 @@
       "type": "notes",
       "title": "De Mathematicis Complementis — Inradius, Circumradius, and Archimedes’ Spiral — Notes",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/complementa_1453/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Cusa astutely observes that Archimedes’ spiral r(\\varphi) = a\\varphi presupposes the synchronized velocity ratio of uniform rectilinear motion along the radius to uniform circular motion along the circumference—the very transcendental…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_polygon_exhaustion.svg",
       "image_alt": "De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "complementa_1453-notes"
       ]
@@ -1906,11 +2559,18 @@
       "type": "summary",
       "title": "De Mathematicis Complementis — Inradius, Circumradius, and Archimedes’ Spiral — Summary",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/complementa_1453/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Critique of Archimedes’ Spiral & Prima/Secunda Linea (`De Mathematicis Complementis`, 1453): Thanking Pope Nicholas V for Jacobus Cremonensis’s Latin translation of Archimedes, Cusa diagnoses why On Spirals is kinematically circular for…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_polygon_exhaustion.svg",
       "image_alt": "De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "complementa_1453-summary"
       ]
@@ -1922,7 +2582,7 @@
       "title": "De Mathematicis Complementis",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/",
       "subtitle": "Scripta Mathematica (1445–1459) — Nicholas of Cusa",
-      "kicker": "Mathematical Opuscula · 1445–1459 · 4 Treatises · 4 Tracks",
+      "kicker": "GEOMETOR • cusa",
       "hero_kicker": "Mathematical Opuscula · 1445–1459 · 4 Treatises · 4 Tracks",
       "description": "Cusa’s four constructive treatises on geometric transmutation and circle rectification: De Geometricis Transmutationibus (1445), De Mathematicis Complementis (1453), De Mathematica Perfectione…",
       "description_source": "meta",
@@ -1933,7 +2593,11 @@
         "author": "Nicholas of Cusa",
         "year": "1453",
         "year_sort": 1453,
-        "year_display": "1453"
+        "year_display": "1453",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "de-mathematicis-complementis"
@@ -1945,11 +2609,18 @@
       "type": "section",
       "title": "De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/perfectio_1458/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Visio intellectualis transit supra omnem rationem discursivam, ubi minimum chordae coincidit cum minimo arcus. Intellectual vision rises above all discursive reason to where the minimal chord coincides with the minimal arc. — De…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_circle_line_pencil.svg",
       "image_alt": "De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "perfectio_1458",
         "perfectio_1458-en",
@@ -1971,11 +2642,18 @@
       "type": "la",
       "title": "De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/perfectio_1458/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h XX, Opuscula Mathematica · Paris 1514 vol. II · Basel 1565 pp. 1110–1114",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_circle_line_pencil.svg",
       "image_alt": "De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "perfectio_1458-la",
         "scripta-math-perf-1458-la",
@@ -1995,11 +2673,18 @@
       "type": "notes",
       "title": "De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision — Notes",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/perfectio_1458/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Cusa’s 1458 treatise formulates the intellectual vision of vanishing curvature: as the arc and chord approach their minimal limit, the sagitta vanishes faster than the chord, leading to the rational relation between chord, sagitta, and arc.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_circle_line_pencil.svg",
       "image_alt": "De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "perfectio_1458-notes"
       ]
@@ -2010,11 +2695,18 @@
       "type": "summary",
       "title": "De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision — Summary",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/perfectio_1458/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Visio Intellectualis & the Cusa–Snellius Law (`De Mathematica Perfectione`, 1458): Writing to Cardinal Antonio Cerdà, Cusa invokes intellectual vision of the vanishing sagitta where minimal chord and minimal arc coincide, deriving for…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_circle_line_pencil.svg",
       "image_alt": "De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "perfectio_1458-summary"
       ]
@@ -2026,11 +2718,16 @@
       "title": "De Mathematicis Complementis",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/title-la.html",
       "subtitle": "Scripta Mathematica (1445–1459) — Nicolaus Cusanus",
+      "kicker": "GEOMETOR • cusa",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "De Mathematicis Complementis",
       "facets": {
-        "author": "Nicolaus Cusanus (1401–1464)"
+        "author": "Nicolaus Cusanus (1401–1464)",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "de-mathematicis-complementis-title-la"
@@ -2042,11 +2739,18 @@
       "type": "section",
       "title": "De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/transmutatio_1445/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Omnium figurarum isoperimetrarum capacior est circulus, et minimae capacitatis triangulus. Inter has extremitates omnes aliae figurae continentur. Of all isoperimetric figures the circle has greatest capacity, and the triangle least…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_transmutatio_1445.svg",
       "image_alt": "De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "transmutatio_1445",
         "transmutatio_1445-en",
@@ -2071,11 +2775,18 @@
       "type": "la",
       "title": "De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius — Latin (1440 / 1514–1913)",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/transmutatio_1445/la.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "h XX, Opuscula Mathematica · Paris 1514 vol. II · Basel 1565 pp. 945–949",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_transmutatio_1445.svg",
       "image_alt": "De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "transmutatio_1445-la",
         "scripta-geom-trans-1445-la",
@@ -2098,11 +2809,18 @@
       "type": "notes",
       "title": "De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius — Notes",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/transmutatio_1445/notes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "In the unit circle R = 1 centered at A at (0, 0), the inscribed equilateral triangle B–C–D has side |BC| = \\sqrt{3} and perimeter P_3 = 3\\sqrt{3}. Dividing BC into four equal segments at E, F, G, the midpoint F satisfies Q(A, F) =…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_transmutatio_1445.svg",
       "image_alt": "De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "transmutatio_1445-notes"
       ]
@@ -2113,11 +2831,18 @@
       "type": "summary",
       "title": "De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius — Summary",
       "url": "https://geometor.github.io/cusa/de_mathematicis_complementis/transmutatio_1445/summary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Isoperimetric Extrema & Sesquiquartal Radius (`De Geometricis Transmutationibus`, 1445): Dedicated to Paolo dal Pozzo Toscanelli, Cusa frames curve-straight rectification via isoperimetric regular polygons: the equilateral triangle has…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_transmutatio_1445.svg",
       "image_alt": "De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "transmutatio_1445-summary"
       ]
@@ -2128,6 +2853,7 @@
       "type": "article",
       "title": "Demos",
       "url": "https://geometor.github.io/cusa/demos/",
+      "kicker": "GEOMETOR • cusa",
       "description": "In strict accordance with GEOMETOR’s Content / Code Separation, the historical Book Codex (/de_docta_ignorantia/index) embeds zero Python scripts. All executable geometric constructions live in the geometor.cusa package and the standalone…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2143,6 +2869,7 @@
       "type": "apparatus",
       "title": "Glossary of Cusan Mathematical & Noetic Terms",
       "url": "https://geometor.github.io/cusa/glossary.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Systematic lexicon of 26 technical concepts governing Nicholas of Cusa’s docta ignorantia, coincidentia oppositorum, three-step mathematical transsumptio, infinite figures, decentered cosmology, and circle rectification.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2183,6 +2910,7 @@
       "type": "project",
       "title": "Nicholas of Cusa",
       "url": "https://geometor.github.io/cusa/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Nicholas of Cusa (1401–1464) stood at the threshold between medieval Scholasticism and modern projective geometry—discovering in the asymptotic limit of an infinite circle the coincidence of opposites (coincidentia oppositorum), where…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2195,6 +2923,7 @@
       "type": "log",
       "title": "Initial Codex & Symbolic Engine — De Docta Ignorantia (1440) & Scripta Mathematica (1445–1459)",
       "url": "https://geometor.github.io/cusa/log/26.316-initial-codex.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Established geometor/cusa (v0.1.0) as a synchronized four-track Book Codex (:layout: book) paired with a 100% exact SymPy, conformal Möbius inversion, and Rational Trigonometry modeling package (geometor.cusa) for Nicholas of Cusa…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2210,6 +2939,7 @@
       "type": "article",
       "title": "Log",
       "url": "https://geometor.github.io/cusa/log/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Chronological philological, symbolic modeling, concordance, and compilation log for geometor.cusa.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2221,6 +2951,7 @@
       "type": "article",
       "title": "geometor.cusa.__main__",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/__main__/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Module execution entry point for python -m geometor.cusa.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2232,6 +2963,7 @@
       "type": "article",
       "title": "geometor.cusa.apparatus",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/apparatus/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Scholarly apparatus registries (glossary, persons, bibliography) for geometor-cusa.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2243,6 +2975,7 @@
       "type": "article",
       "title": "geometor.cusa.cli",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/cli/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Command-line interface for geometor-cusa.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2254,6 +2987,7 @@
       "type": "article",
       "title": "geometor.cusa.coincidentia_circle_line",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/coincidentia_circle_line/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Exact symbolic constructions and proofs for De Docta Ignorantia I.13 (Circle & Straight Line).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2265,6 +2999,7 @@
       "type": "article",
       "title": "geometor.cusa.coincidentia_triangle_line",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/coincidentia_triangle_line/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Exact Rational Trigonometry constructions & proofs for De Docta Ignorantia I.14–15.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2276,6 +3011,7 @@
       "type": "article",
       "title": "geometor.cusa.commentary",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/commentary/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Scholarly structural summaries and critical notes for the canonical units of GEOMETOR • cusa.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2287,6 +3023,7 @@
       "type": "article",
       "title": "geometor.cusa.compile_codex",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/compile_codex/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Codex compiler generating the 4-track synchronized Book Codex and source manifests for Cusa.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2298,6 +3035,7 @@
       "type": "article",
       "title": "geometor.cusa.concordance",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/concordance/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Cross-corpus concordance linking Nicholas of Cusa to the GEOMETOR canon.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2309,6 +3047,7 @@
       "type": "article",
       "title": "geometor.cusa.polygon_exhaustion_and_complementa",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/polygon_exhaustion_and_complementa/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Exact symbolic constructions for Polygon Exhaustion (I.3) and Cusa’s Scripta Mathematica (1445–1459).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2320,6 +3059,7 @@
       "type": "article",
       "title": "geometor.cusa.render",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/render/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Interactive .euclid-graphic SVG renderer for Nicholas of Cusa’s geometric constructions.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2331,6 +3071,7 @@
       "type": "article",
       "title": "geometor.cusa.sphinx_ext",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/sphinx_ext/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Sphinx extension customizing the Latin (-la) companion track label in publish.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2342,6 +3083,7 @@
       "type": "article",
       "title": "geometor.cusa.texts_u1_u3",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/texts_u1_u3/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Primary Latin witnesses and original GEOMETOR English translations for Units I–III.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2353,6 +3095,7 @@
       "type": "article",
       "title": "geometor.cusa.texts_u4",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/texts_u4/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Primary Latin witnesses and original GEOMETOR English translations for Unit IV (DI I.16–23).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2364,6 +3107,7 @@
       "type": "article",
       "title": "geometor.cusa.texts_u5",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/texts_u5/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Primary Latin witnesses and original GEOMETOR English translations for Unit V.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2375,6 +3119,7 @@
       "type": "article",
       "title": "geometor.cusa.units",
       "url": "https://geometor.github.io/cusa/modules/api/geometor/cusa/units/",
+      "kicker": "GEOMETOR • cusa",
       "description": "Canonical Book Codex unit specifications for GEOMETOR • cusa.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2386,6 +3131,7 @@
       "type": "article",
       "title": "Modules",
       "url": "https://geometor.github.io/cusa/modules/",
+      "kicker": "GEOMETOR • cusa",
       "description": "GEOMETOR • cusa: Exact symbolic geometry and 4-track Latin/English Book Codex of Cusa.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2397,6 +3143,7 @@
       "type": "person",
       "title": "St. Anselm of Canterbury",
       "url": "https://geometor.github.io/cusa/people/anselm.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Author of the Proslogion & De Veritate",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2417,6 +3164,7 @@
       "type": "person",
       "title": "St. Thomas Aquinas",
       "url": "https://geometor.github.io/cusa/people/aquinas.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Scholastic Philosopher of Mathematical Abstraction & Judgment",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2439,6 +3187,7 @@
       "type": "person",
       "title": "Archimedes of Syracuse",
       "url": "https://geometor.github.io/cusa/people/archimedes.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Author of Measurement of a Circle & On Spirals",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2461,6 +3210,7 @@
       "type": "person",
       "title": "Aristotle of Stagira",
       "url": "https://geometor.github.io/cusa/people/aristotle.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Author of the Metaphysics, Physics, De Anima & De Caelo",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2483,6 +3233,7 @@
       "type": "person",
       "title": "Aurelius Augustinus",
       "url": "https://geometor.github.io/cusa/people/augustine.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Patristic Philosopher of Divine Number & Trinity",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2500,6 +3251,7 @@
       "type": "person",
       "title": "Anicius Manlius Severinus Boethius",
       "url": "https://geometor.github.io/cusa/people/boethius.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Author of De Institutione Arithmetica & De Trinitate",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2520,6 +3272,7 @@
       "type": "person",
       "title": "Cardinal Antonio Cerdá y Lloscos",
       "url": "https://geometor.github.io/cusa/people/cerda.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Cardinal Priest of S. Grisogono, Scholastic Theologian & Dedicatee of De Mathematica Perfectione",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2540,6 +3293,7 @@
       "type": "person",
       "title": "Cardinal Julian Cesarini",
       "url": "https://geometor.github.io/cusa/people/cesarini.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Papal Legate, Teacher of Cusa at Padua & Dedicatee of De Docta Ignorantia",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2557,6 +3311,7 @@
       "type": "person",
       "title": "Nicholas of Cusa",
       "url": "https://geometor.github.io/cusa/people/cusanus.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "German Cardinal, Philosopher, Canonist & Speculative Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2579,6 +3334,7 @@
       "type": "person",
       "title": "Pseudo-Dionysius the Areopagite",
       "url": "https://geometor.github.io/cusa/people/dionysius.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Author of Mystical Theology & On Divine Names",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2599,6 +3355,7 @@
       "type": "person",
       "title": "Albrecht Dürer",
       "url": "https://geometor.github.io/cusa/people/durer.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Author of Underweysung der Messung (1525)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2621,6 +3378,7 @@
       "type": "person",
       "title": "Euclid of Alexandria",
       "url": "https://geometor.github.io/cusa/people/euclid.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Author of the Elements",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2643,6 +3401,7 @@
       "type": "person",
       "title": "Petrus H. J. Hoenen, S.J.",
       "url": "https://geometor.github.io/cusa/people/hoenen.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Author of De Noetica Geometriae (1954)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2665,6 +3424,7 @@
       "type": "article",
       "title": "People",
       "url": "https://geometor.github.io/cusa/people/",
+      "kicker": "GEOMETOR • cusa",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "People",
@@ -2678,6 +3438,7 @@
       "type": "person",
       "title": "Johannes Kepler",
       "url": "https://geometor.github.io/cusa/people/kepler.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Imperial Mathematician & Author of Mysterium Cosmographicum (1596)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2700,6 +3461,7 @@
       "type": "person",
       "title": "Jean-Victor Poncelet, John Casey & Felix Klein",
       "url": "https://geometor.github.io/cusa/people/klein.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Architects of Projective Continuity, Circle Inversion & Erlangen Geometry",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2722,6 +3484,7 @@
       "type": "person",
       "title": "Jacques Lefèvre d’Étaples, Paolo Rotta, Ernst Hoffmann & Raymond Klibansky",
       "url": "https://geometor.github.io/cusa/people/klibansky.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Renaissance Humanist Editors & Heidelberg Critical Editors",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2736,6 +3499,7 @@
       "type": "person",
       "title": "Pope Nicholas V",
       "url": "https://geometor.github.io/cusa/people/nicholas-v.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Humanist Pope, Founder of the Vatican Library & Dedicatee of De Mathematicis Complementis",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2753,6 +3517,7 @@
       "type": "person",
       "title": "Fra Luca Pacioli",
       "url": "https://geometor.github.io/cusa/people/pacioli.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Author of Summa de Arithmetica & De Divina Proportione (1509)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2775,6 +3540,7 @@
       "type": "person",
       "title": "Plato of Athens",
       "url": "https://geometor.github.io/cusa/people/plato.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Founder of the Academy & Author of Meno, Republic, Parmenides & Timaeus",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2797,6 +3563,7 @@
       "type": "person",
       "title": "Proclus Diadochus",
       "url": "https://geometor.github.io/cusa/people/proclus.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Neoplatonic Commentator on Euclid Book I & Plato’s Parmenides",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2819,6 +3586,7 @@
       "type": "person",
       "title": "Pythagoras of Samos",
       "url": "https://geometor.github.io/cusa/people/pythagoras.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Founder of Harmonic & Arithmetical Philosophy",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2839,6 +3607,7 @@
       "type": "person",
       "title": "Johannes Müller von Königsberg",
       "url": "https://geometor.github.io/cusa/people/regiomontanus.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Renaissance Trigonometrician & Critic of Cusa’s Quadratures",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2856,6 +3625,7 @@
       "type": "person",
       "title": "Willebrord Snellius & Christiaan Huygens",
       "url": "https://geometor.github.io/cusa/people/snellius.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Seventeenth-Century Provers of the Cusa–Snellius–Huygens Inequality",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2876,6 +3646,7 @@
       "type": "person",
       "title": "Socrates of Athens",
       "url": "https://geometor.github.io/cusa/people/socrates.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Exemplar of Self-Critical Ignorance",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2896,6 +3667,7 @@
       "type": "person",
       "title": "Paolo dal Pozzo Toscanelli",
       "url": "https://geometor.github.io/cusa/people/toscanelli.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Florentine Mathematician, Physician, Astronomer & Lifelong Friend of Cusa",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2913,6 +3685,7 @@
       "type": "person",
       "title": "Norman J. Wildberger",
       "url": "https://geometor.github.io/cusa/people/wildberger.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Founder of Rational Trigonometry (Divine Proportions, 2005)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2935,6 +3708,7 @@
       "type": "source_record",
       "title": "De Docta Ignorantia (1440 / Faber Stapulensis 1514 / Heidelberg)",
       "url": "https://geometor.github.io/cusa/sources/cusa-1440-de-docta-ignorantia.html",
+      "kicker": "GEOMETOR • cusa",
       "description": "Prepared bilingual Latin/English extracts (de_docta_ignorantia and de_mathematicis_complementis) for Cusa’s mathematical treatises.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
@@ -2961,6 +3735,7 @@
       "type": "article",
       "title": "Sources",
       "url": "https://geometor.github.io/cusa/sources/",
+      "kicker": "GEOMETOR • cusa",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Sources",
@@ -2974,6 +3749,7 @@
       "type": "section",
       "title": "Usage",
       "url": "https://geometor.github.io/cusa/usage/",
+      "kicker": "GEOMETOR • cusa",
       "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
