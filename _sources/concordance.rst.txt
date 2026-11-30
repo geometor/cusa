@@ -302,3 +302,38 @@ De Mathematica Perfectione (1458) §§1–6 & Aurea Propositio in Mathematicis (
 
 - snellius: Cyclometricus (1621), Theorem 33 (exact rediscovery of Cusa's ratio: arc / chord = 3 / (2 + cos theta))
 - huygens: De Circuli Magnitudine Inventa (1654), Prop. IX (rigorous proof of Snellius–Cusa bound via exhaustion)
+
+Subsequent Scholarship & Mathematical Lineage
+---------------------------------------------
+
+Later studies, commentaries, and mathematical developments written after the original author's lifetime—housed here in the Concordance rather than the primary :doc:`Bibliography <bibliography/index>`:
+
+.. _cite-durer-underweysung-1525:
+
+* **Dürer, Albrecht — Underweysung der Messung, mit dem Zirckel und Richtscheyt (Nuremberg, 1525)** (1525)
+  Dürer, Albrecht — Underweysung der Messung, mit dem Zirckel und Richtscheyt (Nuremberg, 1525) - Citation Key: durer:underweysung:1525 | Locus: Books I–II - Significance: Applies constructive circle-quadrature…
+
+.. _cite-kepler-mysterium-1596:
+
+* **Kepler, Johannes — Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (Tübingen, 1596) & Ad** (1596)
+  Kepler, Johannes — Prodromus Dissertationum Cosmographicarum, continens Mysterium Cosmographicum (Tübingen, 1596) & Ad Vitellionem Paralipomena (1604) - Citation Key: kepler:mysterium:1596 | Locus: Myst. Cosm.…
+
+.. _cite-snellius-huygens-1654:
+
+* **Snellius, Willebrord & Huygens, Christiaan — Cyclometricus (Leiden, 1621) & De Circuli Magnitudine Inventa (Leiden: Elzevier** (1621)
+  Snellius, Willebrord & Huygens, Christiaan — Cyclometricus (Leiden, 1621) & De Circuli Magnitudine Inventa (Leiden: Elzevier, 1654) - Citation Key: snellius:huygens:1654 | Locus: Huygens Props. 10–16…
+
+.. _cite-klein-elementary-1908:
+
+* **Klein, Felix — Elementarmathematik vom höheren Standpunkte aus, Bd. II: Geometrie (Leipzig: Teubner, 1908)** (1908)
+  Klein, Felix — Elementarmathematik vom höheren Standpunkte aus, Bd. II: Geometrie (Leipzig: Teubner, 1908) - Citation Key: klein:elementary:1908 | Locus: Part II (Projective & Möbius Transformations)…
+
+.. _cite-hoenen-noetica-1954:
+
+* **Hoenen, Petrus H. J., S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis (Rome: Analecta Gregoriana 63, 1954)** (1954)
+  Hoenen, Petrus H. J., S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis (Rome: Analecta Gregoriana 63, 1954) - Citation Key: hoenen:noetica:1954 | Locus: Caps. I–IV, IX - Significance: Epistemological…
+
+.. _cite-wildberger-divine-2005:
+
+* **Wildberger, Norman J. — Divine Proportions: Rational Trigonometry to Universal Geometry (Sydney: Wild Egg, 2005)** (2005)
+  Wildberger, Norman J. — Divine Proportions: Rational Trigonometry to Universal Geometry (Sydney: Wild Egg, 2005) - Citation Key: wildberger:divine:2005 | Locus: Chs. 3–6 (Quadrance, Spread, Triple Quad & Triple…

@@ -50,6 +50,6 @@ Scholarly Apparatus & References:
 * :doc:`De Docta Ignorantia Codex </de_docta_ignorantia/index>`
 * :doc:`Exact Symbolic Demonstrations </demos/index>`
 * :doc:`Biographical Register of Persons </people/index>`
-* :doc:`Systematic Bibliography </bibliography>`
+* :doc:`Systematic Bibliography </bibliography/index>`
 * :doc:`Glossary of Terms </glossary>`
 * :doc:`Corpus Concordance </concordance>`

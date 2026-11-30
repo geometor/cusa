@@ -59,7 +59,7 @@ Reference & Project
 
       * :doc:`Concordance <concordance>` — 15 Cusan loci linked across the classical and modern GEOMETOR canon
       * :doc:`Glossary <glossary>` — 26 Latin, Greek, and constructive Cusan concepts
-      * :doc:`People <people/index>` & :doc:`Bibliography <bibliography>` — Biographical profiles and 28 primary/secondary editions
+      * :doc:`People <people/index>` & :doc:`Bibliography </bibliography/index>` — Biographical profiles and 28 primary/secondary editions
 
    .. container:: home-col
 
@@ -77,7 +77,7 @@ Reference & Project
    de_docta_ignorantia/index
    de_mathematicis_complementis/index
    people/index
-   bibliography
+   bibliography/index
    glossary
    concordance
    about/index
