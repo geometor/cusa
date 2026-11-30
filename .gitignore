@@ -35,3 +35,4 @@ docsrc/modules/api/
 resources/pdfs/
 resources/scans/
 scratch/
+docsrc/_static/social/*.png.sha
