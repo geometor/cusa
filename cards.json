@@ -4257,36 +4257,6 @@
         "person-wildberger"
       ]
     },
-    "sources/cusa-1440-de-docta-ignorantia": {
-      "id": "sources/cusa-1440-de-docta-ignorantia",
-      "docname": "sources/cusa-1440-de-docta-ignorantia",
-      "type": "source_record",
-      "title": "De Docta Ignorantia (1440 / Faber Stapulensis 1514 / Heidelberg)",
-      "url": "https://geometor.github.io/cusa/sources/cusa-1440-de-docta-ignorantia.html",
-      "kicker": "GEOMETOR • cusa",
-      "description": "Prepared bilingual Latin/English extracts (de_docta_ignorantia and de_mathematicis_complementis) for Cusa’s mathematical treatises.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
-      "image_alt": "De Docta Ignorantia (1440 / Faber Stapulensis 1514 / Heidelberg)",
-      "facets": {
-        "author": "Nicholas of Cusa",
-        "year": "1514",
-        "year_sort": 1514,
-        "year_display": "1514",
-        "era": "Critical Latin Text",
-        "site_url": "https://geometor.github.io/cusa/",
-        "languages": [
-          "Latin",
-          "English"
-        ]
-      },
-      "bib": {
-        "citation_key": "cusa_1440_de_docta_ignorantia"
-      },
-      "labels": [
-        "source-cusa-1440-de-docta-ignorantia"
-      ]
-    },
     "sources/cusa-paris-1514": {
       "id": "sources/cusa-paris-1514",
       "docname": "sources/cusa-paris-1514",
@@ -4309,6 +4279,79 @@
       },
       "labels": [
         "cite-cusa-paris-1514"
+      ]
+    },
+    "sources/de_docta_ignorantia/cusa-1440-de-docta-ignorantia": {
+      "id": "sources/de_docta_ignorantia/cusa-1440-de-docta-ignorantia",
+      "docname": "sources/de_docta_ignorantia/cusa-1440-de-docta-ignorantia",
+      "type": "source_record",
+      "title": "De Docta Ignorantia (1440 / Faber Stapulensis 1514 / Heidelberg)",
+      "url": "https://geometor.github.io/cusa/sources/de_docta_ignorantia/cusa-1440-de-docta-ignorantia.html",
+      "kicker": "GEOMETOR • cusa",
+      "description": "Prepared bilingual Latin/English extracts (de_docta_ignorantia and de_mathematicis_complementis) for Cusa’s mathematical treatises.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
+      "image_alt": "De Docta Ignorantia (1440 / Faber Stapulensis 1514 / Heidelberg)",
+      "facets": {
+        "author": "Nicholas of Cusa",
+        "year": "1514",
+        "year_sort": 1514,
+        "year_display": "1514",
+        "era": "Critical Latin Text",
+        "languages": [
+          "Latin",
+          "English"
+        ]
+      },
+      "bib": {
+        "citation_key": "cusa_1440_de_docta_ignorantia"
+      },
+      "labels": [
+        "source-cusa-1440-de-docta-ignorantia"
+      ]
+    },
+    "sources/de_docta_ignorantia/index": {
+      "id": "sources/de_docta_ignorantia/index",
+      "docname": "sources/de_docta_ignorantia/index",
+      "type": "source_record",
+      "title": "On Learned Ignorance & Mathematical Writings (1440) — Sources & Build",
+      "url": "https://geometor.github.io/cusa/sources/de_docta_ignorantia/",
+      "kicker": "GEOMETOR • cusa",
+      "description": "Cusa’s landmark treatise completed at Kues on February 12, 1440: Book I (Ch. 1–4, 11–23) ascends from finite ratio to the infinite maximum where line, triangle, circle.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
+      "image": "https://geometor.github.io/cusa/_static/figures/cusa_circle_line_pencil.svg",
+      "image_alt": "On Learned Ignorance & Mathematical Writings (1440) — Sources & Build",
+      "facets": {
+        "author": "Nicholas of Cusa",
+        "year": "1440",
+        "year_sort": 1440,
+        "year_display": "1440"
+      },
+      "labels": [
+        "sources-de-docta-ignorantia"
+      ]
+    },
+    "sources/de_mathematicis_complementis/index": {
+      "id": "sources/de_mathematicis_complementis/index",
+      "docname": "sources/de_mathematicis_complementis/index",
+      "type": "source_record",
+      "title": "De Mathematicis Complementis — Sources & Build",
+      "url": "https://geometor.github.io/cusa/sources/de_mathematicis_complementis/",
+      "kicker": "GEOMETOR • cusa",
+      "description": "Cusa’s four constructive treatises on geometric transmutation and circle rectification: De Geometricis Transmutationibus (1445), De Mathematicis Complementis (1453), De Mathematica Perfectione…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
+      "image": "https://geometor.github.io/cusa/_static/figures/cusa_aurea_propositio_1459.svg",
+      "image_alt": "De Mathematicis Complementis — Sources & Build",
+      "facets": {
+        "author": "Nicholas of Cusa",
+        "year": "1453",
+        "year_sort": 1453,
+        "year_display": "1453"
+      },
+      "labels": [
+        "sources-de-mathematicis-complementis"
       ]
     },
     "sources/defelice-eos-2020": {
@@ -4365,7 +4408,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/cusa/sources/",
       "kicker": "GEOMETOR • cusa",
-      "description_source": "empty",
+      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
@@ -5026,8 +5070,10 @@
     "person-socrates": "people/socrates",
     "person-toscanelli": "people/toscanelli",
     "person-wildberger": "people/wildberger",
-    "source-cusa-1440-de-docta-ignorantia": "sources/cusa-1440-de-docta-ignorantia",
     "cite-cusa-paris-1514": "sources/cusa-paris-1514",
+    "source-cusa-1440-de-docta-ignorantia": "sources/de_docta_ignorantia/cusa-1440-de-docta-ignorantia",
+    "sources-de-docta-ignorantia": "sources/de_docta_ignorantia/index",
+    "sources-de-mathematicis-complementis": "sources/de_mathematicis_complementis/index",
     "cite-defelice-eos-2020": "sources/defelice-eos-2020",
     "cite-hofmann-cusa-1952": "sources/hofmann-cusa-1952",
     "sources": "sources/index",
