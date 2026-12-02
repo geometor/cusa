@@ -3,7 +3,6 @@
 :year: 1514
 :era: Critical Latin Text
 :languages: Latin, English
-:site_url: https://geometor.github.io/cusa/
 :excerpt: Prepared bilingual Latin/English extracts (de_docta_ignorantia and de_mathematicis_complementis) for Cusa's mathematical treatises.
 :description: Prepared bilingual Latin/English extracts (de_docta_ignorantia and de_mathematicis_complementis) for Cusa's mathematical treatises.
 :citation_key: cusa_1440_de_docta_ignorantia
