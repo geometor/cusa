@@ -1,0 +1,8 @@
+Folio 0020 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XVI``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Final sentence (``...come di opera non``) continues onto folio 0021.
+- **Typography & Textual notes**: ``XXII`` (line 5) and ``SCHARPFF`` (footnote 1) are set in small capitals. On the final line of body text, ``De æqualitate`` uses the ``æ`` ligature (elsewhere on the page printed ``ae``); preserved diplomatically. Footnote (2) prints ``della Excitationes`` (sic for ``delle Excitationes``).
+- **Marginalia**: Faint pencil ``?`` in the left margin beside line 10 (``non ancora rintracciate``) and faint pencil ``!`` in the left margin beside Rotta's remark identifying *De non aliud* with *De ludo globi*.

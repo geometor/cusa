@@ -1,0 +1,34 @@
+:folio: 0202
+:page: 154
+:book: III
+:section: liber_iii/cap_11
+:title: Liber III, Cap. XI
+:language: la
+
+CAP. XI. Mysteria fidei.
+------------------------
+
+Maiores nostri omnes concordanter asserunt fidem initium
+esse intellectus. In omni enim facultate quaedam praesupponuntur
+ut principia prima, quae sola fide apprehenduntur [#f0202_1]_,
+ex quibus intelligentia tractandorum elicitur [#f0202_2]_. Omnem enim
+ascendere volentem ad doctrinam credere necesse est iis, sine
+quibus ascendere nequit. Ait enim Esaias: Nisi credideritis,
+non intelligetis [#f0202_3]_. Fides igitur est in se complicans omne
+intelligibile. Intellectus autem est fidei complicatio. Dirigitur
+igitur intellectus per fidem, et fides per intellectum extenditur.
+Ubi igitur non est sana fides, nullus est verus intellectus.
+Error principiorum et fundamenti debilitas qualem
+conclusionem subinferant, manifestum est. Nulla autem perfectior
+fides, quam ipsamet veritas, quae Iesus est. Quis non
+intelligit excellentissimum Dei donum esse rectam fidem?
+Ioannes Apostolus ait [#f0202_4]_ fidem incarnationis Verbi Dei nos in
+veritatem ducere, ut Dei filii efficiamur; et hanc in primordio
+simpliciter aperire [#f0202_5]_, deinde multa Christi opera enarrare [#f0202_6]_
+
+.. [#f0202_1] *a)* A: *apprehenduntur*; C: *apprehendendum*.
+.. [#f0202_2] \2Questa importanza della fede affermata dal Cusano rappresenta uno dei motivi più frequenti della sua speculazione; per non dire altro, ricordiamo solo che il *De filiatione Dei* non tende ad altro che a svolgere questa tesi, che vi è proposta con le parole seguenti perfettamente analoghe a queste del *De docta ignorantia*: «Qui non credit, nequaquam ascendet, sed seipsum indicavit ascendere non posse, sibi ipsi viam praecludendo; nihil enim sine fede attingitur, quae primo in itinere viatorum collocat» (*De filiatione Dei*, p. 119).
+.. [#f0202_3] \2Cfr. ISAIA, VII, 9 (vers. dei Settanta).
+.. [#f0202_4] \2Il Cusano non si riferisce ad un passo preciso di GIOVANNI, ma in genere alla sua dottrina, qual'è specialmente espressa nel cap. XV, 8.
+.. [#f0202_5] *b)* A, B, C: *aperit*.
+.. [#f0202_6] *c)* A: *enarrare*; B, C: *enarrat*.

@@ -1,0 +1,17 @@
+Folio 0068 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 20 (McGill Klibansky copy).
+- **Sections**: Transitions mid-page from conclusion of ``liber_i/cap_09`` (*CAP. IX*) to opening of ``liber_i/cap_10`` (*CAP. X. Quomodo intellectus trinitatis in unitate supergreditur omnia.*; breaks mid-word ``attin-`` onto folio 0069).
+- **Running Header**: ``20`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress; no printed textual apparatus on this page.
+- **Line-Break Hyphenations Joined**: ``huma-nitatis``, ``pythago-ricam``, ``tri-nitate``, ``trian-gulus``, ``imagi-nationem``. Final line breaks mid-word ``attin-`` (continued as ``guntur`` on folio 0069).
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (on ``Martianus``): Cites Martianus Capella *De nuptiis Philologiae et Mercurii* lib. VII and VI; preserved verbatim as ``[#f0068_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: ``Cap. VII–IX. cf. Thierry De 6 dierum operibus / Noch mehr : In titulo`` and ``in /`` above line 1.
+  - Left margin: variants ``natura communis`` (line 2), ``clarius`` (line 12).
+  - Right margin: even line numbers ``2``–``26`` and ``ob`` (for ``ad`` at line 7).
+  - Inline pencil edits: underlines ``naturalibus`` and writes ``materialibus`` below (Cap. X line 9).
+  - Bottom margin: exact source identification for the Martianus passage — ``Joh. v. Salisb. De 7 septenis X ; PL 199, 961 C: Marcianus : cum eam [unitatem] adorare vellet philosophia, evomuit circulos et sphaeras``.
+- **Diagrams**: None.

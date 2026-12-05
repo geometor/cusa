@@ -1,0 +1,16 @@
+{
+  "folio": "0089",
+  "printed_page": 41,
+  "running_header": "LIBER I",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "language": "la",
+  "book": "liber_i",
+  "section": "liber_i/cap_18",
+  "sections_present": [
+    "liber_i/cap_18"
+  ],
+  "has_klibansky_marginalia": true,
+  "footnotes_count": 6,
+  "graphics": [],
+  "status": "transcribed"
+}

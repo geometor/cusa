@@ -1,0 +1,16 @@
+Folio 0198 Notes (p. 150)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``150`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. IX* from folio ``0197`` and continues to folio ``0199`` (final paragraph ends cleanly at ``amat.``).
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``exstrinseco`` (line 9), ``iustitia permanens ... vita et veritas`` (lines 24–25, where MS A reads ``permanet ... ita et veritas``), and omits ``fidem ad`` after ``per`` on line 28. All preserved diplomatically.
+  - Continues sentence from folio ``0197`` (``Sed quod quaedam propter | hoc, quia...``).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``34`` in left margin.
+  - Source note in left margin beside line 12 (``in horizonte aeternitatis``): ``L. de caus.`` (*Liber de causis*).
+  - Emends ``permanens`` -> ``permanet`` and strikes ``v`` in ``vita`` -> ``ita`` (lines 24–25); inserts caret after ``per`` with left-margin ``V fidem / ad`` (line 28); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``veritas`` (line 25): ``A: Virtutes enim sunt aeterna iustitia permanet in saeculum saeculi, ita et veritas.``
+- **Diagrams**: None.

@@ -1,0 +1,33 @@
+:folio: 0111
+:page: 63
+:book: I
+:section: liber_i/cap_26
+:language: la
+
+quia maior est per infinitum omnibus, quae nominari possunt;
+et hoc quidem quia verissimum, verius per remotionem et
+negationem de ipso loquimur, sicut et maximus Dionysius\ [#f0111_1]_,
+qui eum nec veritatem, nec intellectum, nec lucem, nec quidquam
+eorum, quae dici possunt, esse voluit, quem Rabbi
+Salomon et omnes sapientes sequuntur. Unde neque Pater
+est neque Filius neque Spiritus Sanctus secundum hanc negativam
+theologiam, secundum quam est infinitus tantum.
+Infinitas vero, ut infinitas, neque generans est neque genita
+neque procedens. Quare Hilarius Poictavensis subtilissime dixit\ [#f0111_2]_,
+dum personas distingueret: In aeterno, inquit, infinitas,
+species in imagine, usus in munere; volens
+dicere, quod quamvis in aeternitate non nisi infinitatem possimus
+videre, tamen ipsa infinitas\ [#f0111_3]_, quae est ipsa aeternitas,
+cum sit negativa, non potest intelligi ut generans, sed bene
+aeternitas, quoniam aeternitas est affirmativa unitatis sive
+praesentiae maximae, quare principium sine principio. Species
+in imagine dicit principium a principio; usus in
+munere dicit processionem ab utroque. Quae omnino per
+praemissa notissima sunt; nam quamvis aeternitas sit infinitas,
+ita quod aeternitas non sit magis causa Patris quam infinitas,
+
+.. [#f0111_1] \V. PS.-AREOPAGITA, *De Divinis nominibus*, V, 2, VII, 3.
+
+.. [#f0111_2] Il passo a cui qui si riferisce il Cusano è nel lib. II del *De Trinitate* di S. Ilario; notiamo però che e S. Agostino (*De Trinitate*, lib. VI, cap. 10) e Boezio tale passo ricordano e commentano a lungo; è probabile quindi che il Nostro abbia avuto notizia di esso da questi due autori, che sappiamo essere stata per lui fonte di primo ordine.
+
+.. [#f0111_3] La nozione di *infinitas* ritorna nel *De coniecturis* (cfr. specialmente lib. II, cap. 5), nel *Idiotae de sapientiae* (lib. I, p. 138) ripetutamente nel *De possest*; essa trova però il suo più ampio ed esauriente sviluppo nel *De visione Dei* (capi 13-15, pp. 193-196). Il nucleo di tale sviluppo è così espresso dal Cusano: « Tu, Deus, es ipsa infinitas, et in infinitate est oppositio oppositorum sine oppositione: nihil est igitur tibi alterum, vel diversum, vel adversum. Infinitas enim non compatitur secum alteritatem, quia cum sit infinitas, nihil est extra eam; omnia enim includit et omnia ambit infinitas absoluta. Ideo quando esset infinitas et aliud extra ipsam, non esset infinitas, neque aliud. Infinitas enim non potest esse nec maior nec minor. Nihil igitur est extra eam... et sublato infinito, nihil manet (p. 193).

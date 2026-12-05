@@ -1,0 +1,30 @@
+{
+  "folio": "0196",
+  "printed_page": 148,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_08",
+  "sections_present": [
+    "liber_iii/cap_08",
+    "liber_iii/cap_09"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0196_1",
+      "marker": "a)",
+      "text": "In A manca l'in."
+    },
+    {
+      "id": "f0196_2",
+      "marker": "b)",
+      "text": "A, B, C: consumens."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

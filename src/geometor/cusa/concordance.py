@@ -329,8 +329,9 @@ def write_concordance_artifacts(repo_root: str | Path) -> dict[str, Path]:
         )
         written[str(target.relative_to(root))] = target
 
-    rst_path = root / "docsrc" / "concordance.rst"
-    rst_path.parent.mkdir(parents=True, exist_ok=True)
-    rst_path.write_text(render_concordance_rst(), encoding="utf-8")
-    written[str(rst_path.relative_to(root))] = rst_path
+    if not (root / "docsrc" / "concordance" / "index.rst").is_file():
+        rst_path = root / "docsrc" / "concordance.rst"
+        rst_path.parent.mkdir(parents=True, exist_ok=True)
+        rst_path.write_text(render_concordance_rst(), encoding="utf-8")
+        written[str(rst_path.relative_to(root))] = rst_path
     return written

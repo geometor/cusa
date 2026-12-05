@@ -1,0 +1,13 @@
+Folio 0016 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XII``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Top of footnote block continues footnote (2) from folio 0015 (encoded as ``[#f0015_2_cont]``). Final body sentence (``...cui si doveva far``) continues onto folio 0017.
+- **Textual notes**: Printed ``a qual data corrisponde bene`` (line 7 of paragraph 3, sic for ``la qual data``) and ``Froschovenum`` (in the continued Gessner footnote, sic for ``Froschoverum``) are reproduced verbatim. Author surnames in footnotes are set in small capitals.
+- **Marginalia**: Handwritten pencil notes by Raymond Klibansky in the outer left margin:
+  - Beside *De apice theoriae*: ``1464`` (underlined).
+  - Beside *Compendium* (dated 1460 by Scharpff): ``63 !`` (underlined).
+  - Beside *De ludo globi*: ``63 !`` (underlined).
+  - Beside ``un certo gioco da lui inventato`` (with ``da lui`` underlined): ``?``.
+  - Short vertical pencil bar beside ``Froschovenum, 1583, p. 399`` in the footnote area.

@@ -1,0 +1,15 @@
+Folio 0226 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``178`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered).
+- **Layout**: Two-column critical apparatus of ``T`` (Clm 18711) for Rotta pp. 76 (cont.)–88 (Book II, chs. 4–6). Column 1 opens with lines ``7``–``31`` continuing p. ``76,`` from folio ``0225`` and ends at ``83, 5``; Column 2 continues p. ``83,`` at line ``18`` through ``88, 11``.
+- **Diplomatic & Orthographic Notes**:
+
+  - Page number ``80,`` is printed twice in Column 1 (before line ``8`` and again before line ``33``); both headings are preserved diplomatically.
+  - ``86, 11-12`` prints ``— quae est secund unitas T`` (apparent compositor omission of final ``a`` for ``secunda``, tightly set); preserved verbatim.
+  - ``80, 32`` prints ``est] et (correzione marginale: est)`` without a trailing siglum ``T``.
+  - Siglum ``T`` is set in small capitals throughout the original print.
+
+- **Klibansky Marginalia**: Single pencil exclamation mark ``!`` in the left margin beside ``80, 8`` (``licet non] non T``).
+- **Print Condition**: Clean impression; transparent page-holder clips at top and bottom.

@@ -1,0 +1,20 @@
+Folio 0183 Notes (p. 135)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``135`` (top right); running header ``LIBER III`` (centered). Opens *Liber III, Cap. V* (centered ``CAP. V`` without final period, two-line rubric, body lines 4–30).
+- **Print Condition**: Clean, crisp recto.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``principio species,`` (line 11, misprint for ``speciei,``) and ``non dubie`` (line 22, for ``non dubium``). Preserved diplomatically.
+  - Sentence breaks across to folio ``0184`` after ``vult discipulis``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``30`` in left margin.
+  - Emends ``species`` -> ``speciei`` (right margin ``/ i !``, line 11); marks ``naturam procedit,`` (line 12); emends ``dubie`` -> ``dubium`` (right margin ``/ um !``, line 22); paragraph bracket ``[`` before ``Quasi`` with right-margin paragraph mark (line 28); punctuation slashes ``/`` throughout.
+  - Bottom margin German note with arrow pointing to ``principalibus`` in footnote ``e)``: ``im Druckfehlerverz. verb.`` ("corrected in errata list").
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``hinc`` (line 7): ``A, B: hinc; C: hic.``
+  - ``b)`` on ``potest`` (line 11): ``A, B: potest; C: post.``
+  - ``c)`` on ``uniente`` (line 18): ``A, B: uniente; C: unientem.``
+  - ``d)`` on ``extantibus`` (line 26): ``A: quae non extantibus; B, C: quae non ex extantibus.``
+  - ``e)`` on ``principalius`` (line 27): ``A, B: principalius; C: principalibus.``
+- **Diagrams**: None.

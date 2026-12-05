@@ -1,0 +1,21 @@
+Folio 0050 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 2 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_01`` — *CAP. I. Quomodo scire est ignorare.* (opening; sentence continues onto folio 0051).
+- **Running Header**: ``2`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress; heavy pencil collation annotations by Raymond Klibansky.
+- **Line-Break Hyphenations Joined**: ``desi-derium``, ``iudi-cium``, ``na-turae``, ``infir-mitas``, ``sa-num``, ``veris-simum``, ``praesup-posito``.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``cognatum``): *A: conatum; B, C: cognatum est.*
+  - ``b)`` (on ``secus``): *A: secus; B, C: secum.*
+  - ``c)`` (on ``ut``): *A, B, C: ut dum.*
+  - ``d)`` (on ``quod``): *A: quod; B, C: quid.*
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (on ``dissentire``): Parallel passages in *De coniecturis* (I.3 p. 76, II.17 p. 117, citing the 1565 Basel edition) and *Idiota de sapientia* I p. 139 on the intellect's appetite for infinite eternal wisdom; preserved verbatim as ``[#f0050_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: ``A / kein Komma`` and cross-reference ``cf. de dato Patris luminum Anfang, 193a; cf. D. ign. I 4 (69, 15 sq)``.
+  - Left margin: line numbers ``2`` through ``20``.
+  - Below apparatus: corrects Rotta's apparatus notes ``b)`` and ``d)`` with ``Falsch! qd = quod``, ``α``, ``?``, and large bottom-margin ``Falsch! / B C . secus``; also notes ``T, E, α, A : om. ea`` and ``T, E, α, A : ut``.
+  - Inline pencil underlining under ``meliori quidem modo quo hoc cuiusque naturae patitur conditio`` and clause slashes after ``ut``, ``gustum,``, ``certi``.
+- **Diagrams**: None.

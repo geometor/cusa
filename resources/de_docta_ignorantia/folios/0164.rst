@@ -1,0 +1,17 @@
+:folio: 0164
+:page: 116
+:book: Liber II
+:section: liber_ii/cap_13
+:language: la
+
+esse non possit, redeunte enim spiritu unionis et connectente possibilitatem ad suam formam, haec quidem nemo hominum ex se, nisi singulariter\ [#f0164_a]_ a Deo habuerit, scire poterit; licet non dubitat quisque Deum optimum ad se omnia creasse, et non velle quicque perire eorum quae fecit, sciatque eum remuneratorem largissimum omnium ipsum colentium; modum tamen divinae operationis, praesentis et futurae remunerationis Deus ipse solum scit, qui\ [#f0164_b]_ est sua operatio. Dicam tamen inferius, iuxta inspiratam divinitus veritatem, pauca circa hoc, de quibus nunc sufficit in ignorantia taliter tetigisse.
+
+CAP. XIII. De admirabili arte divina in mundi et elementorum creatione\ [#f0164_1]_.
+------------------------------------------------------------------------------------
+
+Quoniam sapientum concors sapientia est per ista visibilia et magnitudinem, pulcritudinem atque ordinem rerum nos duci in stuporem artis et excellentiae divinae, et nonnulla admirabilis scientiae Dei artificia tetigimus, quam\ [#f0164_c]_ breviter in universi creatione pauca subiungamus admirative de elementorum situ et ordine. Est autem Deus arithmetica, geometria atque musica simul et astronomia usus in mundi creatione, quibus artibus etiam et nos utimur, dum proportiones rerum
+
+.. [#f0164_a] *Apparatus (Rotta 1913, a)*: A, B, C: *singularius*.
+.. [#f0164_b] *Apparatus (Rotta 1913, b)*: A, B: *qui*; C: *quid*.
+.. [#f0164_c] *Apparatus (Rotta 1913, c)*: A: *quam*; B, C: *per quam*.
+.. [#f0164_1] L'interpretazione filosofica che il Cusano dà del dogma della creazione in questo capo, è stata da lui svolta più tardi in altre sue opere: nel *De genesi*, per esempio, di creazione si parla per arrivare a questa conclusione: « Potest igitur creatio seu genesis dici ipsa assimilatio entitatis absolutae, quia ipsum Idem identificando evocat nihil, aut non ens, ad se » (p. 129); nel *De mente* (cap. 3, p. 192), si vuol invece dimostrare che « conceptio divinae mentis est rerum productio, conceptio nostrae menti est rerum notio ». Su questo principio si ritorna anche nel *De venatione sapientiae*, cap. 10 (p. 304) e cap. 27 (p. 320).

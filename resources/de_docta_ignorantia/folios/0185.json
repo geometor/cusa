@@ -1,0 +1,29 @@
+{
+  "folio": "0185",
+  "printed_page": 137,
+  "page_printed": true,
+  "running_header": "LIBER III",
+  "book": "III",
+  "section": "liber_iii/cap_05",
+  "sections_present": [
+    "liber_iii/cap_05"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0185_1",
+      "marker": "a) [text: b)]",
+      "text": "A: incomparabiles; B, C: incomporabiles."
+    },
+    {
+      "id": "f0185_2",
+      "marker": "b) [text: c)]",
+      "text": "Dopo omnia A, B, C hanno n quod che interrompe la frase già cominciata con l'ut, e che omettiamo."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

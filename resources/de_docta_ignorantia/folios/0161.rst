@@ -1,0 +1,13 @@
+:folio: 0161
+:page: 113
+:book: Liber II
+:section: liber_ii/cap_12
+:language: la
+
+experiamur nos aliter quam in centro esse, in quo confluunt influentiae, de ista influentia nihil experimur. Nam etsi terra quasi possibilitas se habeat et sol ut anima sive intellectualitas formalis eius respectu, et luna ut medius nexus, ita ut istae stellae intra unam regionem positae suas ad invicem influentias uniant et aliis, scilicet Mercurio et Veneri et coeteris supra existentibus, ut dixerunt antiqui et aliqui etiam recentiores\ [#f0161_a]_, tunc patet correlationem influentiae talem esse, quod una sine alia esse nequit. Erit igitur una et trina in quolibet pariformiter secundum gradus suos. Quare patet per hominem non esse scibile, an regio terrae sit in gradu perfectiori an ignobiliori respectu regionum stellarum aliarum, solis, et lunae, et reliquarum, quoad ista.
+
+Neque etiam quoad locum; puta quod hic locus mundi sit habitatio hominum et animalium atque vegetabilium, quae in gradu sunt ignobiliora habitantibus in regione solis et aliarum stellarum. Nam, etsi Deus sit centrum et circumferentia omnium regionum stellarum, et ab ipso diversae nobilitatis naturae procedant in qualibet regione habitantes, ne tot loca coelorum et stellarum sint vacua, et non solum ista terra fortassis de minoribus habitata, tamen intellectuali natura, quae hic in hac terra habitat ut in sua regione, non videtur nobilior atque perfectior dari posse secundum hanc naturam, etiamsi alterius generis inhabitatores sint in aliis stellis; non enim appetit homo aliam naturam, sed solum in sua perfectus esse.
+
+Improportionabiles igitur sunt illi aliarum stellarum habitatores, qualescunque illi sunt, ad istius mundi incolas, etiamsi tota regio illa ad totam regionem istam ad finem universi quandam occultam nobis proportionem gerat, ut sic inhabitatores istius terrae seu regionis ad illos inhabitatores per medium universalis regionis hinc quandam ad se invicem habitudinem gestent, sicut particulares articuli digitorum manus per medium manus proportionem habent ad pedem, et particulares articuli pedis per medium pedis ad manum, ut omnia ad animal integrum proportionata sint. Unde cum
+
+.. [#f0161_a] *Apparatus (Rotta 1913, a)*: A: *moderni*; B, C: *recentiores*.

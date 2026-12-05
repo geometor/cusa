@@ -4,7 +4,10 @@
 :title: Corollaries Concerning Motion: Impossibility of Fixed Center or Poles — Summary
 :canonical_id: DI II.11
 :original_id: DI II.11
-:folio: DI II.11 (1440)
+:excerpt: Derives cosmological corollaries on motion: because exact equidistance never occurs in nature, no body can be an immobile center, no fixed celestial poles exist, and every body moves.
+:folio: 0153
+:folios: 0153, 0154, 0155, 0156, 0157
+:page: 105
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _di_ii_cap_11-summary:
@@ -30,4 +33,3 @@ II. Interactive Diagram Guide (`cusa_cosmic_relativity.svg`)
 ------------------------------------------------------------
 
 - **`cusa_cosmic_relativity.svg`**: Symmetric observer horizons around :g:`T` (Terra), :g:`S` (Sol), :g:`L` (Luna), and :g:`P` (Polus).
-

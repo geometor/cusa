@@ -1,0 +1,17 @@
+Folio 0184 Notes (p. 136)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``136`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. V* from folio ``0183`` and continues to folio ``0185``.
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``exsistit`` (line 14), ``foecunditatis`` / ``foecundas`` (lines 19, 29–30), ``adiiciens`` (line 21), and ``praeelectissima`` (lines 34–35). All preserved diplomatically.
+  - Continues sentence from folio ``0183`` (``vult discipulis | pandere...``) and breaks across to folio ``0185`` after ``ad partum virginalem``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``10`` through ``34`` in right margin.
+  - Changes ``figuram; non`` -> ``figuram. Non`` (line 4); marks ``elevamur`` with left margin ``/ al`` (line 10); changes ``consubstantialem. Qui`` -> ``consubstantialem, qui`` (line 18); strikes ``o`` in ``foecunditatis`` (line 19) and ``foecundas`` (line 29); strikes second ``i`` in ``adiiciens``, lowercases ``Verbum``, strikes ``et`` before ``adeo`` (line 21); strikes ``tantum tamque`` (line 31); replaces ``praecellentis`` -> ``excellentissimi`` (line 34); marks ``praeelectissima`` with ``!`` in left margin (line 35); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``elevamur`` (line 10): ``A: eleviamur; B, C: elevamur.``
+  - ``b)`` on ``adeo`` (line 21): ``A: a deo; B, C: et adeo.``
+  - ``c)`` on ``praecellentis`` (line 34): ``A: excellentissimi; B, C: praecellentis.``
+- **Diagrams**: None.

@@ -1,0 +1,37 @@
+:folio: 0070
+:page: 22
+:book: I
+:section: liber_i/cap_10
+:title: CAP. X. Quomodo intellectus trinitatis in unitate supergreditur omnia.
+:language: la
+
+dico\ [#f0070_1]_. Nam cum dico: unitas, dico principium sine principio;
+cum: maxima, principium de principio; cum illa per verbum est copulatio
+et unio, dico processionem ab utroque. Si igitur ex superioribus
+manifestissime probatum est unum esse maximum, quoniam minimum, maximum
+et connexio unum sunt, ita quod ipsa unitas est et minima et maxima et
+unio; hinc constat, quomodo evomere omnia imaginabilia et rationabilia
+necesse est philosophiam, quae unitatem maximam non nisi trinam
+simplicissima intellectione voluerit comprehendere. Admiraris autem de
+his, quae diximus, quomodo volentem maximum simplici intellectione
+appraehendere necesse sit rerum differentias et diversitates ac omnes
+mathematicas figuras transilire, quoniam lineam diximus in maximo
+superficiem et circulum et sphaeram. Unde ut acuatur intellectus, ad hoc
+te facilius indubitata manuductione transferre conabor, ut videas ista
+necessaria atque verissima, quae te non inepte, si ex signo ad veritatem
+te elevaveris verba transumptive intelligendo, in stupendam suavitatem
+adducent; quoniam in docta ignorantia proficies in hac via, ut quantum
+studioso secundum humani ingenii vires elevato conceditur, videre possis
+ipsum unum summe maximum incompraehensibile, Deum unum et trinum semper
+benedictum.
+
+.. [#f0070_1] A questa parte del *De docta ignorantia* si riferisce il
+   Cusano nel dialogo *De genesi* (p. 134) colle parole: « De trinitate
+   late in primo doctae ignorantiae libello videre potuisti, ubi nostrum
+   parvulum intellectum, Dei tamen donum optimum, explicuimus circa
+   trinitatem ». Anche l'altro riferimento fatto dal Cusano al suo libro
+   *de Docta ignorantia* nel *De venatione sapientiae* (cap. 21, p. 315)
+   allude a questa parte di esso. Possiamo citare in proposito anche il
+   Capo 17 del *De visione Dei*, in cui con argomenti analoghi a quelli
+   svolti nella sua opera maggiore egli tende a dimostrare: « Quod Deus,
+   non nisi unitrinus, videri perfecte potest » (p. 197).

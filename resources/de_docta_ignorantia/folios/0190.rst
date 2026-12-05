@@ -1,0 +1,44 @@
+:folio: 0190
+:page: 142
+:book: III
+:section: liber_iii/cap_07
+:title: Liber III, Cap. VII
+:language: la
+
+Non potuit verus homo esse nisi mortalis, et non potuit ad
+immortalitatem mortalem naturam vehere nisi spoliata mortalitate
+per mortem. Audi, quam pulcre nos instruit ipsa veritas
+de hoc loquens, cum ait [#f0190_1]_: Nisi granum frumenti in
+terram cadens mortuum fuerit, ipsum solum manet;
+si vero mortuum fuerit, multum fructum affert. Christus
+igitur si semper mortalis remansisset, etiamsi nunquam
+mortuus fuisset, quomodo naturae humanae immortalitatem
+praestitisset mortalis homo? Et si ipse mortuus non fuisset,
+solus remansisset mortalis sine morte. Oportebat ergo ipsum
+a possibilitate moriendi per mortem liberari, si multum fructum
+afferre debuit, ut, sic exaltatus, ad se omnia traheret,
+quando eius potestas non tantum esset in mundo ac terra corruptibili,
+sed in coelo incorruptibili.
+
+Hoc autem aliqualiter in nostra ignorantia attingere poterimus,
+si ea, quae saepe dicta sunt, menti habuerimus. Ostendimus
+in antehabitis hominem Iesum maximum in se separatim
+a divinitate personam subsistendi habere non posse, quia maximus.
+Et ob hoc communicatio idiomatum admittitur, ut
+humana coincidant divinis, quoniam humanitas illa inseparabilis
+a divinitate propter supremam unionem, quasi per divinitatem
+induta et assumpta seorsum personaliter subsistere
+nequit; homo vero ex corpore et anima unitus est, quorum separatio
+mors est. Quia igitur ipsa maxima humanitas in divina
+suppositatur persona, non erat possibile aut animam aut corpus,
+etiam post divisionem localem, mortis tempore separari
+a persona divina, sine qua homo ille non subsistebat. Non
+igitur mortuus fuit Christus, quasi persona eius defecisset,
+sed absque etiam locali divisione quoad centrum, in quo humanitas
+suppositabatur, remansit divinitati hypostatice unitus,
+et secundum naturam inferiorem, quae divisionem animae
+a corpore, secundum suae naturae veritatem, pati potuit,
+temporaliter et localiter divisio facta est, ut eodem loco et
+eodem tempore non essent simul, mortis hora, anima et corpus.
+
+.. [#f0190_1] \2Il versetto, riportato dal Cusano, è nel Vangelo di GIOVANNI, XII, 24.

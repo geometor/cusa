@@ -1,0 +1,13 @@
+Archival Notes — Folio 0152 (p. 104)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``104`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. X (*De spiritu universorum*). Continues from p. 103 and runs over to p. 105 (``elementa, et``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed ``praefertur`` (line 19), ``universum; Nam`` (line 29), and ``coeli`` (line 33).
+- **Rotta Apparatus & Commentary**: Three textual apparatus notes (``a``, ``b``, ``c``) and one biblical reference footnote ``(1)`` citing Matthew 10:20, Mark 13:11, and Luke 12:12.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: pencil line numbering (2–32) and textual note ``est a`` beside line 20 (correcting ``ex``).
+  - Interlinear/text pencil markings: quotation marks added around ``Deus est`` (line 10) and ``Non vos estis ... in vobis.`` (lines 20–22); lowercase ``s`` over ``Spiritu`` (line 16); strikes ``ex`` (line 20).
+  - Bottom right margin: ``Lüge!`` with arrow pointing to apparatus ``c)`` (``A: sint; B, C: sunt.``).
+- **Diagrams**: None.

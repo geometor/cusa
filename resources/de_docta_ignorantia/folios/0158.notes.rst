@@ -1,0 +1,15 @@
+Archival Notes — Folio 0158 (p. 110)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``110`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Opens Liber II, Cap. XII (*De conditionibus terrae*), containing the famous moving-ship relativity analogy and the ``machina mundi quasi habens ubique centrum et nullibi circumferentiam`` formula.
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed ``appraehendimus`` (line 4), ``ad fixum; Si`` (line 5), ``appraehenderet`` (lines 6–7), ``ubique`` (lines 13, 14), the 1913 misprint ``sphaeracitatem`` (line 17, for *sphaericitatem*), and ``coelo`` (line 28).
+- **Rotta Apparatus & Commentary**: None on this page.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``Liber 24 philos.``; faint reference ``cf. Cod. Wimar.`` above ``CAP. XII``.
+  - Left margin: pencil line numbering (2–20), insertions ``navem`` (line 8), ``et alios`` (line 12), ``eius`` (line 16).
+  - Right margin: ``enim`` (line 5).
+  - Interlinear/text pencil markings: strikes ``cum`` (line 3), ``navem`` (line 7), ``ut`` and ``alios`` (line 11); corrects ``ubique`` to ``undique`` (lines 13, 14), ``sphaeracitatem`` to ``sphaericitatem`` (line 17), ``coelo`` to ``caelo`` (line 28); underlines the *machina mundi* passage (lines 12–15).
+  - Bottom right margin: ``cf. Helinand, Empedokles, Pascal`` (faint).
+- **Diagrams**: None.

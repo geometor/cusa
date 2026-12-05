@@ -1,0 +1,16 @@
+Folio 0169 Notes (p. 121)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Rare Books & Special Collections, Raymond Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Unnumbered opening recto of *Liber III* (p. 121, inferred from p. 122 on folio ``0170``). No running header. Centered display title ``DE DOCTA IGNORANTIA`` / ``LIBER III``, followed by the introductory *proemium* paragraph (8 lines) and centered heading ``CAP. I`` (without final period in print) above the two-line rubric.
+- **Print Condition**: Clean, crisp impression; minor spotting in upper right margin; book-edge clip visible at top center.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``Iesu Cristo`` (without ``h``) and ``quam brevissime`` in the proemium.
+  - Rotta prints ``Unitas itaque maximi est in se absoluta. Unitas universi est in pluralitate contracta.`` and ``aut genere, specie, numero aut specie et numero aut genere et numero``.
+  - Sentence breaks across to folio ``0170`` after ``ut unumquodque``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``24`` in the left margin (collation numbering for the Heidelberg edition *h*).
+  - Proemium: inserts ``h`` above ``Cristo`` (``Christo``); crosses out ``sime`` in ``brevissime`` and writes ``ter`` above (``breviter``); adds punctuation/clause slashes ``/`` after ``finem`` and marks punctuation at ``subsistat``, ``invocantes``, ``veritas``; small caret beneath ``posthac`` and line over ``adeptionem``.
+  - Cap. I: slash ``/`` after ``vel illud``; modifies ``absoluta. Unitas`` to ``absoluta; unitas`` (lowercase ``u``); marks ``contracta.``; slashes ``/`` after ``est``, through comma after ``specie``, after ``numero``, and after ``aut specie et numero``; marginal insertion ``V et`` in right margin beside line 23 (for ``specie et numero``); strikes through ``genere et`` in line 24 (collating ``aut numero``).
+- **Rotta Apparatus / Footnotes**: None on this page.
+- **Diagrams**: None.

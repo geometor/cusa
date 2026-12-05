@@ -1,0 +1,37 @@
+Archival Notes — Folio 0093 (p. 45)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 45.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER I`` (centered) | ``45`` (top right).
+- **Sections Present**: End of Liber I, Cap. XIX (lines 1–6) and opening of Liber I, Cap. XX (lines 7–31).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``ante-cedenter``, ``tri-num``, ``utro-que``, ``poste-rior``, ``ad-vertere``, ``triangu-larem``.
+- Line 1 prints ``hoc`` (``et ita hoc requirit veritas``); line 15 prints ``adinvicem`` solid; preserved verbatim.
+- Chapter heading is printed centered across three lines: ``CAP. XX`` (no period after ``XX``) over ``Adhuc circa trinitatem, et quod non sit possibilis`` / ``quaternitas et ultra in divinis.``
+- Sentence at bottom of page (``qua minor esse``) continues onto fol. 0094 (p. 46).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30`` penciled in the left margin; ``L`` in right margin opposite line 5.
+- Line 1: ``o`` in ``hoc`` corrected in pencil to ``i`` (``hic``).
+- Line 3: ``, et`` altered to ``. Et``.
+- Line 6: ``, et`` altered to ``. Et``; ``absoluta.`` supplied in pencil in the right margin after ``veritas.``.
+- Above ``CAP. XX``: German pencil note (``teilen``?).
+- Line 10: small collation mark above ``trinitas``.
+- Lines 12 & 17: penciled commas inserted after ``modo`` and ``ita``.
+- Line 15: vertical separator penciled inside ``adinvicem``.
+- Line 18: ``ei`` crossed out with ``sibi`` written above.
+- Line 20: ``non est`` crossed out in pencil.
+- Line 23: ``quia`` crossed out with ``sicut`` written above.
+- Below apparatus ``a)``: collation note ``α : predixi: (vielleicht aus dem Doppelp[unkt] entstanden)``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``b)`` record witness readings for *praedixi*/*praedixit* and the gloss *triangularem: intendo figuram*.
+- No numbered commentary footnotes on this page.

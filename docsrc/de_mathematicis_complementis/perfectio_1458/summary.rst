@@ -4,6 +4,7 @@
 :title: De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision — Summary
 :canonical_id: DMP (1458)
 :original_id: DMP (1458)
+:excerpt: Grounds fifth-order arc rectification in the intellectual vision where minimal chord and minimal arc coincide as the sagitta vanishes.
 :folio: DMP (1458)
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 

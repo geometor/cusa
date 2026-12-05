@@ -1,0 +1,36 @@
+:folio: 0106
+:page: 58
+:book: I
+:section: liber_i/cap_24
+:language: la
+
+ei\ [#f0106_a]_ illa attribuimus, fuissent veraciter in summa sua perfectione
+et infinito nomine complicata, sicut et res omnes,
+quae per ipsa talia nomina significantur et a quibus per nos
+in Deum transferuntur.
+
+Et in tantum hoc est verum de affirmativis omnibus,
+quod etiam nomen trinitatis et personarum, scilicet Patris
+et Filii et Spiritus Sancti, in habitudine creaturarum ipsi
+imponuntur\ [#f0106_b]_; nam cum Deus ex eo quod unitas est, sit
+gignens et pater, ex eo quod est aequalitas unitatis, genitus
+sive filius, ex eo quod utriusque connexio, Spiritus Sanctus;
+tunc clarum est filium nominari filium ex eo quod est
+unitatis sive entitatis aut essendi aequalitas. Unde patet
+ex hoc quod Deus ab aeterno potuit res creare, licet eas
+etiam non creasset, respectu ipsarum rerum filius dicitur; ex
+hoc enim est filius, quod est aequalitas essendi res ultra quam
+vel infra res esse non possent, ita videlicet quod est filius
+ex eo quod est aequalitas entitatis rerum, quas Deus facere
+poterat, licet eas facturus non esset; quas si facere non posset,
+nec Deus pater vel filius vel spiritus sanctus, immo nec Deus
+esset. Quare, si subtilius consideras, patrem filium gignere,
+hoc fuit omnia in verbo creare. Et ab hoc Augustinus verbum
+etiam artem ac ideam in respectu creaturarum affirmat\ [#f0106_1]_.
+Unde ex eo Deus pater est, quia genuit aequalitatem
+
+.. [#f0106_a] A: *sibi*; B, C: *ei*.
+
+.. [#f0106_b] *imponuntur*; B, C: *imponantur*.
+
+.. [#f0106_1] Crediamo si riferisca al *De Trinitate*, VI, 10: « Filius autem de Patre est ut sit atque ut illi coaeternus sit. Imago enim si perfecte implet illud cuius imago est, ipsa coaequatur ei, non illud imagini suae. In qua imagine speciem nominavit, credo propter pulcritudinem, ubi iam est tanta congruentia, et prima aequalitas, et prima similitudo, nulla in re dissidens, et nullo modo inaequalis. Ubi est prima et summa vita, cui non est aliud vivere et alius esse, sed idem est esse et vivere, et primus ac summus intellectus, cui non est aliud vivere et aliud intelligere, sed id quod est intelligere, hoc vivere, hoc esse est, unum omnia; tamquam Verbum perfectum, cui non desit aliquid, et ars quaedam omnipotentis atque sapientis Dei, plena omnium rationum viventium incommutabilium, et omnes unum in ea, sicut ipsa unum de uno, cum quo unum ».

@@ -1,0 +1,21 @@
+Folio 0083 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 35 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_16`` — *CAP. XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.* (continues from folio 0082; continues onto folio 0084; footnote ``(2)`` continues onto folio 0084).
+- **Running Header**: ``LIBER I`` (center) / ``35`` (right).
+- **Print Condition**: Clean 1913 letterpress; no printed textual apparatus on this page.
+- **Line-Break Hyphenations Joined**: ``comprehen-sione``, ``sa-pientia``, ``verbo-rum``, ``osten-dere``, ``quo-niam``, ``ma-xima``, ``adae-quatissima``.
+- **Diplomatic Preservation of 1913 Print**:
+  - ``appraehensioni`` (line 1) vs. ``comprehensione`` (line 2–3).
+  - ``quoniam`` (line 11–12), ``in ipsa ipsa essentia`` (line 14–15), and ``nullo singulariter`` (line 17, for ``nulla``) preserved verbatim.
+- **Rotta Italian Commentary Footnotes**:
+  - ``(1)`` (on ``singulariter``): Cites Pseudo-Dionysius and *De visione Dei* cap. XII p. 192; preserved verbatim as ``[#f0083_1]_``.
+  - ``(2)`` (on ``essentia``): Quotes *De mente* cap. IX on mind as living compass/measure (continues onto folio 0084); preserved verbatim as ``[#f0083_2]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: ``Maimonides Pars I Cap. 58 Ende`` (identifying Cusa's exact Maimonides quotation!).
+  - Left margin: even line numbers ``2``–``24`` and vertical bar beside lines 20–22.
+  - Right margin: ``quomodo`` (correcting ``quoniam``), ``?!`` beside ``ipsa ipsa``, ``sicut`` (for ``uti``), ``L``.
+  - Below body text: ``[Kein Absatz!]`` noting that the next page should not start a new paragraph.
+  - Bottom margin: ``a) Falsch! / T, α, B : nulla`` (correcting ``nullo``) and ``b) T, α : sicut``.
+- **Diagrams**: None.

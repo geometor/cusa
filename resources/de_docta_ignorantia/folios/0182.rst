@@ -1,0 +1,52 @@
+:folio: 0182
+:page: 134
+:book: III
+:section: liber_iii/cap_04
+:title: Liber III, Cap. IV
+:language: la
+
+cum intellectualis natura existat [#f0182_1]_ quoddam divinum separatum
+abstractum esse, sensuali remanente temporali et
+corruptibili secundum suam naturam. Quare quadam licet remota
+similitudine ita in Iesu considerandum, ubi humanitas
+in divinitate suppositatur, quoniam aliter in sua plenitudine
+maxima esse non posset.
+
+Intellectus enim Iesu, cum sit perfectissimus penitus in
+actu existens [#f0182_2]_, non potest nisi in divino intellectu, qui solum
+est actu omnia, suppositari personaliter. Intellectus enim
+in omnibus hominibus [#f0182_3]_ est omnia, crescens gradatim de possibilitate
+in actum, ut quanto sit maior, minor sit in potentia.
+Maximus autem cum sit terminus potentiae omnis intellectualis
+naturae, in actu existens pleniter nequaquam existere
+potest, quin ita sit intellectus, quod et sit Deus, qui est omnia
+in omnibus; quasi ut si polygonia circulo inscripta natura
+esset humana, et circulus divina; si ipsa polygonia maxima
+esse debet, qua maior esse non potest, nequaquam in angulis
+finitis per se subsisteret, sed in circulari figura, ita non haberet
+propriam subsistendi figuram etiam intellectualiter ab
+ipsa circulari et aeterna figura [#f0182_4]_ separabilem.
+
+Maximitas autem perfectionis humanae naturae in substantialibus
+et essentialibus attenditur, puta quoad intellectum,
+cui caetera corporalia serviunt; et hinc maxime perfectus
+homo non debet esse in accidentalibus eminens, nisi in respectu
+intellectus. Non enim requiritur, ut sit [#f0182_5]_ aut gigans
+ant nanus aut illius vel illius magnitudinis, coloris, figurae et
+sic de caeteris accidentalibus; sed hoc tantum est necessarium,
+quod ipsum corpus declinet ita ab extremis, ut sit aptissimum
+instrumentum intellectualis naturae, cui absque renitentia,
+murmuratione ac fatigatione ipsum obediat et obtemperet.
+
+Iesus noster, in quo omnes thesauri scientiae et sapientiae,
+etiam dum in mundo apparuit, absconditi fuerunt, quasi lux
+in tenebris, ad hunc finem eminentissimae intellectualis naturae
+corpus aptissimum atque perfectissimum (ut etiam a
+sanctissimis testibus suae conversationis memoriae traditum
+est) creditur habuisse.
+
+.. [#f0182_1] *a)* A: *intellectuali natura existente*.
+.. [#f0182_2] *b)* A: *existendo*; B, C: *existens*.
+.. [#f0182_3] *c)* A: *nominibus possibiliter*; B, C: *hominibus*.
+.. [#f0182_4] *d)* A, B: *figura*; C: *figuram*.
+.. [#f0182_5] *e)* A: *sit*; B, C: *si*.

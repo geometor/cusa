@@ -1,0 +1,20 @@
+Folio 0054 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 6 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_02`` — *CAP. II. Elucidatio praeambularis subsequentium.* (continues sentence from folio 0053; breaks mid-sentence onto folio 0055).
+- **Running Header**: ``6`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress; rich pencil marginalia by Raymond Klibansky.
+- **Line-Break Hyphenations Joined**: ``abso-lutum``, ``con-trahens``, ``huma-nam``, ``exi-stens``, ``con-tracta``, ``sub-sequenter``, ``Ihe-sum``, ``sen-sum``, ``intel-lectualibus``, ``Exem-plaribus``.
+- **Orthographic Preservation**: ``incompraehensibiliter``, ``adiiciam``, ``Ihesum``, ``Ihesus``, ``subiiciam`` preserved verbatim.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``absolutum``): *A: ab soluto; B, C: absolutum.*
+  - ``b)`` (on ``habeat``): *A: habeat; B, C: habet.*
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (on ``omnibus``): Cross-references the coincidence of maximum and minimum in Cap. 4 and Lib. II cap. 3, and the notion of *massimo* in I, 5, 13; III, 1, 2; preserved verbatim as ``[#f0054_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: comparative structural note in German — *Einteilung der D. ign. mit der Thomas S. Th. zu vergleichen: 1) Von Gott 2) zu Gott 3) durch Christus*.
+  - Right margin: even line numbers ``2``–``30``, checkmark beside line 16.
+  - Left margin: vertical stroke beside lines 29–31 (``Exemplaribus etiam manuductionibus...``).
+  - Below apparatus & bottom margin: ``Falsch: ab absoluto``, ``M · T, E, α : ab absoluto / A / Falsch!``, ``Falsch!`` (under ``b)``), ``c) α, A : omitt. est``, ``d) T, E, α, A : pauca !! / M · B. C.``.
+- **Diagrams**: None.

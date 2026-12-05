@@ -1,0 +1,19 @@
+Folio 0053 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 5 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_02`` — *CAP. II. Elucidatio praeambularis subsequentium.* (opening of Cap. II; breaks mid-sentence onto folio 0054).
+- **Running Header**: ``LIBER I`` (center) / ``5`` (right).
+- **Print Condition**: Clean 1913 letterpress; bottom half of page carries the overflow continuation of footnote ``(4)`` from folio 0052 (p. 4).
+- **Line-Break Hyphenations Joined**: ``maxi-mitatis``, ``en-titas``, ``contra-ctione``, ``manife-stum``.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``illi``): *A: sibi; B, C: illi.*
+- **Overflow Continuation of Folio 0052 Footnote (4)** (printed verbatim at bottom of p. 5):
+  - *De filiatione Dei*, p. 121 e sgg; *Idiotae de sapientia*, I, p. 139; II, p. 144; *De visione Dei*, XIII, p. 193; *Compendium*, I, p. 239 e sgg.; *De possest*, p. 258, 266; *De beryllo*, XIV, p. 270; *De quaerendo Deum*, p. 291; *De Deo abscondito*, p. 339.
+  - Intorno al rapporto del concetto di *docta ignorantia* con quello di congettura nel pensiero del Cusano, è da leggere questo luogo: « Et quoniam divina ipsa mens omnium absolutissima est praecisio, ipsam omnes creatas mentes in alteritate variationis differenter participare contingit, illa ipsa ineffabili mente imparticipabili perdurante, contione partecipantium hoc agente. Non sunt autem ipsae mentes in se divini luminis radium capientes, quasi participationem ipsam natura praevenerint, sed participatio intellectualis, incommunicabilis ipsius actualissimae lucis earum quidditas existit. Quoniam autem actualissima illa virtus non nisi in varietate alteritatis accipi potest, quae potius quadam concurrentia potentiae concipitur, hinc participantes mentes in ipsa alteritate actualissimi intellectus, quasi in actu illo qui, ad divinum intellectum relatus, alteritas sive potentia existit, participare contingit. Potius igitur omnis nostra intelligentia ex participatione actualitatis divinae in potentiali varietate consistit. Posse enim intelligere actu veritatem ipsam, uti est, ita creatis convenit mentibus, sicut Deo proprium est actum illum esse varie in creatis ipsis mentibus in potentia participatum..... Coniectura igitur est positiva assertio in alteritate veritatem, uti est, participans » (*De coniecturis*, I, 13, p. 88). *(Note: Rotta prints ``contione partecipantium``.)*
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: even line numbers ``4``–``10``.
+  - Right margin: ``2``, ``4``, and collation readings ``sibi`` (opposite ``illi``), ``sibi / secum`` (opposite ``ei`` / ``cum eo``).
+  - Below apparatus: ``α``, ``qd (!)``, ``b) α A : sibi``.
+  - Bottom margin: ``c) statt cum eo hat α : secum``.
+- **Diagrams**: None.

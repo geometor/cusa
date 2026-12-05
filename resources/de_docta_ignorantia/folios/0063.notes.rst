@@ -1,0 +1,20 @@
+Folio 0063 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 15 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_07`` — *CAP. VII. De trina et una aeternitate.* (continues from folio 0062; continues onto folio 0064).
+- **Running Header**: ``LIBER I`` (center) / ``15`` (right).
+- **Print Condition**: Clean 1913 letterpress; carries overflow continuation of folio 0062 footnote ``(1)``.
+- **Line-Break Hyphenations Joined**: ``aeter-num``, ``muta-bilitas``.
+- **Diplomatic Preservation in Footnote (1)**: Rotta prints ``ant moveatur`` (turned ``u`` for ``aut``) and ``acqualiter cum alio`` (misprint for ``aequaliter``), as well as ``cuiuscunque`` and ``proiiciente``; preserved diplomatically.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``enim``): *A: namque; B, C: enim.*
+- **Overflow Continuation of Folio 0062 Footnote (1)** (printed verbatim on p. 15 above footnote ``(1)``):
+  - od abbreviati), nel qual caso il passo dei *Saturnali* (che in certo qual modo si possono ben chiamare un'opera di antichità) a cui il C. accenna sarebbe questo: « Accipe quid Assyrii de solis potentia opinentur; deo enim quem summum maximumque venerantur, Adad nomen dederunt, cuius nominis interpretatio significat *unus* » (MACROBIO, lib. VII, cap. 23).
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (on ``unitate``): Discusses Cusa's doctrine of *alteritas* in relation to *complicatio et explicatio* and quotes *De ludo globi* II p. 229 at length; preserved verbatim as ``[#f0063_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: even line numbers ``2``, ``4``, ``6``.
+  - Right margin: ``Lüge!`` opposite Rotta's apparatus note ``a)`` (with ``B, C: enim`` crossed through in pencil).
+  - Below footnote ``(1)``: folio reference ``163v`` for *De ludo globi*.
+- **Diagrams**: None.

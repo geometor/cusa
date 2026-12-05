@@ -1,0 +1,16 @@
+Folio 0075 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 27 (McGill Klibansky copy).
+- **Sections**: Transitions mid-page from conclusion of ``liber_i/cap_12`` (*CAP. XII*) to opening of ``liber_i/cap_13`` (*CAP. XIII. De passionibus lineae maximae et infinitae.*; breaks mid-sentence onto folio 0076; footnote ``(2)`` continues onto folio 0076).
+- **Running Header**: ``LIBER I`` (center) / ``27`` (right).
+- **Print Condition**: Clean 1913 letterpress; no printed textual apparatus on this page.
+- **Line-Break Hyphenations Joined**: ``devo-tissimus``, ``compara-vit``, ``trini-tati``, ``neces-sario``, ``trian-gulus``, ``infini-tum``, ``considera-runt``, ``pa-riformiter``, ``cir-culus``, ``infi-nita``, ``cir-cumferentia``.
+- **Rotta Italian Commentary Footnotes**:
+  - ``(1)`` (on ``comparavit``): Cites St. Anselm *De veritate* cap. 13 (corrected by Klibansky in pencil to ``cap. 10, 18``); preserved verbatim as ``[#f0075_1]_``.
+  - ``(2)`` (on ``linea infinita``): Quotes *Idiota de sapientia* II p. 147 on infinite rectitude (continues onto folio 0076); preserved verbatim as ``[#f0075_2]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: even line numbers ``2``–``24``.
+  - Right margin: ``V ex / T, B`` (beside line 9 ``est infinitis lateribus``), ``cf. cap. X`` (beside Cap. XIII line 2), ``?!`` beside Anselm quote.
+  - Bottom margin: remarkable historical lineage of the *sphaera infinita* trope — ``Alanus - 24 phil. / sphaera infinita : cf. Pascal - Montaigne [Terquem, Bulletin 1-3] / Vincenz v. B. : Empedocles. ; Bonaventura - Itinerarium - Gerson``.
+- **Diagrams**: None.

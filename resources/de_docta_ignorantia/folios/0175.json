@@ -1,0 +1,36 @@
+{
+  "folio": "0175",
+  "printed_page": 127,
+  "page_printed": true,
+  "running_header": "LIBER III",
+  "book": "III",
+  "section": "liber_iii/cap_02",
+  "sections_present": [
+    "liber_iii/cap_02",
+    "liber_iii/cap_03"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0175_1",
+      "marker": "a)",
+      "text": "A, B: si; C: sit."
+    },
+    {
+      "id": "f0175_2",
+      "marker": "(1)",
+      "text": "Tutte le considerazioni che il Cusano fa in questo capo sulla natura dell'uomo ritornano poi spesso nelle altre sue opere filosofiche;",
+      "continues_on": "0176"
+    },
+    {
+      "id": "f0175_3",
+      "marker": "b)",
+      "text": "A: faciliter; B, C: facile."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

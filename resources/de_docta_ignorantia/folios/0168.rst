@@ -1,0 +1,9 @@
+:folio: 0168
+:page: 120
+:book: Liber II
+:section: liber_ii/cap_13
+:language: la
+
+scit, quid\ [#f0168_a]_ sumus, quomodo et ad quid. Si quid scire de nobis optas, hoc quidem in ratione et causa nostra, non in nobis quaere, ibi reperies omnia, dum unum quaeris. Et neque te ipsum nisi in eo reperire potes ». « Fac itaque, ait nostra ignorantia, ut te in eo reperias; et cum omnia in ipso sint ipse, nihil tibi deesse poterit ». Hoc autem non est nostrum, ut inaccessibilem accedamus, sed eius qui nobis dedit faciem ad ipsum conversam, cum summo desiderio quaerendi; quod dum fecerimus, piissimus est, non deseret, sed seipso nobis ostenso, cum apparuerit gloria eius, aeternaliter satiabit, qui sit in saecula benedictus. Amen.
+
+.. [#f0168_a] *Apparatus (Rotta 1913, a)*: A: *quid*; B, C: *quod*.

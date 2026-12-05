@@ -1,0 +1,14 @@
+:folio: 0035
+:page: XXXI
+:section: prefazione
+:role: frontmatter
+:language: it
+
+Il Bayle\ [#f0035_1]_ non risparmia il Lefèvre, giudicandolo, col solito facile sorriso, un uomo ondeggiante tra il sì ed il no, tra ortodossia e riforma. Ed ondeggiante fu senza dubbio il Lefèvre; ma ciò non costituisce punto una ragione di demerito per lui, sibbene una prova delle lotte tragiche onde fu travagliato il suo spirito.
+
+Venne il Lefèvre (nato ad Étaples in Piccardia, donde il suo nome latino di *Faber Stapulensis*, nel 1455, e morto a Nerac nel 1537), come già mezzo secolo prima il Cusano, in Italia per ragione di studi; e, tornato in Francia, si unì a Guglielmo Briçonnet, che poi divenne vescovo di Meaux, a Gérard Roussel, a Martial Mazurier, a Michel D'Arande, a Guillaume Farel, pel desiderio di riformare la Chiesa, specialmente nella disciplina del clero. Il Lefèvre ed il Briçonnet fecero di tutto per salvare l'ortodossia, mentre gli altri si dichiararono per Lutero. Le torbide lotte politiche di quel tempo in Francia si associarono alle divisioni profonde che andavano maturando nel campo religioso.
+
+Caduto Francesco I, gran protettore del Lefèvre, anche questi fu travolto; e dopo la condanna di cinquanta proposizioni tolte alle sue *Épîtres et evangiles pour les dimanches*, e dopo i sospetti sorti per la sua traduzione in francese della Bibbia (la prima fatta in Francia e ancora oggi usata nelle scuole protestanti francesi) il Lefèvre dovette andare in esilio, a Strasburgo, dove si trovò con alcuni di quelli che furono, per così dire, i
+
+.. [#f0034_1_cont] zione delle opere matematiche di Boezio (altro autore che fu una fonte copiosa per il Cusano) col titolo: *Epitome compendiosaque introductio in libros arithmeticos Boetii*, Parisiis, 1503, 1510.
+.. [#f0035_1] P\. Bayle, *Dictionnaire historique et critique*, ediz. del Des Maizeux, vol. II, pp. 469-71. Ma per la biografia del L. abbiamo veduto anche il buon lavoro del Graf, *Essai sur la vie et les ecrits de J. Lefèvre d'Ètaples*, Strasbourg, 1842.

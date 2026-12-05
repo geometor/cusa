@@ -1,0 +1,9 @@
+:folio: 0157
+:page: 109
+:book: Liber II
+:section: liber_ii/cap_11
+:language: la
+
+minus omnibus movetur; sed tamen non est ut stella circa centrum aut polum minimum describens circulum; neque octava sphaera aut alia describit maximum, ut statim probatum est.
+
+Acute igitur considera, quoniam sicut se habent stellae circa polos coniecturales in octava sphaera, ita terra, luna, et planetae sunt ut stellae circa polum distanter et differenter motae, coniecturando polum esse, ubi creditur centrum. Unde, licet terra quasi stella sit propinquior polo centrali, tamen movetur, et non describit minimum circulum in motu, ut est ostensum. Immo neque sol, neque luna, neque terra neque aliqua sphaera — licet nobis aliud videatur — describere potest verum circulum in motu, cum non moveantur super fixo. Neque verus circulus dabilis est, quin etiam verior dari possit, neque unquam uno tempore sicut alio aequaliter praecise, aut movetur, aut circulum verisimilem aequalem describit, etiamsi nobis hoc non appareat. Necesse est igitur, si de motu universi aliud aliquid quoad iam dicta velis intelligere, ut centrum cum polis complices, te quantum potes cum imaginatione iuvando, nam si quis esset supra terram et sub polo arctico, et alius in polo arctico, sicut existenti in terra appareret polum esse in zenith, ita existenti in polo appareret centrum esse in zenith. Et sicut antipodes habent sicut nos coelum sursum, ita existentibus in polis ambobus terra appareret in zenith esse; et ubicunque quis fuerit, se in centro esse credit. Complica igitur istas diversas imaginationes, ut sit centrum zenith, et e converso, et tunc per intellectum, cui tantum docta servit ignorantia, vides mundum et eius motum ac figuram attingi non posse, quoniam apparebit quasi rota in rota, et sphaera in sphaera, nullibi habens centrum vel circumferentiam, ut praefertur.

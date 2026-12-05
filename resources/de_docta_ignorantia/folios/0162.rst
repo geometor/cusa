@@ -1,0 +1,15 @@
+:folio: 0162
+:page: 114
+:book: Liber II
+:section: liber_ii/cap_12
+:language: la
+
+tota nobis regio illa ignota sit, remanent inhabitatores illi ignoti penitus, sicut in hac terra accidit, quod animalia unius speciei, quasi unam regionem specificam facientia, se uniunt et mutuo propter communem regionem participant ea, quae eorum regionis sunt, de aliis nihil aut se impedientes, aut veraciter appraehendentes. Non enim animal unius speciei conceptum alterius, quem per signa exprimit vocalia, appraehendere potest, nisi in paucissimis signis extrinsecus et tunc per longum usum et solum opinative. Minus autem de habitatoribus alterius regionis improportionabiliter scire poterimus, suspicantes in regione solis magis esse solares, claros et illuminatos intellectuales habitatores, spiritualiores etiam quam in luna, ubi magis lunatici et in terra magis materiales et grossi, ut illi intellectuales naturae solares sint multum in actu, et parum in potentia, terreni vero magis in potentia et parum in actu, lunares in medio fluctuantes.
+
+Hoc quidem opinamur ex influentia ignili solis et aquatica simul et aerea lunae, et gravedine materiali terrae, consimiliter de aliis stellarum regionibus, suspicantes nullam inhabitoribus carere, quasi tot sint partes particulares mundiales unius universi quot sunt stellae, quarum non est numerus; ut unus mundus universalis sit contractus triniter, progressione sua quaternaria descensiva, in tot particularibus, quod\ [#f0162_a]_ eorum nullus est numerus, nisi apud eum, qui omnia in numero creavit.
+
+Etiam corruptio rerum in terra, quam experimur, non est efficax argumentum ignobilitatis. Nobis enim constare non poterit, postquam est mundus universalis et proportiones influentiales omnium particularium stellarum ad invicem, quod aliquid sit corruptibile penitus, sed bene secundum alium essendi modum, quando ipsae influentiae iam quasi contractae in uno individuo resolvuntur, ut modus essendi sic vel sic\ [#f0162_b]_ pereat, ut non sit morti locus, ut ait Virgilius.\ [#f0162_1]_ Mors
+
+.. [#f0162_a] *Apparatus (Rotta 1913, a)*: A: *quot*; B, C: *quod*.
+.. [#f0162_b] *Apparatus (Rotta 1913, b)*: A: *sic*; B, C: *sit*.
+.. [#f0162_1] Non pare che questa frase sia in Virgilio.

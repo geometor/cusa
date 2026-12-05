@@ -1,0 +1,22 @@
+Folio 0073 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 25 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_11`` — *CAP. XI. Quod mathematica nos iuvet plurimum in diversorum divinorum appraehensione.* (continues from folio 0072; breaks mid-sentence onto folio 0074; footnote ``(6)`` continues onto folio 0074).
+- **Running Header**: ``LIBER I`` (center) / ``25`` (right).
+- **Print Condition**: Clean 1913 letterpress; no printed textual apparatus on this page.
+- **Line-Break Hyphenations Joined**: ``nume-rum``, ``exem-plar``, ``com-pararet``, ``adiu-toro``.
+- **Diplomatic Preservation of 1913 Print Typographical Variants**:
+  - ``pro adiutoro`` (line 13–14, Rotta misprint for ``pro adiutorio``).
+  - ``compendiosus`` (line 17, Rotta misprint for ``compendiosius``, noted by Klibansky below).
+  - ``caeteris``, ``compraehendi``, ``Epicureorum``.
+  - In footnotes: ``costituendum`` and guillemet placement in fn. ``(1)``; ``importatissimo`` (for ``importantissimo``) in fn. ``(5)``.
+- **Rotta Italian Commentary Footnotes**:
+  - ``(1)``–``(6)`` identifying Augustine, Boethius, and Aristotle citations; all six preserved verbatim as ``[#f0073_1]_``–``[#f0073_6]_`` (fn. ``(6)`` continues onto folio 0074).
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: ``cf. De ludo gl. I u. II``.
+  - Left margin: even line numbers ``2``–``16``.
+  - Right margin: vertical bar beside Augustine passage with Patrologia Latina reference ``cf. PL 95 col. 395``.
+  - In fn. ``(1)``: ``PL 40 col. 674``.
+  - Bottom margin: ``T, B ! compendiosius`` correcting Rotta's misprint ``compendiosus`` (and caret inserting ``i`` in line 17).
+- **Diagrams**: None.

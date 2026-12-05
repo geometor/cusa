@@ -1,0 +1,21 @@
+{
+  "folio": "0050",
+  "printed_page": 2,
+  "page": "2",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Rotta 1913 (Bari: Laterza)",
+  "language": "la",
+  "book": "I",
+  "section": "liber_i/cap_01",
+  "sections_present": [
+    "liber_i/cap_01"
+  ],
+  "title": "CAP. I. Quomodo scire est ignorare.",
+  "running_header": "DE DOCTA IGNORANTIA",
+  "signature": null,
+  "status": "ok",
+  "kind": "body",
+  "has_diagram": false,
+  "has_klibansky_marginalia": true,
+  "graphics": []
+}

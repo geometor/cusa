@@ -1,0 +1,20 @@
+Folio 0220 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``172`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered).
+- **Layout**: Two-column critical apparatus listing variants of ``E`` (Clm 14213) and ``T`` (Clm 18711) for Rotta pp. 1–9 (Book I, Prologue and chs. 1–4). Column 1 ends at ``4, » quidem T``; Column 2 continues p. ``4,`` at line ``5`` through ``9, 24-25``.
+- **Diplomatic & Orthographic Notes**:
+
+  - ``9, 17`` prints ``conincidenter`` (retained verbatim).
+  - ``9, 24-25`` prints ``non magis non est... concipitur non esse E`` (cf. p. 170, where Dorn quoted ``non magis non esse``; retained verbatim).
+  - Manuscript sigla ``E`` and ``T`` are set in small capitals in the original print.
+
+- **Klibansky Marginalia**: Extensive pencil collation annotations by Raymond Klibansky comparing ``E`` and ``T`` with other witnesses (sigla ``α``, ``M``, ``B``, ``C``, ``Cus.`` = Cues codex):
+
+  - Left margin: ``α =`` (beside 1, 5–10), ``α`` (1, 13–15), ``M α =`` and ``B = α =`` (1, 24–2, 2), faint ``α =`` (3, 10–13), underlined ``α =`` with arrow (4, 2), and ``C`` at bottom left.
+  - Inter-column / beside left-column entries: ``= Cus.`` (1, 1-3 T; 2, 7; 2, 10), ``??`` (1, 15-16; 4, 2), ``M  α : sapientiam`` (1, 18), ``= α · M`` (2, 6), ``= α`` (2, 8; 2, 10; 2, 12), ``M`` and ``α ?`` (2, 18), ``M`` (4, 2).
+  - Right margin / column 2: ``= α`` (4, 7; 4, 9-10; 4, 14; 5, 8; 5, 11 twice; 6, 9), ``α`` (4, 16; 8, 7 twice), ``α · M`` (6, 1; 6, 16), ``M`` (6, 6; 7, 21; 9, 18), ``?? M : vim ?`` (6, 27), ``α M`` (7, 3), ``usque in] α`` (7, 31).
+  - Bottom margin German queries: ``Was sagt T zu 8, 2 intellectu ?`` / ``T zu 9, 17 : et / est ?`` / ``T " 9, 18 differenter, differentes``.
+
+- **Print Condition**: Clean impression; heavy pencil marks throughout the margins; transparent clip at bottom right.

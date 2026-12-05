@@ -4,7 +4,10 @@
 :title: Transsumption of the Infinite Triangle to the Maximal Trinity — Summary
 :canonical_id: DI I.19
 :original_id: DI I.19
-:folio: DI I.19 (1440)
+:excerpt: Transsumes the infinite triangle whose three angles coincide in one simple infinite line into the maximal Unitrine Trinity, where unity is trinity without numerical counting.
+:folio: 0090
+:folios: 0090, 0091, 0092, 0093
+:page: 42
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _cap_19-summary:
@@ -28,4 +31,3 @@ II. Interactive Diagram Guide (`cusa_line_unfolding_sphere.svg`)
 ----------------------------------------------------------------
 
 - Unfolding segment :g:`A`–:g:`B` into sector vertex :g:`C` models how three angles/lines subsist in one simple infinite line without numerical division.
-

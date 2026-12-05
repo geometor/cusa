@@ -1,0 +1,44 @@
+:folio: 0120
+:page: 72
+:book: II
+:section: liber_ii/cap_02
+:language: la
+
+esse Dei, nemo dubitat esse aeternitatem; in quantum igitur
+cadit sub tempore, non est a Deo, qui est aeternus. Quis igitur
+intelligit creaturam ab aeterno et cum hoc temporaliter esse?
+Non potuit enim creatura in esse ipso in aeternitate non esse,
+neque potuit prius tempore esse, quando ante tempus non fuit
+prius; et ita semper fuit, quando esse potuit. Quis denique intelligere
+potest Deum esse essendi formam, nec tamen immisceri
+creaturae? Non enim ex infinita linea et finita curva potest
+unum exoriri compositum, quod absque proportione esse
+nequit. Proportionem vero inter infinitum et finitum cadere
+non posse nemo dubitat. Quomodo igitur capere potest intellectus
+esse lineae curvae ab infinita recta esse, quae tamen
+ipsam non informat ut forma, sed ut causa et ratio; quam quidem
+ratio nem non potest participare partem capiendo, cum
+sit infinita\ [#f0120_a]_ et indivisibilis, ut materia participat formam, ut
+Socrates\ [#f0120_b]_ et Plato humanitatem, aut ut totum participatur a
+partibus, sicut universum a suis partibus, nec ut plura specula
+eandem faciem diversimode, cum non sit esse creaturae
+ante abesse, cum sit ipsum, sicut speculum ante est speculum
+quam imaginem faciei recipiat. Quis est igitur, qui intelligere
+queat, quomodo diversimode una infinita forma participetur
+in diversis creaturis, cum creaturae esse non possit
+aliud esse quam ipsa resplendentia, non aliquo alio positive
+recepta, sed contingenter diversa? Quemadmodum fortassis
+si penitus artificiatum ab idea artificis dependens non
+haberet aliud esse quam dependentiae, a quo haberet esse et
+sub cuius influentia conservaretur, sicut imago speciei in
+speculo posito, quod quidem speculum ante aut post per
+se et in se nihil sit.
+
+Neque potest intelligi quomodo Deus per creaturas visibiles
+possit nobis manifestus fieri; nam non sicut intellectus
+
+.. [#f0120_a] A: *finita*; B, C: *infinita*.
+
+.. [#f0120_b] A: *Sortes*; B, C: *Socrates*.
+
+.. [f0119_2_cont] *(cont. from p. 71, n. 2)* habet principium, et in ipso aeternitas est omne esse eius. Sed quia non est recepta aeternitas nisi principiative in descensu mundi, tunc mundus non est aeternitas absoluta, sed aeternitas principiative contracta. Aeternitas igitur principiata est, et aeternus mundus factus est ».

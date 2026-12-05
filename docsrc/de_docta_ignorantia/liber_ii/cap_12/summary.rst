@@ -4,7 +4,10 @@
 :title: On the Conditions of the Earth: Kinematic Relativity & the Noble Star — Summary
 :canonical_id: DI II.12
 :original_id: DI II.12
-:folio: DI II.12 (1440)
+:excerpt: Overturns Aristotelian geocentrism: the fabric of the world has its center everywhere and its circumference nowhere, motion is perspectivally relative, and the Earth is a noble moving star.
+:folio: 0158
+:folios: 0158, 0159, 0160, 0161, 0162, 0163, 0164
+:page: 110
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _di_ii_cap_12-summary:
@@ -28,4 +31,3 @@ II. Interactive Diagram Guide (`cusa_cosmic_relativity.svg`)
 ------------------------------------------------------------
 
 - **`cusa_cosmic_relativity.svg`**: Symmetric observer horizons around :g:`T` (Terra), :g:`S` (Sol), :g:`L` (Luna), and :g:`P` (Polus).
-

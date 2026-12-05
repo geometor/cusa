@@ -1,0 +1,17 @@
+:folio: 0041
+:page: XXXVII
+:section: prefazione
+:role: frontmatter
+:language: it
+
+1533; del *De catholica concordantia*, uscita in Basilea nel 1559 e nuove ristampe poi a Strasburgo nel 1609, e nel 1618. Il Gessner parla di una ristampa fatta a Colonia d'una parte del *De catholica concordantia*, e precisamente di quella in cui si oppugna la pretesa donazione di Costantino\ [#f0041_1]_; il Graesse rammenta una versione francese del *De coniecturis novissimorum temporum* fatta, dal Bohier, uscita a Parigi nel 1562 e ristampata col testo latino nel 1733. Una versione in francese della stessa opera apparve anche nel 1700 ad Amsterdam.
+
+In tempi a noi più vicini chi ha cercato di ristorare la fama del Cusano, col pubblicarne comunque le opere più significative, fu lo Scharpff, che nel 1862 pubblicò in Friburgo di Brisgovia una versione tedesca delle principali opere del Nostro, compreso quindi anche il *De docta ignorantia*. Del quale però la prima ristampa, nel testo originale, dal 1565 in poi è in questa nostra edizione.
+
+V
+----
+
+Tre sono i manoscritti, che si conoscono, del *De docta ignorantia*; due si conservano nella biblioteca di Monaco, il terzo nella biblioteca dell'Ospedale di Cues presso Bernkastel sulla Mosella; ospedale a cui, come ci dice lo Scharpff\ [#f0041_2]_, il Cusano morendo lasciò le sue sostanze, e nella chiesa del quale si conserva il suo cuore, mentre
+
+.. [#f0041_1] Si tratta del capo II del libro III del *De catholica concordantia*, nel quale, su basi storiche, il Cusano, prima del Valla, dimostra appunto l'impossibilità della donazione di Costantino.
+.. [#f0041_2] F\. A. Scharpff, *Der Kardinal und Bischof Nicolaus von Cusa*, parte I, p. XIII, 381.

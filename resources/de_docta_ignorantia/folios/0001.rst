@@ -1,0 +1,5 @@
+:folio: 0001
+:section: frontmatter
+:role: cover
+
+[Front cover: marbled paper board with cloth spine and corner tips; no printed text.]

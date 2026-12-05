@@ -221,7 +221,7 @@ quadratura circuli & rectilineatio curvae
 - **Rendering**: Quadrature of the circle & rectification of the curve
 - **Primary Loci**: ``De geom. trans. §§2–10; De math. compl. §§1–8; Aurea prop. §§1–6``
 
-Constructing a square equal in area to a circle or a straight segment equal in length to an arc; via Archimedes' Dimensio circuli Prop. 1 and Euclid VI.13, Cusa reduces area quadrature directly to perimeter rectification.
+Constructing a square equal in area to a circle or a straight segment equal in length to an arc; via Archimedes' Dimensio circuli Prop. 1 and :ref:`Euclid VI.13 <euclid:VI.13>`, Cusa reduces area quadrature directly to perimeter rectification.
 
 .. _term-ratio-et-intellectus:
 

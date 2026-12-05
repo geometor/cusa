@@ -1,0 +1,31 @@
+Archival Notes — Folio 0113 (p. 65)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 65 (unnumbered book-opening page).
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: None (opening page of Book II).
+- **Quire Signature**: ``CUSANO.`` (bottom left) | ``5`` (bottom right).
+- **Section**: Opening of Liber II (Book II Prologue + opening of Liber II, Cap. I).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip impression at top edge.
+- Book II title printed centered across two lines: ``DE DOCTA IGNORANTIA`` / ``LIBER II``, followed by the untitled Book II Prologue (14 lines) and ``CAP. I.`` / ``Correlaria praeambularia`` / ``ad inferendum unum infinitum universum.``
+- Mid-page hyphenations joined in transcription: ``dif-ficile``, ``inco-gnito``, ``veri-tatis``, ``pream-bularia``, ``quan-dam``, ``po-terunt``.
+- Preserved verbatim: archaic ``appraehensionem`` and ``compraehendere`` in the Prologue, and ``preambularia`` (with ``e`` rather than ``ae``) on the first line of Cap. I (contrasted with ``praeambularia`` in the heading).
+- Sentence at bottom of page (``ad maximum in esse``) continues onto fol. 0114 (p. 66).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Above title: ``DE DOCTA IGNORANTIA`` crossed out with ``DOCTAE IGNORANTIAE`` written above; ``| Abstand`` to the right of ``LIBER II``.
+- Even line numbers ``4``–``24`` penciled in the right margin; right-margin reference ``Proklos / P de causis`` opposite lines 7–8.
+- Line 4: ``V ea`` in left margin before ``inquiramus``.
+- Above ``CAP. I.``: ``[Cap]itulum`` added in pencil.
+- Line 20: ``/ ae`` in right margin correcting ``pream-`` to ``praeam-``.
+- Lines 23–24: ``.`` and ``,`` darkened to colons ``:``; bracket before ``Habuimus``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- None on this page.

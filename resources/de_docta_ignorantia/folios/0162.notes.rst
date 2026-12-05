@@ -1,0 +1,13 @@
+Archival Notes — Folio 0162 (p. 114)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``114`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. XII (*De conditionibus terrae*). Continues from p. 113 and runs over to p. 115 (``Mors``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed ``appraehendentes`` (line 6), ``appraehendere`` (line 8), and the 1913 misprint ``inhabitoribus`` (lines 19–20, omitting ``ta`` for *inhabita-toribus*).
+- **Rotta Apparatus & Commentary**: Two textual apparatus notes (``a``, ``b``) and one commentary footnote ``(1)`` erroneously claiming that ``ut non sit morti locus`` is not in Vergil (actually *Georgics* IV, 226, cited via Macrobius).
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: insertions ``specificam`` (line 4), ``unus`` (line 28), ``et alium`` (line 30).
+  - Right margin: pencil line numbering (2–32), ``??`` (top right), ``?`` (line 5), insertion ``ta`` (line 19, correcting ``inhabitoribus`` to ``inhabita-toribus``).
+  - Below footnote ``(1)``: ``! falsch`` and bottom-margin source identification ``cf. Macrobius, Comm. in Somn. Scip. II 12 «nec Virgilius ignorat dicendo ‹Nec morti esse locum›»``.
+- **Diagrams**: None.

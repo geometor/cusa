@@ -1,0 +1,22 @@
+Folio 0176 Notes (p. 128)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``128`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. III* from folio ``0175`` and continues to folio ``0177``.
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``comune`` (single ``m``, line 10), ``consideretur`` (line 11; corrected to ``consideratur`` in Rotta's errata list), ``lectum, quomodo`` (comma + lowercase ``q``, line 18), and ``conveniet`` (line 24). All preserved diplomatically.
+  - Continues sentence from folio ``0175`` (``Postquam | enim ipsum necessario est unum...``) and breaks across to folio ``0177`` after ``conveniet ita unum``.
+  - Carries the continuation of Rotta's explanatory footnote ``(1)`` begun on p. 127 (folio ``0175``).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``24`` in right margin.
+  - Crosses out ``illae`` and writes ``ipsae`` above (line 5); underlines ``vita et intelligentia`` (line 5) and ``intelligentia`` (line 6) with ``!`` in right margin; marks ``comune`` (line 10); writes ``a`` over ``e`` in ``consideretur`` (line 11); changes ``datur. Nam`` -> ``datur; nam`` (line 13); brackets ``(necessario ea, cui unitur maxima)`` and writes left-margin reading ``cui necessario unitur, si maxima est,`` (lines 14–15); changes ``lectum, quomodo`` -> ``lectum. Quomodo`` (line 18); parenthesizes ``(nisi)`` (line 22); strikes ``e`` in ``conveniet`` -> ``convenit`` (line 24).
+  - Bottom margin German note with long curved arrow pointing up to footnote ``b)``: ``im Druckfehlerverzeichnis verbessert.`` ("corrected in the errata list").
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``illae`` (line 5): ``A: ipsae; B, C: illae.``
+  - ``b)`` on ``consideretur`` (line 11): ``A, B, C: consideratur.``
+  - ``c)`` on ``maxima`` (line 15): ``A: cui necessario unitur, si maxima est; B, C: necessario ea, cui unitur maxima.``
+  - ``d)`` on ``Esset`` (line 20): ``A, B: esset; C: esse.``
+  - ``e)`` on ``ita`` (line 22): ``A: ita; B, C: nisi ita.``
+  - Continuation of explanatory footnote ``(1)`` from p. 127 (verbatim in ``0176.rst``).
+- **Diagrams**: None.

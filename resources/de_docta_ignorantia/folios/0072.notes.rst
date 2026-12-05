@@ -1,0 +1,19 @@
+Folio 0072 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 24 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_11`` — *CAP. XI. Quod mathematica nos iuvet plurimum in diversorum divinorum appraehensione.* (continues from folio 0071; breaks mid-sentence onto folio 0073).
+- **Running Header**: ``24`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``acce-dere``, ``aequa-lis``, ``propor-tione``, ``possibili-tatem``, ``care-ant``, ``firmis-sima``, ``mathema-ticalia``, ``Romano-rum``.
+- **Orthographic Preservation**: ``incompraehensibilem``, ``exurgat``, ``transsumptiva``, ``literatissimus`` preserved verbatim from 1913 print.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``subsint``): *A: subsit.*
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (on ``Boethius``): Quotes Boethius *De arithmetica* lib. I on the quadrivium and cites *De Trinitate* lib. I as a primary source for Cusa; preserved verbatim as ``[#f0072_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: vertical bar beside lines 21–27 (Boethius and Pythagoras passage).
+  - Right margin: even line numbers ``2``–``26``, ``19``, ``et`` (for ``atque`` at line 8).
+  - Below apparatus: ``= α`` next to ``a) A: subsit.``.
+  - Inline pencil marks: ``s`` above ``exurgat`` (``exsurgat``), strikes on ``etiam`` and ``atque``, paragraph sign before ``Quando autem``.
+- **Diagrams**: None.

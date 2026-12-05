@@ -1,0 +1,44 @@
+{
+  "folio": "0182",
+  "printed_page": 134,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_04",
+  "sections_present": [
+    "liber_iii/cap_04"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0182_1",
+      "marker": "a)",
+      "text": "A: intellectuali natura existente."
+    },
+    {
+      "id": "f0182_2",
+      "marker": "b)",
+      "text": "A: existendo; B, C: existens."
+    },
+    {
+      "id": "f0182_3",
+      "marker": "c)",
+      "text": "A: nominibus possibiliter; B, C: hominibus."
+    },
+    {
+      "id": "f0182_4",
+      "marker": "d)",
+      "text": "A, B: figura; C: figuram."
+    },
+    {
+      "id": "f0182_5",
+      "marker": "e)",
+      "text": "A: sit; B, C: si."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

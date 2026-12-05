@@ -1,0 +1,13 @@
+Archival Notes — Folio 0132 (p. 84)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``84`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. V (*Quodlibet in quolibet*). Continues from p. 83 (``In`` / ``corpore autem``) and runs over to p. 85 (``ut quodlibet sit``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed leading em-dash ``— Et nunc vide`` at the start of paragraph 2 (line 8).
+- **Rotta Apparatus & Commentary**: Four textual apparatus notes (``a``–``d``) and one commentary footnote ``(1)`` comparing *De docta ignorantia* with *De coniecturis* II, 1 on diversity and alterity.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: pencil line numbering (2–8) and angle mark ``L``.
+  - Right margin: double vertical bars ``||`` beside lines 10–14 and lines 19–21.
+  - Interlinear/text pencil markings: ``(Kein Absatz)`` at end of line 7; ``um`` over ``ipsa`` (twice, line 11); ``nec`` over ``non`` (line 18); ``tentan`` over ``continentur`` (line 26, restoring ``contentantur``); ``ob hoc`` written below apparatus ``b)``; underlines on ``aequalitatem``, ``connexionem``, ``diversis gradibus esse``.
+- **Diagrams**: None.

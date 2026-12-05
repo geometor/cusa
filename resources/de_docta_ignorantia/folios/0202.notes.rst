@@ -1,0 +1,22 @@
+Folio 0202 Notes (p. 154)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``154`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Opens *Liber III, Cap. XI* (centered ``CAP. XI`` without final period, one-line rubric, body lines 3–19).
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Notable Rotta 1913 typographical errors preserved diplomatically: ``fidei complicatio`` (line 10, famous misprint for ``fidei explicatio``), ``aperire`` / ``enarrare`` (line 19, infinitives where MSS read ``aperit`` / ``enarrat``), and in footnote ``(1)`` ``indicavit`` (for ``iudicavit``) and ``sine fede`` (Italianate typo for ``sine fide``).
+  - Sentence breaks across to folio ``0203`` after ``opera enarrare``.
+- **Klibansky Pencil Marginalia**:
+  - Top margin scholarly notes: ``cf. dageg. Lullus + Bovillus!`` (upper left), ``Isaias`` / ``Ihesus`` (upper right), and chronological/codicological notes at top center.
+  - Even line numbers ``2`` through ``18`` in left margin.
+  - Emends ``Esaias`` -> ``Isaias`` and underlines Isa. 7:9 quotation (lines 8–9); corrects ``complicatio`` -> ``explicatio`` with left-margin ``! explicatio = N`` (line 10); inserts ``h`` over ``Iesus`` and paragraph bracket ``[`` before ``Quis`` (line 15); inserts ``h`` over ``Ioannes`` and lowercases ``Apostolus`` (line 17); emends ``aperire`` -> ``aperit`` and ``enarrare`` -> ``enarrat`` (line 19).
+  - Below apparatus note ``a)``: writes ``Lüge.`` beneath ``C: apprehendendum.`` and marks note ``b)``.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``apprehenduntur`` (line 5): ``A: apprehenduntur; C: apprehendendum.``
+  - ``b)`` on ``aperire`` (line 19): ``A, B, C: aperit.``
+  - ``c)`` on ``enarrare`` (line 19): ``A: enarrare; B, C: enarrat.``
+  - ``(1)`` on ``elicitur`` (line 6): Italian commentary citing *De filiatione Dei* (p. 119).
+  - ``(2)`` on ``intelligetis`` (line 9): ``Cfr. ISAIA, VII, 9 (vers. dei Settanta).``
+  - ``(3)`` on ``ait`` (line 17): Italian note referring to John 15:8.
+- **Diagrams**: None.

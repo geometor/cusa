@@ -1,0 +1,20 @@
+Folio 0074 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 26 (McGill Klibansky copy).
+- **Sections**: Transitions mid-page from conclusion of ``liber_i/cap_11`` (*CAP. XI*) to the complete ``liber_i/cap_12`` (*CAP. XII. Quomodo signis mathematicalibus sit utendum in proposito.* — Cusa's three-step method of mathematical transsumption).
+- **Running Header**: ``26`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress; carries overflow continuation of folio 0073 footnote ``(6)``.
+- **Line-Break Hyphenations Joined**: ``demonstra-tione``, ``sim-plices``, ``incor-ruptibilem``, ``simplici-ter``, ``conci-piuntur``, ``mathe-maticas``, ``rationi-bus``, ``sim-plex``, ``altis-simo``.
+- **Orthographic Preservation**: ``transumere`` (single ``s``) and ``incompraehensibiliter`` preserved verbatim from 1913 print.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``ascendendo``): *A, B, C: ascendendi. Ma cfr. verso la fine del Capo 13 ad non quanta ascendendo.*
+  - ``b)`` (on ``secundo``): *In A manca secundo.*
+- **Overflow Continuation of Folio 0073 Footnote (6)** (printed verbatim at bottom of p. 26):
+  - di Boezio (*De arithmetica*, lib. II, *De musica*, lib. V, *De geometria*, lib. II), donde il *constanter* del Cusano. Ricordiamo che sul passo del *De arithmetica* di Boezio si appoggia un'altra volta il Cusano quando nel *De mente* (cap. 10, p. 164) tratta espressamente della questione: « quomodo compraehensio veritatis est in multitudine et magnitudine ».
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: ``cf. Metalog. II 2`` (John of Salisbury, *Metalogicon*).
+  - Left margin: bracket ``L`` beside lines 2–4, ``Li ,`` beside Cap. XII line 7.
+  - Right margin: even line numbers ``2``–``26``.
+  - Inline pencil marks: underlines on the three steps (*finitas*, *infinitas*, *infinitum simplex*), ``i`` over ``o`` in ``ascendendo``, ``s`` caret in ``transumere``.
+- **Diagrams**: None.

@@ -1,0 +1,11 @@
+:folio: 0156
+:page: 108
+:book: Liber II
+:section: liber_ii/cap_11
+:language: la
+
+sphaera habet centrum, nam cum centrum sit punctus aequidistans circumferentiae, et non sit possibile verissimam sphaeram aut circulum esse, quin verior dari possit, manifestum est non posse dari centrum, quin verius etiam dari possit, atque praecisius; aequidistantia praecisa ad diversa extra Deum reperibilis non est, qui ipsa solus est infinita aequalitas. Qui igitur est centrum mundi, scilicet Deus benedictus, ille est centrum terrae et omnium sphaerarum, atque omnium, quae in mundo sunt, qui est simul omnium circumferentia infinita.
+
+Praeterea non sunt in caelo poli immobiles atque fixi, quamvis etiam caelum stellarum fixarum videatur per motum describere graduales in magnitudine circulos, minores quam coluros aut quam aequinoctialem et ita de intermediis; Sed necesse est omnem coeli partem moveri, licet inaequaliter comparatione circulorum per motum stellarum descriptorum. Unde, sicut quaedam stellae videntur maximum circulum describere, ita quaedam minimum; sed non reperitur stella, quae nullum describat. Quoniam igitur non est polus in sphaera fixus, manifestum est neque aequale medium reperiri, quasi aequedistanter a polis. Non est igitur stella in octava sphaera, quae per revolutionem describat maximum circulum, quoniam illam aequidistare a polis necesse esset, qui non sunt; et per consequens, non est, quae minimum circulum describat. Poli igitur sphaerarum coincidunt cum centro, ut non sit aliud centrum quam polus, quia Deus benedictus. Et quoniam nos motum non nisi comparatione ad fixum, scilicet polos aut centra, depraehendere possumus, et illa in mensuris motuum praesupponimus, hinc in coniecturis ambulantes in omnibus nos errare comperimus, et admiramur, quando secundum regulas antiquorum stellas in situ non reperimus concordare, quia eos recte de\ [#f0156_a]_ centris et polis et mensuris credimus concepisse. Ex his quidem manifestum est terram moveri. Et quoniam ex motu cometae, aeris et ignis elementa experti sumus moveri, et lunam minus de oriente in occasum quam Mercurium, aut Venerem, vel solem, et ita gradatim; hinc terra ipsa adhuc
+
+.. [#f0156_a] *Apparatus (Rotta 1913, a)*: A: *de*; B, C: *et*.

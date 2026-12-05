@@ -1,0 +1,31 @@
+Archival Notes — Folio 0106 (p. 58)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 58.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``58`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber I, Cap. XXIV (continuing from fol. 0105 / p. 57; continues onto fol. 0107 / p. 59).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``per-fectione``, ``ver-bum``, ``affir-mat``.
+- Line 5 prints ``in tantum`` as two words; lines 9–23 print Trinitarian titles mostly lowercase (``pater``, ``filius``, ``spiritus sanctus``, ``verbo``, ``verbum``) except ``Patris / et Filii et Spiritus Sancti`` (lines 6–7) and ``Spiritus Sanctus`` (line 10); preserved verbatim.
+- Line 21 prints ``ab hoc`` (corrected by Klibansky to *ob hoc*); preserved verbatim.
+- Apparatus ``b)`` omits the witness siglum ``A:`` before ``imponuntur; B, C: imponantur.``; preserved verbatim.
+- Footnote (1) preserves Rotta's verbatim ``pulcritudinem`` and ``alius esse`` (typo for *aliud esse*); line-initial continuation guillemets ``«`` are omitted in reflowed prose.
+- Sentence at bottom of page (``quia genuit aequalitatem``) continues onto fol. 0107 (p. 59).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``22`` penciled in the right margin; ``⊢ sibi`` in left margin for lines 1 and 7; ``V etiam`` in left margin for line 18 (caret before ``facturus``).
+- Lines 8–23: systematic pencil capitalization of ``pater`` → ``Pater``, ``filius``/``filium`` → ``Filius``/``Filium``, ``spiritus sanctus`` → ``Spiritus Sanctus``, ``verbo``/``verbum`` → ``Verbo``/``Verbum``, while marking ``Spiritus Sanctus`` on line 10; ``; nam`` → ``. Nam`` (line 8), ``; ex`` → ``. Ex`` (line 14).
+- Lines 8, 9, 11, 13, 17: pencil commas inserted after ``eo`` / ``hoc`` before ``quod``.
+- Line 21: ``a`` in ``ab`` overwritten with dark pencil ``o`` (``ob hoc``); ``Augustinus`` underlined.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``b)`` compare A (*sibi*, *imponuntur*) with B, C (*ei*, *imponantur*).
+- Commentary footnote (1) quotes Augustine, *De Trinitate* VI, 10.

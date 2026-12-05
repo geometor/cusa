@@ -1,0 +1,33 @@
+Archival Notes — Folio 0119 (p. 71)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 71.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER II`` (centered) | ``71`` (top right).
+- **Section**: Liber II, Cap. II (continuing from fol. 0118 / p. 70; continues onto fol. 0120 / p. 72).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip mark at top edge.
+- Mid-page hyphenations joined in transcription: ``con-fusione``, ``ne-que``, ``media-tione``, ``com-posita``, ``con-tradictoria``, ``at-tingit``, ``in-telligibile``.
+- Preserved verbatim: ``Deus est oppositio nihil, mediatione entis; Nec`` (line 8–9, semicolon before capital ``Nec``), ``transire`` (line 12, for *transilire*), ``? (²).`` (line 28, period following footnote callout after question mark).
+- Footnote (2) breaks mid-sentence at the bottom of p. 71 (``Mundus igitur``) and continues at the foot of fol. 0120 (p. 72).
+- Sentence at bottom of page (``ipsa creatura est``) continues onto fol. 0120 (p. 72).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Top margin: ``Satz XIV, zitiert von Meister Eckhart (Archives III 411)``.
+- Even line numbers ``2``–``28`` penciled in left margin (and ``24, 26, 28`` in right margin).
+- Lines 4–5 & 8–9: underlines under ``necessitatem absolutam`` / ``contingentiam, sine qua non est`` and ``Deus est oppositio nihil, mediatione entis`` (with added quotation marks).
+- Lines 10–12: ``ab`` → ``de``, ``composita`` → ``compositum``, ``transire`` → ``transilire`` (``⊢ ilir`` in right margin).
+- Lines 15–17: ``eius`` and ``est,`` crossed out (``⊢ ab E`` in right margin), ``Ut`` crossed out with ``/ et`` in right margin.
+- Beside apparatus ``a)``: German exclamation ``Schwindel!!``.
+- Right margin beside note (2): ``cf. nächste Seite! Kein Pantheis[mus]!``.
+- Bottom margin: source references ``Lib. XXIV philos. 14 (ed. Den. A. f. L. u. K. d. M. II p. 428)``, ``Baeumker, Das Ps.-hermet. Buch d. 24 Meister, Festgabe Hertling 1913``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variant ``a)`` records B, C (*postquam esse, a quo est, non intelligitur*).
+- Commentary footnotes (1)–(2) cite *De visione Dei* (5, p. 184) and *De dato Patris luminum* (3, p. 287, continuing onto p. 72).

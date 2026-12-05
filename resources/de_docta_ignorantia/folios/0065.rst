@@ -1,0 +1,45 @@
+:folio: 0065
+:page: 17
+:book: I
+:section: liber_i/cap_07
+:title: CAP. VII. De trina et una aeternitate.
+:language: la
+:signature: 2
+
+non esset aeternum, quia non esset perfectum; quod cum non sit
+possibile, hinc plura aeterna esse non possunt, sed quia unitas aeterna
+est, aequalitas aeterna est, similiter et connexio: hinc unitas,
+aequalitas, et connexio sunt unum. Et haec est illa trina
+unitas\ [#f0065_1]_, quam Pythagoras, omnium philosophorum primus,
+Italiae et Graeciae decus, docuit adorandam\ [#f0065_2]_. Sed adhuc
+aliqua de generatione aequalitatis ab unitate subiungamus expressius.
+
+.. [#f0065_1] Anche questo dell'*unitas trina* è uno dei motivi più
+   frequenti in tutta la speculazione del Cusano, il quale dirà più
+   avanti nel *De docta ignorantia* stesso che unitrino è anche
+   l'Universo, ed alla fine del *De coniecturis* (lib. II, p. 118),
+   sull'esempio di S. Agostino, parlerà di una trinità anche nell'uomo.
+   Ricordiamo però che nel progresso del suo pensiero il Cusano non si è
+   fermato allo schema trinitario indicato qui nel *De docta ignorantia*
+   e cioè: *unitas, alteritas* e *nexus*. Vi rimane fedele nel *De
+   coniecturis*; ma già nel *De mente* parla di *posse fieri, posse
+   facere*, e *nexus* (*De mente*, cap. 11, p. 165) e nel *De possest*
+   approda al suo schema di carattere dinamico; possibilità, attualità e
+   nesso: « Sine potentia et actu atque utriusque nexu non est, nec esse
+   potest quicquam. Si enim aliquid horum deficeret, non esset. Quomodo
+   enim esset, si esse non posset? et quomodo esset, si actu non esset,
+   cum esse sit actus? et si posset esse et non esset, quomodo esset?
+   Oportet igitur utriusque nexum esse et posse esse, et actu esse et
+   nexus; non sunt alia et alia, sunt enim eiusdem essentiae cum non
+   faciant nisi unum et idem » (*De possest*, p. 260). Tale schema
+   dialettico, che il Cusano dichiara « relucere in omnibus », si sforza
+   poi di dimostrare anche nell'unità assoluta; e quindi ecco
+   l'« unitrinitas absoluta, a qua omnia unitrina id sunt quod sunt ».
+   Notiamo che a dilucidazione di quanto scrive il Cusano nel *De docta
+   ignorantia* a proposito del principio unitrino servono i capi del *De
+   venatione sapientiae*, 21-26.
+
+.. [#f0065_2] Sul principio unitrino nella scuola pitagorica ci
+   permettiamo di rimandare il lettore a quanto abbiamo scritto nella
+   memoria: *Il pensiero di Nicolò da Cusa ne' suoi rapporti storici*,
+   Torino, Bocca, 1911, pp. 47-51.

@@ -1,0 +1,43 @@
+:folio: 0173
+:page: 125
+:book: III
+:section: liber_iii/cap_01
+:title: Liber III, Cap. I–II
+:language: la
+
+quodlibet per se sit unum, et eo modo, quo potest perfectum.
+Et quamvis in quacunque specie, puta humana, in dato
+tempore aliqui reperiantur aliis perfectiores et excellentiores
+secundum certa, uti Salomon vicit sapientia, Absalon pulcritudine,
+Sampson fortitudine, et illi, qui magis in parte
+intellectiva coeteris vicerunt, meruerunt prae coeteris honorari.
+Tamen quia diversitas opinionum, secundum diversitatem
+religionum et sectarum ac regionum, diversa facit iudicia
+comparationum, ut laudabile secundum unam sit, vituperabile
+secundum aliam, sintque nobis per orbem dispersi incogniti,
+ignoramus quis coeteris mundi excellentior, quando nec unum
+ex omnibus perfecte cognoscere valemus [#f0173_1]_. Et hoc quidem a
+Deo factum est, ut quisque in seipso contentetur, licet alios
+admiretur, et in propria patria, ut ei videatur natale solum
+dulcius et in moribus regni et lingua ac coeteris, ut sit
+unitas et pax absque invidia, quanto hoc possibilius esse
+potest, cum omnimoda esse nequeat, nisi cum ipso regnantibus,
+qui est pax nostra, omnem sensum exsuperans.
+
+CAP. II. Maximum contractum est et absolutum, creator et creatura.
+------------------------------------------------------------------
+
+Bene [#f0173_2]_ satis apertum est universum non nisi contracte
+esse plura, quae actu ita sunt, quod nullum pertingit ad
+simpliciter maximum. Amplius adiiciam, si maximum contractum
+ad speciem actu subsistens dabile esset, quod tunc
+ipsum secundum datam contractionis speciem omnia actu
+esset, quae in potentia generis aut speciei illius esse possent.
+Maximum enim absolute est omnia possibilia actu absolute,
+et in hoc est infinitissimum absolute. Maximum ad genus et
+speciem contractum, pariformiter est actu possibilis perfectio
+secundum datam contractionem, in qua cum maius dabile
+non sit, est infinitum ambiens omnem naturam datae con-
+
+.. [#f0173_1] *a)* A: *valeamus*; B, C: *valemus*.
+.. [#f0173_2] *b)* A, B: *pene*; C: *bene*.

@@ -1,0 +1,12 @@
+Archival Notes — Folio 0148 (p. 100)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``100`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. IX (*De anima sive forma Universi*). Continues from p. 99 and runs over to p. 101 (``Unde necessitas com-``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed spellings ``quantuncunque`` (line 8), ``; Et`` (line 11), ``compraehendi`` (line 13), ``appraehendimus`` (line 19), trailing ``, —`` (line 22), and ``exequentis`` in footnote ``(1)``.
+- **Rotta Apparatus & Commentary**: No textual apparatus notes; one commentary footnote ``(1)`` comparing *De docta ignorantia* with *De mente* 13 and *De ludo globi* I, pp. 217–218 on the *anima mundi*.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: pencil line numbering (2–28), marginal insertions ``rerum`` (line 9) and ``diversa`` (line 15).
+  - Interlinear/text pencil markings: inserts ``ut`` after ``est`` (line 1), writes ``um`` over ``a`` in ``sola`` (line 3), ``m`` over first ``n`` in ``quantuncunque`` (line 8), strikes ``a`` in ``compraehendi`` (line 13) and ``appraehendimus`` (line 19).
+- **Diagrams**: None.

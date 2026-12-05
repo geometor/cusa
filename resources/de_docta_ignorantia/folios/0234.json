@@ -1,0 +1,20 @@
+{
+  "folio": "0234",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "page": 186,
+  "page_label": "186",
+  "printed_page": 186,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "section": "appendice",
+  "role": "appendix_variants",
+  "language": "it",
+  "skip": false,
+  "transcription_blocked": false,
+  "has_marginalia": true,
+  "sigla": [
+    "M",
+    "T",
+    "E"
+  ],
+  "graphics": []
+}

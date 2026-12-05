@@ -1,0 +1,31 @@
+Archival Notes — Folio 0097 (p. 49)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 49.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER I`` (centered) | ``49`` (top right).
+- **Quire Signature**: ``CUSANO.`` (bottom left) | ``4`` (bottom right).
+- **Section**: Liber I, Cap. XXI (continuing from fol. 0096 / p. 48; continues onto fol. 0098 / p. 50).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip impression at top edge.
+- Mid-page hyphenations joined in transcription: ``circum-ferentia``, ``investi-gatur``, ``com-positionis``, ``indivi-duorum``.
+- Line 8 prints ``Appraehendis`` with archaic ``ae``; preserved verbatim.
+- Footnote (1) preserves Rotta's verbatim orthography and punctuation (``qualitercunque`` alongside ``quacumque``, comma in ``absolutum posse, est actu``, ``per actu esse``); line-initial continuation guillemets ``«`` are omitted in reflowed prose.
+- Sentence at bottom of page (``et formarum perfectarum circularium``) continues onto fol. 0098 (p. 50).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2, 4, 6, 8, 10, 12, 14, 16, 18`` and faint reference marks penciled in the left margin.
+- Line 3: ``us`` in ``infinitus`` blackened out with ``a`` written above (``infinita``); right margin insertion ``V esse`` with ``/ v.`` above.
+- Lines 7–8: ``, et`` altered to ``. Et``; ``a`` struck through in ``Appraehendis``; comma inserted after ``intellectum``.
+- Line 14: ``et`` inserted in caret after ``gatur``; commas penciled around ``quae sunt et non sunt``.
+- Line 16: ``, et`` altered to ``. Et`` with ``est`` penciled above before ``mensura``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- No textual variant apparatus on this page.
+- Commentary footnote (1) quotes Cusa's *De possest* (p. 155) and *De venatione sapientiae* cap. 13 (p. 307) on God as *possest* prior to *esse et non esse*.

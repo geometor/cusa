@@ -1,0 +1,16 @@
+Folio 0188 Notes (p. 140)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``140`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. VI* from folio ``0187`` and continues to folio ``0189``.
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``quicquid`` (lines 6, 18) alongside ``Quidquid`` (line 17), ``charitatem`` / ``charitatis`` / ``charitate`` (lines 6, 7, 21–22), ``econverso`` (solid, line 18), and omits ``morti`` after ``qua seipsum`` (line 7). All preserved diplomatically.
+  - Continues sentence from folio ``0187`` (``penitus mortificare, et | mortificando purgare...``) and breaks across to folio ``0189`` after ``ac quod in``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``32`` in right margin.
+  - Strikes ``se`` in ``seipso`` (line 3); changes ``fuit; quicquid`` -> ``fuit. Quicquid`` and strikes ``h`` in ``charitatem`` / ``charitatis`` / ``charitate`` (lines 6, 7, 21); inserts caret after ``seipsum`` (line 7) with left-margin ``V morti !``; inserts ``h`` above ``Iesu`` (line 9); marks ``Nam`` (line 13); changes ``adhaerente`` -> ``adhaerenti`` (line 15); separates ``e converso`` (line 18); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``adhaerente`` (line 15): ``A: adhaerenti; B, C: adhaerente.``
+  - ``(1)`` after ``ait:`` (line 17): ``Cfr. MATTEO, XXV, 40 e 45.``
+- **Diagrams**: None.

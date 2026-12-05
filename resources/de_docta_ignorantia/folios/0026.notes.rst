@@ -1,0 +1,8 @@
+Folio 0026 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXII``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Continues the final sentence of folio 0025 (``Non staremo a dire / quanto...``); final sentence (``...conoscere un anno``) continues onto folio 0027.
+- **Print condition**: Clean impression; slightly chipped second ``i`` in ``disci- / plina`` at the end of line 3.
+- **Marginalia**: None.

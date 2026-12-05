@@ -1,0 +1,12 @@
+Archival Notes — Folio 0154 (p. 106)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``106`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. XI (*Correlaria de motu*), containing only two lines of Latin body text above the extensive continuation of Rotta's historical-astronomical footnote ``(1)`` from p. 105. Text runs over to p. 107 (``ita quod``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved Rotta's 1913 footnote punctuation and spellings verbatim (``sgg).``, ``imaginato``, ``volgentesi``, unclosed parenthesis after ``Leipzig, 1899,``, and ``all'aste del mondo``).
+- **Rotta Apparatus & Commentary**: Continuation and conclusion of footnote ``(1)`` from p. 105 discussing Biagio Pelacane, Paolo Veneto, Paolo dal Pozzo Toscanelli, Regiomontanus, Clemens, Humboldt, and Günther on Cusa's cosmology.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: double vertical bar ``||`` beside Tiraboschi/Momigliano references in footnote ``(1)`` and single vertical bar beside Uzielli reference.
+  - Bottom margin: Greek/Latin gloss ``(Ρόλον τὴν οὐράν i.e. cauda mundi`` and ``cf. auch Bernhard Silvester, Barach, 34``.
+- **Diagrams**: None.

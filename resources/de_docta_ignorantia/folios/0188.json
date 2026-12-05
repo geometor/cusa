@@ -1,0 +1,29 @@
+{
+  "folio": "0188",
+  "printed_page": 140,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_06",
+  "sections_present": [
+    "liber_iii/cap_06"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0188_1",
+      "marker": "a)",
+      "text": "A: adhaerenti; B, C: adhaerente."
+    },
+    {
+      "id": "f0188_2",
+      "marker": "(1)",
+      "text": "Cfr. MATTEO, XXV, 40 e 45."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

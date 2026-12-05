@@ -1,0 +1,7 @@
+Folio 0005 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Description**: Unnumbered series half-title leaf for Laterza's *Classici della filosofia moderna* (vol. XIX, edited by Benedetto Croce and Giovanni Gentile). A short horizontal typographical rule separates the editors' line from the volume number ``XIX``.
+- **Print condition**: Clean impression; slight foxing/smudge above ``DELLA``; tiny ink speck under the first ``T`` of ``DOTTA``.
+- **Marginalia**: Faint pencil marking (``Ti`` or shelf/collation mark) above the final letters ``ZA`` of ``IGNORANZA``.

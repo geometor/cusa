@@ -1,0 +1,18 @@
+:folio: 0030
+:page: XXVI
+:section: prefazione
+:role: frontmatter
+:language: it
+
+accademia il Paciolo dà come presente anche Leonardo da Vinci\ [#f0030_1]_.
+
+L'opera del Cusano insomma era tosto diventata oggetto di ammirazione e fermento di speculazione già alla fine stessa del 400 ed al principio del 500, tanto in Italia quanto in Germania. Quindi ben si comprende come le prime edizioni del Cusano sieno state fatte appunto in Germania ed in Italia.
+
+Prima in ordine di tempo è quella tedesca col titolo: Nicolaus de Cusa, *Opuscula varia theologica mathematica*, in due volumi. Purtroppo però noi non possiamo fissarne nè il tempo nè il luogo. Di essa parlano il Brunet\ [#f0030_2]_ ed il Graesse\ [#f0030_3]_; la descrive l'Hain\ [#f0030_4]_; tutti gli altri scrittori invece, il Trittenhem, il Gessner, il Fabricio e i più moderni, quale lo Scharpff, il Tennemann, il Tissot, il Prantl, il Fiorentino, l'Ueberweg, lo Stöckl, come, più recentemente il Baldwin nel suo *Dizionario di Filosofia e di Psicologia*, ed il Borinski\ [#f0030_5]_, i quali in genere pongono tutti come prima l'edizione di Parigi del 1514, non pare conoscano un'edizione precedente\ [#f0030_6]_. Il
+
+.. [#f0030_1] Tutto ciò si può vedere nella prefazione del *De divina proportione*, scritta dal Paciolo stesso, nella citata edizione di Venezia del 1509.
+.. [#f0030_2] Brunet, *Manuel du libraire*, Paris, 1861, tomo I, p. 454.
+.. [#f0030_3] S\. G. Th. Graesse, *Trésor du livres rares et prècieux*, Dresde, 1861, tomo I, p. 97.
+.. [#f0030_4] Hain, *Repertorium bibliographicum*, Stuttgart, 1827, vol I, parte II, p. 219.
+.. [#f0030_5] Borinski, *Eine unerkannte Fälschung in Petrarcas Werken*, nella *Zeitschrift für romanische Philologie*, 1912, XXXVI Band, pp. 536-597; dove il B. ritorna sul curioso problema dell'autenticità del dialogo attribuito al Petrarca: *De vera sapientia*, che secondo il B. non sarebbe invece che una parte del I e II dialogo dell'\ *Idiotae de sapientia* del Cusano. Quello che il B. afferma, non ci pare tutto vero; perchè, caso mai, non tutto il *De vera sapientia* si può credere del Cusano, ma solo una parte. Ma su ciò avremo occasione di manifestar presto la nostra opinione.
+.. [#f0030_6] Dobbiamo fare eccezione per il Duhem, il quale invece parla

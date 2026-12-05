@@ -4,7 +4,10 @@
 :title: The Three-Step Method of Mathematical Transsumption — Summary
 :canonical_id: DI I.12
 :original_id: DI I.12
-:folio: DI I.12 (1440)
+:excerpt: Formulates Cusa's three-step method of mathematical transsumption: inspect finite figures, transfer their ratios to infinite figures, and ascend to the figure-free Simple Infinite.
+:folio: 0074
+:folios: 0074, 0075
+:page: 26
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _cap_12-summary:
@@ -36,4 +39,3 @@ II. Interactive Diagram Guide (`cusa_transsumptio_ascent.svg`)
 - **Step 1 (Finite Ratio)**: Finite chord :g:`B`–:g:`H`–:g:`C` and circles centered at :g:`O1` and :g:`O2` through contact vertex :g:`D` remain mutually distinct under finite :term:`ratio <ratio-et-intellectus>`.
 - **Step 2 (Infinite Limit)**: Tangent horizon :g:`E`–:g:`D`–:g:`G` absorbs expanding circles into coincident rectitude under :term:`intellectus <ratio-et-intellectus>`.
 - **Step 3 (Transsumptive Axis)**: Upper transcendent axis :g:`P`–:g:`Q` marks the leap beyond every spatial figure.
-

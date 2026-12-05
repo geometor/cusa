@@ -1,0 +1,18 @@
+Folio 0077 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 29 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_13`` — *CAP. XIII. De passionibus lineae maximae et infinitae.* (continues from folio 0076 and concludes Cap. XIII).
+- **Running Header**: ``LIBER I`` (center) / ``29`` (right).
+- **Print Condition**: Clean 1913 letterpress with two embedded geometric diagrams on the right side of the text block.
+- **Line-Break Hyphenations Joined**: ``circu-lum``, ``quid-quid``, ``cla-rius``, ``cir-cumduceretur``, ``cir-cumducitur``, ``dia-metro``, ``se-micirculus``, ``po-tentia``, ``sphae-ram``, ``vi-dere``.
+- **Printed Geometric Diagrams**:
+  - ``0077.g1.png`` — ``bbox: [804, 755, 404, 422]`` (circle with center *a*, radii *a b* and *a c*, and point *d*).
+  - ``0077.g2.png`` — ``bbox: [775, 1328, 425, 252]`` (semicircle on diameter *d a b*).
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``infinitum``): *A: infinitam.*
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: even line numbers ``2``–``32``.
+  - Right margin: ``L``, ``finitis lineis``, ``V finitae,``, small corrected circle sketch with ``b, c, a``, and exclamation ``Unsinn!`` beside ``Si iterum a, remanente immobili b`` (noting the swapped letter labels in the printed text).
+  - Bottom margin: cross-reference ``cf. De Possest 182r, wo dies zitiert.``.
+- **Diagrams**: 2 diagrams cropped to ``0077.g1.png`` and ``0077.g2.png``.

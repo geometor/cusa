@@ -1,0 +1,32 @@
+Archival Notes — Folio 0117 (p. 69)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 69.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER II`` (centered) | ``69`` (top right).
+- **Sections Present**: End of Liber II, Cap. I (lines 1–22) and opening of Liber II, Cap. II (lines 23–31).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip impression at top edge.
+- Mid-page hyphenations joined in transcription: ``au-tem``, ``con-sequenter``.
+- Preserved verbatim: ``complectetur`` (line 3), ``ostendit`` (line 7, for *extendit*), printed guillemets ``« posse esse »`` and ``« in actu infinitum esse »`` (lines 9–10), ``infinite actualitas`` (line 10, typo for *infinita*), ``fierit poterit`` (line 22, typo for *fieri*), and ``intelligibiliter`` (line 24, for *inintelligibiliter*).
+- Chapter heading is printed centered across three lines: ``CAP. II.`` (bruised period) over ``Quomodo c) esse creaturae sit intelligibiliter`` / ``ab esse primi.`` (footnote callout ``c)`` inside the title).
+- Sentence at bottom of page (``procul est ab omni``) continues onto fol. 0118 (p. 70).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Top margin: ``cf. Stob. II ...``, ``Thomas / Albert : Gott negativ unendlich``, ``cf. I 8!``.
+- Even line numbers ``2``–``30`` penciled in the left margin; vertical double bar in right margin opposite lines 9–12.
+- Line 3: ``a`` above ``complectetur`` (``complectatur``); line 7: ``ostendit`` altered to ``extendit``; line 9: guillemets struck out, ``m`` above ``actu``; line 10: ``a`` overwritten on ``e`` of ``infinite``.
+- Above ``CAP. II.``: German heading characterization ``Aporetisches Kapitel``.
+- Line 24: ``Quomodo`` altered to ``Quod``, ``(in)`` inserted before ``intelligibiliter`` with ``! inintel`` in right margin.
+- Line 27: ``V et ad se`` in right margin; line 29: ``; quomodo`` → ``. Quomodo``.
+- Bottom margin: ``am besten : Bonaventura De mysterio Trinitatis Qu. IV a. 1``, ``über auch Albertus``, ``Phaedrus 247c ... Timaeus 29e``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``d)`` compare A, B, C (*quae*/*quod*, *erimus*/*sumus*, *quod*/*quo modo*/*quae*, and omission of *omnia*).
+- No numbered commentary footnotes on this page.

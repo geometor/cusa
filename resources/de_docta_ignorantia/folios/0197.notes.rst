@@ -1,0 +1,20 @@
+Folio 0197 Notes (p. 149)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``149`` (top right); running header ``LIBER III`` (centered). Continues *Liber III, Cap. IX* from folio ``0196`` and continues to folio ``0198``.
+- **Print Condition**: Clean, crisp recto.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``intantum`` (solid, line 6) and ``aequalia ei`` in the body (line 30), though his own apparatus note ``e)`` reads ``A: aequales ipsi; B, C: aequales ei.``. Preserved diplomatically.
+  - Continues sentence from folio ``0196`` (``et probat et iudicat, quasi | iudicium materialis ignis...``) and breaks across to folio ``0198`` after ``Sed quod quaedam propter``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``30`` in right margin.
+  - Marks ``ferrum. Omnia`` -> ``ferrum; omnia`` (line 8); replaces ``esset`` with ``for`` in left margin (line 16); notes left-margin ``| bil`` (for ``capabilia``, line 20) and ``| vers`` (for ``indiversum``, line 25); right-margin ``V sint !`` (line 23) and ``/ | psi`` (for ``ipsi``, line 30); punctuation slashes ``/`` throughout.
+  - Bottom margin German note with arrow pointing to footnote ``a)`` (``A, B: ignem; C: igne.``): ``Lüge! b hat ignem`` ("Lie! [MS] b has ignem").
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``ignem`` (line 8): ``A, B: ignem; C: igne.``
+  - ``b)`` on ``differentiam`` (line 12): ``A: differentia; B, C: differentiam.``
+  - ``c)`` on ``capacia`` (line 20): extended lexicographical note citing Bede (*De ortographia*) and Du Cange on *capax* vs. *capabilis*.
+  - ``d)`` on ``indistinctum`` (line 25): ``A: indiversum; B, C: indistinctum.``
+  - ``e)`` on ``ei`` (line 30): ``A: aequales ipsi; B, C: aequales ei.``
+- **Diagrams**: None.

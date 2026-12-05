@@ -1,0 +1,10 @@
+:folio: 0082
+:page: 34
+:book: I
+:section: liber_i/cap_16
+:title: CAP. XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.
+:language: la
+
+omnes sapientes convenisse quod scientiae non appraehendunt creatorem,
+et non appraehendit quod est nisi ipse; et appraehensio nostra respectu
+ipsius est defectus appropinquandi

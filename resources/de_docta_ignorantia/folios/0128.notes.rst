@@ -1,0 +1,28 @@
+Archival Notes — Folio 0128 (p. 80)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 80.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``80`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber II, Cap. IV (continuing from fol. 0127 / p. 79; continues onto fol. 0129 / p. 81).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``de-scendit``, ``in-finitate``, ``abso-luta``, ``com-positionem``, ``pos-sibilitatem``, ``termi-naretur``, ``con-tracte``, ``abso-luta``, ``iden-titas``.
+- Line 17 prints ``non albedinem`` as two words (hyphen penciled in by Klibansky); line 33 prints ``in luna luna sed id,`` without comma before ``sed``; preserved verbatim.
+- Sentence at bottom of page (``Universum dicit universitatem,``) continues onto fol. 0129 (p. 81).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``34`` penciled in left margin.
+- Line 1: ``; nam`` → ``. Nam``; line 6: ``; sed`` → ``. Sed``; line 17: hyphen inserted in ``non-albedinem``; line 18: ``esset`` crossed out with ``sit`` above (matching witness A).
+- Lines 22–23: ``non`` above ``nec``; ``licet`` crossed out with ``⊢ sed`` in left margin; line 24–25: ``V absoluta`` in left margin (for ``quidditas solis``).
+- Line 29: ``/ q`` in left margin; line 33: caret before ``sed`` pointing to bottom-margin supply ``V ; Deus autem non est in sole sol et in luna luna,``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``c)`` compare A (omission of *non*, *terminaretur*, *sit*) with B, C (*terminetur*, *esset*).
+- No numbered commentary footnotes on this page.

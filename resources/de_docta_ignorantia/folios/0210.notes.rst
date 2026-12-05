@@ -1,0 +1,15 @@
+Folio 0210 Notes (p. 162)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``162`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. XII* from folio ``0209`` and continues to folio ``0211`` (final paragraph ends cleanly at ``converteretur.``).
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``charitas`` / ``charitatis`` (lines 8, 16, 20), ``comune`` (single ``m``, line 12), lowercase ``domini`` (line 13), ``augmenti fides et charitatis`` (line 20, misprint for ``fidei``), and printed parentheses ``(non dubium)`` (lines 21–22). All preserved diplomatically.
+  - Continues sentence from folio ``0209`` (``manum Platonis Platonem | laedit...``).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``34`` in left margin.
+  - Marks ``particulam`` (line 1); strikes ``h`` in ``charitas`` / ``charitatis``; left-margin insertion ``V ut !`` before ``tunc`` (line 10); writes ``m`` over ``comune`` (line 12); capitalizes ``Domini`` (line 13); corrects ``fides`` -> ``fidei`` with ``!`` in right margin (line 20); strikes ``quadam`` (line 26); corrects ``qua`` -> ``quo`` with ``!`` in right margin (line 28); changes ``eius. Satiaberis`` -> ``eius; satiaberis`` (line 29); replaces ``ille`` with ``hic`` in left margin (line 30); transposes ``esset cibus`` (line 33); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``tunc`` (line 10): ``A, B, C: ut tunc.``
+- **Diagrams**: None.

@@ -1,0 +1,36 @@
+Folio 0238 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Unnumbered blank verso of the final printed leaf (p. 189), structurally p. ``[190]``. Classified as ``backmatter`` / ``flyleaf_notes`` (``skip: true``).
+- **Content**: No printed text. Contains three blocks of handwritten pencil research notes by Raymond Klibansky documenting pre-Cusan testimonies to the formula *docta ignorantia* and negative knowledge of God:
+
+  1. **Augustine, *De ordine*** (top):
+
+     .. code-block:: text
+
+        Docta Ignorantia :
+            cf. De ordine II 16, n. 44.
+                          c. 18, n. 48.
+
+  2. ***Liber XXIV philosophorum*** (middle):
+
+     .. code-block:: text
+
+        Liber XXIV phil. Satz 24
+            Deus est qui sola ignorantia mente
+        cognoscitur
+
+  3. **Hugo Metellus** (lower half, separated by a horizontal pencil rule; citing *Sacrae Antiquitatis monumenta* II and Adolf Hausrath's monograph on Abelard):
+
+     .. code-block:: text
+
+        Hugo Metellus, regulierter Chorherr von St. Leo zu Toul, Schüler
+        des Anselm von Laon, gegen Abälard.
+            Sacrae Antiquitatis monumenta II 332 sqq
+        Briefe an Abälard u. Heloise (ibid. II 348, ep. XVI und XVII)
+        « Deus nesciendo scitur, unum hoc de Deo
+        scitur, quod eum nescio »   Cfr. Hausrath,
+        Abälard 232)
+
+- **Physical Condition**: Clean toned leaf; sewing visible along right inner gutter; transparent page-holder clips at top and bottom.

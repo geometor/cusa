@@ -1,0 +1,16 @@
+Folio 0228 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``180`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered).
+- **Layout**: Two-column critical apparatus of ``T`` (Clm 18711) for Rotta pp. 105 (cont.)–115 (Book II, chs. 10–12, including Cusa's famous cosmological chapters on the unbounded universe and the moving, noble Earth: ``111, 1 mobilis] nobilis T``). Column 1 opens with lines ``19``–``20`` continuing p. ``105,`` (without a new page heading before ``107,``) and ends at ``111, 1``; Column 2 continues p. ``111,`` at line ``2`` through ``115, 19``.
+- **Diplomatic & Orthographic Notes**:
+
+  - ``107, 26`` prints Roman numeral ``VI`` in small capitals (``super orizontem VI sex signorum T``).
+  - ``109, 21`` prints ``artico``; ``109, 22`` and ``109, 25`` print ``cenith``.
+  - ``108, 6`` prints ``quia ipse T`` with a slightly worn ``T``.
+  - ``113, 6`` prints ``uniant et] uniant, T``.
+  - Siglum ``T`` is set in small capitals throughout the original print.
+
+- **Klibansky Marginalia**: Pencil marks by Raymond Klibansky at ``110, 12`` (underline under ``alias`` and ``?`` to the right) and a small pencil mark/query between ``undique`` and ``T`` at ``110, 16 »``.
+- **Print Condition**: Clean impression; transparent page-holder clips at top and bottom; faint pencil smudge in left margin beside ``108–109``.

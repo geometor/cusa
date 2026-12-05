@@ -1,0 +1,19 @@
+Folio 0217 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Unnumbered opening text page of J. Dorn's *Appendice*, structurally p. ``[169]`` (no running header or printed page number).
+- **Content**: Codicological description by J. Dorn of the two Munich manuscripts of *De docta ignorantia* from the *Hof- und Staatsbibliothek* (Clm 14213 from St. Emmeram, Regensburg; Clm 18711 from Tegernsee).
+- **Diplomatic & Orthographic Notes**:
+
+  - Printed ``Hof-und`` (no space before hyphenated ``und``), ``contenente tutto scritti`` (for *tutti*), and ``(+ 1472)`` (plus sign standing for the obelus/death cross †).
+  - Roman numerals ``XV`` and ``II`` are set in small capitals in the original print.
+  - Footnote ``(1)`` prints ``26-36`` (apparent misprint for ``25-36``) and ``6 doppio fogli`` (for *doppi*), both retained verbatim.
+  - Hyphenated word split across page turn: ``ele-`` at bottom of p. ``[169]`` continues as ``gante`` at top of p. ``170`` (folio ``0218``).
+
+- **Klibansky Marginalia**:
+
+  - Vertical pencil bar in the right margin beside the sentence introducing Bernardo von Waging's *Laudatorium doctae ignorantiae* (lines 17–18).
+  - Pencil underline beneath ``non sono`` / ``stati da prima`` in the description of chapter rubrics in Clm 18711 (lines 25–26).
+
+- **Print Condition**: Sharp impression; transparent page-holder clip at upper left; sewing along left inner gutter.

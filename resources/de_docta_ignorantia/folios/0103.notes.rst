@@ -1,0 +1,36 @@
+Archival Notes — Folio 0103 (p. 55)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 55.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER I`` (centered) | ``55`` (top right).
+- **Section**: Liber I, Cap. XXIV (continuing from fol. 0102 / p. 54; continues onto fol. 0104 / p. 56).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip impression at top edge.
+- Mid-page hyphenation joined in transcription: ``pro-prium``.
+- Line 5 prints ``Hermes Trimegistus`` (without ``s`` in *Trimegistus*); lines 5–8 print the Hermetic quotation letterspaced (*Sperrdruck*) without quotation marks.
+- Line 6 prints ``universitas unum,`` (corrupt for *rerum*; verified at pixel level beneath Klibansky's pencil strike-through) followed by comma and capital ``Quoniam`` on line 7; preserved verbatim.
+- Line 10 prints Greek ``τετραγράμματον`` (polytonic acute accent on second alpha); line 11 prints single-``t`` ``quatuor``; both preserved verbatim.
+- Footnote (1) preserves Rotta's verbatim typos ``dalla Pseudo-Dionigi``, ``illiusi intellectualis``, and two-word ``ne queat``; line-initial continuation guillemets ``«`` are omitted in reflowed prose.
+- Sentence at bottom of page (``ad creaturas,``) continues onto fol. 0104 (p. 56).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Top margin notes: ``nominatio — comparatio — numeratio — mensuratio``, ``cf. De dato p. l. 194v``, ``ratio``.
+- Even line numbers ``2, 4, 6, 8, 10, 12`` in left margin; double vertical bar in right margin opposite lines 2–3.
+- Line 6: ``unum`` bracketed/struck through with ``⊢ rerum`` written in the right margin.
+- Line 7: ``Q`` in ``Quoniam`` circled (to lowercase); ``em`` written below ``aut`` (``autem``).
+- Line 9: ``; unde`` altered to ``. Unde``; ``ipsorum`` underlined in apparatus ``b)``.
+- Line 10: ``τετραγράμματον`` underlined with ``tetragrammaton`` written below the apparatus.
+- Right margin beside note (2): ``Asclep. 56, 5``.
+- Bottom margin: German philosophical reflection (``Gott kann nicht genannt werden. Aber ebenso: Gott ist selbst Name. ... Denken ist durch Wort``).
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``b)`` compare A (*autem*, *ipsorum*) with B, C (*aut*, *ipsum*).
+- Commentary footnote (1) quotes *De coniecturis* I, 8 and cites *De mente* cap. 2 on the ineffability of God.
+- Commentary footnote (2) cites Francesco Patrizi's 1591 Ferrara Latin translation of *Hermes Trismegistus* (lib. V, p. 13 bis).

@@ -1,0 +1,19 @@
+Folio 0177 Notes (p. 129)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``129`` (top right); running header ``LIBER III`` (centered). Quire signature at bottom: ``CUSANO.`` (left) ``9`` (right). Continues *Liber III, Cap. III* from folio ``0176`` and continues to folio ``0178``.
+- **Print Condition**: Clean, legible recto.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``costringens`` (without ``n``, line 13), ``microcosmus`` (line 13), ``omne`` (line 17, for ``omnia``), and ``Ioannes`` (line 26). All preserved diplomatically.
+  - Continues sentence from folio ``0176`` (``conveniet ita unum | complecti...``) and breaks across to folio ``0178`` after ``et in absolutum``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``32`` in left margin.
+  - Marks ``complecti`` (line 1) with ``!`` in right margin; changes ``Dei. Nam`` -> ``Dei; nam`` (line 4); inserts ``n`` above ``costringens`` and ``o`` over ``u`` in ``microcosmus`` (line 13); replaces ``esset`` with ``foret`` (line 15); underlines ``omne`` with ``!`` in right margin (line 17); paragraph bracket ``[`` before ``Huma-`` (line 17); changes ``quiescerent. Cuius`` -> ``quiescerent; cuius`` (line 25); inserts ``h`` above ``Ioannes`` (line 26); crosses out ``et`` at start of line 31; punctuation slashes ``/`` throughout.
+  - Bottom margin German exclamation with arrow pointing to footnote ``b)`` (``A, B: hinc; C: huc.``): ``gelogen!`` ("lied!", double-underlined).
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``complicet`` (line 5): ``A: complicat; B, C: complicet.``
+  - ``b)`` on ``Hinc`` (line 14): ``A, B: hinc; C: huc.``
+  - ``c)`` on ``contracta`` (line 25): ``A, B: ut contracta; C: contracta.``
+  - ``(1)`` on ``Apocalypsi`` (line 27): ``Cfr. Apocal., XXI, 17.``
+- **Diagrams**: None.

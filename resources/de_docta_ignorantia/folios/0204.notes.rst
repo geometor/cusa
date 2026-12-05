@@ -1,0 +1,19 @@
+Folio 0204 Notes (p. 156)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``156`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. XI* from folio ``0203`` and continues to folio ``0205``.
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``oboediunt`` (line 2), ``quasi per nubem rationem`` (line 7, a notable crux where MSS vary between ``rariorem``, ``ratiorem``, and ``rationem``), and ``coeli`` (line 23). All preserved diplomatically.
+  - Continues sentence from folio ``0203`` (``voces et tonitrua | et terribilia signa...``) and breaks across to folio ``0205`` after ``Omnis vox corporalis``.
+  - Rotta's explanatory footnote ``(1)`` begins at the bottom of this folio and continues on folio ``0205`` (p. 157).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``24`` in right margin.
+  - Line 7: corrects ``rationem`` to ``rariorem`` with left-margin ``*)`` and ``!``, and writes a detailed manuscript collation in the bottom margin: ``*) NT, α, : rariorem = Cus. (A?) / B : ratiorem !!! / C : rationem`` (with ``ff rationum`` to the right).
+  - Inserts ``h`` over ``Iesus`` (line 14); marks ``prodit`` -> ``prodiit`` (line 19); strikes ``o`` in ``coeli`` (line 23); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``prodit`` (line 19): ``A: prodiit; B, C: prodit.``
+  - ``b)`` on ``firmati`` (line 23): ``A: firmati; B, C: firmata.``
+  - ``(1)`` on ``verbi Dei`` (line 24): Italian note on Cusa's doctrine of signs in *De ludo globi* (lib. II, p. 237) and *Compendium* (cap. 8); continues on p. 157 (folio ``0205``).
+- **Diagrams**: None.

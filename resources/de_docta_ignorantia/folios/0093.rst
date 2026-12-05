@@ -1,0 +1,43 @@
+:folio: 0093
+:page: 45
+:book: I
+:section: liber_i/cap_19
+:language: la
+
+quod unus angulus non sit alius; et ita hoc requirit veritas
+unitatis simplicissimae essentiae, quod tres illi anguli non
+sint aliqua tria distincta, sed unum, et hoc etiam verum
+est hic. Coniunge igitur ista, quae videntur opposita, antecedenter,
+ut praedixi\ [#f0093_a]_; et non habebis unum et tria vel e
+converso, sed unitrinum seu triunum, et ista est veritas.
+
+CAP. XX. Adhuc circa trinitatem, et quod non sit possibilis quaternitas et ultra in divinis.
+--------------------------------------------------------------------------------------------
+
+Amplius requirit veritas trinitatis, quae est trinitas, trinum
+esse unum, quia dicitur triunum. Hoc autem non cadit
+in conceptu nisi eo modo quo correlatio distincta unit et
+ordo distinguit. Unde sicut dum facimus triangulum finitum,
+primo est angulus unus, secundo alius, tertio tertius ab utroque
+et illi anguli adinvicem correlationem habent, ut sit
+unus ex ipsis triangulus; ita quidem et in infinito infinite.
+Tamen concipiendum est ita quod prioritas taliter concipiatur
+in aeternitate, quod posterioritas non ei contradicat; aliter
+enim prioritas et posterioritas in infinito et aeterno cadere
+non possent. Unde pater non est prior filio et filius non est
+posterior, sed ita pater est prior, quod filius non est posterior.
+Ita pater prima persona, quod filius non est post hoc
+secunda; sed quia pater est prima absque prioritate, ita filius
+secunda absque posterioritate et spiritus sanctus pariformiter
+tertia. Sed quia hoc superius dictum est amplius, sufficiat.
+
+Velis tamen circa hanc semper benedictam trinitatem advertere
+quod ipsum maximum est trinum, et non quaternum,
+vel quinum, et ultra. Et hoc certe est notatu dignum; nam
+hoc repugnat simplicitati et perfectioni maximi; omnis enim
+figura polygonia pro simplicissimo elemento habet triangularem\ [#f0093_b]_,
+et illa est minima figura polygonia, qua minor esse
+
+.. [#f0093_a] A: *praedixit*; B, C: *praedixi*.
+
+.. [#f0093_b] A, B, C: *triangularem: intendo figuram*.

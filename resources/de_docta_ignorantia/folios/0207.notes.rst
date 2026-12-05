@@ -1,0 +1,18 @@
+Folio 0207 Notes (p. 159)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``159`` (top right); running header ``LIBER III`` (centered). Continues *Liber III, Cap. XI* from folio ``0206`` and continues to folio ``0208`` (final paragraph ends cleanly at ``impendunt.``).
+- **Print Condition**: Clean, crisp recto.
+- **Editorial / Orthographic Notes**:
+  - Notable Rotta 1913 readings preserved diplomatically: ``ad altam potestatem`` (lines 11–12, for ``illam``), ``in vita`` (line 16), ``coniecturalium`` (lines 22–23, for ``connaturalium``), ``purificationibus`` (line 31, for ``thurificationibus``), and ``devocabilibus`` (line 33).
+  - Continues sentence from folio ``0206`` (``sed sempiternam eis | beatitudinem praestat...``).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``34`` in left margin.
+  - Strikes ``cui`` (line 8); replaces ``altam`` with ``illam`` and ``!`` in right margin (line 11); strikes ``unusquisque`` with ``!`` in right margin (line 15); emends ``vita`` -> ``via`` and moves ``quae`` before ``visibilia`` (right margin ``V quae``, lines 16–17); emends ``imagine`` -> ``imaginem`` (line 20); corrects ``coniecturalium`` -> ``connaturalium`` (line 22); strikes ``omnibus`` (line 28) and ``homines`` (line 29); inserts caret after ``quod`` with right-margin ``V fide !`` and corrects ``purificationibus`` -> ``thurificationibus`` (line 31); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``profecto`` (line 3): ``A: profectio; B, C: profecto.``
+  - ``b)`` on ``vita`` (line 16): ``B: in via.``
+  - ``c)`` on ``omnibus`` (line 28): ``A: hominibus; B, C: omnibus.``
+  - ``d)`` on ``homines`` (line 29): ``A, B, C: tales.``
+- **Diagrams**: None.

@@ -1,0 +1,15 @@
+:folio: 0160
+:page: 112
+:book: Liber II
+:section: liber_ii/cap_12
+:language: la
+
+Est igitur terra stella nobilis\ [#f0160_a]_, quae lumen et calorem et influentiam habet aliam et diversam ab omnibus aliis stellis, sicut etiam quaelibet a qualibet lumine, natura et influentia differt; et sic quaelibet stella alteri communicat lumen et influentiam, non ex intentione, quoniam omnes stellae moventur tantum atque coruscant, ut sint meliori modo, unde ex consequenti participatio oritur, sicut lux ex sua natura lucet, non ut ego videam, sed ex consequenti participatio fit, dum utor lumine ad finem videndi: Ita quidem Deus benedictus omnia creavit, ut dum quodlibet studet esse suum conservare, quasi quoddam munus divinum, hoc agat in communione cum aliis, ut sicut pes non sibi tantum, sed oculo, ac manibus, ac corpori et homini toti servit, per hoc quod est tantum ad ambulandum, et ita de oculo, et reliquis membris, pariformiter de mundi partibus. Plato\ [#f0160_1]_ enim mundum animal dixit, cuius animam absque immersione Deum si concipis, multa horum, quae diximus, tibi clara erunt.
+
+Neque dici debet, quod quia terra est minor sole, et ab eo recipit influentiam, quod propterea sit vilior; quoniam regio tota terrae, quae usque ad ignis circumferentiam se extendit, magna est. Et quamvis terra minor sit quam sol, ut ex umbra et eclypsibus hoc notum nobis est, tamen non est nobis notum, quantum regio solis sit maior aut minor regione terrae; aequalis autem praecise esse nequit; nulla enim stella alteri aequalis esse potest. Neque terra est minima stella, quia est maior luna, ut experientia eclypsium nos docuit, et Mercurio etiam, ut quidam dicunt, et forte aliis stellis. Unde ex magnitudine argumentum vilitatem non concludit.
+
+Influentia etiam, quam recipit\ [#f0160_b]_, non est argumentum concludens imperfectionem; nam ipsa, ut est stella, soli et suae regioni forte pariformiter influit, ut praefertur; et cum non
+
+.. [#f0160_a] *Apparatus (Rotta 1913, a)*: A: *nobis*; B, C: *nobilis*.
+.. [#f0160_b] *Apparatus (Rotta 1913, b)*: A, B: *recipit*; C: *recepit*.
+.. [#f0160_1] *Timeo*, 30, b: δεῖ λέγειν τόνδε τὸν κόσμον ζῷον ἔμψυχον ἔννουν τε τῇ ἀληθείᾳ διὰ τὴν τοῦ θεοῦ γενέσθαι πρόνοιαν.

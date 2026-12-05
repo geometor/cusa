@@ -1,0 +1,17 @@
+Folio 0196 Notes (p. 148)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``148`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Chapter transition folio: concludes *Liber III, Cap. VIII* (lines 1–11) and opens *Cap. IX* (centered ``CAP. IX`` without final period, one-line rubric, lines 14–31).
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``coeli`` / ``coelos`` / ``coelis`` / ``coelorum`` (lines 1, 5, 6, 10), ``renumerator`` (line 20, metathesis typo for ``remunerator``), and ``consumit`` (lines 30–31, where MSS A, B, C read ``consumens``). Preserved diplomatically.
+  - Continues sentence from folio ``0195`` (``qui sunt | coeli enarrantes...``) and breaks across to folio ``0197`` after ``et probat et iudicat, quasi``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``30`` in left margin (with ``12`` beside Cap. IX heading).
+  - Strikes ``o`` in ``coeli`` / ``coelis`` / ``coelorum``; underlines ``est omnia in omnibus``, ``circumferentia quam centro``, ``ut vita``.
+  - Cap. IX: left-margin insertion ``V hic`` (line 17); transposition loop on ``renumerator`` -> ``remunerator`` with ``!`` in left margin (line 20); ``+`` in left margin (line 22); marks ``qua`` -> ``quo`` (line 23); left-margin insertion ``V et`` after ``vitae`` (line 30); emends ``consumit`` -> ``consumens`` and strikes ``et`` before ``probat`` (line 31); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``in`` (line 8): ``In A manca l'in.``
+  - ``b)`` on ``consumit`` (line 31): ``A, B, C: consumens.``
+- **Diagrams**: None.

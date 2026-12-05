@@ -1,0 +1,41 @@
+:folio: 0119
+:page: 71
+:book: II
+:section: liber_ii/cap_02
+:language: la
+
+Quod autem eius unitas est in pluralitate, discretio in confusione
+et connexio in discordantia, a Deo non habet, neque
+ab aliqua causa positiva, sed contingenter. Quis igitur
+copulando simul in creatura necessitatem absolutam, a qua
+est, et contingentiam, sine qua non est, potest intelligere esse
+eius? Nam videtur quod ipsa creatura, quae nec est Deus
+nec nihil, sit quasi post Deum et ante nihil, intra Deum et
+nihil, ut ait unus sapientum: Deus est oppositio nihil, mediatione
+entis; Nec tamen potest esse ab esse et non esse composita.
+Videtur igitur neque esse, per hoc quod descendit ab
+esse, neque non esse, quia est ante nihil, neque composita
+ex illis. Noster autem intellectus, qui nequit transire contradictoria,
+divisive aut compositive esse creaturae non attingit,
+quamvis sciat eius esse non esse nisi ab esse maximi.
+Non est igitur eius esse intelligibile, postquam esse, a quo
+est, non est intelligibile, sicut nec adesse accidentis est intelligibile,
+si substantia, cui adest, non intelligitur\ [#f0119_a]_. Ut igitur
+non potest creatura ut creatura dici una, quia descendit
+ab unitate, neque plures, quia eius esse est ab uno, neque
+ambo copulative, sed est unitas eius in quadam pluralitate
+contingenter; ita de simplicitate et compositione et reliquis
+oppositis pariformiter dicendum videtur.
+
+Quoniam vero creatura per esse maximi creata est, in
+maximo vero idem est esse, facere et creare, tunc non aliud
+videtur esse creare quam Deum omnia esse\ [#f0119_1]_. Si igitur Deus
+est omnia et hoc est creare, quomodo intelligi hoc poterit,
+quod creatura non est aeterna, cum Dei esse sit aeternum,
+immo ipsa aeternitas?\ [#f0119_2]_. In quantum enim ipsa creatura est
+
+.. [#f0119_a] B, C: *postquam esse, a quo est, non intelligitur*.
+
+.. [#f0119_1] Queste formule richiamano quella analoga dello stesso Cusano: *Videre Dei est operari*, che si trova nel *De visione Dei* (5, p. 184).
+
+.. [#f0119_2] Ecco come nel *De dato Patris luminum* (3, p. 287) il Cusano scioglie in qualche modo i dubbi di cui parla in questa parte del *De docta ignorantia*: « Descendit creatura de aeternitate, in qua semper fuit. Sed quia data aeternitas non fuit nisi contracte recepta, hinc aeternitas sine principio principiative recepta existit. Mundus igitur

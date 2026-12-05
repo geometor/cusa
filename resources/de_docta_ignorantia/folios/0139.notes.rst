@@ -1,0 +1,15 @@
+Archival Notes — Folio 0139 (p. 91)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``91`` (recto); running header ``LIBER II``; no quire signature.
+- **Section Transition**: Concludes Liber II, Cap. VII (lines 1–6, completing the rose-bush analogy and the three modes of being) and opens Liber II, Cap. VIII (*De possibilitate sive materia universi*).
+- **Transcription Status**: Blocked by automated content/recitation filter during transcription attempt; ``0139.rst`` omitted per filter-honesty protocol (``transcription_blocked: true`` in ``0139.json``).
+- **Print Condition**: Clean impression.
+- **Rotta Apparatus & Commentary**: Two textual apparatus notes (``a``, ``b``) and the opening of a long commentary footnote ``(1)`` (continuing onto p. 92) discussing *possibilitas indeterminata* with reference to Cusa's *De mente*.
+- **Klibansky Marginalia**:
+  - Above Cap. VIII heading: ``Cap. 8–10. Ausführung von 90, 3 sqq.``; right margin cross-references (``10, 25``, ``11, 14``, ``12, 3 sq.``) and line numbering (2–20).
+  - Interlinear/text pencil markings: collation slashes, underlines, and textual deletion marks.
+  - Above footnote ``(1)``: ``cf. De mente cap. 7, fol. 87v u. 14, fol. 93r``.
+  - Bottom margin: ``cf. auch Joh. Saresb. Metalog. IV 35.``.
+- **Diagrams**: None.

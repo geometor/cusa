@@ -1,0 +1,10 @@
+:folio: 0020
+:page: XVI
+:section: prefazione
+:role: frontmatter
+:language: it
+
+A confermarci in tale ipotesi sta quanto è avvenuto per l'altro preteso dialogo del Cusano: *De aequalitate*. Anche la sua esistenza è stata argomentata da un accenno del *De venatione sapientiae*: « *Et quia de aequalitate alias Romae late scripsi, haec* (cioè quanto dice nel cap. XXII del *De venatione* intorno alla nozione di *aequalitas*) *sic sufficiant* ». Come si vede, l'accenno è pressochè identico all'altro del *De non aliud*. Ed ecco fin dall'inizio del cinquecento il Lefèvre accennare al *Liber de aequalitate* come a una delle opere del Cusano non ancora rintracciate, e giù giù fino allo Scharpff\ [#f0020_1]_ ripetersi che il Cusano aveva scritto questo libro. Se non che un libro simile non è mai esistito, giacchè qui il Cusano non si riferisce se non all'ultima parte del libro primo delle *Excitationes*\ [#f0020_2]_, in cui appunto egli ritorna ampiamente sulla nozione di *aequalitas* a proposito della generazione dall'\ *infinitas* per mezzo del Verbo. Si noti, per altro, che il sospetto che a ciò veramente si riducesse il preteso *Liber de aequalitate*, già era passato nell'animo stesso del Lefèvre, il quale scrisse: « *Nisi hic liber sit qui habetur secundo volumine, folio 15* » (dove appunto comincia nell'edizione di Parigi a svolgersi quella parte delle *Excitationes*, di cui si è parlato). La certezza di tale riferimento, già ravvisato anche dal Fiorentino, corrobora di molto, per l'evidente analogia, la nostra ipotesi sulla identificazione del presunto dialogo *De non aliud* col *De ludo globi*. E si noti che nè di quello nè di questo v'è accenno di sorta nè nel Catalogo del Trittenhem, nè nella Biblioteca del Gessner; solo del *De æqualitate* c'è menzione, come di opera *non*
+
+.. [#f0020_1] Scharpff, op. cit., p. 231, 232.
+.. [#f0020_2] Quella parte della *Excitationes* che va dalla pagina 371 alla 375 dell'edizione di Basilea.

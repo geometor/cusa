@@ -1,0 +1,22 @@
+Folio 0079 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 31 (McGill Klibansky copy).
+- **Sections**: Transitions mid-page from conclusion of ``liber_i/cap_14`` (*CAP. XIV*) to opening of ``liber_i/cap_15`` (*CAP. XV. Quod ille triangulus sit circulus.*; breaks mid-sentence onto folio 0080).
+- **Running Header**: ``LIBER I`` (center) / ``31`` (right).
+- **Print Condition**: Clean 1913 letterpress with two embedded geometric diagrams on the right side; no printed apparatus or footnotes on this page.
+- **Line-Break Hyphenations Joined**: ``duo-bus``, ``positio-ne``, ``iu-vare``, ``quous-que``, ``circumdu-ceretur``, ``ini-tium``, ``cu-ius``, ``inte-gra``.
+- **Diplomatic Preservation of 1913 Print Variants/Typos**:
+  - ``videri poteris`` (line 1, for ``videre poteris``).
+  - ``duos rectas`` (line 11, for ``duos rectos``).
+  - ``circulum maximu creari`` (Cap. XV line 8, missing ``m`` in ``maximum``).
+  - ``integra ambitu`` (Cap. XV lines 12–13, for ``integro ambitu``).
+- **Printed Geometric Diagrams**:
+  - ``0079.g1.png`` — ``bbox: [882, 458, 310, 476]`` (nested triangles *b a c* and *b d c* on base *b c*).
+  - ``0079.g2.png`` — ``bbox: [774, 1484, 408, 380]`` (circular sector *a b c* with apex *a* and arc *b c*).
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: supplies clause omitted by Rotta after ``ut b d c,`` — ``V tanto minus vincunt lineae bd et dc lineam bc ;``.
+  - Left margin: even line numbers ``2``–``32``.
+  - Cap. XV heading: appends ``/et sphaera.``.
+  - Right & bottom margins: ``L``, ``7 um`` (correcting ``maximu``), ``!!!`` (beside ``integra ambitu``), ``causatus`` / ``causari`` (for ``creatus`` / ``creari``), ``arcu``, ``sint``, ``integro``.
+- **Diagrams**: 2 diagrams cropped to ``0079.g1.png`` and ``0079.g2.png``.

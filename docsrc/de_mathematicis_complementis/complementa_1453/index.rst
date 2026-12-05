@@ -3,6 +3,7 @@
 :title: De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral
 :canonical_id: DMC (1453)
 :original_id: DMC (1453)
+:excerpt: Dedicated to Pope Nicholas V after receiving Cremonensis's Latin Archimedes: critiques the spiral postulate and develops the convergence of inradius and circumradius.
 :folio: DMC (1453)
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 

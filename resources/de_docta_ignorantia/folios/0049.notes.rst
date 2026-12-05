@@ -1,0 +1,16 @@
+Folio 0049 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), printed p. 1 (McGill Library Rare Books & Special Collections, Raymond Klibansky working copy, ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Section**: *Dedicatio* (Dedicatory Letter to Cardinal Julian Cesarini).
+- **Print Condition & Layout**: Clear 1913 letterpress; quire signature ``CUSANO.`` (left) and ``1`` (right) at bottom; no running header.
+- **Line-Break Hyphenations Joined**: ``probatissi-mum``, ``super-sit``, ``cla-ruerunt``, ``igno-rantia``, ``pera-vidum``, ``appe-titum``, ``an-teire``, ``qualem-cunque``.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``METUENDO``): *metuendo manca nell'edizione C, mentre si legge in A e B; C ha anch'essa metuendo nella dedica del De coniecturis allo stesso Cardinal Giuliano Cesarini*
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top-left margin: collation notes ``Tre. / A. / Deo amabili`` for the salutation.
+  - Left margin: even line numbering ``4`` through ``26``.
+  - Right margin: collation sigla and folio/variant notes (``1``, ``2``, ``X |``, ``15 / 15a``, ``G A / inere``, ``T. E. M α / talem qualem``).
+  - Bottom margin: manuscript collation notes ``α = T``, ``M · E T α : etiam``, ``A B C !``, and faint lower-right note on ``A``.
+  - Inline pencil marks: slashes on ``etiam``, ``ad``, ``/sciendi peravidum/``, ``philosophari/``, ``/latitare``; underlining beneath ``tituli novitate``.
+- **Diagrams**: None.

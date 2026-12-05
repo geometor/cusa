@@ -1,0 +1,15 @@
+Folio 0193 Notes (p. 145)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``145`` (top right); running header ``LIBER III`` (centered). Quire signature at bottom: ``CUSANO.`` (left) ``10`` (right). Opens *Liber III, Cap. VIII* (centered ``CAP. VIII`` without final period, one-line rubric, lines 3–28).
+- **Print Condition**: Clean, crisp recto.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``coelos`` (rubric) and ``(uti in Christo)`` in printed parentheses (line 6). Preserved diplomatically.
+  - Sentence breaks across to folio ``0194`` after ``resuscitasse; qui cum``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``28`` in right margin.
+  - Emends ``coelos`` -> ``caelos`` (rubric); adds quotation chevrons ``< ... >`` around John 10:18 (line 8); paragraph brackets ``[`` before ``Non`` (line 10) and ``Et`` (line 21); right margin reference ``RB / Cod. Cus. 4`` beside lines 14–15; inserts caret after ``potentissima`` with right-margin ``V et`` (line 24); changes ``gere. Quae`` -> ``gere, quae`` and replaces ``ipsi`` with ``ei`` (line 27); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``(1)`` on ``sumere`` (line 8): ``Cfr. GIOV., X, 17, 18`` with Vulgate quotation.
+- **Diagrams**: None.

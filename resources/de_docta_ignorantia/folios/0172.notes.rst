@@ -1,0 +1,23 @@
+Folio 0172 Notes (p. 124)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``124`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. I* from folio ``0171`` and continues to folio ``0173``.
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``in nullo individua`` (line 29; typographical error for ``individuo``) and ``unquam`` / ``quocunque`` (lines 19, 25) alongside ``numquam`` (line 21–22). Preserved diplomatically.
+  - Note the geometric passage on lines 22–27: inscribed-to-circumscribed square transition (*quadratum inscriptum in circulo transit ad magnitudinem circumscripti*) and angle of incidence (*angulus incidentiae*) crossing without attaining exact equality.
+  - Continues sentence from folio ``0171`` (``in de coniecturis | libris``) and breaks across to folio ``0173`` after ``sicut in alio, ut``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``30`` in right margin.
+  - Strikes through ``in`` before ``circulo`` (line 23); crosses out ``his`` (line 27) and writes ``horum`` below; capitalizes ``Coniecturarum``; circles the misprinted final ``a`` in ``individua`` (line 29).
+  - Punctuation slashes ``/`` and marks at lines 1–2, 6, 10, 12, 14, 22, 26–27, 30.
+  - In the apparatus below, Klibansky circles ``unicat`` in Rotta's note ``b)`` (``A: vincat; B, C: unicat.``), draws a long arrow downward into the bottom margin, and writes emphatically ``Lüge!`` ("Lie!"), rejecting Rotta's report of the manuscript reading.
+- **Rotta Apparatus / Footnotes**:
+  - ``(1)`` (after ``libris``, line 1): ``Il Cusano si riferisce specialmente al cap. 10 del lib. II De coniecturis.``
+  - ``a)`` (after ``spiritus``, line 3): ``A: species; B, C: spiritus.``
+  - ``b)`` (after ``vincat``, line 18): ``A: vincat; B, C: unicat.``
+  - ``c)`` (after ``sibi``, line 25): ``A: sibi; B, C: illi.``
+  - ``d)`` (after ``coniecturarum``, line 28): ``A: coniecturarum; B, C: coniecturis.``
+  - ``(2)`` (after ``d)``, line 28): ``Il Cusano si riferisce in modo speciale al De coniecturis, lib. I, c. 10.``
+- **Diagrams**: None.

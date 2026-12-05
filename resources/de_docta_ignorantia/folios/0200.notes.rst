@@ -1,0 +1,14 @@
+Folio 0200 Notes (p. 152)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``152`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. X* from folio ``0199`` and continues to folio ``0201``.
+- **Print Condition**: Clean verso except for a narrow vertical light-inking band running down the right quarter of the text block (affecting individual letter strokes in ``resurrectio``, ``filiorum``, ``etiam``, ``corruptioni``, ``obiectum``, ``possibilitatis``, ``descendisse``, ``exstinctione``, etc.); all words are contextually and typographically unambiguous.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``subiicitur`` (line 18), ``facietenus`` (lines 21–22), and ``exstinctione`` (lines 34–35). Preserved diplomatically.
+  - Continues sentence from folio ``0199`` (``quicquam interest, sed | hoc est quod...``) and breaks across to folio ``0201`` after ``ut sit non``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``36`` in left margin.
+  - Marks ``fit`` -> ``sit`` with ``+ !`` in left margin (line 1); transposes ``intellectus immortalis et incorruptibilis`` / ``insatiabilis`` with left-margin collation note (lines 14–16); strikes second ``i`` in ``subiicitur`` (line 18); marks ``est`` -> ``sit`` (line 26); replaces ``quod`` with ``hoc`` (line 28); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**: None on this page.
+- **Diagrams**: None.

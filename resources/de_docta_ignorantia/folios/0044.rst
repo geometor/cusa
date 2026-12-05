@@ -1,0 +1,17 @@
+:folio: 0044
+:page: XL
+:section: prefazione
+:role: frontmatter
+:language: it
+
+sizione in tedesco del *Pater noster*, si conservano anche a Vienna\ [#f0044_1]_.
+
+In nessun codice del Cusano si parla di quelle presunte operette cusaniane dal titolo: *De aequalitate*, e *De non aliud*; ma in un codice di Monaco\ [#f0044_2]_ si trova come opera di lui il *Directorium speculantis*. In un codice di Cues si trova accenno a quel Simone di Wehlen, che noi abbiamo menzionato come nipote del Cardinale stesso. Egli vi è ricordato come *vicarius* del Cusano, ed è probabile che a lui si debba la copia di gran parte dei documenti che già abbiamo detto costituire il Cartulario del Cusano\ [#f0044_3]_. Lo Scharpff ci dà Simone di Wehlen come uno degli esecutori delle di lui disposizioni testamentarie\ [#f0044_4]_; nè lo Scharpff però, nè l'Jäger\ [#f0044_5]_, che pur di Simone fa menzione, accennano al fatto da noi ricordato che cioè Simone di Wehlen volle essere sepolto in S. Pietro in Vincoli presso la tomba del suo grandissimo zio. In due codici della biblioteca di Monaco si trovano insieme manoscritte opere del Petrarca e del Cusano; e precisamente nel 7335-1154\ [#f0044_6]_ si possono leggere del Petrarca il *Secretum suum seu de contemptu mundi*, e del Cusano il *De coniecturis* e l'\ *Apologia*; nel 14185-1179\ [#f0044_7]_ si trovano
+
+.. [#f0044_1] Per i codici di Monaco vedi del Catalogo citato tomo I, parte I, III, il tomo II (II, III e IV parte) ed il tomo V; per quelli di Cues vedi il catalogo del Marx, e per i codici di Vienna cfr. D. Albertus Hübl, *Catalogus codicum manoscriptorum qui in Bibliotheca Monas. B. M. V. ad Scotas Vindobonae servantur*, Vindobonae et Lipsiae, 1899, pp. 26, 58.
+.. [#f0044_2] Si tratta di un codice datato del 1496 (cfr. *Catalogus* etc., tomo II, pars IV, p. 148.
+.. [#f0044_3] Cfr. I. Marx, *Verzeichnis* etc., p. 218.
+.. [#f0044_4] F\. A. Scharpff, op. cit., p. 384.
+.. [#f0044_5] P\. Jaeger, *Der Streit des Kard. von Cues mit dem Herzoge Sigismund von Oesterreich*, Innsbrück, 1861, t. I, passim.
+.. [#f0044_6] Il codice è sicuramente del XV secolo, e viene dal convento degli Agostiniani di Cars (cfr. *Catalogus* etc., tomo I, pars III, p. 154).
+.. [#f0044_7] Anche questo codice è del XV secolo, e viene dal monastero dei Benedettini di Ratisbona (cfr. *Catalogus* etc., II, pars II, p. 141).

@@ -1,0 +1,21 @@
+Folio 0086 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 38 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_17`` — *CAP. XVII. Ex eodem profundissimae doctrinae.* (continues from folio 0085; continues onto folio 0087).
+- **Running Header**: ``38`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress; carries overflow continuation of folio 0085 footnote ``(3)``.
+- **Line-Break Hyphenations Joined**: ``exem-plaria``, ``diver-sitas``, ``vi-detur``, ``ra-tionis``, ``ratio-nem``, ``parteci-petur``, ``aequa-litas``, ``in-finita``.
+- **Diplomatic Preservation of 1913 Print Variants/Typos**:
+  - ``partecipatur`` (line 13), ``partecipetur`` (lines 13–14), and ``partecipantes`` (line 28) — Italian-influenced ``e`` for ``i`` (corrected to ``i`` in pencil by Klibansky).
+  - ``duae linae finitae`` (line 25, misprint for ``lineae``) and ``praecise aequalitas`` (line 26, for ``praecisa aequalitas``).
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``sicut``): *A: sicut; B, C: sic.*
+  - ``b)`` (on ``pariter``): *pariter manca in B, C.*
+- **Overflow Continuation of Folio 0085 Footnote (3)** (printed verbatim on bottom of p. 38):
+  - delle idee in Platone, rimandiamo a quanto abbiamo scritto nell'opera nostra: *Il pensiero di Nicolò Cusano ne' suoi rapporti storici*, Torino, 1911, p. 64 e sgg. Qui basti dire che è dottrina costante del C. l'unità dell'*exemplar* primo, in confronto alla molteplicità di *exemplaria* od idee, come pur era ammesso nell'esemplarismo agostiniano (cfr. su ciò i seguenti passi del Cusano: *Idiotae*, lib. I, p. 142, *Idiotae*, lib. III, cap. 5, p. 154; cap. 10, p. 164; *De ludo globi*, lib. II, pp. 224 e 229).
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: ``cf. auch ... Chartres / cf. ed. Wrobel 279, 18 / aber Phaedon`` (citing Wrobel's edition of Calcidius!).
+  - Right margin: even line numbers ``2``–``28``.
+  - Below apparatus: ``beides falsch!`` refuting both ``a)`` and ``b)``.
+- **Diagrams**: None.

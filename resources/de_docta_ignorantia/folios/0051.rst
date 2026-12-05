@@ -1,0 +1,49 @@
+:folio: 0051
+:page: 3
+:book: I
+:section: liber_i/cap_01
+:title: CAP. I. Quomodo scire est ignorare.
+:language: la
+
+dum multis mediis opus habemus, difficultas et labor exoritur. Uti haec
+in mathematicis nota sunt, ubi ad prima notissima principia priores
+propositiones facilius reducuntur et posteriores, quoniam non nisi per
+medium priorum, difficilius. Omnis igitur inquisitio in comparativa
+proportione facili vel difficili existit; propter quod infinitum ut
+infinitum, cum omnem proportionem aufugiat, ignotum est\ [#f0051_1]_.
+Proportio vero, cum convenientiam in aliquo uno simul et alteritatem
+dicat, absque numero intelligi nequit. Numerus ergo omnia
+proportionabilia includit. Non est igitur numerus qui proportionem
+efficit in quantitate tantum, sed in omnibus quae quovismodo
+substantialiter aut accidentaliter convenire possunt ac
+differre\ [#f0051_2]_. Hinc forte omnia Pythagoras per numerorum vim
+constitui et intelligi iudicabat. Praecisio vero
+
+.. [#f0051_1] Il medesimo motivo ritorna esplicitamente nel *De visione
+   Dei* (cap. XXIII, p. 204) colla formola: *finiti ad infinitum nulla
+   est proportio*. Uno svolgimento ulteriore troviamo nel *De possest*,
+   e precisamente in questo passo (p. 258): « Repperi ultimam atque
+   altissimam de Deo considerationem esse interminam, seu infinitam, seu
+   excedentem omnem conceptum. Omne enim, cuius conceptus est alicuius
+   conceptus, utique in conceptu clauditur; Deus autem id omne excedit.
+   Nam conceptus de Deo est conceptus seu verbum absolutum in se omne
+   conceptibile complicans, et hic non est conceptibilis conceptus in
+   alio. Solus per se, seu absolutus conceptus est actu omnis
+   conceptibilis conceptus ». Da ciò il Cusano deriva la conseguenza che
+   Dio non può essere concepito che come pura infinità, e che non può
+   esser detto nè uno nè trino, perchè l'assoluto « omne conceptum unius
+   et trini et cuiuscumque nominabilis excedat »: che è qualche cosa di
+   più di quel che il C. afferma nel *De docta ignorantia* e nel *De
+   coniecturis*.
+
+.. [#f0051_2] La nozione di *proporzione* è una di quelle che più
+   ricorrono nelle opere del Cusano; e già nel *De docta ignorantia*
+   (cfr. lib. I, 5; I, 11; lib. II, 2; lib. III, 1). Dei molti passi di
+   altre opere, che potremmo citare, giova richiamarne uno del *De
+   coniecturis* (II, 4), l'altro del *De mente* (*Idiotae*, lib. III, 4),
+   perchè essi si possono considerare come un ulteriore svolgimento del
+   principio ammesso qui dal Cusano: « Numerus omnia proportionabilia
+   includit », e quindi del rapporto tra numero e proporzione qui
+   accennato e nel *De mente* riaffermato più esplicitamente colle
+   parole: « Numerus est subiectum proportionis, non enim potest esse
+   proportio sine numero ».

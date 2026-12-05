@@ -1,0 +1,38 @@
+:folio: 0091
+:page: 43
+:book: I
+:section: liber_i/cap_19
+:language: la
+
+non potest\ [#f0091_a]_ esse quantitas, ita extra unum angulum infinitum
+non possunt esse alii. Quare unus erit in alio et
+omnes tres unum maximum. Insuper, sicut maxima linea non
+plus est linea quam triangulus, circulus, vel sphaera, sed in
+veritate est illa omnia absque compositione, ut ostensum
+est; ita consimiliter maximum simpliciter est ut maximum
+lineale, quod possumus dicere essentiam; est ut triangulare,
+et potest dici trinitas; est ut circulare et potest dici unitas;
+est ut sphaerale, et potest dici actualis existentia. Est igitur
+maximum essentia trina, una actu; nec est aliud essentia
+quam trinitas, nec aliud trinitas quam unitas, nec aliud actualitas
+quam unitas, trinitas, vel essentia, licet verissimum
+sit maximum ista esse identice et simplicissime. Sicut igitur
+verum est maximum esse et unum esse, ita verum est ipsum
+trinum esse, eo modo quo veritas trinitatis non contradicit
+simplicissimae unitati, sed est ipsa unitas. Hoc autem aliter
+possibile non est quam ut per similitudinem trianguli maximi
+attingibile est.
+
+Quare ipsum verum triangulum, atque simplicissimam
+lineam ex praehabitis scientes modo quo hoc homini possibile
+est, in docta ignorantia trinitatem attingemus. Nam videmus
+quod non reperimus angulum unum et post alium et
+tertio adhuc alium, ut in triangulis finitis, quoniam alius, et
+alius, et alius in unitate trianguli absque compositione esse
+non possunt. Sed unum absque numerali multiplicatione triniter
+est; quare recte quidem doctissimus Augustinus ait:
+Dum incipis numerare trinitatem, exis veritatem\ [#f0091_1]_.
+
+.. [#f0091_a] A: *posset*; B, C: *potest*.
+
+.. [#f0091_1] Anche qui il Cusano è molto impreciso nel riferire l'opinione degli altri, poichè S. Agostino non ha mai usato una frase simile a quella che il Cusano gli attribuisce; quantunque alcuni passi delle opere di lui, specialmente nel *De Trinitate*, si possano in certo modo riconnettere a questa citazione del Cusano. Il luogo però che più vi si avvicina, è nel *De musica* (lib. I, cap. 12), dove S. Agostino discute appunto dell'importanza dell'uno in quanto si riferisce al numerare, e quindi dei rapporti d'inferiorità dei numeri rispetto all'uno.

@@ -1,0 +1,7 @@
+Folio 0244 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Exterior back cover / rear board (final scan of the volume, leaf 243 of 244). Classified as ``backmatter`` / ``cover`` (``skip: true``).
+- **Description**: Hardcover half-binding with dark cloth spine (right side) and corner tips over marbled-paper board. No printed text, labels, or handwritten inscriptions.
+- **Physical Condition**: Moderate rubbing along board edges; cloth tip at upper-left outer corner worn away exposing the board beneath; lower-left cloth corner intact.

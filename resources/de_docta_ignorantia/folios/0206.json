@@ -1,0 +1,29 @@
+{
+  "folio": "0206",
+  "printed_page": 158,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_11",
+  "sections_present": [
+    "liber_iii/cap_11"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0206_1",
+      "marker": "(1)",
+      "text": "Cfr. l'espressione evangelica: «Si habueritis fidem sicut granum sinapis»: MATTEO, XVII, 19; LUCA, XVII, 6."
+    },
+    {
+      "id": "f0206_2",
+      "marker": "a)",
+      "text": "Manca in tutte le edizioni Christus, che come soggetto di deserit e praestat ci par necessario."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

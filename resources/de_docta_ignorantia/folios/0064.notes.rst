@@ -1,0 +1,16 @@
+Folio 0064 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 16 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_07`` — *CAP. VII. De trina et una aeternitate.* (continues from folio 0063; breaks mid-sentence onto folio 0065).
+- **Running Header**: ``16`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress; light smudging/wear on a few letters (all legible).
+- **Line-Break Hyphenations Joined**: ``inaequa-litas``, ``de-mendo``, ``prae-cedit``, ``na-tura``, ``bina-rius``, ``illo-rum``.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``aeternam``): *A: similiter et connexio aeterna; B, C: similiter connexionem esse aeternam.*
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: ``itaque`` (for ``igitur`` at line 8), ``dit`` (for ``praecederet`` -> ``praecedit`` at line 32).
+  - Right margin: even line numbers ``2``–``34``, faint collation word above paragraph 2.
+  - Bottom margin: refutes apparatus note ``a)`` with ``Falsch. C : similiter et connexio...``.
+  - Inline pencil marks: strikes/slashes on ``igitur``, ``effectu``, ``causa``, ``etiam``, ``et``, ``praecederet``.
+- **Diagrams**: None.

@@ -1,0 +1,16 @@
+:folio: 0033
+:page: XXIX
+:section: prefazione
+:role: frontmatter
+:language: it
+
+zione tedesca è in caratteri gotici, in folio, con 45 righe per pagina.
+
+Ma le due edizioni tedesca e italiana dovettero essere fatte in iscarso numero di copie, e non poterono raggiungere l'intento di diffondere la conoscenza delle opere del Cusano. Onde nel 1514 si doveva riaccingere all'opera, con maggior fortuna, in Francia, il Lefèvre. Le due edizioni anteriori si saranno esaurite tra quei piccoli nuclei degli ammiratori del Cusano, che l'avevano conosciuto di persona o che erano in relazione con quelli che con lui erano stati in dimestichezza. Celio Calcagnini, per esempio, uomo anch'egli universale, come è chiamato da Paolo Antonio Foscarini in una lettera a Galileo, di cui fu uno dei primi ammiratori e seguaci\ [#f0033_1]_, si lamenta altamente di aver troppo tardi conosciuto le opere del Cusano, da lui chiamato uomo « *magni ac perspicacis ingenii, purpura quidem praestantem, sed multo literis praestantiorem* »\ [#f0033_2]_.
+
+D'altra parte il Lefèvre dichiara esplicitamente che egli ad un'edizione delle opere del Cusano era stato spinto da moltissimi, che di ciò l'avevano pregato: primo fra questi dal vescovo stesso Briçonnet, a cui l'edizione è dedicata.
+
+Già abbiamo detto che il Lefèvre ebbe sott'occhio l'edizione di Germania: l'ordine però in cui si seguono le diverse opere del Cusano è precisamente quello dell'edizione italiana di Corte Maggiore; può darsi perciò che quegli abbia conosciuto e adoperato anche qualche
+
+.. [#f0033_1] La lettera del Foscarini è nelle *Opere* del Galilei, edizione nazionale, XII, p. 215.
+.. [#f0033_2] « *Utinam in manus meas commentarii Cusani pervenissent* », dice il Calcagnini (1479-1541) nel suo piccolo trattato *De perenni motu terrae*, in cui si legge anche quell'elogio del Cusano, che abbiamo riportato: Caelii Calcagnini, *Opera aliquot*, Basileae, 1544, p. 395.

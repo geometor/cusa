@@ -1,0 +1,31 @@
+:folio: 0118
+:page: 70
+:book: II
+:section: liber_ii/cap_02
+:language: la
+
+invidia\ [#f0118_1]_, non potest esse diminutum ut tale communicare.
+Non habet igitur creatura, quae ab esse est, omne id quod
+est; corruptibilitatem, divisibilitatem, imperfectionem, diversitatem,
+pluralitatem et coetera huiusmodi a maximo aeterno,
+indivisibili, perfectissimo, indistincto, uno, neque ab aliqua
+causa positiva\ [#f0118_2]_. Sicut enim linea infinita est rectitudo infinita,
+quae est causa omnis esse linealis, linea vero curva,
+in hoc quod linea, ab infinita est, in hoc quod curva, non ab
+infinita est, sed curvitas sequitur finitatem, quoniam ex eo
+curva, quia non maxima (si enim maxima esset, curva non
+esset, ut superius esset ostensum), ita quidem contingit rebus,
+quoniam maximum\ [#f0118_a]_ esse non possunt, ut\ [#f0118_b]_ sint diminuta,
+altera, distincta et coetera huiusmodi, quae quidem causam
+non habent. Habet igitur creatura a Deo, ut sit una, discreta et
+connexa universo, et quanto magis una, tanto Deo similior\ [#f0118_3]_.
+
+.. [#f0118_a] A: *maximum*; B, C: *ab maximo*.
+
+.. [#f0118_b] A: *sint*; B, C: *sunt*.
+
+.. [#f0118_1] Cfr. PLATONE, *Tim.*, 29 E, ARISTOTELE, *Metaph.*, I, 2, 10 e BOEZIO, *De cons. philos.*, III, 9.
+
+.. [#f0118_2] Il problema dei rapporti tra l'uno ed i molti, tra creatore e creature, riguardo specialmente alla corruttibilità, pluralità, imperfezione, divisibilità di queste in contrapposto all'incorruttibilità, unità, perfezione, inscindibilità di quello, è stato per il Cusano uno dei più acri e dei più tormentosi (v. più avanti, in questo stesso capo del *De docta ignorantia*). Cfr. specialmente *De genesi* (p. 219), *De mente*, III, 6; *De ludo globi*, II (p. 229); *De beryllo*, 16; e *De venatione sapientiae*, 7.
+
+.. [#f0118_3] Questo motivo del rapporto tra maggior unità e maggior perfezione ricompare anche nel *De coniecturis* a proposito della perfezione maggiore dell'intelletto, in confronto di quella della ragione, per il fatto appunto del suo maggior potere di ascensione verso l'unità prima assoluta: « Dum intellectus res abstractius extra omnem rationis alteritatem in sua simplici intellectuali natura intuetur, eas extra ipsa phantasmata in claritate veritatis amplectitur. Intellectus enim alteritas est infinitae unitatis; quanto igitur ipse intellectus a sua alteritate se altius abstrahit, ut in unitate simplicissima plus ascendere queat, tanto perfectior altiorque existit. Nam cum omnis alteritas non nisi in unitate attingibilis est, non potest intellectus seipsum, qui alteritas est, cum non sit divinus absolutissimus intellectus, sed humanus, nisi in ipsa divinissima unitate uti est, intueri » (*De coniect.*, II, 16, p. 115).

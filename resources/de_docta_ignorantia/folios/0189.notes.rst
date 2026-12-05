@@ -1,0 +1,18 @@
+Folio 0189 Notes (p. 141)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``141`` (top right); running header ``LIBER III`` (centered). Chapter transition folio: concludes *Liber III, Cap. VI* (lines 1–9) and opens *Cap. VII* (centered ``CAP. VII`` without final period, one-line rubric, lines 12–26).
+- **Print Condition**: Clean, crisp recto.
+- **Editorial / Orthographic Notes**:
+  - Notable Rotta 1913 readings preserved diplomatically: ``charitas et humanitas`` (lines 1–2, for ``caritas et humilitas``), ``fit`` (line 5, for ``erit``), ``citra mortem, quoniam`` (line 15, for ``praeter mortem; quomodo``), ``templum`` (line 23, for ``triumphum``), and ``traduci`` (line 23, for ``transduci``).
+  - Continues sentence from folio ``0188`` (``ac quod in | homine perfectissimo...``); Cap. VII paragraph ends cleanly at ``incorruptibile.``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``26`` in left margin (with ``11`` beside Cap. VII heading).
+  - Strikes ``h`` in ``charitas`` (line 1); corrects ``humanitas`` -> ``humilitas`` (line 2); marks ``fit. Coincidunt`` with ``!`` in right margin (line 5); strikes ``supreme`` (line 7) and replaces ``de`` with ``in`` (line 8).
+  - Cap. VII: replaces ``citra`` with ``praeter`` and strikes ``quoniam`` (line 15, right margin ``Quomodo`` beside line 22); paragraph bracket ``[`` before ``Quoniam`` (line 20); notes ``V et`` below lines 25–26; bottom margin collation readings ``triumphum`` (for ``templum``) and ``transduci`` (for ``traduci``).
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``virtuosi`` (line 7): ``A: virtuosi; B, C: studiosi.``
+  - ``(1)`` on Cap. VII rubric: ``L'interpretazione data dal Cusano in questo capo del mistero della risurrezione è stata poi da lui ripresa nell'Excitationes in un sermone del libro VI (p. 477).``
+  - ``(2)`` on ``veritas`` (line 18): ``Cfr. LUCA, XXIV, 24-25.``
+- **Diagrams**: None.

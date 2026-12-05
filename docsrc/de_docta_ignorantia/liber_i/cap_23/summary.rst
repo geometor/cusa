@@ -4,7 +4,10 @@
 :title: Transsumption of the Infinite Sphere to the Actual Existence of God — Summary
 :canonical_id: DI I.23
 :original_id: DI I.23
-:folio: DI I.23 (1440)
+:excerpt: Transsumes the infinite sphere—where length, breadth, and depth concur in the center—into the actual existence of God as the supreme actuality and rest of all cosmic motions.
+:folio: 0100
+:folios: 0100, 0101, 0102
+:page: 52
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _cap_23-summary:
@@ -28,4 +31,3 @@ II. Interactive Diagram Guide (`cusa_line_unfolding_sphere.svg`)
 ----------------------------------------------------------------
 
 - Semicircle :g:`B`–:g:`D` and orthogonal meridian circles model the three-dimensional spherical unfolding whose center, diameter, and surface coincide in God.
-

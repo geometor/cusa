@@ -1,0 +1,36 @@
+:folio: 0100
+:page: 52
+:book: I
+:section: liber_i/cap_22
+:language: la
+
+necesse est Deum providisse, quae providit, quia eius providentia
+est necessaria et immutabilis; licet etiam oppositum
+eius providere potuit quod providit, nam posita complicatione,
+non ponitur res complicata, sed posita explicatione
+ponitur complicatio: nam, licet cras possim\ [#f0100_a]_ legere vel non
+legere, quodcumque fecero, providentiam non evado, quae
+contraria complectitur; unde quidquid fecero, secundum Dei
+providentiam eveniet.
+
+Et ita patet quomodo per praemissa, quae nos docent
+maximum omnem anteire oppositionem, quoniam omnia qualitercunque
+complectitur et complicat, quid de providentia
+Dei et aliis consimilibus verum sit appraehendimus.
+
+CAP. XXIII. Transumptio sphaerae infinitae ad actualem existentiam Dei\ [#f0100_1]_.
+------------------------------------------------------------------------------------
+
+Convenit adhuc pauca quaedam circa sphaeram infinitam
+speculari. Reperimus in infinita sphaera tres lineas maximas
+longitudinis, latitudinis et profunditatis in centro concurrere.
+Sed centrum maximae sphaerae aequatur diametro et circumferentiae.
+Igitur illis tribus lineis infinita sphaera aequatur
+diametro et circumferentiae. Igitur illis tribus lineis infinita
+sphaera aequatur centro; immo centrum est omnia illa, scilicet
+longitudo, latitudo et profunditas; erit itaque maximum
+simplicissime atque infinite, et omnis longitudo, latitudo et
+
+.. [#f0100_a] A: *possum*; B, C: *possim*.
+
+.. [#f0100_1] Per capire meglio il riferimento che il Cusano fa in questo capo della nozione di sfera infinita all'esistenza di Dio, ed in genere tutti i di lui riferimenti di entità matematiche ad entità metafisiche, oltre ad avere sott'occhio quello che egli dice dal lato gnoseologico a proposito di apprensione sensibile ed intellettuale delle figure matematiche in genere e della sfera in ispecie nel *De coniecturis* (specialmente lib. II, cap. 16), è uopo leggere anche il suo *Complementum theologicum*.

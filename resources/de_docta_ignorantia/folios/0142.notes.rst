@@ -1,0 +1,13 @@
+Archival Notes — Folio 0142 (p. 94)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``94`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. VIII (*De possibilitate sive materia universi*). Continues from p. 93 and runs over to p. 95 (``ut falso voluit``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved the 1913 misprint ``datam`` (line 6, for *doctam*), and printed orthography ``authorum`` (line 10), ``nunquam`` (line 13), ``aliquod`` (line 14), ``quemcunque`` (line 22), ``coincidit`` (line 34).
+- **Rotta Apparatus & Commentary**: None on this page.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: vertical bar (lines 1–5), double bar ``||`` (lines 6–8, 28–30), angle mark ``L`` (line 19).
+  - Right margin: pencil line numbering (2–36) and double bar ``||`` (lines 4–5).
+  - Interlinear/text pencil markings: corrects ``datam`` to ``doctam`` (line 6), ``authorum`` to ``auctorum`` (line 10), ``possibile`` to ``possibilis`` and ``nunquam`` to ``numquam`` (line 13), strikes out ``per se`` (line 14), ``possint`` to ``possunt`` (line 16), ``coincidit`` to ``coincidunt`` (line 34); extensive underlines throughout.
+- **Diagrams**: None.

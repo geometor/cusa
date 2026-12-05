@@ -1,0 +1,19 @@
+Folio 0058 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 10 (McGill Klibansky copy).
+- **Sections**: Transitions mid-page from conclusion of ``liber_i/cap_04`` (*CAP. IV*) to opening of ``liber_i/cap_05`` (*CAP. V. Maximum est unum.*).
+- **Running Header**: ``10`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``maxi-mitas``, ``ne-quit``, ``incompraehensi-biliter``, ``au-tem``, ``sim-plicitate``, ``incomprae-hensibiliter``, ``admit-tunt``.
+- **Orthographic & Punctuation Preservation**: ``incompraehensibiliter`` (twice) and ``nequit; Sublato`` (printed semicolon before capitalized ``Sublato``) preserved verbatim.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``esset``): *A: foret; B, C: esset.*
+  - ``b)`` (on ``absolutae``): *A: absolute; B, C: absolutae.*
+  - ``c)`` (on ``complectantur``): *A: complectantur; B, C: complectamur.*
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: ``foret`` above ``esset``; left margin ``quod`` beside line 1, vertical bar beside lines 12–14, collation insertions ``V pariter`` and ``V quadam proportione`` for Cap. V, and ``illorum omnium V`` above Cap. V.
+  - Right margin: even line numbers ``2``–``30``.
+  - Above ``CAP. V``: ``Capitulum``.
+  - Below apparatus & bottom margin: ``d) M : fiunt`` (for ``sunt``) and emphatic refutation of Rotta's apparatus note ``c)``: ``falsch! B, C complectantur ! Lüge``.
+- **Diagrams**: None.

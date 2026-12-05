@@ -1,0 +1,21 @@
+Folio 0066 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 18 (McGill Klibansky copy).
+- **Sections**: Complete ``liber_i/cap_08`` (*CAP. VIII. De generatione aeterna.*) and opening of ``liber_i/cap_09`` (*CAP. IX. De connexionis aeterna processione.*; breaks mid-sentence onto folio 0067).
+- **Running Header**: ``18`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress; dense source-critical pencil notes by Klibansky across all four margins.
+- **Line-Break Hyphenations Joined**: ``aequa-litas``, ``Ae-qualitas``, ``multiplica-vero``, ``terna-rium``, ``uni-tatis``, ``repetitio-nis``.
+- **Orthographic & Greek Preservation**: Greek ``ὄν`` (U+1F44 U+03BD) in ``ab ὄν graeco vocabulo`` and ``exsistendi`` preserved verbatim from 1913 print.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``vocabulo``): *A: quasi.... ab..... graeco.*
+  - ``b)`` (on ``entitas``): *In A manca tutto il periodo, che è necessario perchè esplicativo del rapporto tra unitas ed entitas.*
+  - ``c)`` (on ``quod``): *Manca il quod in A.*
+  - ``d)`` (on ``repetitionis``): *A, B, C: ab utroque est repetitionis.*
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: extended quotation from John of Salisbury, *De septem septenis* VII (PL 199, 961 B) on *unitas*, *aequalitas*, *connexio* and Augustine.
+  - Left margin: parallel passages from Thierry of Chartres (*Librum hunc* p. 10, p. 13, p. 12: *Dicitur autem entitas essentia ipsa, quae forma essendi est et vere Deus...*).
+  - Between Cap. VIII and Cap. IX: quotation from *Librum hunc* p. 11 on *unitas quasi ontitas ab on graeco vocabulo*.
+  - Right margin: even line numbers ``2``–``28``.
+  - Bottom margin: German theological note on Thomas Aquinas (*Thomas stellt Unmöglichkeit eines Vernunftbeweises für die Trinität fest! [Jansen 129] Nullo modo potest demonstrative probari Deum esse trinum et unum. In Boeth. de Trinitate q. 1, a. 1-4; q. 1 a. 4c*).
+- **Diagrams**: None.

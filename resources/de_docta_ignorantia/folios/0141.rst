@@ -1,0 +1,19 @@
+:folio: 0141
+:page: 93
+:book: Liber II
+:section: liber_ii/cap_08
+:language: la
+
+stirpem\ [#f0141_a]_ vegetabilem dixerunt, ita quod, cum anima mundi possibilitati immiscetur, vegetabilitas illa informis in actu vegetativa anima\ [#f0141_b]_ perducitur ex motu ab anima mundi descendente et ex motu possibilitatis sive vegetabilitatis. Ex quo affirmarunt ipsam informitatem quasi materiam formarum, quae per sensitivam, rationalem et intellectualem formatur, ut sit actu.
+
+Unde Hermes\ [#f0141_1]_ aiebat ὕλην esse corporum nutricem et illam informitatem nutricem animarum; et ex nostris quidam aiebant Chaos mundum naturaliter praecessisse, et fuisse rerum possibilitatem, in quo ille informis spiritus fuit, in quo omnes animae sunt possibiliter. —
+
+Unde aiebant veteres Stoici formas omnes in possibilitate actu esse, sed latitare, et per sublationem tegumenti apparere, quemadmodum si coclear ex ligno fit per ablationem partium tantum.
+
+Peripatetici vero solum possibiliter formas in materia esse dicebant, et per efficientem educi. Unde istud verius est, quod\ [#f0141_c]_ scilicet formae non solum sunt ex possibilitate, sed efficiente. Qui enim tollit ex ligno partes, ut fiat ex ligno statua, addit de forma. Et hoc quidem manifestum est; namque quod ex lapide non potest fieri arca per artificem, defectus est materiae, et quod\ [#f0141_d]_ quis alius ab artifice ex ligno eam efficere nequit, defectus est in efficiente. Requiritur igitur materia et efficiens. Et hinc formae quodammodo possibiliter sunt in materia, quae ad actum, secundum convenientiam efficientis, deducuntur. Sic in possibilitate absoluta universitatem rerum possibiliter dixerunt; et est ipsa possibilitas absoluta, interminata et infinita propter carentiam formae et aptitudinem ad omnes, ut possibilitas figurandi ceram in leonis aut leporis figuram, aut alterius cuiuscumque interminata
+
+.. [#f0141_a] *Apparatus (Rotta 1913, a)*: B: *stirpeam*.
+.. [#f0141_b] *Apparatus (Rotta 1913, b)*: A, B, C: *vegetativam animam*.
+.. [#f0141_c] *Apparatus (Rotta 1913, c)*: A, B: *quod*; C: *quae*.
+.. [#f0141_d] *Apparatus (Rotta 1913, d)*: A, B: *quod*; C: *quae*.
+.. [#f0141_1] Il Cusano si riferisce al lib. X di Ermete Trimegisto, in cui appunto si tratta dell'ὕλη (ed. cit., p. 20 bis).

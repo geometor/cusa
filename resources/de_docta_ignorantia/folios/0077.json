@@ -1,0 +1,54 @@
+{
+  "folio": "0077",
+  "printed_page": 29,
+  "page": "29",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Rotta 1913 (Bari: Laterza)",
+  "language": "la",
+  "book": "I",
+  "section": "liber_i/cap_13",
+  "sections_present": [
+    "liber_i/cap_13"
+  ],
+  "title": "CAP. XIII. De passionibus lineae maximae et infinitae.",
+  "running_header": "LIBER I",
+  "signature": null,
+  "status": "ok",
+  "kind": "body",
+  "has_diagram": true,
+  "has_klibansky_marginalia": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0077.g1.png",
+      "svg_file": "",
+      "bbox": [
+        804,
+        755,
+        404,
+        422
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "caption": "Circle with center a, radii a b and a c, and opposite point d on the circumference",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "file": "0077.g2.png",
+      "svg_file": "",
+      "bbox": [
+        775,
+        1328,
+        425,
+        252
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "caption": "Semicircle on diameter d a b rotated to generate a sphere",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

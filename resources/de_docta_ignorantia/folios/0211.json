@@ -1,0 +1,25 @@
+{
+  "folio": "0211",
+  "printed_page": 163,
+  "page_printed": true,
+  "running_header": "LIBER III",
+  "book": "III",
+  "section": "liber_iii/cap_12",
+  "sections_present": [
+    "liber_iii/cap_12"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0211_1",
+      "marker": "(1)",
+      "text": "A spiegazione di queste parole, giova riscontrare un passo del De filiatione Dei, in cui in modo efficace si mettono in luce i rapporti tra Dio e l'intelletto puro (l'espressione è del Cusano stesso, De fil. Dei, p. 123): «Sicut Deus ipse est actualis rerum omnium essentia, ita et intellectus separatus et in se vivaciter et convertive unitus, viva est Dei similitudo. Unde ubi Deus est ipsa rerum omnium essentia, ita et intellectus Dei similitudo rerum omnium similitudo. Cognitio autem",
+      "continues_on": "0212"
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

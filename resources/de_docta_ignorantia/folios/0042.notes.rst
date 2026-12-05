@@ -1,0 +1,10 @@
+Folio 0042 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXXVIII``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Continues the final sentence of folio 0041 (``...il suo cuore, mentre / il resto...``); final sentence (``...del quale pure``) continues onto folio 0043.
+- **Typography & Textual notes**: Printed ``una Laudatorium`` (sic for ``un Laudatorium``) preserved verbatim. ``XVI``, ``XV`` (body) and ``MARX``, ``II``, ``III`` (footnotes) are set in small capitals.
+- **Marginalia**: Emphatic pencil marks by Raymond Klibansky in the outer left margin:
+  - ``!`` beside ``Nessuno dei tre manoscritti è di mano del Cusano`` (line 3).
+  - Heavy ``! || ! ||`` beside Rotta's claim that Codex Cusanus 218 has no real value for a critical edition of *De docta ignorantia* because it allegedly coincides perfectly with the 1514 Paris edition.

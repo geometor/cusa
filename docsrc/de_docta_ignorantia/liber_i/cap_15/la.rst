@@ -4,7 +4,10 @@
 :title: That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding — Latin (1440 / 1514–1913)
 :canonical_id: DI I.15
 :original_id: DI I.15
-:folio: DI I.15 (1440)
+:excerpt: Sweeps an infinite radius to prove that the infinite triangle's arc-chord is simultaneously the complete circumference of the maximal circle and, by revolution, the infinite sphere.
+:folio: 0079
+:folios: 0079, 0080
+:page: 31
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _cap_15-la:
@@ -13,7 +16,7 @@
 That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding — Latin (1440 / 1514–1913)
 =======================================================================================================
 
-.. rubric:: Textus Latinus Collatis Editionibus Parisiensi (1514), Basileensi (1565) et Rottae (1913) · DI I.15 (1440)
+.. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 31–32) · DI I.15 (1440)
 
 .. picture:: /_static/figures/cusa_mobius_inversion.svg
    :alt: That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding
@@ -21,25 +24,20 @@ That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding —
 
 .. _di-bk1-ch15-la:
 
-Liber I, Capitulum XV — Quod ille triangulus sit circulus et sphaera
---------------------------------------------------------------------
+CAP. XV. Quod ille triangulus sit circulus.
+-------------------------------------------
 
-*h I, nn. 40–41 · Paris 1514 fol. 6r · Rotta 1913 pp. 31–32*
+*Paolo Rotta (Bari: Laterza, 1913), pp. 31–32 · folios 0079–0080*
 
-.. _cusa-la-di-i-15-s-1:
+Deinde clarius videbitur triangulum esse circulum. Nam ponatur quod sit triangulus *a b c* creatus per positionem, per circumductionem lineae *a b* quousque *b* veniat in *c*, *a* fixo remanente; non habet dubium, quando linea *a b* esset infinita et penitus circumduceretur *b* quousque rediret ad initium, circulum maximu creari, cuius *b c* est portio; et quia est portio arcus infiniti, tunc est linea recta *b c*,
 
-.. folio:: DI I.15 §1
+.. figure:: 0079.g2.png
+   :class: archival-plate
+   :alt: Circular sector a b c swept by rotating radius a b about apex a to point c
 
-Deinde clarius videbitur triangulum esse circulum. Nam sit triangulus abc causatus per positionem, per circumductionem lineae ab, quousque b venit in c, a fixo remanente: Non habet dubium, quando linea ab esset infinita et penitus circumduceretur b, quousque rediret ad initium, circulum maximum causari, cuius bc est portio. Et quia est portio arcus infiniti, tunc est linea recta bc. Et quoniam omnis pars infiniti est infinita, igitur bc non est minor integro arcu circumferentiae infinitae. Erit igitur bc non tantum portio, sed completissima circumferentia. Quare necessarium est triangulum abc esse circulum maximum.
+   Circular sector *a b c* swept by rotating line *a b* around fixed
+   point *a* to point *c* (Rotta 1913, p. 31).
 
-.. _cusa-la-di-i-15-s-2:
+et quoniam omnis pars infiniti est infinita, igitur *b c* non est minor integra ambitu circumferentiae infinitae; erit igitur *b c* non tantum portio, sed completissima circumferentia. Quare necessarium est triangulum *a b c* esse circulum maximum; et quia *b c* circumferentia est linea recta, non erit maior *a b* infinita, cum infinito non sit maius; nec sunt duae lineae, quia duo infinita esse non possunt. Quare linea infinita, quae est triangulus, est etiam circulus, quod fuit propositum.
 
-.. folio:: DI I.15 §2
-
-Et quia bc circumferentia est linea recta, non est maior ab infinitae, cum infinito non sit maius. Nec sunt duae lineae, quia duo infinita esse non possunt. Quare linea infinita, quae est triangulus, est etiam circulus. Quod fuit propositum.
-
-.. _cusa-la-di-i-15-s-3:
-
-.. folio:: DI I.15 §3
-
-Adhuc, quod linea infinita sit sphaera, ita manifestissimum fit: Linea ab est circumferentia maximi circuli, – immo et circulus, ut iam probatum est; et est in triangulo de b ducta in c, ut supra dictum est. Sed bc est infinita linea, ut etiam statim probatum est. Quare ab rediit in c, supra se reditione completa. Et quando hoc est, sequitur sphaeram necessario exortam ex tali revolutione circuli supra se. Et quia supra probatum est abc esse circulum, triangulum et lineam, habemus nunc probatum esse etiam sphaeram. Et ista sunt, quae investigare proposuimus.
+Adhuc quod linea infinita sit sphaera, ita manifestum est: linea *a b* est circumferentia maximi circuli, immo et circulus, ut iam probatum est; et est in triangulo de *b* ducta in *c*, ut supra dictum est; sed *b c* est infinita linea, ut etiam statim probatum est. Quare *a b* rediit in *c*, supra se reditione completa, et quando hoc est, sequitur sphaeram necessario exortam esse ex tali revolutione circuli supra se; et quia supra probatum est *a b c* esse circulum, triangulum et lineam, habemus nunc probatum esse etiam sphaeram. Et ista sunt quae investigare proposuimus.

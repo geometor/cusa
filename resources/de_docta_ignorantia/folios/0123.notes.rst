@@ -1,0 +1,31 @@
+Archival Notes — Folio 0123 (p. 75)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 75.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER II`` (centered) | ``75`` (top right).
+- **Section**: Liber II, Cap. III (continuing from fol. 0122 / p. 74; continues onto fol. 0124 / p. 76).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip impression at top edge.
+- Mid-page hyphenations joined in transcription: ``repe-ritur``, ``quan-titatis``, ``ubi-cunque``, ``tem-pore``.
+- Line 3 prints semicolon before capital ``Et`` (``omnium; Et``); preserved verbatim.
+- At the foot of the page, Rotta's note (2) from p. 74 completes (``possit id quod est ...``), preserving Rotta's verbatim typos ``esse at cognosci`` and ``multitudinis e complicationem``; line-initial continuation guillemets ``«`` are omitted in reflowed prose.
+- Sentence at bottom of page (``et illa``) continues onto fol. 0124 (p. 76).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``20`` penciled in right margin; ``L`` in right margin opposite line 12.
+- Line 1: ``h`` above ``Hoc``, ``ur`` crossed in ``dicitur``, ``N`` and ``tantum`` above ``non solum``.
+- Line 5: ``V in`` above ``respectu``; line 6–7: ``V ipsam`` in left margin; ``7 nd`` in right margin.
+- Lines 9–10: ``est`` crossed out on line 9; caret after ``ipsa`` with ``V est`` in right margin.
+- Line 15: ``, praeteritum`` altered to ``. Praeteritum``.
+- Bottom margin: German thematic heading ``Zeitbegriff!`` with long line pointing up to line 18.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- No textual variant apparatus on this page.
+- Continuation of p. 74, note (2) finishes the long quotation from *De ludo globi* lib. II, p. 231.

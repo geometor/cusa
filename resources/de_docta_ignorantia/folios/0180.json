@@ -1,0 +1,34 @@
+{
+  "folio": "0180",
+  "printed_page": 132,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_04",
+  "sections_present": [
+    "liber_iii/cap_04"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0180_1",
+      "marker": "a)",
+      "text": "A: perhibentes qui; B, C: perhibentibus etiam iis, qui."
+    },
+    {
+      "id": "f0180_2",
+      "marker": "(1)",
+      "text": "Cfr. PAOLO, Ad Coloss., I, 14-20."
+    },
+    {
+      "id": "f0180_3",
+      "marker": "b)",
+      "text": "A: quia in ipso complicavit omnem plenitudinem inhabitare, et per eum ratiocinari omnia in ipsum."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

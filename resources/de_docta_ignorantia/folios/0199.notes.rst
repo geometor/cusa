@@ -1,0 +1,15 @@
+Folio 0199 Notes (p. 151)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``151`` (top right); running header ``LIBER III`` (centered). Chapter transition folio: concludes *Liber III, Cap. IX* (lines 1–21) and opens *Cap. X* (centered ``CAP. X`` without final period, one-line rubric, lines 23–30).
+- **Print Condition**: Clean recto; minor ink speck on ``enim`` (line 1) and ``motum`` (line 25).
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``charitas`` / ``charitatem`` (lines 5, 6), ``virtutem`` (line 9, for ``veritatem``), ``subiiciemus`` (lines 20–21), lowercase ``verbo`` (lines 28, 29), and ``quicquam`` (line 30). Footnote ``a)`` omits a semicolon after ``subiiciam``. All preserved diplomatically.
+  - Sentence breaks across to folio ``0200`` after ``quicquam interest, sed``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``30`` in right margin.
+  - Strikes ``est`` (line 4), ``h`` in ``charitas`` / ``charitatem`` (lines 5–6); paragraph bracket ``[`` before ``Sicut`` (line 8); strikes ``virtutem`` with left-margin ``- verita`` (line 9) and changes ``Christo; et`` -> ``Christo. Et``; underlines ``habere Deum`` (line 13); marks ``subiiciemus`` -> ``subiciam`` (lines 20–21); capitalizes ``Verbo`` (lines 28–29); writes ``d`` over ``c`` in ``quicquam`` (line 30); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``subiiciemus`` (line 21): ``A: subiiciam B, C: subiiciemus.``
+- **Diagrams**: None.

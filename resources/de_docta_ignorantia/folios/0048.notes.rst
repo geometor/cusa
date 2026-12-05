@@ -1,0 +1,9 @@
+Folio 0048 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XLIV``; running header ``DE DOCTA IGNORANTIA``.
+- **Description**: Concluding page of Paolo Rotta's *Prefazione*, thanking Giovanni Gentile and signed ``Roma, febbraio 1913. / PAOLO ROTTA.`` (signature set in small capitals, right-aligned).
+- **Marginalia**:
+  - Faint vertical pencil stroke in the left margin beside the thanks to Giovanni Gentile (lines 2–3).
+  - Extensive handwritten pencil sketches and notes by Raymond Klibansky filling the blank lower two-thirds of the leaf: two small schematic square/crossed-diagonal diagrams, logical notations ``A``, ``A``, ``Non A``, and several inverted (upside-down) German/Latin reading notes (mentioning ``Thomas v. Aquin``, ``Rotta``, etc.). Excluded from the printed ``graphics`` manifest.

@@ -1,0 +1,40 @@
+:folio: 0067
+:page: 19
+:book: I
+:section: liber_i/cap_09
+:title: CAP. IX. De connexionis aeterna processione.
+:language: la
+
+unitatis ipsius unitio. Dicitur autem processio quasi quaedam ab altero
+in alterum extensio, quemadmodum, cum duo sunt aequalia, tunc quaedam ab
+uno in alterum quasi extenditur aequalitas, quae illa coniungat
+quodammodo et connectat; merito ergo dicitur ab unitate et aequalitate
+unitatis connexio procedere; neque enim connexio unius tantum est, sed
+ab unitate in aequalitatem unitas procedit, et ab unitatis aequalitate
+in unitionem. Merito igitur ab utroque procedere dicitur eo, quod ab
+altero in alterum quasi extenditur.
+
+Sed nec ab unitate nec ab unitatis aequalitate gigni dicimus
+connexionem, quoniam neque ab unitate per repetitionem fit, neque per
+multiplicationem; et quamvis ab unitate gignatur unitatis aequalitas et
+ab utraque connexio procedat, unum tamen et idem est unitas et unitatis
+aequalitas et connexio procedens ab utraque, velut si de eodem dicatur:
+hoc, id, idem. Hoc ipsum quod dicitur id ad primum refertur; quod vero
+dicitur idem relatum connectit et coniungit ad primum. Si igitur ab hoc
+pronomine, quod est id, formatum esset hoc vocabulum quod est
+iditas\ [#f0067_1]_, ut sic dicere possemus: unitas, iditas, identitas,
+ita ut relationem quidem faceret iditas ad unitatem, identitas vero
+iditatis et unitatis designaret connexionem, satis propinque trinitati
+convenirent. Quod autem sanctissimi nostri doctores unitatem vocarunt
+Patrem, aequalitatem Filium, et connexionem Spiritum
+Sanctum\ [#f0067_2]_, hoc propter quandam similitudinem
+
+.. [#f0067_1] Con tale nozione dell'*iditas* cfr. il principio del
+   dialogo *De genesi*, dove si parla dell'*idem* in quanto *est
+   diversorum causa* (p. 127).
+
+.. [#f0067_2] Tra i dottori, a cui accenna il Cusano, possiamo annoverare
+   S. Agostino, che di *unitas* ed *aequalitas* parla nel *De vera
+   religione*, cap. 30, e nel *De trinitate*, I, 4; S. Bonaventura, che
+   a lungo parla di *nexus* nel Commento alle Sentenze; S. Tommaso, che
+   di *aequalitas* fa menzione (*Summa*, 1, I, 11, 42).

@@ -1,0 +1,46 @@
+:folio: 0117
+:page: 69
+:book: II
+:section: liber_ii/cap_01
+:language: la
+
+absolute maximum est negative infinitum, quare solum illud
+est id, quod esse potest omni potentia. Universum vero cum
+omnia complectetur, quae\ [#f0117_a]_ Deus non sunt, non potest esse
+negative infinitum, licet sit sine termino et ita privative
+infinitum; et hac consideratione nec finitum nec infinitum est.
+Non enim potest esse maius quam est; hoc quidem ex defectu
+evenit; possibilitas enim sive materia ultra se non ostendit.
+Nam non est aliud dicere universum posse semper actu esse
+maius quam dicere « posse esse » transire « in actu infinitum
+esse », quod est impossibile, cum infinite actualitas, quae est
+absoluta aeternitas, ex posse oriri nequeat, quae est actu
+omnis essendi possibilitas. Quare licet in respectu infinitae
+Dei potentiae, quae est interminabilis, universum posset esse
+maius, tamen, resistente possibilitate essendi, aut materia,
+quae in infinitum non est actu extensibilis, universum maius
+esse nequit, et ita interminatum, cum actu maius eo dabile non
+sit ad quod terminetur, et sit privative infinitum. Ipsum autem
+non est actu nisi contracte, ut sit meliore quidem modo,
+quo suae naturae patitur conditio. Est enim creatura, quae
+necessario est, ab esse divino simpliciter absoluto, prout consequenter
+in docta ignorantia, quanto clarius et simplicius
+fierit poterit, quam brevissime sumus\ [#f0117_b]_ ostensuri.
+
+CAP. II. Quomodo\ [#f0117_c]_ esse creaturae sit intelligibiliter ab esse primi.
+--------------------------------------------------------------------------------
+
+Docuit nos sacra ignorantia in prioribus nihil a se esse nisi
+maximum simpliciter, ubi a se, in se, per se omnia\ [#f0117_d]_ idem
+sunt, ipsum scilicet absolutum esse; necesseque esse omne
+quod est, id quod est in quantum est ab ipso esse; quomodo
+enim id, quod a se non est, aliter esse posset quam ab aeterno
+esse? Quoniam autem ipsum maximum procul est ab omni
+
+.. [#f0117_a] A: *quae*; B, C: *quod*.
+
+.. [#f0117_b] A: *erimus*; B, C: *sumus*.
+
+.. [#f0117_c] A: *quod*; B: *quo modo*; C: *quae*.
+
+.. [#f0117_d] manca l'*omnia* in A, B, C.

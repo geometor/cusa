@@ -1,0 +1,15 @@
+Archival Notes — Folio 0145 (p. 97)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``97`` (recto); running header ``LIBER II``; bottom quire signature ``CUSANO. 7``.
+- **Section**: Continuation of Liber II, Cap. IX (*De anima sive forma Universi*). Continues from p. 96 and runs over to p. 98 (``Unde in``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Note a clear printing transposition in Rotta's 1913 apparatus: in the body text ``b)`` sits at ``idest`` (line 15) and ``c)`` sits at ``solum`` (line 23), whereas at the foot of the page note ``b)`` discusses ``solum`` vs. ``non`` and note ``c)`` discusses ``idest`` vs. ``actu``. Preserved diplomatically as printed, along with ``idest`` (lines 6, 15), ``adiicientes`` (line 21), and ``imaginazione`` in apparatus ``b)``.
+- **Rotta Apparatus & Commentary**: Three textual apparatus notes (``a``, ``b``, ``c``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``cf. Straßburger Timaios-Exzerpt!`` (or ``Shaftesbury`` / ``Strassburger``) and faint ``possibilitas u. materia``.
+  - Left margin: double vertical bar ``||`` beside lines 19–21.
+  - Right margin: pencil line numbering (2–30), ``Chalcid.`` (faint, line 11), ``iste`` (line 16), angle mark ``L`` (line 25).
+  - Interlinear/text pencil markings: restores A/B/C reading ``explicationem temporalem`` (lines 6–7), ``quae`` over ``qui`` (line 10), ``actu`` over ``idest`` (line 15), ``ob`` over ``ad`` in ``adumbratione`` (line 21), strikes one ``i`` in ``adiicientes`` (line 21), ``non`` over ``solum`` (line 23), ``tatur`` over ``gitur`` in ``attingitur`` (line 25).
+  - Bottom margin: ``Weltseele - Hl. Geist: Abaelard (cf. Augustin Confess.)`` and ``cf. auch Joh. Saresb. Metal. IV 17 (col. 926)``.
+- **Diagrams**: None.

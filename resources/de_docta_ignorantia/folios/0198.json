@@ -1,0 +1,24 @@
+{
+  "folio": "0198",
+  "printed_page": 150,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_09",
+  "sections_present": [
+    "liber_iii/cap_09"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0198_1",
+      "marker": "a)",
+      "text": "A: Virtutes enim sunt aeterna iustitia permanet in saeculum saeculi, ita et veritas."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

@@ -1,0 +1,23 @@
+:folio: 0014
+:page: X
+:section: prefazione
+:role: frontmatter
+:language: it
+
+Le altre opere filosofiche del Nostro si sono seguite con quest'ordine:
+
+*De quaerendo Deum*, scritto a Magonza nel 1445, con cui va congiunto il *De dato Patris luminum*, che è dello stesso anno. La seconda operetta è dedicata nel testo ad un *Gerardus Episc. Solonensis*. Già il Fabricio\ [#f0014_1]_, seguito poi dallo Scharpff, che per primo studiò di proposito la cronologia delle opere del Cusano\ [#f0014_2]_, ha proposto di correggere il *Solonensis* in *Salonensis*; nel qual caso si tratterebbe di quel Gerardo dell'ordine dei Minori, che nel 1429 diventò vescovo di Salona, — e non di Salò, come erroneamente credette il Fiorentino\ [#f0014_3]_, — sede suffraganea di Atene\ [#f0014_4]_.
+
+Segue il *De filiatione Dei*, operetta scritta per consiglio di Corrado di Trotenberg, amico del Cusano e canonico di un convento di Münster.
+
+Del 1447, secondo l'opinione del Falckenberg\ [#f0014_5]_, o ancora del 1445, secondo invece lo Scharpff, è il dialogo *De genesi* tra il Cusano e un Corrado, che molto probabilmente è il Corrado stesso, di cui si parla nel *De filiatione Dei*.
+
+Del 1449 è l'\ *Apologia* scritta contro le accuse di panteismo mosse specialmente al *De docta ignorantia* dal teologo Giovanni Venco nella sua opera *Ignota litteratura*\ [#f0014_6]_. L'Erdmann\ [#f0014_7]_ crede l'apologia opera di uno
+
+.. [#f0014_1] Alb. Fabricio, *Bibliotheca latina*, Patavii, 1754, vol. I, p. 438.
+.. [#f0014_2] F\. A. Scharpff, *Der Kardinal und Bischof Nicolaus von Cusa als Reformator*, p. 23.
+.. [#f0014_3] F\. Fiorentino, op. cit., p. 115.
+.. [#f0014_4] Cfr. in proposito: Cor. Eubel, *Hierarchia Catholica Medii Aevi*, Münster, 1898, p. 453.
+.. [#f0014_5] Falckenberg, *Grundzüge der Philosophie des Nicolaus Cusanus*, Breslau, 1880, p. 37.
+.. [#f0014_6] Cfr. in proposito Fabricio, op. cit., p. 439.
+.. [#f0014_7] Erdmann, *Grundriss der Geschichte der Philosophie*, Berlin, 1869, I, p. 444.

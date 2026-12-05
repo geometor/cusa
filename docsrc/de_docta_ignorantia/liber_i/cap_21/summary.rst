@@ -4,7 +4,10 @@
 :title: The Infinite Circle Where Center, Diameter & Circumference Coincide — Summary
 :canonical_id: DI I.21
 :original_id: DI I.21
-:folio: DI I.21 (1440)
+:excerpt: Transsumes the infinite circle in which center, diameter, and circumference coincide identically into circular theology, revealing the Maximum as indivisible origin and perfection of all.
+:folio: 0095
+:folios: 0095, 0096, 0097, 0098
+:page: 47
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _cap_21-summary:
@@ -29,4 +32,3 @@ II. Interactive Diagram Guide (`cusa_line_unfolding_sphere.svg`)
 ----------------------------------------------------------------
 
 - Fixed pivot :g:`A` at :math:`(0, 0)`, diameter :g:`B`–:g:`D`, and bounding circumference illustrate how center, diameter, and periphery coincide in the infinite limit.
-

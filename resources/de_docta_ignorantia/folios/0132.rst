@@ -1,0 +1,17 @@
+:folio: 0132
+:page: 84
+:book: Liber II
+:section: liber_ii/cap_05
+:language: la
+
+corpore autem longo, lato et profundo omnes figuras explicari nemo dubitat. Sunt igitur in linea actu omnes figurae actu ipsa linea, et in triangulo triangulus, et ita de reliquis. Nam omnia in lapide lapis, et in anima vegetativa ipsa anima, et in vita vita, et in sensu sensus, in visu visus, in auditu auditus, in imagine imaginatio, in ratione ratio, in intellectu intellectus, in Deo Deus.
+
+— Et nunc vide, quomodo rerum unitas sive universum est in pluralitate, et e converso pluralitas in unitate. Considera attentius, et videbis quomodo quaelibet res actu existens ex eo quiescit, quia omnia in ipsa sunt ipsa\ [#f0132_a]_ et ipsa in Deo Deus. Mirabilem rerum unitatem, admirandam aequalitatem, et mirabilissimam vides connexionem, ut omnia sint in omnibus. Rerum etiam diversitatem et connexionem in hoc exoriri intelligis\ [#f0132_1]_. Nam, cum quaelibet res actu omnia esse non potuit, quia fuisset Deus, et propterea omnia in quolibet essent eo modo, quo esse possent secundum id, quod est quodlibet; non potuit quodlibet esse consimile per omnia alteri, ut patuit supra; hoc\ [#f0132_b]_ fecit omnia in diversis gradibus esse; sicut et illud esse, quod non potuit simul incorruptibiliter esse, fecit incorruptibiliter in temporali successione esse; ut ita omnia id sint, quod sunt, quoniam aliter\ [#f0132_c]_ et melius esse non potuerunt.
+
+Quiescunt igitur omnia in quolibet, quoniam non posset unus gradus esse sine alio, sicut in membris corporis quodlibet confert cuilibet, et omnia in omnibus continentur\ [#f0132_d]_. Postquam enim oculus non potest esse manus, et pedes, et alia omnia actu, contentatur se esse oculum, et pes pedem; et omnia membra sibi mutuo conferunt, ut quodlibet sit
+
+.. [#f0132_a] *Apparatus (Rotta 1913, a)*: A: *ipsum*; B, C: *ipsa*.
+.. [#f0132_b] *Apparatus (Rotta 1913, b)*: A: *hoc*; B, C: *ab hoc*.
+.. [#f0132_c] *Apparatus (Rotta 1913, c)*: A: *aliter*; B, C: *alter*.
+.. [#f0132_d] *Apparatus (Rotta 1913, d)*: A, B, C: *contentantur*.
+.. [#f0132_1] Anche questo argomento della diversità delle cose, da spiegarsi con la nozione di alterità, ritorna spesso nelle altre opere del Cusano, il quale una dottrina perfettamente identica a quella svolta qui nel *De docta ignorantia* espone nel *De coniecturis*, II, 1.

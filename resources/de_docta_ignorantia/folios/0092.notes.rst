@@ -1,0 +1,36 @@
+Archival Notes — Folio 0092 (p. 44)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 44.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``44`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber I, Cap. XIX (continuing from fol. 0091 / p. 43; continues onto fol. 0093 / p. 45).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``possi-bile``, ``praeve-niendo``, ``distin-ctio``, ``per-sonis``, ``simplicis-sima``, ``trian-guli``, ``qui-libet``.
+- Lines 2, 4, 5, 6 print ``antecedente``, ``tantumque``, ``antecedentes``, and ``et`` (all flagged by Klibansky for emendation); preserved verbatim as printed.
+- Lines 17–18 print ``Ego in Patre, et Pater in me`` letterspaced (*Sperrdruck*) without printed quotation marks.
+- Footnote (1) preserves Rotta's verbatim print, including ``nihil est potest.`` and the comma before ``(p. 252)``; typographical line-initial continuation guillemets ``«`` are omitted in reflowed text.
+- Sentence at bottom of page (``Requirit insuper veritas trianguli,``) continues onto fol. 0093 (p. 45).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2, 4, 6, 8, 10, 12, 14, 16, 18`` penciled in the right margin; double vertical emphasis strokes in top left margin opposite lines 1–3.
+- Line 2: ``r`` added in pencil to ``antecedente`` (``antecedenter``).
+- Line 4: ``tantumque`` crossed out with ``tamquam`` written above.
+- Line 5: ``s`` in ``antecedentes`` corrected in pencil to ``r`` (``antecedenter``).
+- Line 6: ``et`` crossed out with ``quam`` written above.
+- Lines 10–11: ``; nam`` and ``; et`` marked as ``. Nam`` and ``. Et``.
+- Line 13: ``[Absatz]`` in left margin before ``Et ita``; ``s/`` or mark above ``Et``.
+- Line 16: ``numerari`` crossed out and re-entered as ``numerari`` in left margin.
+- Lines 17–18: pencil quotation marks added around ``Ego in Patre, et Pater in me`` with ``Nicht sperren`` in left margin; double vertical bar before ``Requirit`` on line 20.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- No textual variant apparatus on this page.
+- Commentary footnote (1) quotes Cusa's *Liber pius de visione Dei* cap. IX (p. 189) and *De possest* (p. 252) on the *coincidentia oppositorum*.
+- Commentary footnote (2) identifies John 10:38 (Vulgate).

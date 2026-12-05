@@ -1,0 +1,18 @@
+Folio 0209 Notes (p. 161)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``161`` (top right); running header ``LIBER III`` (centered). Quire signature at bottom: ``CUSANO.`` (left) ``11`` (right). Continues *Liber III, Cap. XII* from folio ``0208`` and continues to folio ``0210``.
+- **Print Condition**: Clean, crisp recto.
+- **Editorial / Orthographic Notes**:
+  - Notable Rotta 1913 readings/misprints preserved diplomatically: ``charitas`` / ``charitatem`` (lines 4, 7), ``multa corpora`` (line 13, for ``membra``), ``[nisi]`` printed in square brackets (line 22), ``veritate corpore Christi`` (lines 25–26, misprint for ``corporis``), and ``una Christe humanitas`` (lines 27–28, misprint for ``Christi``).
+  - Continues sentence from folio ``0208`` (``fidem maximam habeat Christi, | attingere ad ipsam...``) and breaks across to folio ``0210`` after ``manum Platonis Platonem``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``32`` in left margin.
+  - Changes ``hominem; nec`` -> ``hominem. Nec`` (line 2); strikes ``h`` in ``charitas`` / ``charitatem`` (lines 4, 7); right-margin insertion ``V enim, !`` after ``Omnes`` (line 6); replaces ``corpora`` with ``membra`` + ``!!`` in right margin (line 13); inserts ``h`` over ``Iesu`` (lines 20, 27); replaces ``[nisi]`` with ``quam`` (line 22); corrects ``corpore`` -> ``corporis`` with ``!`` in right margin (line 26) and ``Christe`` -> ``Christi`` (line 27); underlines ``palmites in vite`` (line 27); corrects ``qui`` -> ``quae`` (line 30); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``remanente`` (line 10): ``A: remanentia; B, C: remanente.``
+  - ``b)`` on ``absolvimur`` (line 21): ``A: absolvimur; B, C: absolvemur.``
+  - ``c)`` on ``sit`` (line 29): ``A, B, C: ut qui sit.``
+  - ``(1)`` on ``vite`` (line 27): ``Cfr. GIOV., XV, 5.``
+- **Diagrams**: None.

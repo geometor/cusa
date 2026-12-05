@@ -1,0 +1,41 @@
+:folio: 0089
+:page: 41
+:book: I
+:section: liber_i/cap_18
+:language: la
+
+qualitercunque diversimode participantium. Et in hoc aperitur
+intellectus illius, quod dicitur substantiam non capere maius
+nec minus. Nam hoc ita verum, sicut linea recta finita in
+eo quod recta non suscipit magis et minus; sed quia finita,
+tunc per diversam participationem infinitae una respectu
+alterius maior aut minor est nec unquam duae reperiuntur
+aequales. Curvum vero, quo ad participationem rectitudinis,
+recipit magis et minus et consequenter per ipsam participatam
+rectitudinem sic rectum recipit magis et minus.
+Et hinc est quod accidentia, quanto magis participant substantiam
+nobiliorem, tanto adhuc\ [#f0089_a]_ nobiliora\ [#f0089_1]_. Et in hoc
+videtur, quomodo non possunt esse nisi entia aut per se aut
+per alia entitatem primi participantia, sicut non inveniuntur
+nisi lineae aut rectae aut curvae.
+
+Et propterea recte divisit Aristoteles\ [#f0089_2]_ omnia quae in
+mundo sunt in substantiam et accidens. Substantiae igitur
+et accidentis una est adaequatissima mensura, quae est ipsum
+maximum simplicissimum, quod\ [#f0089_b]_ licet neque sit substantia,
+neque accidens, tamen ex praemissis manifeste patet ipsum
+potius sortiri nomen immediate ipsum participantium, scilicet
+substantiarum, quam accidentium. Unde Dionysius maximus
+ipsum plus quam substantiam sive supersubstantialem\ [#f0089_3]_\ [#f0089_c]_
+
+.. [#f0089_a] A: *ad*; B, C: *adhuc*.
+
+.. [#f0089_b] A, B: *quod*; C: *quid*.
+
+.. [#f0089_c] A, B, C: *substantialem*.
+
+.. [#f0089_1] Il medesimo concetto si trova nel *De coniecturis*, così formulato: « Omnia in mundo dabilia in hoc differenter se habent, aliter quidem in uno absorpta est unitas in alteritate, aut e converso aliter in alio secundum plus atque minus, propter quod ad maximum aut minimum simpliciter non deveniretur. Unde quanto unitas formalis minus in alteritatem, transit tanto nobilior, quia unior (I, 12, p. 86).
+
+.. [#f0089_2] La distinzione tra sostanza ed accidente è fondamentale, come tutti sanno, in Aristotele, il quale ne parla perciò in molti luoghi. Vedi specialmente *Metaf.*, lib. IV, cap. 7 (per l'accidente) e cap. 8 (per la sostanza), che sono i luoghi a cui forse particolarmente si riferiva il Cusano.
+
+.. [#f0089_3] Ripetutamente nel capo I del *De divinis nominibus* dello Pseudo-Areopagita ricorre la nozione di ὑπερούσιος, o *supersubstantialis*, la quale

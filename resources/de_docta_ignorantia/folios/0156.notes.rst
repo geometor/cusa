@@ -1,0 +1,15 @@
+Archival Notes — Folio 0156 (p. 108)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``108`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. XI (*Correlaria de motu*). Continues from p. 107 and runs over to p. 109 (``hinc terra ipsa adhuc``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved the 1913 printed misprint ``qui ipsa solus`` (line 6, for *quia ipse solus*), ``intermediis; Sed`` (line 13), ``coeli`` (line 14), ``aequedistanter`` (line 20), and ``depraehendere`` (line 27).
+- **Rotta Apparatus & Commentary**: One textual apparatus note (``a``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``Macrob. in Somn. Scip. I 15, § 13/14``.
+  - Left margin: ``?`` beside lines 11–13.
+  - Right margin: pencil line numbering (2–34) and ``???`` beside lines 12–13.
+  - Interlinear/text pencil markings: corrects ``qui ipsa`` to ``quia ipse`` (line 6), strikes ``quam`` (line 12) and ``aut`` (line 13), corrects ``coeli`` to ``caeli`` (line 14), strikes ``a`` in ``depraehendere`` (line 27).
+  - Bottom margin: ``Lüge!`` with double arrows pointing to apparatus ``a) A: de; B, C: et.``.
+- **Diagrams**: None.

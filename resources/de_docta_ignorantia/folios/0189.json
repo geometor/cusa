@@ -1,0 +1,35 @@
+{
+  "folio": "0189",
+  "printed_page": 141,
+  "page_printed": true,
+  "running_header": "LIBER III",
+  "book": "III",
+  "section": "liber_iii/cap_06",
+  "sections_present": [
+    "liber_iii/cap_06",
+    "liber_iii/cap_07"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0189_1",
+      "marker": "a)",
+      "text": "A: virtuosi; B, C: studiosi."
+    },
+    {
+      "id": "f0189_2",
+      "marker": "(1)",
+      "text": "L'interpretazione data dal Cusano in questo capo del mistero della risurrezione è stata poi da lui ripresa nell'Excitationes in un sermone del libro VI (p. 477)."
+    },
+    {
+      "id": "f0189_3",
+      "marker": "(2)",
+      "text": "Cfr. LUCA, XXIV, 24-25."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

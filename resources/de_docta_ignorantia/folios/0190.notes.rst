@@ -1,0 +1,15 @@
+Folio 0190 Notes (p. 142)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``142`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. VII* from folio ``0189`` and continues to folio ``0191`` (both paragraphs begin and end cleanly on this folio).
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``pulcre`` (line 3), ``nunquam`` (line 7), ``coelo`` (line 14), and ``menti habuerimus`` (line 16). All preserved diplomatically.
+  - Note the Christological formulation on lines 29–34 concerning the *centrum* of hypostatic union remaining undivided during Christ's death.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``34`` in right margin.
+  - Paragraph brackets ``[`` before ``Audi`` (line 3), ``Osten-`` (line 16), and ``Non`` (line 27); marks ``Et si`` (line 9); inserts caret after ``sed`` with left-margin ``V et`` and strikes ``o`` in ``coelo`` (line 14); inserts ``h`` over ``Iesum`` (line 17); changes ``nequit; homo`` -> ``nequit. Homo`` (line 23); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``(1)`` after ``ait`` (line 4): ``Il versetto, riportato dal Cusano, è nel Vangelo di GIOVANNI, XII, 24.``
+- **Diagrams**: None.

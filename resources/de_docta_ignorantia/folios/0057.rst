@@ -1,0 +1,38 @@
+:folio: 0057
+:page: 9
+:book: I
+:section: liber_i/cap_04
+:title: CAP. IV. Maximum absolutum incompraehensibiliter intelligitur, cum quo minimum coincidit.
+:language: la
+
+intellectu apprehenduntur, intra se et ad invicem taliter differunt,
+quod nulla est aequalitas praecisa inter illa. Excedit igitur maxima
+aequalitas, quae a nullo est alia aut diversa, omnem intellectum; quare
+maximum absolute, cum sit omne id quod esse potest, est penitus in actu,
+et sicut non potest maius esse, eadem ratione nec minus, cum sit omne id
+quod esse potest. Minimum autem est, quo minus esse non potest. Et
+quoniam maximum est huiusmodi, manifestum est minimum maximo coincidere.
+Et hoc tibi clarius sit, si ad quantitatem maximum et minimum contrahis.
+Maxima enim quantitas est maxime magna; minima quantitas est maxime
+parva. Absolve igitur a quantitate maximum et minimum subtraendo
+intellectualiter magnum et parvum, et clare conspicis maximum et minimum
+coincidere. Ita enim maximum est superlativus, sicut minimum
+superlativus. Igitur absoluta quantitas non est magis maxima quam
+minima, quoniam in ipsa minimum et maximum coincidunt. Oppositiones
+igitur his tantum excedens admittunt et excessum, et his differentes
+conveniunt, maximo absoluto nequaquam, quoniam supra omnem oppositionem
+est. Quia igitur maximum absolute est omnia absolute actu, quae esse
+possunt, taliter absque quacunque oppositione, ut in maximo minimum
+coincidat, tunc super omnem affirmationem est pariter et negationem. Et
+omne id, quod concipitur esse, non magis est quam non est. Et omne id,
+quod concipitur non esse\ [#f0057_1]_, non magis non est quam est. Sed
+ita est hoc, quod est omnia, et ita omnia, quod est nullum, et ita
+maxime hoc, quod est minime ipsum. Non est enim aliud dicere: Deus, qui
+est ipsa maximitas absoluta, est lux, quam ita: Deus est maxime
+
+.. [#f0057_1] Era naturale che il Cusano tale inerenza dell'*essere* e
+   del *non essere* nell'assoluto affermasse anche a proposito della sua
+   nozione di *possest*; come infatti dichiara esplicitamente: « Quando
+   attendis, in Deo non esse, esse ipsum *possest* capies; nam si in
+   posse facere non esse coincidit, utique in posse fieri coincidit »
+   (*De possest*, p. 256).

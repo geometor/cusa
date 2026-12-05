@@ -1,0 +1,18 @@
+Folio 0191 Notes (p. 143)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``143`` (top right); running header ``LIBER III`` (centered). Continues *Liber III, Cap. VII* from folio ``0190`` and continues to folio ``0192``.
+- **Print Condition**: Clean, crisp recto.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``ad solitudinem`` (line 4, for ``solutionem``), ``foecundissima`` (line 20), ``multitudo enim finitas est`` (line 25), and ``contracte`` (line 27, for ``contracta``). All preserved diplomatically.
+  - Sentence breaks across to folio ``0192`` after ``et simpliciter``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``32`` in left margin.
+  - Top margin collation ``solutionem`` (for ``solitudinem``, line 4); strikes ``o`` in ``foecundissima`` (line 20); lowercases ``Veritas`` and inserts caret after ``fructum`` with right-margin ``V multum`` (line 24); paragraph bracket ``[`` before ``Intellige`` (line 25); changes ``acute; humanitas`` -> ``acute. Humanitas`` (line 26); emends ``contracte`` -> ``contracta`` (right margin ``/ a``, line 27); marks ``illa`` -> ``ille`` (right margin ``/ e``, line 29); inserts ``h`` above ``Iesu`` (line 30); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``amplius`` (line 5): ``A: absolutoque amplius; B, C: absoluto et amplius.``
+  - ``b)`` on ``fuisset`` (line 15): ``A: fuisse; B, C: fuisset.``
+  - ``c)`` on ``illa`` (line 29): ``A: ille; B, C: illa.``
+  - ``(1)`` on ``afferret`` (line 25): ``Il Cusano si riferisce ancora al versetto già citato di GIOV., XII, 24.``
+- **Diagrams**: None.

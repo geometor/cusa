@@ -1,0 +1,19 @@
+Folio 0233 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``185`` (top right); running header ``APPENDICE`` (centered).
+- **Layout**: Concludes the two-column critical apparatus of ``T`` (Clm 18711) for Rotta pp. 165 (cont.)–166 (end of the *Epistola auctoris*, including Cusa's Kues colophon ``Complevi in Cussa. 1440. XII. februarii. T``), followed by J. Dorn's codicological notice and sample collation of the third manuscript, ``M`` = *Codex Maguntinus* (Mainz, Stadtbibliothek, Cod. cartus. 307, from the Charterhouse of St. Michelsberg).
+- **Manuscript Sigla**: ``T`` (Clm 18711) and ``M`` (Codex Maguntinus, Stadtbibliothek Mainz Cod. cartus. 307); both set in small capitals in the original print.
+- **Diplomatic & Orthographic Notes**:
+
+  - ``fol 38r`` is printed without a period after ``fol``; ``21×14 cm.`` without spaces around ``×``; ``sec. XV`` in small caps; ``poichè`` with grave accent; ``Ecco una serie di varianti. Notate nella mia rapida collazione.`` with a full stop before ``Notate`` (all preserved verbatim).
+  - ``165, 34`` (``Amen] ...``), ``166, 3`` (``redeunte T``), and ``M`` ``2, 10`` (``ut + dum M``) print indented second entries without a ditto mark ``»``.
+
+- **Klibansky Marginalia**: Pencil annotations by Raymond Klibansky:
+
+  - Underline under ``sig. Dott. Heidenheimer`` with right-margin note ``Hds. 190`` (evidently the modern Mainz shelfmark / reference).
+  - Right-margin pencil note ``! 39?`` beside ``il lib. I va da fol 38r a 68r``.
+  - Pencil underline under ``talem qualem M`` at ``Pag. 1 lin. 24-25``.
+
+- **Print Condition**: Clean impression; transparent page-holder clips at top-left and bottom-left; sewing visible along left inner gutter.

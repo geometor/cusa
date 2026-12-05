@@ -1,0 +1,42 @@
+:folio: 0060
+:page: 12
+:book: I
+:section: liber_i/cap_05
+:title: CAP. V–VI. Maximum est absoluta necessitas.
+:language: la
+
+actu omne id, quod possibile est esse\ [#f0060_1]_. Quapropter non
+recipit ipsa unitas magis nec minus, nec est multiplicabilis. Deitas
+itaque est unitas infinita. Qui ergo dixit: Audi, Israel, Deus tuus unus
+est, et unus est magister et pater vester in coelis\ [#f0060_2]_, nihil
+verius dicere potuit; qui diceret plures deos esse, hic nec Deum nec
+quicquam omnium universi esse falsissime affirmaret, uti in sequentibus
+ostendetur. Nam uti numerus, qui ens rationis est fabricatum per nostram
+comparativam discretionem, praesupponit necessario unitatem pro tali
+numeri principio, ut sine ea impossibile sit numerum esse: ita rerum
+pluralitates, ab hac infinita unitate descendentes, ad ipsam sic se
+habent, ut sine ipsa esse nequeant; quomodo enim essent sine esse?
+Unitas autem absoluta est entitas, ut posterius videbimus.
+
+CAP. VI. Maximum est absoluta necessitas.
+-----------------------------------------
+
+Ostensum est in praecedentibus omnia, praeter unum maximum simpliciter
+eius respectu finita et terminata esse. Finitum vero et terminatum
+habet, a quo incipit et ad quod terminatur; et quia non potest dici quod
+illud sit maius dato finito et finitum, et ita semper in infinitum
+progrediendo, quoniam in excedentibus et excessis progressio in
+infinitum actu fieri non potest, alioquin maximum esset de natura
+finitorum, igitur necessario est maximum actu omnium finitorum
+
+.. [#f0060_1] Questa formola è il presupposto primo di quella concezione
+   del puro *posse* indeterminato a cui, come già si è accennato, il C.
+   è all'ultimo approdato; ed a tale nozione qui si può riferire la
+   formola: *Deus est, qui est omne id quod esse potest*, che si legge
+   nel *De ludo globi* (lib. I, p. 219), e l'altra del *De possest*
+   (p. 251): *Nihil esse potest, quod Deus non sit*: formole che perciò
+   hanno, per quanto formalmente simili a quella del *De docta
+   ignorantia*, una portata diversa.
+
+.. [#f0060_2] Le parole: *Audi, Israel, Deus tuus unus est* si leggono
+   nel v. 6, 4 del *Deuteronomio*, e le altre in MATTEO, XXIII, 8, 9.

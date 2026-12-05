@@ -1,0 +1,21 @@
+{
+  "folio": "0049",
+  "printed_page": 1,
+  "page": "1",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Rotta 1913 (Bari: Laterza)",
+  "language": "la",
+  "book": "I",
+  "section": "dedicatio",
+  "sections_present": [
+    "dedicatio"
+  ],
+  "title": "Nicolaus de Cusa Cardinalis Reverendissimo Patri Iuliano Cardinali",
+  "running_header": null,
+  "signature": "CUSANO. 1",
+  "status": "ok",
+  "kind": "body",
+  "has_diagram": false,
+  "has_klibansky_marginalia": true,
+  "graphics": []
+}

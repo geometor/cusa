@@ -1,0 +1,8 @@
+Folio 0022 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XVIII``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Top of footnote block continues footnote (1) from folio 0021 (encoded as ``[#f0021_1_cont]``). Final body sentence (``...specialmente per opera``) continues onto folio 0023.
+- **Typography & Textual notes**: The continued footnote prints ``von 1386 bis, 662`` (printer's slip for ``von 1386 bis 1662``); reproduced verbatim. Author surnames and Roman volume numerals in footnotes are set in small capitals.
+- **Marginalia**: Raymond Klibansky's pencil marks in the outer left margin include short double vertical strokes ``||`` beside the Gerland citation and longer double vertical strokes ``||`` beside Vespasiano Bisticci / Hergenroether in footnote (1).

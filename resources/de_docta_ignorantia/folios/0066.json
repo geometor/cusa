@@ -1,0 +1,22 @@
+{
+  "folio": "0066",
+  "printed_page": 18,
+  "page": "18",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Rotta 1913 (Bari: Laterza)",
+  "language": "la",
+  "book": "I",
+  "section": "liber_i/cap_08",
+  "sections_present": [
+    "liber_i/cap_08",
+    "liber_i/cap_09"
+  ],
+  "title": "CAP. VIII–IX. De generatione aeterna; De connexionis aeterna processione.",
+  "running_header": "DE DOCTA IGNORANTIA",
+  "signature": null,
+  "status": "ok",
+  "kind": "body",
+  "has_diagram": false,
+  "has_klibansky_marginalia": true,
+  "graphics": []
+}

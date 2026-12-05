@@ -1,0 +1,29 @@
+:folio: 0122
+:page: 74
+:book: II
+:section: liber_ii/cap_02
+:language: la
+
+in sua perfectione, quam habet ab esse divino liberaliter,
+nullum aliud creatum esse appetens tamquam perfectius,
+sed ipsum, quod habet a maximo, praediligens, quasi quoddam
+divinum munus hoc incorruptibiliter perfici et conservari
+optans.
+
+CAP. III. Quomodo maximum complicet et explicet omnia intellectibiliter\ [#f0122_1]_.
+-------------------------------------------------------------------------------------
+
+Nihil dici aut cogitari\ [#f0122_a]_ potest de veritate investigabili
+(de qua in prima parte) quod in prima veritate non sit complicatum;
+omnia enim, quae cum eo, quod de veritate prima
+ibi dictum est, concordant, vera esse necesse est; caetera,
+quae discordant, falsa sunt. Ibi autem ostensum reperitur non
+posse esse nisi unum maximum omnium maximorum. Maximum
+autem est, cui nihil potest opponi, ubi et minimum
+est maximum. Unitas igitur infinita est omnium complicatio\ [#f0122_2]_;
+
+.. [#f0122_a] A: *cogitari*; B, C: *investigari*.
+
+.. [#f0122_1] La *complicatio* di cui parla il Cusano in questo capo, considerando il valore ontologico, nel *De coniecturis* e nei tre libri *De idiotae sapientia* vien considerata ne' riguardi gnoseologici, il che porta il Cusano a parlare del *conceptus absolutus*, o *conceptus conceptuum* in quanto *complicatio* vivace ed infinita di tutto il conoscibile. Tale concetto assoluto è Dio, ma l'immagine di esso è nell'intelletto umano, il quale esplica da sè il conosciuto, nè più nè meno di quello che da Dio si esplicano gli enti, che in ultima analisi sono per il Cusano i concetti entificati del concetto assoluto. Cfr. su ciò l'importantissimo lib. II del *De idiotae sapientia* specialmente p. 144.
+
+.. [#f0122_2] A meglio chiarire i rapporti tra ontologia e gnoseologia nel concetto di *complicatio*, giova riferire questo passo nel *De ludo globi* (lib. II, p. 231) dove il Cusano mette a raffronto l'unità infinita, di cui è discorso nel *De docta ignorantia*, e l'unità della mente: « Deus est unitas illa quae et entitas, omnia ut esse possunt complicans; anima vero rationalis est unitas, omnia ut nosci seu discerni possunt complicans. In unitate, quae Deus est, complicatur unitas animae rationalis ut esse

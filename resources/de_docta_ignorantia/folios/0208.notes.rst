@@ -1,0 +1,15 @@
+Folio 0208 Notes (p. 160)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``160`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Chapter transition folio: concludes *Liber III, Cap. XI* (lines 1–9) and opens *Cap. XII* (centered ``CAP. XII``, one-line rubric ``De ecclesia.``, body lines 12–33).
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``charitatem`` / ``charitas`` / ``charitate`` (lines 17, 23, 25, 29–30). Preserved diplomatically.
+  - Sentence breaks across to folio ``0209`` after ``fidem maximam habeat Christi,``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``32`` in left margin (with ``10`` beside Cap. XII heading).
+  - Double vertical bars ``||`` beside lines 1–3; underlines ``Consequuntur`` and ``caduca petita`` (line 1); paragraph bracket ``[`` before ``Benedictus`` (line 3); strikes ``atque supplens`` (line 9).
+  - Cap. XII: strikes ``h`` in ``charitatem`` / ``charitas`` / ``charitate``; question marks ``?`` in margins beside lines 16–18; marks ``esset. Maximum`` (line 20); transposition marks on ``simul sit`` (line 23); inserts ``h`` over ``Iesu`` (line 26); underlines ``tit`` in ``competit`` with ``!`` in right margin (line 27); left-margin insertion ``V illi / gradus / !`` after ``quoniam`` (line 31); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**: None on this page.
+- **Diagrams**: None.

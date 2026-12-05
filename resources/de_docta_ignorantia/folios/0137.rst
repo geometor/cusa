@@ -1,0 +1,12 @@
+:folio: 0137
+:page: 89
+:book: Liber II
+:section: liber_ii/cap_07
+:language: la
+
+est unitas, est trina, non quidem absolute, ut trinitas sit unitas, sed contracte, ita quod unitas non sit nisi in trinitate, sicut totum in partibus contracte. In divinis unitas non est contracte in trinitate, ut totum in partibus, seu universale in particularibus, sed ipsa unitas est trinitas. Propterea quaelibet personarum est ipsa unitas; Et quoniam unitas est trinitas, una persona non est alia. In universo vero non potest ita esse. Propter hoc tres illae correlationes, quae in divinis personae vocantur, non habent esse actu, nisi in unitate simul.
+
+Oportet acute ista advertere; nam in divinis tanta est perfectio unitatis, quae est trinitas, quod Pater est actu deus, Filius actu deus, Spiritus Sanctus actu deus; Filius et Spiritus Sanctus actu in Patre, Filius et Pater in Spiritu Sancto, Pater et Spiritus Sanctus in Filio, Ita quidem in contracto esse nequit; nam correlationes non sunt subsistentes per se nisi copulate. Neque quaelibet propterea potest esse universum, sed simul omnes; Neque una est in aliis actu, sed sunt eo modo, quo hoc patitur conditio contractionis perfectissime ad invicem contractae, ut sit ex ipsis unum universum, quod sine illa trinitate esse non posset unum. Non potest enim contractio esse sine contrahibili, contrahente et nexu, qui per communem actum utriusque perficitur. Contrahibilitas vero dicit quandam possibilitatem, et ab illa unitate gignente in divinis descendit, sicut alteritas ab unitate. Dicit enim mutabilitatem et alteritatem in consideratione principii; nihil enim praecedere videtur posse. Quomodo enim aliquid\ [#f0137_a]_ esset, si non potuisset esse? Possibilitas igitur ab aeterna unitate descendit. Ipsum autem contrahens, cum terminet possibilitatem contrahibilis, ab aequalitate unitatis descendit. Aequalitas enim unitatis est aequalitas essendi. Ens enim et unum convertuntur. Unde, cum contrahens sit adaequans possibilitatem ad contracte istud vel illud\ [#f0137_b]_ essendum, recte ab aequalitate essendi, quae est verbum in divinis, descendere dicitur. Et quoniam ipsum verbum, quod est ratio et idea
+
+.. [#f0137_a] *Apparatus (Rotta 1913, a)*: A, B, C: *quid*.
+.. [#f0137_b] *Apparatus (Rotta 1913, b)*: A: *aliud*; B, C: *illud*.

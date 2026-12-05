@@ -1,0 +1,34 @@
+Archival Notes — Folio 0101 (p. 53)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 53.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER I`` (centered) | ``53`` (top right).
+- **Section**: Liber I, Cap. XXIII (continuing from fol. 0100 / p. 52; continues onto fol. 0102 / p. 54).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip mark at top edge.
+- Mid-page hyphenations joined in transcription: ``indi-visibile``, ``latitu-dinem``, ``in-finita``, ``li-neae``, ``ac-tualitatis``, ``quo-dlibet``, ``ma-xima``, ``exi-stentium``, ``cir-culationes``.
+- Line 2 prints a comma before capital ``Et`` (``maximum, Et ut centrum``); preserved verbatim.
+- Lines 13–14 print the Parmenides quotation ``Deum esse, cui esse quodlibet quod est, est esse omne id quod est`` letterspaced (*Sperrdruck*) without quotation marks.
+- Footnote (1) preserves Rotta's verbatim wording ``come è lui attribuita dal C.``.
+- Sentence at bottom of page (``ex ipso, in ipso, et per ipsum,``) continues onto fol. 0102 (p. 54).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Upside-down Latin pencil note in top margin (``unitas; ab unitate gignitur unitas aequalitas``); even line numbers ``2``–``30`` in left margin; ratio/fraction tallies in top right margin.
+- Lines 5 & 11: ``, et`` altered to ``. Et``; right margin note near line 11–12 (``forma formarum``).
+- Line 12: ``Parmenides`` underlined.
+- Line 18: ``in ea`` crossed out.
+- Line 25: ``sit`` crossed out with ``est`` written above.
+- Line 28: ``universi`` crossed out with ``mundi`` written above.
+- Beside apparatus ``a)``: emphatic German exclamation ``Lüge!!``.
+- Right margin (vertical) and bottom margin: extensive source identifications for Cusa's "Parmenides" dictum — ``Proklos!``, ``Ps-Beda (PL 95 col. 392)``, and ``Johannes v. Salisbury: De septem septenis VII; PL 199, 961 B: Parmenides quoque dicit: Deus est cui esse quidlibet quod est esse omne id quod est. Item idem... Deus est``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variant ``a)`` compares A, C (*est*) with B (*sit*).
+- Commentary footnote (1) remarks that no such dictum appears in Parmenides's surviving fragments.

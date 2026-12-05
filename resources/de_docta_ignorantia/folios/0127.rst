@@ -1,0 +1,51 @@
+:folio: 0127
+:page: 79
+:book: II
+:section: liber_ii/cap_04
+:language: la
+
+CAP. IV. Quomodo universum maximum contractum tantum est similitudo absoluti.
+-----------------------------------------------------------------------------
+
+Si ea, quae in praemissis nobis per doctam ignorantiam
+manifestata sunt, subtili consideratione extenderimus, ex hoc
+tamen quod omnia absolutum maximum esse aut ab eo esse
+scimus, de mundo seu\ [#f0127_a]_ universo, quod maximum contractum
+tantum esse volo, multa nobis patere poterunt. Nam
+ipsum contractum seu concretum, cum ab\ [#f0127_b]_ absoluto omne
+id habeat, quod est, tunc illud, quod est maximum, maxime
+absolutum quantum potest imitatur. Igitur quae in primo
+libro de absoluto maximo nobis nota sunt, et quae ei\ [#f0127_c]_ ut
+absoluto absolute maxime conveniunt, illa contracto contracte
+convenire affirmamus; aliqua autem explicemus\ [#f0127_d]_, ut inquirenti
+ingressum paremus.
+
+Deus est absoluta maximitas atque unitas absoluta, differentia
+atque distantia praeveniens atque uniens, uti sunt
+contradictoria, quorum non est medium; quae absolute est
+id, quod sunt omnia, in omnibus absolutum principium atque
+finis rerum; atque entitas. In quo omnia sunt sine
+pluralitate, ipsum maximum absolutum simplicissime, indistincte,
+sicut infinita linea omnes\ [#f0127_e]_ figurae. Ita pariformiter
+mundus sive universum est contractum maximum atque
+unum, opposita praeveniens contracte, ut sunt contraria; existens
+contracte id, quod sunt omnia; in omnibus principium
+contractum atque contractus finis rerum, ens contractum,
+infinitas contracta, ut sit contracte infinitus; in quo omnia
+sine pluralitate sunt ipsum maximum contractum cum contracta
+simplicitate et indistinctione\ [#f0127_f]_, sicut linea maxima
+contracta est contracte omnes\ [#f0127_g]_ figurae. Unde, quando recte
+
+.. [#f0127_a] A, B: *seu*; C: *se*.
+
+.. [#f0127_b] A, C: *absoluto*; B: *ab absoluto*.
+
+.. [#f0127_c] A: *illa*; B, C: *et quae ei*.
+
+.. [#f0127_d] A: *exemplificemus*; B, C: *explicemus*.
+
+.. [#f0127_e] A: *omnis*; B, C: *omnes*.
+
+.. [#f0127_f] A: *indistinctione*; B, C: *in distinctione*.
+
+.. [#f0127_g] A: *omnis*; B, C: *omnes*.

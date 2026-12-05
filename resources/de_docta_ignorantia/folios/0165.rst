@@ -1,0 +1,13 @@
+:folio: 0165
+:page: 117
+:book: Liber II
+:section: liber_ii/cap_13
+:language: la
+
+et elementorum atque motuum investigamus\ [#f0165_1]_. Per aritmeticam enim ipsa coadunavit; per geometriam figuravit, ut ex hoc consequerentur fermitatem et stabilitatem atque mobilitatem secundum condiciones suas; per musicam proportionavit taliter, ut non plus terrae sit in terra quam aquae in aqua, et aeris in aere, et ignis in igne, ut nullum elementorum in aliud sit penitus resolubile, ex quo evenit mundi machinam perire non posse, et licet pars unius in aliud resolvi possit, nunquam tamen totus aer, qui est permixtus aquae, in aquam converti potest propter aerem circumstantem hoc impedientem, ut elementorum semper sit permixtio. Unde egit Deus ut pars elementorum resolvantur mutuo, et quando fit cum mora, aliquid generetur\ [#f0165_a]_ ex concordia elementorum ad ipsum generabile\ [#f0165_b]_, durans quamdiu durat concordia elementorum, qua rupta, rumpitur et dissolvitur generatum.
+
+Admirabili itaque ordine elementa constituta sunt per Deum, qui omnia in numero, pondere, et mensura
+
+.. [#f0165_a] *Apparatus (Rotta 1913, a)*: A, B, C: *generatur*.
+.. [#f0165_b] *Apparatus (Rotta 1913, b)*: A: *venerabile*; B, C: *generabile*.
+.. [#f0165_1] Una splendida pagina ha il Cusano nel terzo libro *Idiotae de sapientia* (cap. 13) sui poteri creativi della mente umana, in quanto è imagine viva della mente assoluta: « Ecce nosti mentem nostram vim quandam esse habentem imaginem artis divinae. Unde omnia, quae absolutae arti verissime insunt, menti nostrae vere ut imagini insunt. Unde mens est creata ab arte creatrice, quasi ars illam seipsam creare vellet. Et quia immultiplicabilis est infinita ars, oportet quod tunc eius surgat imago, sicut si pictor seipsum depingere vellet. Et quia imago nunquam, quantumcunque perfecta, si perfectior et conformior esse nequit exemplari, adeo perfecta est, sicut quaecunque imperfecta imago, quae potentiam habet se semper plus et plus sine limitatione inaccessibili exemplari conformandi. In hoc enim infinitatem imago, modo quo potest, imitatur. Sic omnis mens a Deo habet ut, modo quo potest, sit artis infinitae perfecta et viva imago. Quare est trina et una, habens potentiam, sapientiam et utriusque nexum modo tali, ut perfecta artis imago scilicet, quod excitata possit se semper magis magisque exemplari conformare. Sic mens nostra, etsi in principio creationis non habet actualem resplendentiam artis creatricis in trinitate et unitate, habet tamen vim illam concreatam, per quam excitata, se actualiter divinae artis conformiorem facere potest ».

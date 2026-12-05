@@ -1,0 +1,22 @@
+Folio 0182 Notes (p. 134)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``134`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Concludes *Liber III, Cap. IV* cleanly at the bottom of the page.
+- **Print Condition**: Clean verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 omitted the inline superscript callout ``c)`` after ``hominibus`` on line 10 while printing footnote ``c)`` in the apparatus below; ``[#f0182_3]_`` is anchored at ``hominibus`` in ``0182.rst`` to preserve the apparatus note cleanly.
+  - Notable Rotta 1913 readings/misprints preserved diplomatically: ``ita non haberet`` (line 18, omitting ``ut``), ``caetera`` / ``caeteris`` (lines 23, 27), ``gigans`` (line 25), and ``ant nanus`` (line 26, turned-``u`` typo for ``aut nanus``).
+  - Contains Cusa's celebrated geometric analogy of the maximum polygon inscribed in a circle coinciding with the circular figure (lines 15–20).
+  - Continues sentence from folio ``0181`` (``suppositatur, | cum intellectualis natura...``).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``36`` in right margin.
+  - Strikes ``cum`` (line 1) and writes ``V vero`` in left margin; writes ``ente`` over ``existat`` (line 1); right-hand ``/ do`` (line 8, for ``existendo``); inserts caret after ``hominibus`` with left-margin ``V possibiliter`` (line 10); replaces ``esset`` with ``foret`` in left margin (line 16); inserts caret after ``ita`` with left-margin ``V ut`` (line 18); changes ``serviunt; et`` -> ``serviunt. Et`` (line 23); strikes ``n`` in ``gigans`` (line 25); strikes ``ipsum`` (line 30); underlines ``memoriae traditum`` (line 35).
+  - Bottom margin: three separate ``Lüge!`` / ``Lüge`` annotations with arrows pointing to Rotta's apparatus notes ``c)`` (also noting ``possibiliter``), ``d)`` (``C: figuram``), and ``e)`` (``B, C: si``).
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``existat`` (line 1): ``A: intellectuali natura existente.``
+  - ``b)`` on ``existens`` (line 8): ``A: existendo; B, C: existens.``
+  - ``c)`` (inline callout omitted at ``hominibus``, line 10): ``A: nominibus possibiliter; B, C: hominibus.``
+  - ``d)`` on ``figura`` (line 20): ``A, B: figura; C: figuram.``
+  - ``e)`` on ``sit`` (line 25): ``A: sit; B, C: si.``
+- **Diagrams**: None.

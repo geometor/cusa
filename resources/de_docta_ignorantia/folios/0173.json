@@ -1,0 +1,30 @@
+{
+  "folio": "0173",
+  "printed_page": 125,
+  "page_printed": true,
+  "running_header": "LIBER III",
+  "book": "III",
+  "section": "liber_iii/cap_01",
+  "sections_present": [
+    "liber_iii/cap_01",
+    "liber_iii/cap_02"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0173_1",
+      "marker": "a)",
+      "text": "A: valeamus; B, C: valemus."
+    },
+    {
+      "id": "f0173_2",
+      "marker": "b)",
+      "text": "A, B: pene; C: bene."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

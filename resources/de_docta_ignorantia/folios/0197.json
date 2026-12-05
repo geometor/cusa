@@ -1,0 +1,44 @@
+{
+  "folio": "0197",
+  "printed_page": 149,
+  "page_printed": true,
+  "running_header": "LIBER III",
+  "book": "III",
+  "section": "liber_iii/cap_09",
+  "sections_present": [
+    "liber_iii/cap_09"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0197_1",
+      "marker": "a)",
+      "text": "A, B: ignem; C: igne."
+    },
+    {
+      "id": "f0197_2",
+      "marker": "b)",
+      "text": "A: differentia; B, C: differentiam."
+    },
+    {
+      "id": "f0197_3",
+      "marker": "c)",
+      "text": "A: capabilia; B, C: capacia. La differenza tra capax e capabilis ci è data da BEDA (nel De ortographia): capax, qui facile capit; capabilis, qui facile capitur; in base a tale differenza preferiamo capacia al capabilia di A, quantunque non sempre, come si può vedere nel Glossario del DU CANGE, negli scritti medievali il capabilis abbia conservato il significato di cui sopra."
+    },
+    {
+      "id": "f0197_4",
+      "marker": "d)",
+      "text": "A: indiversum; B, C: indistinctum."
+    },
+    {
+      "id": "f0197_5",
+      "marker": "e)",
+      "text": "A: aequales ipsi; B, C: aequales ei."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

@@ -1,0 +1,28 @@
+{
+  "folio": "0163",
+  "printed_page": 115,
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "de_docta_ignorantia",
+  "language": "la",
+  "book": "Liber II",
+  "section": "liber_ii/cap_12",
+  "sections_present": [
+    "liber_ii/cap_12"
+  ],
+  "running_header": "LIBER II",
+  "signature": null,
+  "footnotes": [
+    "f0163_a",
+    "f0163_b",
+    "f0163_c",
+    "f0163_d",
+    "f0163_e",
+    "f0163_f",
+    "f0163_g",
+    "f0163_h",
+    "f0163_i"
+  ],
+  "has_marginalia": true,
+  "graphics": [],
+  "status": "transcribed"
+}

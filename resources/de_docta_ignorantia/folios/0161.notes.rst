@@ -1,0 +1,14 @@
+Archival Notes — Folio 0161 (p. 113)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``113`` (recto); running header ``LIBER II``; bottom quire signature ``CUSANO. 8``.
+- **Section**: Continuation of Liber II, Cap. XII (*De conditionibus terrae*), discussing the possibility of inhabitants on other celestial regions. Continues from p. 112 and runs over to p. 114 (``Unde cum``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed spellings ``coeteris`` (line 7), ``coelorum`` (lines 19–20), and ``qualescunque`` (line 27).
+- **Rotta Apparatus & Commentary**: One textual apparatus note (``a``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``cf. außer Macrob. auch Apuleius De Platone I 11 (p. 94) u. Epinomis 984 bc``.
+  - Left margin: pencil line numbering (14–34) and ``moderni`` (line 8).
+  - Right margin: pencil line numbering (2–12), corrections ``actualitas`` (line 3), ``habitantium`` (line 17), ``fuerint`` (line 27), ``inde`` (line 31).
+  - Interlinear/text pencil markings: corrects ``influentia`` to ``refluentia`` (line 2), ``coeteris`` to ``caeteris`` (line 7), ``an`` to ``aut`` (line 12), ``coelorum`` to ``caelorum`` (line 19); inserts ``in`` before ``habitata`` (line 21); strikes ``et`` before ``lunae`` (line 13) and ``sunt`` (line 27).
+- **Diagrams**: None.

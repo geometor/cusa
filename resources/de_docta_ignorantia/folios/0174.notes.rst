@@ -1,0 +1,16 @@
+Folio 0174 Notes (p. 126)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``126`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. II* from folio ``0173`` and continues to folio ``0175``.
+- **Print Condition**: Clean verso; slight type wear on lower bowls of some ``u`` sorts (e.g., ``ostendimus``, ``terminus``, ``absolutum``).
+- **Editorial / Orthographic Notes**:
+  - Notable Rotta 1913 typographical errors preserved diplomatically: ``mininum`` (line 1, for ``minimum``), ``vita`` (line 9, for ``via``), ``perfectiorem`` (line 13, for ``perfectionem``), ``in genere perfectionis contractionis`` (line 20, dittography of ``perfectionis``), ``Aeque`` (line 21, for ``Neque``), and omission of ``unionem`` after ``hypostaticam`` (lines 30–31).
+  - Continues hyphenated word ``con- | tractionis.`` from folio ``0173`` and breaks across to folio ``0175`` after ``error; non enim``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``34`` in right margin.
+  - Top margin note ``m`` / marks flagging ``mininum`` (line 1); marks ``cum`` (line 1) and ``ita`` (line 2); paragraph-break bracket ``[`` before ``Huius`` (line 3); corrects ``punctum`` -> ``punctus`` (line 5); crosses out ``esset`` and writes ``foret`` above (lines 7 and 22); strikes ``t`` in ``vita`` -> ``via`` (line 9); right-margin note ``nt`` beside line 14–15.
+  - Inserts ``Et`` before ``Ex hoc`` (line 17); strikes ``a`` in ``antea`` (line 19); exclamation mark ``!`` and ``N`` in left margin beside line 20–21 correcting ``Aeque`` to ``Neque``; strikes ``ipsa`` (line 24); right-margin insertion ``V est`` (line 25, after ``Non``); left-margin insertion ``(unionem`` for omitted word after ``hypostaticam`` (line 31); changes ``omnia. Haec`` -> ``omnia; haec`` (line 31), ``excelleret; nam`` -> ``excelleret. Nam`` (line 32), and ``error; non`` -> ``error. Non`` (line 35).
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``veritas`` (line 9): ``B, C: ut vitam, formam, rationem atque veritatem.``
+- **Diagrams**: None.

@@ -1,0 +1,29 @@
+Archival Notes — Folio 0094 (p. 46)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 46.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``46`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber I, Cap. XX (continuing from fol. 0093 / p. 45; continues onto fol. 0095 / p. 47).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``maxi-mo``, ``maxi-mus``, ``quadran-gularis``, ``sem-per``, ``sim-plex``, ``improportiona-biles``, ``mensura-bilium``, ``profun-ditate``.
+- Line 19 prints ``quo ad`` as two words; line 21 prints ``adinvicem`` solid; line 29 prints ``quattuor``; preserved verbatim.
+- Sentence at bottom of page (``nullum istorum sit, aut dici``) continues onto fol. 0095 (p. 47).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34`` penciled in the right margin; diagonal hatching mark in left margin opposite lines 14–16.
+- Line 15: small pencil blot/slash between ``quod`` and ``non``.
+- Line 18: pencil comma inserted after ``patet``.
+- Line 21: vertical separator penciled inside ``adinvicem``; small pencil smudge on ``bi`` of ``biles`` (line 22).
+- Below apparatus ``a)``: Klibansky underlined ``B, C: huic.`` and wrote ``Falsch`` in pencil.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variant ``a)`` records A (*hinc*) vs. B, C (*huic*).
+- No numbered commentary footnotes on this page.

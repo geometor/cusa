@@ -1,0 +1,14 @@
+Folio 0231 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``183`` (top right); running header ``APPENDICE`` (centered).
+- **Layout**: Two-column critical apparatus of ``T`` (Clm 18711, with two printed occurrences of ``E``) for Rotta pp. 137 (cont.)–152 (Book III, chs. 6–10). Column 1 opens with lines ``30`` and ``32`` continuing p. ``137,`` from folio ``0230`` and breaks inside entry ``146, 31-34`` after ``desideria``; Column 2 finishes ``146, 31-34`` (``implere promittit...``) and continues through ``152, 28 »``.
+- **Diplomatic & Orthographic Notes**:
+
+  - ``138, 20`` (``ipsos E corretto in ipsas ponendovi sopra a``) and ``149, 30`` (``aequalia ei] aequales ipsi E``) print small-caps ``E`` rather than ``T`` (likely compositor slips for ``T``; preserved verbatim).
+  - ``152, 14-15`` prints ``intellectus... insatiabilis`` with wide spacing around the ellipsis; transcribed as ``intellectus... insatiabilis``.
+  - Manuscript sigla ``T`` and ``E`` are set in small capitals throughout the original print.
+
+- **Klibansky Marginalia**: None on this folio.
+- **Print Condition**: Clean impression; transparent page-holder clips at top-left and bottom-left; sewing visible along left inner gutter.

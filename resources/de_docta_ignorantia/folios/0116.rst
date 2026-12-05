@@ -1,0 +1,40 @@
+:folio: 0116
+:page: 68
+:book: II
+:section: liber_ii/cap_01
+:language: la
+
+rerum notitia rationaliter investigatur, ut sciamus quomodo
+compositio in uno est in quadam simplicitate et in alio simplicitas
+in compositione, ut corruptibilitas in incorruptibilitate
+in uno, contrarium in alio, ita de reliquis, prout ostendemus
+in libro Coniecturarum, ubi de hoc latius agetur\ [#f0116_1]_.
+Sufficiant igitur ista pauca pro mirabili potestate doctae ignorantiae
+ostendenda.
+
+Amplius magis ad propositum descendendo dico: quod
+ascensus ad maximum et descensus ad minimum simpliciter
+non est possibilis, ne fiat transitus in infinitum, ut in numero
+et divisione continui constat. Tunc patet quod dato quocunque
+finito semper est maius et minus sive in quantitate
+aut virtute vel perfectione, et ita de coeteris necessario dabile,
+cum maximum aut minimum simpliciter dabile in rebus
+non sit, nec processus sit\ [#f0116_a]_ in infinitum, ut statim ostensum
+est. Nam cum quaelibet pars infiniti sit infinita, implicat
+contradictionem magis et minus ibi reperiri, ubi ad infinitum\ [#f0116_b]_
+deveniretur, cum magis et minus sicut nec infinito
+convenire possunt, ita nec qualemcunque proportionem ad
+infinitum habent, cum necessario id ipsum etiam infinitum
+sit. Binarius enim non esset minor centenario in numero infinito,
+si per ascensum ad ipsum posset actu deveniri, sicut
+nec linea infinita ex infinitis bipedalibus minor esset linea infinita
+ex infinitis quadrupedalibus lineis. Nihil est itaque
+dabile, quod divinam terminet potentiam, quare omni dato
+dabile est maius et minus per ipsam, nisi datum esset absolutum
+maximum, ut in tertio libello deducetur. Solum igitur
+
+.. [#f0116_a] A: *fuit*; B, C: *sit*.
+
+.. [#f0116_b] A: *ad infinitum* B, C: *ad in infinitum*.
+
+.. [#f0116_1] Già si è avuto occasione di dire che se il *De docta ignorantia* tratta prevalentemente di ontologia e di cosmologia, il *De coniecturis* riguarda specialmente la gnoseologia; ora, il problema, d'ordine appunto gnoseologico, accennato qui dal Cusano, è da lui trattato specialmente nel libro II del *De coniecturis* e precisamente dal capo 1 al 10, nei quali cerca di spiegare per via dialettica il progresso delle esplicazioni dall'uno, nella convinzione che esse, come si manifestano all'intelletto, si attuino anche ontologicamente nell'essere.

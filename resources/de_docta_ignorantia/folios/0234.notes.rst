@@ -1,0 +1,18 @@
+Folio 0234 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``186`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered).
+- **Content**: Final page of J. Dorn's *Appendice* (signed ``J. D.``), concluding the collation sample of ``M`` (Codex Maguntinus) for Rotta pp. 3–4 and noting that all listed readings agree with ``T`` and ``E``, including the erroneous numbering of the final chapter of Book II as ``14`` instead of ``13``.
+- **Manuscript Sigla**: ``M``, ``T``, ``E`` (all printed in small capitals; ``a T e ad E.`` is set very tightly).
+- **Klibansky Marginalia**: Prominent pencil note by Raymond Klibansky in the blank lower half of the page concerning the School of Chartres sources of Cusa's *complicatio–explicatio* vocabulary (Thierry of Chartres and Clarembald of Arras):
+
+  .. code-block:: text
+
+     Complicatio - explicatio
+     Thierry, Librum hunc 17 ; 25
+     Clarembaldus 58 ; 64
+     cf. D. I. II 9 (p. 97) ; dort [del. über?] Referat über < Platonici >
+
+  (``Complicatio - explicatio`` is underlined across the full width; ``58``, ``64`` [double-underlined], ``Referat``, and ``Platonici`` are underlined.)
+- **Print Condition**: Clean impression; transparent page-holder clips at top and bottom.

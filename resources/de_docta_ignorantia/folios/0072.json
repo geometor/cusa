@@ -1,0 +1,21 @@
+{
+  "folio": "0072",
+  "printed_page": 24,
+  "page": "24",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Rotta 1913 (Bari: Laterza)",
+  "language": "la",
+  "book": "I",
+  "section": "liber_i/cap_11",
+  "sections_present": [
+    "liber_i/cap_11"
+  ],
+  "title": "CAP. XI. Quod mathematica nos iuvet plurimum in diversorum divinorum appraehensione.",
+  "running_header": "DE DOCTA IGNORANTIA",
+  "signature": null,
+  "status": "ok",
+  "kind": "body",
+  "has_diagram": false,
+  "has_klibansky_marginalia": true,
+  "graphics": []
+}

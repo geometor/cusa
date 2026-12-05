@@ -8,6 +8,7 @@ from geometor.cusa.apparatus import (
     PERSONS_DATA,
     write_apparatus_artifacts,
 )
+from geometor.cusa.assemble import assemble_all, assemble_edition
 from geometor.cusa.coincidentia_circle_line import (
     InversionCircleEntry,
     TangentPencilEntry,
@@ -45,7 +46,7 @@ from geometor.cusa.render import export_all_codex_figures, export_svg, render_sv
 from geometor.cusa.sphinx_ext import register_latin_track
 from geometor.cusa.units import CODEX_UNITS, CodexUnitSpec
 
-__version__ = "0.1.5"
+__version__ = "0.2.0"
 
 __all__ = [
     "CITATIONS_DATA",
@@ -59,6 +60,8 @@ __all__ = [
     "PolygonExhaustionEntry",
     "TangentPencilEntry",
     "__version__",
+    "assemble_all",
+    "assemble_edition",
     "compile_all_codex",
     "compute_flattening_triangle_metrics",
     "compute_polygon_exhaustion_table",

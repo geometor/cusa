@@ -1,0 +1,11 @@
+Folio 0033 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXIX``; running header ``PREFAZIONE``.
+- **Continuity**: Continues the final word of folio 0032 (``...l'edi- / zione tedesca...``); final sentence (``...anche qualche``) continues onto folio 0034.
+- **Typography**: ``GALILEI``, ``XII``, and ``CAELII CALCAGNINI`` in footnotes are set in small capitals.
+- **Marginalia**: Handwritten pencil marks by Raymond Klibansky:
+  - Line 4: underline beneath ``fatte in iscarso numero di copie``.
+  - Right margin beside lines 7–8: ``!!``.
+  - Right margin vertical pencil strokes beside Celio Calcagnini (lines 11–12), Briçonnet (lines 22–23), and footnote (2) (*De perenni motu terrae*).

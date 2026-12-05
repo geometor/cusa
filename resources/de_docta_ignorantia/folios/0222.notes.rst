@@ -1,0 +1,23 @@
+Folio 0222 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``174`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered).
+- **Layout**: Two-column critical apparatus for Rotta pp. 19 (cont.)–31 (Book I, chs. 9–14). Column 1 opens with lines ``20``, ``24``, ``»`` continuing p. ``19,`` from folio ``0221`` and ends at ``24, 10``; Column 2 continues p. ``24,`` at line ``21`` through ``31, 11``. From p. ``23`` (Book I, ch. 11) onward, Dorn collates only ``T`` (Clm 18711), dropping ``E``.
+- **Diplomatic & Orthographic Notes**:
+
+  - ``22, 2`` prints ``cum:] cum dico ET`` with colon inside the lemma bracket.
+  - ``29, 5 »`` prints ``est infinita`` without a trailing siglum ``T``; preserved verbatim.
+  - ``31, 11`` prints ``solveretur T`` on an indented line below ``rectos T`` without a ditto mark.
+  - Manuscript sigla ``E`` and ``T`` are set in small capitals in the original print.
+
+- **Klibansky Marginalia**: Pencil marks and queries by Raymond Klibansky:
+
+  - ``? ?`` beside ``19, 24 »``; ``?`` beside ``20, 12``, ``27, 18``, ``30, 9``, and ``31, 11 solveretur T``.
+  - ``M`` beside ``20, 26``.
+  - Underlines under ``22, 2–3`` (``cum:] cum dico``, ``maxima, + dico``, ``de] a``, ``copulo``) and ``27, 9`` (``ex T``).
+  - Line number ``27, 21-22`` struck through in pencil and corrected in the right margin to ``20-21``.
+  - Right-margin pencil annotation beside ``29, 12`` (underlined bars and brief German/Latin note, partially cramped at the page edge, including ``cf.``).
+  - Bottom-margin pencil note in German: left ``98, 7. / 7/8 / 99, 1 [?]``; center ``29, 12 / u. 30, 9 / 31, 11. 24``; right ``Wenn dies wirklich T, dann gegen Cus.!``
+
+- **Print Condition**: Clean impression; slight foxing/pencil dust near bottom; transparent page-holder clips at top and bottom.

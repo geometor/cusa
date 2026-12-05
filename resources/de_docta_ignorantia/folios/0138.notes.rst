@@ -1,0 +1,13 @@
+Archival Notes — Folio 0138 (p. 90)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``90`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. VII (*De trinitate universi*). Continues from p. 89 and runs over to p. 91 (``quoniam rosa,``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved the 1913 shifted-space misprint ``anima mmundi`` (line 3, for *animam mundi*), paragraph-ending semicolon ``constringit;`` (line 2), ``vocaverunt; Alii`` (line 4), and missing final period in apparatus ``a)``.
+- **Rotta Apparatus & Commentary**: One textual apparatus note (``a``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: pencil line numbering (2–34) and marginal page/folio cross-references (``10``, ``15``, ``19``, ``18v``, ``19``).
+  - Interlinear/text pencil markings: lowercase ``h`` beside ``Hinc`` (line 3); ``u`` in right margin beside ``Hinc`` (line 14); underlines on ``absoluta necessitas``, ``necessitatem complexionis``, ``determinata possibilitas``, ``Spiritu Sancto``, ``possibilitas pura``.
+  - Bottom margin: German editorial query ``Z. 29? Gehört Zeile 26 nicht vielmehr hinter "an autem hoc ita sit, videbimus infra"?``.
+- **Diagrams**: None.

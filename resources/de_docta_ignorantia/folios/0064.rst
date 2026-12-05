@@ -1,0 +1,38 @@
+:folio: 0064
+:page: 16
+:book: I
+:section: liber_i/cap_07
+:title: CAP. VII. De trina et una aeternitate.
+:language: la
+
+Amplius omnis inaequalitas est ex aequali et excedente. Inaequalitas
+ergo posterior natura est aequalitate, quod per resolutionem firmissime
+probari potest. Omnis enim inaequalitas in aequalitatem resolvitur: nam
+aequale inter maius et minus est. Si igitur demas quod maius est,
+aequale erit; si vero minus fuerit, deme a reliquo quod maius est, et
+aequale fiet. Et hoc etiam facere poteris, quousque ad simplicia
+demendo veneris. Patet igitur quod omnis inaequalitas, demendo, ad
+aequalitatem redigitur. Aequalitas ergo naturaliter praecedit
+inaequalitatem. Sed inaequalitas et alteritas simul sunt natura. Ubi
+enim inaequalitas, ibidem necessario alteritas, et e converso. Inter duo
+namque ad minus erit alteritas. Illa vero ad unum illorum duplicitatem
+facient, quare erit inaequalitas. Alteritas ergo et inaequalitas simul
+erunt natura, praesertim cum binarius sit prima alteritas et prima
+inaequalitas; sed probatum est aequalitatem praecedere natura
+inaequalitatem, quare et alteritatem; aequalitas ergo aeterna.
+
+Amplius, si duae fuerint causae, quarum una prior sit altera, erit
+effectus prioris prior natura effectu posterioris; sed unitas vel est
+connexio, vel est causa connexionis. Inde enim aliqua connexa dicuntur,
+quia simul unita sunt. Binarius quoque vel divisio est, vel causa
+divisionis. Binarius enim prima est divisio. Si ergo unitas causa
+connexionis est, binarius vero causa divisionis, ergo, sicut unitas est
+prior natura binario, ita etiam connexio prior natura divisione. Sed
+divisio et alteritas simul sunt natura, quare et connexio, sicut unitas
+est aeterna, cum prior sit alteritate. Probatum est igitur, quoniam
+unitas ipsa aeterna est et aequalitas aeterna, similiter et connexionem
+esse aeternam. Sed plura aeterna esse non possunt. Si enim plura essent
+aeterna, tunc quoniam omnem pluralitatem praecederet unitas, aliquid
+esset prius natura aeternitate, quod est impossibile. Praeterea, si
+plura essent aeterna, alterum alteri deesset, ideoque nullum illorum
+perfectum esset, et ita esset aliquod aeternum, quod

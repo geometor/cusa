@@ -1,0 +1,37 @@
+:folio: 0088
+:page: 40
+:book: I
+:section: liber_i/cap_18
+:title: CAP. XVIII. Quomodo ex eodem manuducimur ad intellectum participationis entitatis.
+:language: la
+
+CAP. XVIII. Quomodo ex eodem manuducimur ad intellectum participationis entitatis.
+----------------------------------------------------------------------------------
+
+Amplius non satiabilis noster intellectus cum maxima suavitate
+vigilanter per praemissa incitatus inquirit, quomodo hanc participationem
+unius maximi possit clarius intueri; et iterum exemplo infinitae
+rectitudinis linealis se iuvans ait: Non est possibile curvum, quod
+recipit magis et minus, esse maximum aut minimum, neque curvum ut curvum
+est aliquid, quoniam casus a recto. Esse igitur, quod in curvo est, est
+ex participatione rectitudinis, cum maxime et minime curvum non sit nisi
+rectum. Quare quanto curvum est minus curvum, ut est circumferentia
+maioris circuli, tanto plus participat de rectitudine, non quod partem
+capiat, quia rectitudo infinita est impartibilis, sed linea recta finita
+quanto maior, tanto videtur plus partecipare de infinitate lineae
+infinitae maximae. Et sicut finita recta, in hoc quod recta, in quod
+quidem rectum curvitas minima resolvitur, secundum simpliciorem
+participationem participat infinitam, et curvum non ita simplicem et
+immediatam, sed potius mediatam et distantem, quoniam per medium
+rectitudinis quam participat, ita aliqua sunt entia immediatius
+entitatem maximam in seipsa subsistentem participantia, ut sunt
+simplices finitae substantiae; et sunt alia entia non per se, sed per
+medium substantiarum entitatem participantia, ut accidentia; unde illa
+diversa participatione non obstante adhuc, ut ait Aristoteles\ [#f0088_1]_,
+rectum est sui et obliqui mensura, sicut infinita linea lineae rectae et
+curvae; ita maximum omnium
+
+.. [#f0088_1] Ecco il passo a cui si riferisce il Cusano: Καὶ γὰρ τῷ
+   εὐθεῖ καὶ αὐτὸ καὶ τὸ καμπύλον γινώσκομεν· κριτὴς γὰρ ἀμφοῖν ὁ
+   κανῶν, τὸ δὲ καμπύλον οὔθ’ ἑαυτοῦ, οὔτε τοῦ εὐθέος (*De anima*, I, 5,
+   p. 411 *a* 5-7).

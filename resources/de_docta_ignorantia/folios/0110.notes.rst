@@ -1,0 +1,36 @@
+Archival Notes — Folio 0110 (p. 62)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 62.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``62`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Sections Present**: End of Liber I, Cap. XXV (lines 1–3) and opening of Liber I, Cap. XXVI (lines 4–24).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``affirmanti-bus``, ``sapien-tissimum``, ``simpli-cissimam``, ``igno-rantiae``, ``infi-nitus``, ``sub-bmittere``.
+- Chapter heading is printed centered across two lines: ``CAP. XXVI.`` (slightly bruised period after ``XXVI``) over ``De theologia negativa (¹).`` (footnote callout ``(¹)`` inside the title).
+- Several 1913 compositor's typos are preserved verbatim:
+  - Line 8: ``huic`` (for *hinc*).
+  - Line 18: ``eumco mpraehendere`` (mis-spaced/misprinted for *eam compraehendere*).
+  - Line 23: ``utili`` (for *utile*).
+  - Lines 23–24: ``sub-`` / ``bmittere`` (``subbmittere``, duplicated ``b`` across line break).
+- Line 19 prints ``quo ad`` as two words; preserved verbatim.
+- Sentence at bottom of page (``Deum ineffabilem; et hoc``) continues onto fol. 0111 (p. 63).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``24`` penciled in the right margin.
+- Line 8: ``in`` penciled above ``ui`` in ``huic`` (``hinc``).
+- Line 9: ``affirmativam ascendit`` underlined.
+- Line 18: ``a`` penciled above ``u`` in ``eumco``, word-split mark between ``m`` and ``c``, and ``a`` struck through in ``mpraehendere`` (``eam comprehendere``).
+- Lines 23–24: ``/ e`` in left margin correcting ``utili`` to ``utile``; extra ``b`` in ``sub-bmittere`` struck through; ``Kein Absatz`` in left margin beside footnote; bracket before ``Docuit``.
+- Bottom margin: German philosophical reflection (``Ein Bild, als bloßes Bild erkannt, weist auf ein Urbild. Nur das mitdenkende Denken erfaßt Gott.``).
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- No textual variant apparatus on this page.
+- Commentary footnote (1) quotes *De coniecturis* I, 7 and I, 10 on negative theology (*sermone inexplicabilis*).

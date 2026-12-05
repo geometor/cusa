@@ -1,0 +1,22 @@
+{
+  "folio": "0074",
+  "printed_page": 26,
+  "page": "26",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Rotta 1913 (Bari: Laterza)",
+  "language": "la",
+  "book": "I",
+  "section": "liber_i/cap_11",
+  "sections_present": [
+    "liber_i/cap_11",
+    "liber_i/cap_12"
+  ],
+  "title": "CAP. XI–XII. Quomodo signis mathematicalibus sit utendum in proposito.",
+  "running_header": "DE DOCTA IGNORANTIA",
+  "signature": null,
+  "status": "ok",
+  "kind": "body",
+  "has_diagram": false,
+  "has_klibansky_marginalia": true,
+  "graphics": []
+}

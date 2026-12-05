@@ -1,0 +1,16 @@
+:folio: 0133
+:page: 85
+:book: Liber II
+:section: liber_ii/cap_06
+:language: la
+
+meliori modo quo potest id quod est, et non est manus manus, nec pes pes in oculo, sed in oculo sunt oculus, in quantum ipse oculus est immediate in homine; et ita omnia membra in pede, in quantum pes immediate in homine, ut quodlibet membrum per quodlibet immediate sit in homine, et homo, sive totum, per quodlibet membrum sit in quolibet, sicut totum in partibus est per quam libet in qualibet. Si igitur consideras humanitatem quasi esse quid absolutum, impermiscibile et incontrahibile, et hominem consideras, in quo est ipsa absoluta humanitas absolute, et a qua est ipsa contracta humanitas, quae est homo: est ipsa humanitas absoluta quasi Deus, et contracta quasi universum. Et sicut\ [#f0133_a]_ ipsa absoluta humanitas est in homine principaliter seu prioriter et consequenter in quolibet membro aut qualibet parte, et ipsa contracta humanitas est in oculo oculus, in corde cor et ita de reliquis, et ita contracte in quolibet quodlibet: tunc secundum hanc quidem positionem reperta est similitudo Dei et mundi, et eorum omnium manuductio\ [#f0133_b]_, quae in istis duobus capitibus tacta sunt cum aliis multis, quae ex hoc sequuntur.
+
+CAP. VI. De complicatione et gradibus contractionis universi.
+-------------------------------------------------------------
+
+Supra omnem intellectum in prioribus universum sive mundum esse comperimus unum, cuius unitas contracta est per pluralitatem, ut sit unitas in pluralitate. Et quia unitas absoluta est prima, et unitas universi ab ista, erit unitas universi secunda unitas, quae in quadam pluralitate consistit. Et quoniam, ut in De coniecturis ostendetur\ [#f0133_1]_, secunda
+
+.. [#f0133_a] *Apparatus (Rotta 1913, a)*: A: *sicut*; B, C: *si ut*.
+.. [#f0133_b] *Apparatus (Rotta 1913, b)*: B, C: *ductio*. *Manuductio* di A è parola del latino medioevale significante: *sicurezza di passaggio*.
+.. [#f0133_1] Il Cusano si riferisce propriamente al *De coniecturis*, I, 8, dove si ragiona appunto *De secunda unitate*: notiamo del resto che tutti i riferimenti matematici che si trovano in questo capo del *De docta ignorantia* ritornano colla medesima significazione anche nell'opera gemella.

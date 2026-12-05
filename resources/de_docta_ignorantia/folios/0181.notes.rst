@@ -1,0 +1,18 @@
+Folio 0181 Notes (p. 133)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``133`` (top right); running header ``LIBER III`` (centered). Continues *Liber III, Cap. IV* from folio ``0180`` and continues to folio ``0182``.
+- **Print Condition**: Clean, legible recto.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``compraehensionem`` (lines 1–2), ``et omnia et per omnia in Deo`` (line 5), ``tamque`` (line 18, misprint for ``tamquam``), ``complicante`` (line 21), and ``aequaliter`` (line 22, misprint for ``aliqualiter``). All preserved diplomatically.
+  - Sentence breaks across to folio ``0182`` after ``suppositatur,``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``34`` in left margin.
+  - Strikes ``a`` in ``comprae-`` (line 1); strikes second ``et`` and underlines ``ut quodam loco superius ostendimus`` with ``!! (p)`` in right margin (lines 5–6); strikes ``ut`` and writes ``- ita`` in right margin (line 7); changes ``possunt. Quapropter`` -> ``possunt; quapropter`` (lines 11–12) and ``maxima. Quoniam`` -> ``maxima, quoniam`` (lines 15–16, ``?`` in margin); emends ``tamque`` -> ``tamquam`` (right margin ``/am !``, line 18); underlines ``Spiritus Sanctus`` and lowercases ``Verbo`` (line 19); changes ``complicante`` -> ``complicanti`` (line 21); paragraph bracket ``[`` before ``Manuducamur`` and emends ``aequaliter`` -> ``aliqualiter`` (right margin ``/ li !``, line 22); underlines ``abstracta a contractione particulari`` (lines 26–27), ``varios gradus`` (line 28), ``gradus nobilitatis`` (line 29); changes ``perfectionis; et`` -> ``perfectionis. Et`` (line 30).
+  - Bottom margin: writes ``Lüge!`` with arrow pointing to ``ut`` in footnote ``a)``, and marks ``quod`` in footnote ``b)`` with ``q`` and ``!``.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``ut`` (line 7): ``A, B: ita; C: ut.``
+  - ``b)`` on ``qui`` (line 18): ``A, B: qui; C: quod.``
+  - ``c)`` on ``complicante`` (line 21): ``A, B, C: complicanti.``
+- **Diagrams**: None.

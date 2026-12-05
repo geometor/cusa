@@ -1,0 +1,15 @@
+:folio: 0037
+:page: XXXIII
+:section: prefazione
+:role: frontmatter
+:language: it
+:signature: III
+
+Cusano, non apparse nelle edizioni precedenti, alcuni sono degni di essere qui ricordati, non solo perchè anch'essi si devono credere dei primi ammiratori del Cusano in Germania, ma anche perchè hanno lasciato di sè qualche traccia nella cultura tedesca del cinquecento.
+
+Troviamo infatti tra essi Michele Humelberg, che, *doctissimus artium doctor*, com'è chiamato dal Lefèvre, fu, oltre il resto, autore di una grammatica greca (stampata a Basilea nel 1534), la quale ebbe per allora grande importanza; Giovanni Calceator, autore di quell'opera dal titolo: *Sybillae de Christi Domini nostri passione, deque mundi conflagratione et universali iudicio vaticinium*\ [#f0037_1]_, che, composta sulle tracce del *Coniectura de novissimis diebus* del Cusano\ [#f0037_2]_, è documento significativo di quella letteratura profetica, che, nata nel M. E., fiorì anche in quel giro di tempo così fecondo di fatti e di rinnovamenti; Giovanni Capnione (o Carpnione) eruditissimo uomo, *trium linguarum interpres* (cioè della greca, della latina e dell'ebraica), come è chiamato dal Gessner\ [#f0037_3]_, autore del dialogo: *De verbo mirifico*, in cui *omnia secreta philosophiae graec., lat., heb. et christ. explicantur*, nel quale sarebbe pur interessante vedere in che misura si possa rintracciare l'influenza del Cusano. Il Lefèvre ricorda anche un Gregorio Ruschio, che crediamo non sia altro che Gregorio Reisch, autore di quella specie di enciclopedia dal titolo di *Margarita philosophica* in dodici libri\ [#f0037_4]_, che meriterebbe pure di
+
+.. [#f0037_1] Tale opera fu stampata a Parigi nel 1531 *in aedibus Ioa. Petit* (cfr. Graesse, op. cit., vol. II, p. 13).
+.. [#f0037_2] È questa appunto l'operetta del Cusano data dal Calceator al Lefèvre.
+.. [#f0037_3] Gessner, op. cit., p. 418.
+.. [#f0037_4] Tale opera fu stampata la prima volta in Heidelberg nel 1496;

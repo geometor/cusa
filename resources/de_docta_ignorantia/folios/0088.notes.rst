@@ -1,0 +1,18 @@
+Folio 0088 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 40 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_18`` — *CAP. XVIII. Quomodo ex eodem manuducimur ad intellectum participationis entitatis.* (opening; breaks mid-sentence onto folio 0089).
+- **Running Header**: ``40`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``quo-modo``, ``in-tueri``, ``mi-nime``, ``in-finitae``, ``secun-dum``, ``me-diatam``, ``maxi-mam``, ``infi-nita``.
+- **Diplomatic Preservation**: ``partecipare`` (line 13, Italian-influenced ``e`` for ``i``) and ``κανῶν`` (circumflex printed in footnote ``(1)`` for ``κανών``) preserved verbatim.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``maximae``): *A: maxime; B, C: maximae.*
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (on ``Aristoteles``): Quotes Aristotle *De anima* I.5, 411a5–7 in polytonic Greek on the straight line as measure of both straight and curved; preserved verbatim as ``[#f0088_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: ``U`` capitalizing ``unde`` (line 23).
+  - Right margin: even line numbers ``2``–``28``.
+  - Inline pencil edits: inserts ``est`` above ``quoniam casus`` (line 7), clause slashes around ``ut curvum``, ``non obstante``, and after ``suavitate``, ``incitatus``.
+- **Diagrams**: None.

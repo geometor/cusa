@@ -1,0 +1,34 @@
+Archival Notes — Folio 0114 (p. 66)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 66.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``66`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber II, Cap. I (continuing from fol. 0113 / p. 65; continues onto fol. 0115 / p. 67).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``da-bilia``, ``alio-rum``, ``coetero-rum``, ``omni-bus``, ``diver-sitas``, ``dulcis-simam``.
+- Preserved verbatim: ``Coeli`` (line 9), ``quoad`` solid (twice on line 10), ``qualemcunque`` / ``quibuscunque`` (lines 10, 20), archaic ``coeterorum`` (lines 27–28).
+- Sentence at bottom of page (``maxima harmonia est``) continues onto fol. 0115 (p. 67).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Top margin: faint Latin note referencing ``regula doctae ignorantiae``.
+- Even line numbers ``2``–``34`` penciled in the left margin.
+- Line 2: ``soli`` altered with ``/ um`` in left margin (``solum``).
+- Line 4: ``us`` above ``alteri`` (``alterius``) and ``esse`` crossed out.
+- Line 7: ``te`` crossed out.
+- Line 9–10: ``a`` above ``Coeli``, ``m`` above ``qualemcunque``, vertical separators inside ``quoad``.
+- Lines 15 & 24: dotted underlines beneath ``mathematicae adaptas`` and ``in musica``.
+- Lines 19–20: ``describendi`` altered to ``describere``; ``quibuscunque c)`` crossed out.
+- Line 21: ``e`` penciled above ``is`` in ``ascendis``.
+- Line 27: ``o`` struck through in ``coetero-``; line 29: ``; neque`` → ``. Neque``; line 34: ``re`` in ``reperire`` altered to ``ex`` (``experiri``); ``Abstand`` and ``L`` at bottom right.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``c)`` compare A, B, C (*enim*, *describere*, omission of *quibuscunque* in A).
+- No numbered commentary footnotes on this page.

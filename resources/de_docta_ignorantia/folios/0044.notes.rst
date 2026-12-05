@@ -1,0 +1,8 @@
+Folio 0044 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XL``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Continues the final hyphenated word of folio 0043 (``espo- / sizione...``); final sentence (``...si trovano``) continues onto folio 0045.
+- **Typography & Textual notes**: Printed spellings ``manoscriptorum`` (sic for ``manuscriptorum``), ``Scotas`` (sic for ``Scotos``), ``Innsbrück``, and the missing closing parenthesis at the end of footnote (2) are preserved verbatim. Author names and Roman numerals in footnotes are set in small capitals.
+- **Marginalia**: Faint short pencil stroke in the outer left margin beside the final lines noting the Munich codices joining works of Petrarch and Cusa.

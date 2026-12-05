@@ -1,0 +1,22 @@
+{
+  "folio": "0056",
+  "printed_page": 8,
+  "page": "8",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Rotta 1913 (Bari: Laterza)",
+  "language": "la",
+  "book": "I",
+  "section": "liber_i/cap_03",
+  "sections_present": [
+    "liber_i/cap_03",
+    "liber_i/cap_04"
+  ],
+  "title": "CAP. III–IV. Maximum absolutum incompraehensibiliter intelligitur, cum quo minimum coincidit.",
+  "running_header": "DE DOCTA IGNORANTIA",
+  "signature": null,
+  "status": "ok",
+  "kind": "body",
+  "has_diagram": false,
+  "has_klibansky_marginalia": true,
+  "graphics": []
+}

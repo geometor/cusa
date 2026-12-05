@@ -1,0 +1,14 @@
+:folio: 0166
+:page: 118
+:book: Liber II
+:section: liber_ii/cap_13
+:language: la
+
+creavit\ [#f0166_1]_, numerus pertinet ad arithmetica, pondus ad musicam, mensura ad geometriam; gravitas enim levitate costringente sustinetur, terra enim gravis quasi in medio suspensa ab igne, levitas autem gravitati innititur, ut ignis terrae. Et dum haec aeterna sapientia ordinaret, proportione inexpressibili usa est, ut quantum quodlibet elementum aliud praecedere deberet, praesciret, ponderans ita elementa, ut quanto aqua terra levior, tanto aer aqua et ignis aere, ut simul pondus cum magnitudine concurreret, et continens maiorem locum occuparet contento. Et tali habitudine ipsa ad invicem connexuit, ut unum in alio necessario sit. Ubi terra est quasi animal quoddam, ut ait Plato, habens lapides loco ossium, rivos loco venarum, arbores loco pilorum, et sunt animalia quae intra illos terrae capillos nutriuntur, ut vermiculi inter pilos animalium. Et ad ignem terra se habet, quasi ut mundus ad Deum; multas enim Dei similitudines ignis habet in ordine ad terram, cuius potentiae non est finis, omnia in terra operans, penetrans, illustrans et distinguens atque formans per medium aeris et aquae, ut nihil quasi omnibus sit, quae ex\ [#f0166_a]_ terra gignuntur, nisi alia et alia ignis operatio, ut rerum formae ex diversitate resplendentiae ignis sint. Est tamen ipse ignis rebus ipsis immersus, sine quibus nec est, nec res sunt terrenae. Deus autem non est nisi absolutus, unde quasi ignis consumens absolutus et claritas absoluta, Deus qui lux, in quo non sunt tenebrae, ab antiquis vocatur, cuius quasi igneitatem atque claritatem omnia, quae sunt, nituntur, iuxta posse, participare, ut in omnibus astris conspicimus, ubi reperitur ipsa talis claritas\ [#f0166_b]_ materialiter contracta; quae quidem discretiva et penetrativa claritas quasi immaterialiter est contracta in ista viventium vita intellectiva.
+
+Quis non admiratur hunc opificem, qui etiam tali siquidem arte in sphaeris et stellis ac regionibus astrorum usus est\ [#f0166_c]_,
+
+.. [#f0166_a] *Apparatus (Rotta 1913, a)*: A, B: *ex*; C: *et*.
+.. [#f0166_b] *Apparatus (Rotta 1913, b)*: Mancano nell'edizione A le parole da *iuxta* a *ipsa talis claritas*.
+.. [#f0166_c] *Apparatus (Rotta 1913, c)*: Le tre edizioni portano: *ut sine*; noi lasciamo l'*ut* per ragione di senso.
+.. [#f0166_1] È la nota espressione biblica (*Sap.*, XI, 21).

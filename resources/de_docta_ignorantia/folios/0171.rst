@@ -1,0 +1,45 @@
+:folio: 0171
+:page: 123
+:book: III
+:section: liber_iii/cap_01
+:title: Liber III, Cap. I
+:language: la
+
+terminans Dei potentiam. Non attingit itaque universum terminum
+maximitatis absolutae, neque genera terminum attingunt,
+neque species terminum generum, neque individua terminum
+specierum, ut omnia sint id quod sunt meliori modo
+intra maximum et minimum, et Deus principium, medium et
+finis universi et singulorum, ut omnia sive ascendant, sive
+descendant, sive ad medium tendant, ad Deum accedant.
+Connexio autem universorum per ipsum est, ut omnia, quamquam
+sint differentia, sint et connexa. Quapropter inter genera,
+unum universum contrahentia, talis est inferioris et
+superioris connexio, ut in medio coincidant, ac inter species
+diversas talis combinationis ordo existit, ut suprema species
+generis unius coincidat cum infima immediate superioris, ut
+sit unum continuum perfectum universum.
+
+Omnis autem connexio gradativa est, et non devenitur
+ad maximam, quia ille Deus est. Non ergo connectuntur
+diversae species inferioris et superioris generis in quodam
+indivisibili, magis et minus non recipienti, sed in tertia
+specie, cuius individua gradualiter differunt, ut nullum sit
+aequaliter participans utramque, quasi ex ipsis sit compositum.
+Sed propriae speciei naturam unam in gradu suo
+contrahit, quae ad alias relata ex inferiori et superiori composita
+videtur, neque aequaliter ex ipsis, cum nullum compositum
+praecise ex aequalibus esse possit, et inter ipsas species
+media cadens, secundum unam superiorem aut inferiorem
+scilicet, necessario vincit, uti de hoc in philosophorum libris,
+in ostraeis et in conchis marinis et aliis exempla reperiuntur.
+
+Non igitur descendit species aliqua, ut sit minima alicuius
+generis, quoniam antequam ad minimum deveniat, commutatur
+in aliam, priusquam minima [#f0171_1]_ sit. In genere animalitatis
+species humana altiorem gradum inter sensibilia dum
+attingere nititur, in commixionem intellectualis naturae rapitur;
+vincit tamen pars inferior, secundum quam animal dicitur.
+Sunt fortassis alii spiritus, de quibus in de coniecturis
+
+.. [#f0171_1] *a)* A: *maxima*; B, C: *minima*.

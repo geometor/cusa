@@ -1,0 +1,28 @@
+Archival Notes — Folio 0118 (p. 70)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 70.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``70`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber II, Cap. II (continuing from fol. 0117 / p. 69; continues onto fol. 0119 / p. 71).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``diver-sitatem``, ``in-finita``.
+- Archaic ``coetera`` (lines 4, 13) and ``ut superius esset ostensum`` (line 11) preserved verbatim.
+- Footnote (3) line-initial continuation guillemets ``«`` omitted in reflowed prose.
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Top margin: ``Tim. 29e = Chalcid. p. 26, 16``, ``cf. 63, 25``, ``III 3 (130, 21)``.
+- Even line numbers ``2``–``14`` penciled in right margin; ``A`` mark in left margin opposite lines 14–15.
+- Lines 4 & 13: ``o`` struck through in ``coetera``.
+- Line 11: ``esset`` marked (corrected toward ``est``), ``), ita`` altered toward ``); ita``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``b)`` compare A (*maximum*, *sint*) with B, C (*ab maximo*, *sunt*).
+- Commentary footnotes (1)–(3) cite Plato (*Timaeus* 29e), Aristotle (*Metaphysics* I, 2), Boethius (*De consolatione philosophiae* III, 9), and Cusa's *De genesi*, *De mente*, *De ludo globi*, *De beryllo*, *De venatione sapientiae*, and *De coniecturis* II, 16 (p. 115).

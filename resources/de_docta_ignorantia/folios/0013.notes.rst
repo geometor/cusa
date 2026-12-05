@@ -1,0 +1,9 @@
+Folio 0013 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``IX``; running header ``PREFAZIONE``.
+- **Continuity**: Continues the final sentence of folio 0012 (``...di ben più / ardito...``).
+- **Typography**: Author citations in footnote (1) (``FIORENTINO``, ``SCHARPFF``, ``LO STESSO``) and volume numeral ``I`` are set in small capitals in the original print.
+- **Print condition**: Slight ink smudge over ``della`` on the penultimate line of body text; minor ink flecks in margins.
+- **Marginalia**: Faint pencil vertical/cross mark by Raymond Klibansky in the outer right margin beside line 3 of footnote (1) (``E vi pose l'ultima mano il 12 febbraio 1440...``).

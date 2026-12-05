@@ -1,0 +1,57 @@
+.. list-table::
+   :widths: 85 15
+
+   * - CAP. XIX. Transumptio trianguli ad trinitatem maximam
+     - pag. 42
+   * - CAP. XX. Adhuc circa trinitatem, et quod non sit possibilis quaternitas et ultra in divinis
+     - » 45
+   * - CAP. XXI. Transumptio circuli infiniti ad unitatem
+     - » 47
+   * - CAP. XXII. Quomodo Dei providentia contradictoria unit
+     - » 50
+   * - CAP. XXIII. Transumptio sphaerae infinitae ad actualem existentiam Dei
+     - » 52
+   * - CAP. XXIV. De nomine Dei et theologia affirmativa
+     - » 54
+   * - CAP. XXV. Gentiles Deum varie nominabant, creaturarum respectu
+     - » 59
+   * - CAP. XXVI. De theologia negativa
+     - » 62
+   * - DE DOCTA IGNORANTIA LIBER II
+     - » 65
+   * - CAP. I. Correlaria preambularia ad inferendum unum infinitum universum
+     - » ivi
+   * - CAP. II. Quomodo esse creaturae sit intelligibiliter ab esse primi
+     - » 69
+   * - CAP. III. Quomodo maximum complicet et explicet omnia intellectibiliter
+     - » 74
+   * - CAP. IV. Quomodo universum maximum contractum tantum est similitudo absoluti
+     - » 79
+   * - CAP. V. Quodlibet in quolibet
+     - » 82
+   * - CAP. VI. De complicatione et gradibus contractionis universi
+     - » 85
+   * - CAP. VII. De trinitate universi
+     - » 88
+   * - CAP. VIII. De possibilitate sive materia universi
+     - » 91
+   * - CAP. IX. De anima sive forma universi
+     - » 96
+   * - CAP. X. De spiritu universorum
+     - » 102
+   * - CAP. XI. Correlaria de motu
+     - » 105
+   * - CAP. XII. De conditionibus terrae
+     - » 110
+   * - CAP. XIII. De admirabili arte divina in mundi et elementorum creatione
+     - » 116
+   * - DE DOCTA IGNORANTIA LIBER III
+     - » 121
+   * - CAP. I. Maximum ad hoc vel illud contractum, quo maius esse nequeat, esse sine absoluto non posse
+     - » ivi
+   * - CAP. II. Maximum contractum est et absolutum, creator et creatura
+     - » 125
+   * - CAP. III. Quomodo in natura humanitatis solum est ipsum tale maximum possibilius
+     - » 127
+   * - CAP. IV. Quomodo id ipsum est Iesus benedictus Deus et homo
+     - » 131

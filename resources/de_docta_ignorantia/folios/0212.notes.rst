@@ -1,0 +1,17 @@
+Folio 0212 Notes (p. 164)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``164`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. XII* from folio ``0211`` and continues to folio ``0213``.
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Notable Rotta 1913 readings/misprints preserved diplomatically: ``Deo filio`` (line 3, for ``Dei Filio``), lowercase ``domino`` (line 7), ``charitate`` (line 9), italicized editorial bracket ``[non]`` (line 10), ``Cristo`` without ``h`` (line 13), ``quanto`` (line 21, misprint for ``quanta``), and ``Idiotae de sapientiae`` in the footnote continuation.
+  - Sentence breaks across to folio ``0213`` after ``non recipiens magis``.
+  - Carries the continuation of Rotta's explanatory footnote ``(1)`` begun on p. 163 (folio ``0211``).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``26`` in left margin.
+  - Inserts ``h`` over ``Iesus`` (line 2) and ``Cristo`` (line 13); corrects ``Deo filio`` -> ``Dei Filio`` (line 3); capitalizes ``Domino`` (line 7); replaces ``ipsum`` with ``Christum`` (line 8); strikes ``h`` in ``charitate`` (line 9); strikes ``[non]`` and inserts left-margin ``V non`` after ``homines`` (line 10); left-margin ``V et`` after ``Iesus`` (line 15); changes ``una; nam`` -> ``una. Nam`` (line 16); corrects ``quanto`` -> ``quanta`` with ``!`` in right margin (line 21); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``recipiens`` (line 27): ``A: recipit ens; B, C: recipiens.``
+  - Continuation of explanatory footnote ``(1)`` from p. 163 (verbatim in ``0212.rst``).
+- **Diagrams**: None.

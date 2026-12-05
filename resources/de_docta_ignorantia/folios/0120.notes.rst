@@ -1,0 +1,29 @@
+Archival Notes — Folio 0120 (p. 72)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 72.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``72`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber II, Cap. II (continuing from fol. 0119 / p. 71; continues onto fol. 0121 / p. 73).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``in-telligere``, ``immi-sceri``, ``po-test``, ``intelle-ctus``, ``qui-dem``, ``spe-cula``, ``intelli-gere``, ``partici-petur``, ``visi-biles``.
+- Preserved verbatim: internal space in ``ratio nem`` (line 14, for *rationem*), ``abesse`` (line 19, for *esse*), and ``speculo posito`` (line 28).
+- At the foot of the page, Rotta's note (2) from p. 71 completes (``habet principium ...``); line-initial continuation guillemets ``«`` are omitted in reflowed prose.
+- Sentence at bottom of page (``nam non sicut intellectus``) continues onto fol. 0121 (p. 73).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Top right margin: ``aeternam``, ``Abstand``.
+- Even line numbers ``2``–``30`` penciled in left margin; ``L`` in left margin opposite line 6.
+- Line 13: ``; quam`` → ``. Quam``; line 15: ``aut`` inserted above ``, ut``; line 16: ``Socrates`` and ``Plato`` underlined; line 19: ``ab`` struck through in ``abesse``.
+- Line 23: caret before ``aliquo`` with ``in`` in left margin; line 24: ``? Quemadmodum`` darkened toward lowercase ``q``; line 28: ``o`` in ``posito`` altered to ``a`` (``posita``) and ``quidem`` crossed out.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``b)`` compare A (*finita*, *Sortes*) with B, C (*infinita*, *Socrates*).
+- Continuation of p. 71, note (2) finishes the quotation from *De dato Patris luminum* (3, p. 287).

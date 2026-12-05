@@ -1,0 +1,19 @@
+Folio 0080 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 32 (McGill Klibansky copy).
+- **Sections**: Transitions mid-page from conclusion of ``liber_i/cap_15`` (*CAP. XV*) to opening of ``liber_i/cap_16`` (*CAP. XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.*; breaks mid-sentence onto folio 0081).
+- **Running Header**: ``32`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``cir-cumferentia``, ``habe-mus``, ``po-tentia``, ``pos-sibili``, ``edu-citur``, ``vi-detur``.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``recta``): *In B, C manca recta.*
+  - ``b)`` (on ``erit``): *A: est.*
+  - ``c)`` (on ``est``): *A, B, C: sit.*
+  - ``d)`` (on ``circulus``): *A: circulum.*
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: ``T, α, B : simplici``.
+  - Left margin: ``L``, ``fit:`` (line 7), ``cf. cap. 13``, ``7 e`` (line 20).
+  - Right margin: even line numbers ``2``–``32``, ``issimum``, ``ae;``.
+  - Below apparatus & bottom margin: ``Schwindel!`` and ``Falsch!`` refuting apparatus note ``a)``, plus collation notes ``e) T, α, B : infinite``, ``f) T : finite / α : finite``.
+- **Diagrams**: None.

@@ -1,0 +1,14 @@
+Folio 0201 Notes (p. 153)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``153`` (top right); running header ``LIBER III`` (centered). Concludes *Liber III, Cap. X* cleanly at ``Amen.`` (line 32).
+- **Print Condition**: Clean, crisp recto.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``coetera`` / ``coeteris`` (lines 3, 28), ``qualificativis`` (lines 7–8, for ``quantificativis``), ``elementari sulfureo ac pice`` (line 28), and ``igniles`` (line 30). All preserved diplomatically.
+  - Continues sentence from folio ``0200`` (``ut sit non | esse...``).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``32`` in right margin.
+  - Strikes ``o`` in ``coetera`` (line 3) and ``coeteris`` (line 28); emends ``qualificativis`` -> ``quantificativis`` (right margin ``| nt``, line 7); marks ``Hinc`` (line 14); marks ``indicia`` (line 24); corrects ``elementari`` -> ``elementali`` and marks ``pice`` -> ``piceo`` (line 28); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**: None on this page.
+- **Diagrams**: None.

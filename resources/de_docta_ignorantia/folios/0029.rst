@@ -1,0 +1,15 @@
+:folio: 0029
+:page: XXV
+:section: prefazione
+:role: frontmatter
+:language: it
+
+Dopo il cardinale di Aleria e Simone di Wehlen, chi in Roma deve essersi occupato, diffondendole, delle dottrine del Cusano fu Luca Paciolo, segretario del cardinale Adriano. Ce lo dice questa volta anche il Lefèvre nella dedica della sua edizione a Dionigi Briçonnet, che, francese di nascita, dimorava per ragion del suo ufficio a Roma, investito del titolo di vescovo suburbicario di Albano, e successivamente di Palestrina e Frascati.
+
+Il Lefèvre al Briçonnet dice che a Roma egli avrebbe potuto sentire, tutte le volte che volesse, il Paciolo a discutere intorno alle dottrine del Cusano, e cita del Paciolo il trattato *De divina proportione*, sostenendo appunto che molte delle dottrine svolte in esso si devono al Cusano\ [#f0029_1]_.
+
+Nè il Paciolo aveva aspettato di venire a Roma per conoscere l'opera del Cusano, giacchè nella prefazione dell'opera sua dedicata a Lodovico il Moro ricorda una specie di accademia tenuta nel Castello di Milano il 9 febbraio 1498, o, per usare le parole sue, « un laudabile et scientifico duello di molti di ogni grado celeberrimi sapientissimi », tra cui egli fa il nome dei milanesi Luigi Marliani\ [#f0029_2]_ e Gabriele Pirovano\ [#f0029_3]_ e di altri secolari e religiosi, i quali tutti avevano « molto ed in tutte le premesse admirato e venerato Nicolò Cusano ». A tale
+
+.. [#f0029_1] Il Lefèvre si deve riferire specialmente al cap. III ed al cap. V del *De divina proportione* del Paciolo, in cui l'influenza del Cusano è senza dubbio evidente: v. Lucas Paciolus, *De divina proportione*, Venetiis, 1509, p. 5 e sgg.
+.. [#f0029_2] Fra le altre opere del Marliani si cita un *De fortuna*, stampato a Strasburgo nel 1554 (Gessner, op. cit., p. 31), che sarebbe l'argomento stesso del dialogo attribuito col medesimo titolo al Cusano.
+.. [#f0029_3] Scrisse il Pirovano una *Astronomiae defensio*, stampata a Milano nel 1507 (Cfr. Gessner, op. cit., p. 252), ove è facile scorgere l'influenza del Cusano.

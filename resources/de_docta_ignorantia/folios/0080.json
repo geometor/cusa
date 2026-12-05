@@ -1,0 +1,22 @@
+{
+  "folio": "0080",
+  "printed_page": 32,
+  "page": "32",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Rotta 1913 (Bari: Laterza)",
+  "language": "la",
+  "book": "I",
+  "section": "liber_i/cap_15",
+  "sections_present": [
+    "liber_i/cap_15",
+    "liber_i/cap_16"
+  ],
+  "title": "CAP. XV–XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.",
+  "running_header": "DE DOCTA IGNORANTIA",
+  "signature": null,
+  "status": "ok",
+  "kind": "body",
+  "has_diagram": false,
+  "has_klibansky_marginalia": true,
+  "graphics": []
+}

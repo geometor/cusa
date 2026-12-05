@@ -1,0 +1,37 @@
+Archival Notes — Folio 0090 (p. 42)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 42.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``42`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Sections Present**: End of Liber I, Cap. XVIII (lines 1–9) and opening of Liber I, Cap. XIX (lines 10–22).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; faint paperclip impression at top edge.
+- Mid-page hyphenations joined in transcription: ``superacciden-tale``, ``substan-tiale``, ``acci-dentium``, ``inqui-rere``, ``Osten-sum``, ``an-guli``.
+- Line 3 prints ``propterquod`` solid without a space; preserved verbatim.
+- Lines 9 and 19 both print ``hoc`` (``de quibus hoc locus`` and ``et hoc sit triangulus``); preserved verbatim.
+- Chapter heading is printed centered across two lines: ``CAP. XIX`` (without period after ``XIX``) over ``Transumptio trianguli ad trinitatem maximam.`` (single ``s`` in ``Transumptio``).
+- Sentence at bottom of page (``sed quia extra infinitam quantitatem``) continues onto fol. 0091 (p. 43).
+- At the foot of the page, Rotta's note (3) from p. 41 completes (``si applica nel De mystica theologia ...``); line-initial continuation guillemets ``«`` are omitted in reflowed prose.
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22`` penciled in the right margin.
+- Line 3: ``propterquod illud`` struck through or underlined in pencil (collation with ``hinc`` in apparatus ``a)``; ``AC`` penciled below apparatus ``a)``).
+- Line 9: ``o`` in ``hoc`` corrected in pencil to ``i`` (``hic``), with circled symbol below.
+- Heading (line 11): second ``s`` inserted above ``Transumptio`` (``Transsumptio``) and ``(infiniti)`` inserted between ``trianguli`` and ``ad``.
+- Line 13: ``in`` inserted in caret before ``ignorantia``.
+- Line 15–16: heavy pencil cancellation/correction over ``. Erit`` and capital ``Q`` over ``quare``.
+- Left margin opposite lines 15–19: crossed-out marginal mark and letter ``L``.
+- Line 19: ``o`` in ``hoc`` corrected in pencil to ``i`` (``hic``).
+- Line 21–22: phrasing slash after ``aliis`` and over ``b)`` after ``quia``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``b)`` compare B (``hinc maximo``) and A vs. B, C (``quia`` vs. ``sicut``).
+- Continuation of p. 41, note (3) quotes Pseudo-Dionysius, *De divinis nominibus* I, § 1 and cites *De mystica theologia* cap. 3.
+- Note (1) cross-references Cusa's *De mente* cap. XI and *De ludo globi* lib. II.

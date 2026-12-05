@@ -1,0 +1,8 @@
+Folio 0037 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination, Header & Signature**: Printed page ``XXXIII``; running header ``PREFAZIONE``; quire signature ``CUSANO.`` (left) / ``III`` (right) at foot.
+- **Continuity**: Continues the final sentence of folio 0036 (``...opera minore del / Cusano...``); both body text (``...meriterebbe pure di``) and footnote (4) (``...nel 1496;``) continue onto folio 0038.
+- **Typography**: Printed forms ``Sybillae`` and ``Carpnione`` preserved verbatim; ``GRAESSE``, ``II``, and ``GESSNER`` in footnotes are set in small capitals.
+- **Marginalia**: Vertical pencil strokes by Raymond Klibansky in the outer right margin beside Giovanni Calceator (*Sybillae...*) and faintly beside Giovanni Capnione (Johannes Reuchlin).

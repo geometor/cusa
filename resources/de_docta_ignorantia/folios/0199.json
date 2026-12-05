@@ -1,0 +1,25 @@
+{
+  "folio": "0199",
+  "printed_page": 151,
+  "page_printed": true,
+  "running_header": "LIBER III",
+  "book": "III",
+  "section": "liber_iii/cap_09",
+  "sections_present": [
+    "liber_iii/cap_09",
+    "liber_iii/cap_10"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0199_1",
+      "marker": "a)",
+      "text": "A: subiiciam B, C: subiiciemus."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

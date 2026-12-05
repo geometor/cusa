@@ -1,0 +1,34 @@
+:folio: 0186
+:page: 138
+:book: III
+:section: liber_iii/cap_06
+:title: Liber III, Cap. VI
+:language: la
+
+CAP. VI. Mysterium mortis Iesu Christi.
+---------------------------------------
+
+Digressionem parvam ad expressionem intenti praemitti
+convenit, ut mysterium crucis clarius attingamus. Non dubium
+hominem ex sensu et intellectu atque ratione media,
+quae utrumque nectit, existere [#f0186_1]_. Ordo autem submittit sensum
+rationi, rationem vero intellectui. Intellectus de tempore
+et mundo non est, sed absolutus ab his; sensus de mundo
+sub tempore motibus subiectus existit. Ratio quasi in horizonte
+est, quoad intellectum, sed in auge, quoad sensum,
+ut in ipsa coincidant, quae sunt infra et supra tempus. Sensus
+incapax est supertemporalium et spiritualium. Animal igitur
+non percipit ea, quae Dei sunt [#f0186_2]_, cum Deus spiritus et plus
+quam spiritus existat, et propter hoc sensualis cognitio in
+tenebris est ignorantiae aeternorum, et movetur secundum
+carnem ad carnalia desideria per concupiscibilem potentiam
+et ad repellendum impediens per irascibilem. Ratio vero supraeminens
+in sua natura ex participatione intellectualis naturae
+leges quasdam continet, per quas ut rectrix passiones desiderii
+ipsas moderetur, et ad aequum reducat, ne homo, in
+sensibilibus finem ponens, desiderio spirituali [#f0186_3]_ intellectus
+privetur.
+
+.. [#f0186_1] \2Questa tripartizione dell'uomo: senso, ragione, intelletto, di cui il Cusano parla nella prima parte di questo capo, forma, si può dire, la spina dorsale delle due sue opere più importanti in fatto di gnoseologia, e cioè il *De coniecturis* ed il terzo libro dell'*Idiotae de sapientia*. Un chiarissimo riassunto delle dottrine gnoseologiche del Nostro, fondate appunto su questa tripartizione, si trova anche nell'*Excitationes*, e precisamente nel lib. VIII (p. 604).
+.. [#f0186_2] \2Cfr. PAOLO, *I Cor.*, II, 14: «Animalis autem homo non percipit ea quae sunt Spiritus Dei: stultitia enim est illi, et non potest intelligere; quia spiritualiter examinatur».
+.. [#f0186_3] *a)* A: *spirituali*; B, C: *spiritali*.

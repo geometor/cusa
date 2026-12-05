@@ -1,0 +1,47 @@
+:folio: 0128
+:page: 80
+:book: II
+:section: liber_ii/cap_04
+:language: la
+
+consideratur de contractione, omnia sunt clara; nam infinitas
+contracta aut simplicitas seu indistinctio per infinitum descendit
+in contractionem ab eo quod est absolutum, ut infinitus
+et aeternus mundus cadat absque proportione ab absoluta infinitate
+et aeternitate et unum ab unitate. Unde unitas absoluta
+ab omni pluralitate absoluta est; sed contracta unitas,
+quae est unum universum, licet sit unum maximum, cum
+sit contractum, non est a pluralitate absolutum, licet non\ [#f0128_a]_
+sit nisi unum maximum contractum. Quare quamvis sit
+maxime unum, est tamen illa eius unitas per pluralitatem
+contracta, sicut infinitas per finitatem, simplicitas per compositionem,
+aeternitas per successionem, necessitas per possibilitatem
+et ita de reliquis, quasi absoluta necessitas se
+communicet absque permixtione et in eius opposito contracte
+terminetur\ [#f0128_b]_; ac si albedo haberet in se esse absolutum sine
+abstractione nostri intellectus, a qua album esset contracte
+album: tunc albedo per non albedinem in actu albo terminaretur,
+ut hoc esset\ [#f0128_c]_ album per albedinem, quod absque
+ea album non esset.
+
+Ex his multa investigator elicere poterit. Nam sicut Deus,
+cum sit immensus, non est nec in sole nec in luna, licet
+in illis sit id, quod sunt, absolute; ita universum nec est
+in sole, nec in luna, licet in ipsis est id quod sunt, contracte.
+Et quia quidditas solis non est aliud a quidditate
+absoluta lunae, quoniam est ipse Deus, qui est entitas et
+quidditas absoluta omnium, et quidditas contracta solis est
+alia a quidditate contracta lunae, quia ut quidditas absoluta
+rei non est res ipsa, ita contracta non est aliud quam
+ipsa. Quare patet quod, cum universum sit quidditas contracta,
+quae aliter est in sole contracta et aliter in luna, hinc identitas
+universi est in diversitate, sicut unitas in pluralitate.
+Unde universum, licet non sit nec sol nec luna, est tamen
+in sole sol et in luna luna sed id, quod est sol et luna,
+sine pluralitate et diversitate. Universum dicit universitatem,
+
+.. [#f0128_a] In A manca il *non*.
+
+.. [#f0128_b] A: *terminaretur*; B, C: *terminetur*.
+
+.. [#f0128_c] A: *sit*; B, C: *esset*.

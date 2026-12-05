@@ -1,0 +1,17 @@
+Folio 0055 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 7 (McGill Klibansky copy).
+- **Sections**: Transitions mid-page from conclusion of ``liber_i/cap_02`` (*CAP. II*) to opening of ``liber_i/cap_03`` (*CAP. III. Quod praecisa veritas sit incompraehensibilis.*, famous polygon-in-circle exhaustion passage; breaks mid-sentence onto folio 0056).
+- **Running Header**: ``LIBER I`` (center) / ``7`` (right).
+- **Print Condition**: Clean 1913 letterpress; no printed apparatus or footnotes on this page.
+- **Line-Break Hyphenations Joined**: ``propor-tionem``, ``repe-rire``, ``sim-pliciter``, ``secun-dum``, ``repe-riri``, ``quo-dam``, ``comprae-hendit``.
+- **Orthographic Preservation**: ``inappraehensibili``, ``incompraehensibilis``, ``quocunque``, ``quantumcunque``, ``nunquam``, ``compraehendit``, ``compraehendi``, ``incompraehensibile`` preserved verbatim from 1913 letterpress.
+- **Rotta Apparatus / Footnotes**: None printed on p. 7.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: brief Latin note above running header.
+  - Left margin: ``Capitulum`` opposite ``CAP. III.``; even line numbers ``2``–``32``.
+  - Right margin: paragraph break indicators ``< Absatz`` beside ``Non potest igitur`` and ``Patet igitur``; variant reading ``attingere`` replacing ``intelligere``; ``in`` replacing ``ad`` in ``usque ad infinitum``.
+  - Bottom margin: collation correction ``a) T, E, α, B, C / M  A  haben in, nicht ad!``.
+  - Inline pencil marks: strikes through ``a`` in ``comprae-`` / ``incomprae-`` and superscript ``m`` over ``n`` in ``quocunque``, ``quantumcunque``, ``nunquam`` (preparing the Heidelberg critical text).
+- **Diagrams**: None.

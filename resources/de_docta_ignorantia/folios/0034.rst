@@ -1,0 +1,13 @@
+:folio: 0034
+:page: XXX
+:section: prefazione
+:role: frontmatter
+:language: it
+
+esemplare di essa, alla quale per altro non accenna punto, valendosene per la disposizione generale della materia, perchè, come già si è detto, per ciò che riguarda il contenuto, ben si comprende dal confronto dell'edizione del 1514 con quella del 1502 che la prima è derivata da una fonte diversa che la seconda.
+
+Ma del Lefèvre gioverà discorrere, più brevemente che sarà possibile, data la grande importanza della sua edizione nella storia della fortuna toccata agli scritti del nostro autore. In quella sua dedica-prefazione, già tante volte citata, il Lefèvre scioglie un vero inno di lode alle dottrine del Cusano, la teologia del quale è veramente quella « *summa et intellectualis theologia, quae in pace veritatem indagat, et in silentio docet* », in contrapposto alla teologia « *mediana* » o « *rationalis* » (che era poi la teologia dei grandi scolastici) e alla teologia « *infima* » o « *imaginaria, quae in multiloquio perstrepit* » (che era la teologia dei decadenti scolastici del XV e del principio del XVI secolo). Dopo aver affermato i rapporti tra Dionigi Areopagita ed il Cusano, conchiude il Lefèvre il suo elogio con queste parole: « *Venerentur igitur omnes* (il Cusano), *et detrahat nemo* ».
+
+Nell'accennata distinzione delle varie maniere di teologia già si comprende quale sia stata, per così dire, la tendenza fondamentale dell'animo del Lefèvre, che, pieno del desiderio di una nuova filosofia e di una teologia rigeneratrice, credette di trovare di essa le prime e più fulgide tracce negli scritti dell'antico Areopagita, — de' quali egli, senza nessun sospetto circa la loro autenticità, curò un'edizione ricchissima\ [#f0034_1]_, — ed il glorioso fastigio nel sistema del Cusano.
+
+.. [#f0034_1] Dionisii Areopagitae, *Opera ex interpretatione Ambrosii Camaldulensis*, Parisiis, 1498 e 1515. Notiamo che il Lefèvre curò anche un'edi-

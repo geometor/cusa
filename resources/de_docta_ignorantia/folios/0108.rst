@@ -1,0 +1,33 @@
+:folio: 0108
+:page: 60
+:book: I
+:section: liber_i/cap_25
+:language: la
+
+sit, quod si solus in coelo Iupiter regnasset, homines essent
+immortales. Ita Saturnum propter profunditatem cogitationum
+et inventionum in rebus vitae necessariis, Martem propter
+victorias bellicas, Mercurium propter consiliarem prudentiam,
+Venerem propter amorem conservativum naturae, Solem propter
+vigorem motuum naturalium, Lunam propter humoralem
+conservationem, in qua vita consistit, Cupidinem propter unitatem
+duplicis sexus, ob quam rem etiam naturam ipsam
+vocarunt, quoniam per duplicem sexum species rerum conservat.
+Hermes ait\ [#f0108_1]_ omnia tam animalia quam non animalia
+duplicis sexus, propterea causam omnium, scilicet Deum,
+in se masculinum et foemininum sexum dixit complicare,
+cuius Cupidinem et Venerem explicationem credebat. Valerius\ [#f0108_2]_
+etiam Romanus idem affirmans canebat Iovem omnipotentem,
+genitorem genitricemque Deum, unde dicebat Cupidinem,
+prout scilicet una res cupit aliam, filiam Veneris, hoc
+est ipsius pulcritudinis naturalis. Venerem vero Iovis aiebant
+omnipotentis filiam, a quo natura et cuncta ipsam comitantia.
+Templa etiam pacis scilicet et aeternitatis, ac concordiae,
+πάνθεον, in quo erat altare Termini infiniti, cuius non est terminus
+in medio sub dio, et consimilia nos instruunt paganos
+
+.. [f0107_4_cont] *(cont. from p. 59, n. 4)* *errore profanarum religionum* dell'identificazione delle stelle cogli Dei, ma non va più oltre. Conviene invece avvertire che Firmico Materno al principio di quest'opera parla della duplicità dei sessi in Giove, ricordando quelli *qui Iovem in duas dividunt potestates, naturam eius ad utriusque sexus transferentes*; particolare che il Cusano più avanti riferisce ad un poeta Valerio, mentre in realtà doveva attribuirlo a Firmico Materno. L'errore di attribuzione nel Cusano non è quindi senza una giustificazione.
+
+.. [#f0108_1] Il Cusano si riferisce al II dei 20 libri attribuiti nell'età di mezzo al favoloso Ermete Trimegisto, e precisamente a quello che era noto sotto il nome di *Poemander*, nel quale appunto si accenna esplicitamente alla nozione di *Deus masfoemina* (Cfr. HERMETIS TRIMEGISTI, *Libelli XX*, ed. cit., p. 6 bis).
+
+.. [#f0108_2] Un poeta Valerio che abbia affermato quanto gli attribuisce il Cusano, non ci fu dato di riscontrare, dovendo escludere e Valerio Catullo, e Valerio Flacco, e Valerio Marziale. Cfr. sopra nota 4, p. 59. Di questa nozione della duplicità dei sessi in Giove, si trova traccia in Atenagora, ed in Macrobio.

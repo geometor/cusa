@@ -1,0 +1,13 @@
+:folio: 0142
+:page: 94
+:book: Liber II
+:section: liber_ii/cap_08
+:language: la
+
+est. Et ista infinitas contraria est infinitati Dei, quia ista est propter carentiam, Dei vero propter abundantiam, quoniam omnia, in ipso, ipse actu. Ita infinitas materiae est privativa, Dei negativa. Haec est positio eorum, qui de possibilitate absoluta locuti sunt.
+
+Nos autem per datam ignorantiam reperimus impossibile fore possibilitatem absolutam esse. Nam, cum inter possibilia nihil minus possit esse, quam possibilitas absoluta, quae est propinquissime circa non-esse, secundum etiam positionem authorum; hinc ad minimum deveniretur, atque ad maximum in recipientibus magis et minus, quod est impossibile. Quare possibilitas absoluta in Deo est Deus, extra ipsum vero non est possibile; nunquam enim est dabile aliquod per se, quod sit in potentia absoluta, cum omnia, praeter primum, necessario sint contracta. Si enim reperiuntur diversa in mundo ita se habentia, quod ex uno possint plura esse quam ex alio, ad maximum et minimum simpliciter et absolute non devenitur; sed quia ista reperiuntur, patet absolutam possibilitatem non esse dabilem. Omnis igitur possibilitas contracta est; per actum autem contrahitur. Quare non reperitur pura possibilitas, penitus indeterminata per quemcunque actum; neque aptitudo possibilitatis potest esse infinita et absoluta, omni carens contractione. Deus enim, cum sit actus infinitus, non est nisi causa actus; sed possibilitas essendi est contingenter. Si igitur possibilitas est absoluta, cui contingit? Contingit autem possibilitas per hoc, quod esse a primo non potest esse penitus et simpliciter et absolute actus. Quare contrahitur actus per possibilitatem, ut non sit absolute nisi in potentia, et potentia non est absolute, nisi per actum sit contracta.
+
+Cadunt autem differentiae et graduationes, ut unum magis actus sit, aliud magis potentia, absque hoc quod deveniatur ad maximum et minimum simpliciter, quoniam maximus et minimus actus coincidit cum maxima et minima potentia, et sunt maximum absolute dictum, ut in primo libro est ostensum.
+
+Amplius, nisi possibilitas rerum contracta esset, non posset ratio rerum haberi, sed casu omnia essent, ut falso voluit

@@ -1,0 +1,19 @@
+:folio: 0018
+:page: XIV
+:section: prefazione
+:role: frontmatter
+:language: it
+
+alcuni dei più antichi autori che han trattato del Cusano, indurrebbe a credere che il Nostro veramente avesse scritto un trattato *De fortuna*, e che poi, malauguratamente, esso sia andato perduto. Il motivo però che ancora ci tiene dubbiosi in proposito è il fatto che di un *De fortuna* non fanno menzione i primi editori delle opere del Cusano. Non ne fa menzione il Marchese Rolando Pallavicino che, pubblicando a sue spese l'edizione del 1502, pur dichiara di aver fatto di tutto per salvare tali opere *a tinearum morsibus*; e sopra tutto non ne parla il Lefèvre d'Étaples (*Faber Stapulensis*), che nella prefazione alla edizione di Parigi del 1514 ha pur cura di citare le opere, che sapeva essere state scritte dal Cusano, ancorchè non le avesse potuto trovare, per invitare i presunti possessori a comunicargliele per una seconda eventuale raccolta. Ora, gli scritti che il Lefèvre lamenta non aver potuto fin allora rintracciare, non comprendono il *De fortuna*, e sono i seguenti:
+
+| 1° *Directorium speculantis*;
+| 2° *Dialogus de non aliud*;
+| 3° *Liber de figura mundi*;
+| 4° *Liber de aequalitate*;
+| 5° *Liber inquisitionis veri* [nell'edizione del Lefèvre veramente si legge *viri*] *et boni*.
+
+Del primo di tali scritti, troviamo menzione in qualche manoscritto, come vedremo più avanti.
+
+In quanto al dialogo *De non aliud*, la supposizione che il Cusano l'abbia scritto, si appoggia su queste sue parole del *De venatione sapientiae*\ [#f0018_1]_: « *Scripsi autem latius de non aliud in dialogo quadrilocutorio Romae, anno transacto; ideo nunc de hoc satis* ». Ora, a nostro
+
+.. [#f0018_1] Cusani, *De venatione sapientiae*, ediz. Basilea, cap. XIV, p. 309.

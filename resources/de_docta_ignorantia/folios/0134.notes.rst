@@ -1,0 +1,15 @@
+Archival Notes — Folio 0134 (p. 86)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``86`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. VI (*De complicatione et gradibus contractionis universi*). Continues from p. 85 and runs over to p. 87 (``contracte actu;``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved Rotta's editorial interpolation ``se`` (line 17) and printed capitalization ``; Individua`` (line 31).
+- **Rotta Apparatus & Commentary**: Three textual apparatus notes (``a``, ``b``, ``c``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``cf. De Coniecturis``.
+  - Right margin: pencil line numbering (2–32).
+  - Left margin: ``vero`` (caret insertion for ``Individua vero sunt actu``), vertical bar, and ``falsch!`` below.
+  - Interlinear/text pencil markings: strikes out ``oritur,`` (line 10), ``(quae est secunda unitas)`` (lines 11–12), and Rotta's interpolated ``se b)`` (line 17); writes ``Kein Absatz`` under line 33.
+  - Bottom margin: ``ordo naturae (86,28; 87,11; 6; 90,25)``.
+- **Diagrams**: None.

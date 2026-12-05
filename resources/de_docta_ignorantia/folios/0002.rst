@@ -1,0 +1,5 @@
+:folio: 0002
+:section: frontmatter
+:role: blank
+
+[Front pastedown endpaper: blank leaf inside front cover; no printed text.]

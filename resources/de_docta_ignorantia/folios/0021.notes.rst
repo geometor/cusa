@@ -1,0 +1,8 @@
+Folio 0021 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination, Header & Signature**: Printed page ``XVII``; running header ``PREFAZIONE``; quire signature ``CUSANO.`` (left) / ``II`` (right) at foot.
+- **Continuity**: Continues the final sentence of folio 0020 (``...come di opera non / reperta...``). Footnote (1) breaks mid-sentence (``...la sua inscrizione``) and continues at the top of the footnote block on folio 0022.
+- **Print condition**: A narrow vertical light-inking band runs through the right-center of the type area, causing partial dropout on individual glyphs (e.g., ``m`` in ``mundi``, ``p`` in ``opera``, ``l`` in ``le``, ``i`` in ``Firenze``, ``i`` in ``di``); clearly press under-inking rather than omitted letters, restored to intended readings. Author surnames in footnote (1) and ``II`` (body) are set in small capitals.
+- **Marginalia**: Handwritten pencil ``? ?`` by Raymond Klibansky in the outer right margin beside the Paolo Veneto / Momigliano citation in footnote (1).

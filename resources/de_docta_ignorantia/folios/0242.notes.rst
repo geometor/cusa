@@ -1,0 +1,47 @@
+Folio 0242 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Unnumbered rear flyleaf verso (no printed text). Classified as ``backmatter`` / ``flyleaf_notes`` (``skip: true``).
+- **Content**: Six horizontally ruled sections of handwritten pencil source-research notes by Raymond Klibansky investigating the medieval textual background of *De docta ignorantia* (with a brief top-left header ``Ep. ad Boh.``):
+
+  1. **Calcidius and the spelling *Phedrone* (for *Phaedo*)** (cf. ``0223``, p. 175, ``37, 13``):
+
+     .. code-block:: text
+
+        Phedrone
+            cfr. Chalcidius 254,
+            Hauptcodd. lesen « phedrone »!
+            So auch [...]
+
+  2. **Thierry of Chartres (*Librum hunc* & *De sex dierum operibus*)**:
+
+     .. code-block:: text
+
+        Kommentar < Librum hunc > als Vorlage
+                              I 7. 8. 9   19 [?]
+                  u. de 6 dierum operibus   Thierry!
+
+  3. **Twelfth-century Pythagoreanism**:
+     ``Pythagoras - XII sc.!``
+
+  4. **Twelfth-century cosmology (Book II, ch. 13)**:
+
+     .. code-block:: text
+
+        Als Vorlage: XII. sc.   vgl. auch II 13.
+                  terra est animal quoddam
+
+  5. **Manuscript/tract note** (faint):
+     ``Determinatio canonica [?] / · Wolfenbüttel / · Groningen``
+
+  6. **Importance of the *Liber XXIV philosophorum* (citing Clemens Baeumker and Meister Eckhart)**:
+
+     .. code-block:: text
+
+        Die grosse Bedeutung des Liber XXIV philosophorum
+        Alle einzelnen Sätze (fast) zitiert oder verwertet!
+        So zitiert auch Eckhart « sapiens » (cf. Baeumker p.
+        200) — Sammlung der Paradoxen!
+
+- **Physical Condition**: Lightly smudged toned flyleaf; transparent page-holder clips at top and bottom.

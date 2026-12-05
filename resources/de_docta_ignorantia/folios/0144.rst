@@ -1,0 +1,15 @@
+:folio: 0144
+:page: 96
+:book: Liber II
+:section: liber_ii/cap_09
+:language: la
+
+CAP. IX. De anima sive forma Universi.
+--------------------------------------
+
+Sapientes omnes in hoc concordant, quod posse esse ad actu esse non potest nisi per actu esse deduci; quoniam nihil seipsum ad actu esse perducere potest, ne sit sui ipsius causa; esset enim, antequam esset. Unde illud, quod possibilitatem actu esse facit, ex intentione agere dixerunt, ut ordinatione rationabili possibilitas ad actu esse deveniret, et non casu. Hanc excelsam naturam, alii mentem, alii animam mundi, alii fatum\ [#f0144_a]_ in substantia, alii, ut Platonici, necessitatem complexionis nominarunt, qui aestimabant possibilitatem necessitate per ipsam determinari, ut sit nunc actu, quod prius natura potuit. In illa enim mente formas rerum actu intelligibiliter esse aiebant, sicut in materia possibiliter; et ipsa necessitas complexionis, in se veritatem habens formarum cum iis, quae ipsas concomitantur\ [#f0144_b]_, secundum naturae ordinem moveret coelum, ut mediante motu, tanquam instrumento, possibilitatem ad actum et, quanto conformius posset, conceptui veritatis intelligibili aequalem deduceret, concedentes formam, ut in materia est, per hanc operationem mentis mediante motu esse imaginem verae intelligibilis formae, etiam non veram, sed verisimilem. Et ita aiebant Platonici non tempore, sed natura prius esse formas veras in anima mundi, quam in rebus. Quod Peripatetici non concedunt, quoniam dicunt formas aliud esse non habere, nisi in materia et per abstractionem in intellectu, quae sequitur rem, ut patet. Placuit autem Platonicis talia distincta exemplaria in necessitate complexionis plura cum naturali ordine ab una infinita ratione esse, in qua omnia sunt unum, non tamen ab illa ista exemplaria\ [#f0144_c]_ creata crediderunt, sed aliter\ [#f0144_d]_ descendere, quod nunquam verum fuit dicere: Deus
+
+.. [#f0144_a] *Apparatus (Rotta 1913, a)*: A: *factum*; B, C: *fatum*.
+.. [#f0144_b] *Apparatus (Rotta 1913, b)*: A: *concomitanter*.
+.. [#f0144_c] *Apparatus (Rotta 1913, c)*: B, C: *exemplata*.
+.. [#f0144_d] *Apparatus (Rotta 1913, d)*: A: *aliter*; B, C: *taliter*.

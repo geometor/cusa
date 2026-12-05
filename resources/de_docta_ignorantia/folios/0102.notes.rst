@@ -1,0 +1,31 @@
+Archival Notes — Folio 0102 (p. 54)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 54.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``54`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Sections Present**: End of Liber I, Cap. XXIII (lines 1–16) and opening of Liber I, Cap. XXIV (lines 17–24).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``mo-tuum``, ``circumfe-rentiarum``, ``tem-porum``, ``quie-scunt``, ``partici-pant``, ``stu-duimus``, ``peritio-res``.
+- Chapter heading is printed centered across two lines: ``CAP. XXIV.`` (slightly bruised period after ``XXIV``) over ``De nomine Dei et theologia affirmativa.``
+- Footnote (1) preserves Rotta's grave accent ``perchè`` and spelling variation ``eguaglia`` / ``uguagliantisi``.
+- Sentence at bottom of page (``cui nihil``) continues onto fol. 0103 (p. 55).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``24`` penciled in the right margin; triple diagonal stroke in left margin opposite chapter heading; ``L`` in left margin opposite lines 7 and 23.
+- Line 4: ``. Ita`` altered via left-margin note ``V ; et ita``.
+- Line 7: ``enim`` crossed out with ``igitur`` written above; bracket before ``In``.
+- Above ``CAP. XXIV``: German note ``teilen``.
+- Line 22: ``, et`` altered to ``. Et``; bracket before ``Nam`` on line 23.
+- Bottom margin: reference note ``Zu Cap. XXIV. < In principio erat verbum > 1445 (358)``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- No textual variant apparatus on this page.
+- Commentary footnote (1) cites *De visione Dei* (p. 189) and *De possest* (p. 251) on the coincidence of maximal motion and maximal rest in God.

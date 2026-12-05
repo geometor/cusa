@@ -1,0 +1,17 @@
+{
+  "folio": "0090",
+  "printed_page": 42,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "language": "la",
+  "book": "liber_i",
+  "section": "liber_i/cap_18",
+  "sections_present": [
+    "liber_i/cap_18",
+    "liber_i/cap_19"
+  ],
+  "has_klibansky_marginalia": true,
+  "footnotes_count": 4,
+  "graphics": [],
+  "status": "transcribed"
+}

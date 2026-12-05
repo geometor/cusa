@@ -1,0 +1,45 @@
+:folio: 0172
+:page: 124
+:book: III
+:section: liber_iii/cap_01
+:title: Liber III, Cap. I
+:language: la
+
+libris [#f0172_1]_; et hi quidem large dicuntur de genere animalitatis
+propter sensibilem quandam naturam; sed quoniam in ipsis
+natura intellectualis vincit aliam, potius spiritus [#f0172_2]_ quam animalia
+dicuntur, licet Platonici ipsos animalia intellectualia
+credant. Quapropter concluditur species ad instar numeri esse
+ordinatim progredientis, qui finitus est necessario; ut ordo,
+harmonia ac proportio sit in diversitate, ut in primo ostendimus,
+et ad infimam speciem infimi generis, qua actu minor
+non est, et supremam supremi, qua pariformiter actu nulla
+maior et altior est, quibus tamen minor et maior dari posset,
+absque processu in infinitum devenire necesse est; ut sive
+sursum numeremus, sive deorsum, ab unitate absoluta, quae
+Deus est, ut ab omnium principio initium sumamus, ut sint
+species, quasi obviantes numeri, de minimo quod est maximum,
+et de maximo cui minimum non opponitur, progredientes;
+ut nihil sit in universo, quod non gaudeat quadam
+singularitate, quae in nullo alio reperibilis est, ita quod
+nullum omnia in omnibus vincat [#f0172_3]_ aut diversa aequaliter,
+sicut cum nullo ullo unquam tempore aequale in quocunque
+esse potest, etiam si uno tempore minus eo fuerit et alio
+maius, hunc transitum facit in quadam singularitate, ut numquam
+aequalitatem praecisam attingat, sicut quadratum inscriptum
+in circulo transit ad magnitudinem circumscripti,
+de quadrato quod est minus circulo ad quadratum circulo
+maius, absque hoc quod unquam perveniat ad aequale sibi [#f0172_4]_,
+et angulus incidentiae de minori recto ad maiorem ascendit,
+absque medio aequalitatis, et plura his in libro coniecturarum
+[#f0172_5]_ [#f0172_6]_ elicientur.
+
+Principia enim individuantia in nullo individua in tali
+possunt harmonica proportione concurrere, sicut in alio, ut
+
+.. [#f0172_1] \2Il Cusano si riferisce specialmente al cap. 10 del lib. II *De coniecturis*.
+.. [#f0172_2] *a)* A: *species*; B, C: *spiritus*.
+.. [#f0172_3] *b)* A: *vincat*; B, C: *unicat*.
+.. [#f0172_4] *c)* A: *sibi*; B, C: *illi*.
+.. [#f0172_5] *d)* A: *coniecturarum*; B, C: *coniecturis*.
+.. [#f0172_6] \2Il Cusano si riferisce in modo speciale al *De coniecturis*, lib. I, c. 10.

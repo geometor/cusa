@@ -1,0 +1,8 @@
+Folio 0024 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XX``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Continues the final sentence of folio 0023 (``...insanabile quando / si dovette...``); final sentence (``...dopo esser stato legato di``) continues onto folio 0025.
+- **Typography & Textual notes**: Footnote (1) prints ``C. Voigt`` (sic for Georg Voigt); ``VOIGT`` and ``I`` are set in small capitals.
+- **Marginalia**: Faint single vertical pencil stroke in the left margin beside ``amici, tra cui il Cusano``; double vertical pencil strokes ``||`` in the left margin beside ``Il Cesarini, maestro ed inspiratore degli altri due, / morì presto, nel 1444;``.

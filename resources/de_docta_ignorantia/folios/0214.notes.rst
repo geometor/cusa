@@ -1,0 +1,19 @@
+Folio 0214 Notes (p. 166)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``166`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Contains the complete *Peroratio* / *Epistola auctoris* to Cardinal Julian Cesarini (headed in Rotta's print solely by three centered asterisks ``* * *``, without a printed title; structured under canonical heading ``Epistola auctoris`` in ``0214.rst``). Note that Rotta omits the date/place colophon (*Cusa, 12 Feb. 1440*) on this page.
+- **Print Condition**: Clean, crisp verso concluding the Latin text of *De Docta Ignorantia*.
+- **Editorial / Orthographic Notes**:
+  - Notable Rotta 1913 readings/misprints preserved diplomatically: ``iamdudum`` (solid, line 1), ``arctari`` (line 8), ``profundus`` (line 9, for ``profundis``), ``infiammetur`` (line 18, Italianate misprint with ``i`` for ``l`` in ``inflammetur``), ``quaecunque`` (line 23), lowercase ``pater`` (lines 1, 26), and in footnote ``b)`` ``A: amplectetur, amplecterer.`` (omitting ``B, C:`` before ``amplecterer``).
+- **Klibansky Pencil Marginalia**:
+  - Top margin above asterisks: ``Abstand`` ("spacing"), and large opening bracket before ``Accipe``.
+  - Even line numbers ``2`` through ``28`` in left margin.
+  - Capitalizes ``Pater`` (lines 1, 26); separates ``iam dudum`` (line 1); inserts caret after ``mari`` with left-margin ``V me`` and corrects ``rediens`` -> ``redeunte`` (line 3); strikes ``c`` in ``arctari`` (line 8); corrects ``profundus`` -> ``profundis`` (line 9); underlines book-summary cues (``prioris``, ``Secundus``, ``supra``, ``communem``, ``complevi finaliter``, ``in intellectu et affectu``); inserts ``h`` over ``Iesus`` / ``Iesum`` (lines 16, 19, 22, 24); corrects ``desiderio`` -> ``desideria`` and ``infiammetur`` -> ``inflammetur`` (left margin ``/ l``, line 18); corrects ``quaecunque`` -> ``quaecumque`` (line 23); writes ``ex`` before ``orare`` (line 27); strikes ``amplecterer.`` in footnote ``b)``.
+  - Bottom margin German codicological note: ``Handschrift M. bricht auf Z. 14 v. u. ab.`` ("Manuscript M breaks off at line 14 from bottom").
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``rediens`` (line 3): ``A: redeunte; B, C: rediens.``
+  - ``b)`` on ``amplecterer`` (line 6): ``A: amplectetur, amplecterer.``
+  - ``c)`` on ``profundus`` (line 9): ``A: profundis; B, C: profundus.``
+  - ``d)`` on ``cedunt`` (line 22): ``A: caedunt; B, C: cedunt.``
+- **Diagrams**: None.

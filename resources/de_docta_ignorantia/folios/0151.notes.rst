@@ -1,0 +1,14 @@
+Archival Notes — Folio 0151 (p. 103)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``103`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. X (*De spiritu universorum*). Continues from p. 102 and runs over to p. 104 (``ut sit finiens, perficiens,``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed lowercase ``atropos``, ``clotho``, ``lachesim``, Rotta's accusative ``aplanem``, ``exculpere`` (line 14), ``in substantiam`` (line 21), Greek ``ἄτροπον`` in apparatus ``a)``, and the 1913 misprint ``incominciam`` (for *incominciano*) in apparatus ``c)``.
+- **Rotta Apparatus & Commentary**: Three textual apparatus notes (``a``, ``b``, ``c``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``cf. De Beryllo 23.``; ``Bernard. Silv. De mundi univ., Barach p. 58.``; ``Chalcidius § 144 (Wrobel 203, 9)``; ``Proklos, Theol. Plat. p. 408–9 (VI 23)``.
+  - Right margin: pencil line numbering (2–30) and insertion ``Considerarunt enim sapientes`` (line 13, restoring the edition reading).
+  - Interlinear/text pencil markings: capitalizes ``Atropos``, ``Clotho``, ``Lachesim``; corrects ``aplanem`` to ``aplanes`` (lines 2, 5); writes ``pro`` above ``eventuum`` (line 10); strikes ``qui`` (line 13) and ``sapientes`` (line 17); strikes ``m`` in ``substantiam`` (line 21).
+  - Bottom margin: ``cf. Apuleius in fine l. philosophiae Platonis``; ``Hermes Trismeg.``; ``Albertus M. De Causis et processu. Borgnet X p. 422``.
+- **Diagrams**: None.

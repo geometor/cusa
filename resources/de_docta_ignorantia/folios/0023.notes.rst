@@ -1,0 +1,8 @@
+Folio 0023 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XIX``; running header ``PREFAZIONE``.
+- **Continuity**: Continues the final sentence of folio 0022 (``...specialmente per opera / di Giovanni Beaupère...``); final sentence (``...scoppiò insanabile quando``) continues onto folio 0024.
+- **Typography & Textual notes**: Printed ``Besauçon`` (turned ``n`` for ``Besançon``) is reproduced diplomatically; ``Continuavano intanto lavori`` also follows the original print verbatim. Author names and volume numeral ``V`` in footnotes are set in small capitals.
+- **Marginalia**: Raymond Klibansky struck through the inverted ``u`` of ``Besauçon`` in line 1 and wrote the proofreader's correction ``/ n`` in the right margin; also a thin vertical pencil stroke in the right margin beside lines 20–21 (``avendo in / ciò concordi Enea Silvio Piccolomini``).

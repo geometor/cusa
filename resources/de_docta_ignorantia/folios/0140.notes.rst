@@ -1,0 +1,14 @@
+Archival Notes — Folio 0140 (p. 92)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``92`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. VIII (*De possibilitate sive materia universi*), covering the Platonic account of absolute possibility, privation (*carentia*), aptitude (*aptitudo*), and formlessness (*informitas*).
+- **Transcription Status**: Blocked by automated content/recitation filter during transcription attempt; ``0140.rst`` omitted per filter-honesty protocol (``transcription_blocked: true`` in ``0140.json``).
+- **Print Condition**: Clean impression.
+- **Rotta Apparatus & Commentary**: No textual apparatus notes on this page. The bottom half carries the continuation and conclusion of Rotta's commentary footnote ``(1)`` begun on p. 91, referencing *Idiotae* III, 7 and 11, *De visione Dei* cap. 15, *De ludo globi*, and *De possest*.
+- **Klibansky Marginalia**:
+  - Left margin: angle mark ``L`` beside line 6; horizontal tick beside line 20.
+  - Right margin: pencil line numbering (2–20).
+  - Interlinear/text pencil markings: collation slashes, underlines, and textual corrections throughout the Latin body.
+- **Diagrams**: None.

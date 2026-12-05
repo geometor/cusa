@@ -1,0 +1,17 @@
+Folio 0060 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 12 (McGill Klibansky copy).
+- **Sections**: Transitions mid-page from conclusion of ``liber_i/cap_05`` (*CAP. V*) to opening of ``liber_i/cap_06`` (*CAP. VI. Maximum est absoluta necessitas.*; breaks mid-sentence onto folio 0061).
+- **Running Header**: ``12`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress; no printed textual apparatus on this page.
+- **Line-Break Hyphenations Joined**: ``osten-detur``, ``ne-queant``, ``abso-luta``, ``maxi-mum``, ``Fini-tum``, ``termi-natur``, ``quo-niam``, ``finito-rum``.
+- **Orthographic Preservation**: ``coelis``, ``quicquam`` preserved verbatim from 1913 print.
+- **Rotta Italian Commentary Footnotes**:
+  - ``(1)`` (on ``esse``): Compares *De ludo globi* I p. 219 and *De possest* p. 251; preserved verbatim as ``[#f0060_1]_``.
+  - ``(2)`` (on ``coelis``): Identifies Deuteronomy 6:4 and Matthew 23:8–9; preserved verbatim as ``[#f0060_2]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: ``1a Li``, ``Lo`` beside lines 6–10.
+  - Right margin: even line numbers ``2``–``24`` and ``7d`` beside line 6.
+  - Inline pencil edits: quote marks around scriptural citations, ``hoc`` over ``hic``, ``quidquam`` over ``quicquam``, ``eo`` over ``ea``, ``alias`` below struck-through ``alioquin``, plus faint ``Capitulum`` above ``CAP. VI``.
+- **Diagrams**: None.

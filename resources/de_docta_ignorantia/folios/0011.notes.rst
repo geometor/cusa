@@ -1,0 +1,8 @@
+Folio 0011 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Description**: Opening page of Paolo Rotta's Italian *Prefazione* (unnumbered collation p. [VII]), containing the heading ``PREFAZIONE``, a six-point analytical summary of the preface, section ``I.``, an opening quotation from Jules Lachelier (*Compte-Rendu de l'Académie des Sciences morales et politiques*, December 1910, p. 764) on the rarity and textual difficulty of the 1565 Basel edition of Cusa's works, and footnote (1).
+- **Transcription status**: Blocked by automated recitation/content filter during verbatim transcription; recorded honestly as ``transcription_blocked: true`` in ``0011.json``.
+- **Print condition**: Clean impression with scanning clips at top and bottom margins.
+- **Marginalia**: None.

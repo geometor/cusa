@@ -1,0 +1,28 @@
+:folio: 0097
+:page: 49
+:book: I
+:section: liber_i/cap_21
+:language: la
+:signature: CUSANO. 4
+
+omne simplex et indivisibile, quia centrum infinitum; et extra
+omne omnia ambiens, quia circumferentia infinita; et omnia
+penetrans, quia diameter infinitus. Principium omnium, quia
+centrum; finis omnium, quia circumferentia; medium omnium,
+quia diameter. Causa efficiens, quia centrum; formalis, quia
+diameter; finalis, quia circumferentia. Dans esse, quia centrum;
+gubernans, quia diameter; conservans, quia circumferentia,
+et horum similia multa. Appraehendis itaque per intellectum
+quomodo maximum cum nullo est idem neque diversum et
+quomodo omnia in ipso, ex ipso et per ipsum, quia circumferentia,
+diameter, et centrum. Non quod aut sit circulus
+aut circumferentia, diameter vel centrum, sed maximum
+tantum simplicissimum, quod per ista paradigmata investigatur
+reperitur omnia quae sunt et non sunt ambire\ [#f0097_1]_;
+ita quod non esse in ipso est maximum esse, sicut minimum
+est maximum, et mensura omnis circulationis, quae est de
+potentia in actum et redeundo de actu in potentiam, compositionis
+a principiis ad individua et resolutionis individuorum
+ad principia et formarum perfectarum circularium
+
+.. [#f0097_1] Ciò che il Cusano afferma qui intorno al massimo, « quod ambit quae sunt et non sunt », è ripetuto e meglio giustificato a proposito della sua nozione di *possest*. Ecco le sue parole: « Quia possest absolute consideratum, sine applicatione ad aliquod nominatum, te qualitercunque ducit aenigmatice ad omnipotentem, ut videas omne quod esse ac fieri posse intelligis supra omne nomen, quo id quod potest esse est nominabile, immo supra ipsum esse et non esse, omni modo, quo illa intelligi possunt. Nam non esse, cum possit esse per omnipotentem, utique est actu, quia absolutum posse, est actu in omnipotente. Si enim ex non esse potest aliquid fieri quacumque potentia, utique in infinita potentia complicatur. Non esse ergo ibi est omnia esse. Ideo omnis creatura, quae potest de non esse in esse perduci, ibi est ubi posse est esse et ipsum possest, ex quo te elevare poteris ut supra esse et non esse, omnia ineffabiliter, aenigmatice tamen, videas, quae de non esse per actu esse omnia in esse veniunt » (*De possest*, p. 155). Le medesime idee sono ripetute nel *De venatione sapientiae*, cap. 13 (p. 307); dove appunto, dopo aver identificato il *possest* con Dio con queste parole: « Solus Deus est possest, quia est actu quod esse potest », il Cusano dice che il *possest* « est ante differentiam esse et non esse ».

@@ -1,0 +1,35 @@
+{
+  "folio": "0204",
+  "printed_page": 156,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_11",
+  "sections_present": [
+    "liber_iii/cap_11"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0204_1",
+      "marker": "a)",
+      "text": "A: prodiit; B, C: prodit."
+    },
+    {
+      "id": "f0204_2",
+      "marker": "b)",
+      "text": "A: firmati; B, C: firmata."
+    },
+    {
+      "id": "f0204_3",
+      "marker": "(1)",
+      "text": "Su questa nozione dei segni torna spesso il Cusano, che cerca di spiegarla colle più efficaci similitudini; così nel De ludo globi paragona le realtà a monete, a cui l'Unità assoluta abbia dato quel valore, che noi possiamo riconoscere interpretando le impronte che vi sono impresse (lib. II, p. 237); nel Compendium (cap. 8) parla dei sensi come dei messaggeri di notizie riguardanti il mondo esterno, e della mente come di un cosmografo, che, raccolte quelle notizie, licenzia i messaggeri, e raccogliendosi in sè, e traendo da sè le ragioni dell'ordine e dell'armonia, sa costruire la carta precisa, per poi, dall'abitudine contratta dell'uso di essa, assurgere alla contemplazione",
+      "continues_on": "0205"
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

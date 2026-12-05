@@ -1,0 +1,33 @@
+:folio: 0125
+:page: 77
+:book: II
+:section: liber_ii/cap_03
+:language: la
+
+est unius communis per mentem multiplicatio, videtur quasi
+Deus, qui est unitas, sit in rebus multiplicatus, postquam
+intelligere eius est esse\ [#f0125_1]_; et tamen intelligis non esse possibile
+illam unitatem, quae est infinita et maxima, multiplicari.
+Quomodo igitur intelligis pluralitatem, cuius esse est
+ab uno, absque multiplicatione? aut quomodo intelligis multiplicationem
+unitatis absque multiplicatione? Non quidem sicut
+speciei unius aut unius generis in multis speciebus aut individuis,
+extra quae genus aut species non est nisi per intellectum
+abstrahentem.
+
+Deus igitur, cuius esse unitatis non est per intellectum
+a rebus\ [#f0125_a]_ abstrahentem, neque rebus unitum aut immersum,
+quomodo explicetur per numerum rerum, nemo intelligit.
+Si consideras res sine eo, ita nihil sunt sicut numerus sine
+unitate. Si consideras ipsum sine rebus, ipse est et res sunt
+nihil. Si consideras ipsum ut est in rebus, res aliquid esse,
+in quo ipse est, consideras; et in hoc erras, ut patuit in
+proximo capite, quoniam esse rei non est aliquid, ut est
+diversa res, sed eius esse est a maximi\ [#f0125_b]_ esse. Si consideras
+rem ut est in Deo, tunc est Deus et unitas. Non
+
+.. [#f0125_a] In B, C manca: *a rebus*.
+
+.. [#f0125_b] In A manca: *maximi*, che ci sembra invece necessario.
+
+.. [#f0125_1] Qualche cosa di simile afferma nel *De coniecturis* (II, 16) il Cusano a proposito dell'intelletto, dove dice: « Quoniam intellectus constat unitatem esse rationis, quae ipsum in alteritate participat, hinc intellectus, ante alteritatem existens, nec tempori, quod ex ratione prodit, nec corruptibilitati subiicitur, cum sit rationalis alteritatis absolutior unitas. Non est igitur eius natura corruptibilis, cum rationem praeveniat. Ubi vero unitas absorbet alteritatem, ibi immortalitas. Quare et altior illa rationalis natura, quae phantasmatum alteritatem in luce suae unitatis absorbet, et in lumine immortalis intellectus occultatur, ita est immortalis, sicut lumen inumbratile. Sicut enim lumen ipsum, in quantum in se est, non potest esse visibile, ita ratio pura non potest non intelligi. Et haec est vita eius et perfectio. Et in hoc differentiam rationis humanae atque bestialis venari poteris, cur ipsa humana in immortalitate vitae intellectualis, quae est semper intelligere, absorbetur, quia semper per se intelligibilis, uti lumen per se visibile ».
