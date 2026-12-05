@@ -4,7 +4,10 @@
 :title: The Three-Step Method of Mathematical Transsumption — Latin (1440 / 1514–1913)
 :canonical_id: DI I.12
 :original_id: DI I.12
-:folio: DI I.12 (1440)
+:excerpt: Formulates Cusa's three-step method of mathematical transsumption: inspect finite figures, transfer their ratios to infinite figures, and ascend to the figure-free Simple Infinite.
+:folio: 0074
+:folios: 0074, 0075
+:page: 26
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _cap_12-la:
@@ -13,7 +16,7 @@
 The Three-Step Method of Mathematical Transsumption — Latin (1440 / 1514–1913)
 ==============================================================================
 
-.. rubric:: Textus Latinus Collatis Editionibus Parisiensi (1514), Basileensi (1565) et Rottae (1913) · DI I.12 (1440)
+.. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 26–27) · DI I.12 (1440)
 
 .. picture:: /_static/figures/cusa_transsumptio_ascent.svg
    :alt: The Three-Step Method of Mathematical Transsumption
@@ -21,19 +24,17 @@ The Three-Step Method of Mathematical Transsumption — Latin (1440 / 1514–191
 
 .. _di-bk1-ch12-la:
 
-Liber I, Capitulum XII — Quomodo signis mathematicalibus sit utendum in proposito
----------------------------------------------------------------------------------
+CAP. XII. Quomodo signis mathematicalibus sit utendum in proposito.
+-------------------------------------------------------------------
 
-*h I, nn. 33–34 · Paris 1514 fol. 5r · Rotta 1913 pp. 25–27*
+*Paolo Rotta (Bari: Laterza, 1913), pp. 26–27 · folios 0074–0075*
 
-.. _cusa-la-di-i-12-s-1:
+Verum quoniam ex antehabitis constat maximum simpliciter nihil horum esse posse, quae per nos sciuntur aut concipiuntur, hinc, cum ipsum symbolice investigare proponimus, simplicem similitudinem transilire necesse est. Nam cum omnia mathematicalia sint finita et aliter etiam imaginari nequeant, si finitis uti pro exemplo voluerimus ad maximum simpliciter ascendendo, primo necesse est figuras mathematicas finitas considerare cum suis passionibus et rationibus; secundo ipsas rationes correspondenter ad infinitas tales figuras transferre; post haec tertio adhuc altius ipsas rationes infinitarum figurarum transumere ad infinitum simplex, absolutissimum etiam ab omni figura, et tunc nostra ignorantia incompraehensibiliter docebitur, quomodo de altissimo rectius et verius sit nobis in aenigmate laborantibus sentiendum.
 
-.. folio:: DI I.12 §1
+Ita igitur agentes et sub directione maximae veritatis incipientes dicimus, quod sancti viri et elevatissimi ingenii, qui se figuris applicarunt, varie locuti sunt. Anselmus devotissimus veritatem maximam rectitudini infinitae comparavit\ [#f0075_1]_; quem nos sequentes ad figuram rectitudinis, quam lineam rectam imaginor, convolemus. Alii peritissimi trinitati superbenedictae triangulum trium aequalium et rectorum angulorum compararunt; et quoniam talis triangulus necessario est infinitis lateribus (ut ostendetur) dici poterit triangulus infinitus; et hos etiam sequimur. Alii, qui unitatem infinitam figurare nisi sunt, Deum circulum dixerunt infinitum. Illi vero, qui actualissimam Dei existentiam considerarunt, Deum quasi sphaeram infinitam affirmarunt. Nos autem istos omnes simul de maximo recte concepisse et unam omnium sententiam ostendemus.
 
-Verum quoniam ex antehabitis constat maximum simpliciter nihil horum esse posse, quae per nos sciuntur aut concipiuntur, hinc, cum ipsum symbolice investigare proponimus, simplicem similitudinem transilire necesse est. Nam cum omnia mathematicalia sint finita et aliter etiam imaginari nequeant: si finitis uti pro exemplo voluerimus ad maximum simpliciter ascendendi, primo necesse est figuras mathematicas finitas considerare cum suis passionibus et rationibus, et ipsas rationes correspondenter ad infinitas tales figuras transferre, post haec tertio adhuc altius ipsas rationes infinitarum figurarum transumere ad infinitum simplex absolutissimum etiam ab omni figura. Et tunc nostra ignorantia incomprehensibiliter docebitur, quomodo de altissimo rectius et verius sit nobis in aenigmate laborantibus sentiendum.
+----
 
-.. _cusa-la-di-i-12-s-2:
-
-.. folio:: DI I.12 §2
-
-Ita igitur agentes et sub directione maximae veritatis incipientes dicimus, quod sancti viri et elevatissimi ingenii, qui se figuris applicarunt, varie locuti sunt: Anselmus devotissimus veritatem maximam rectitudini infinitae comparavit; quem nos sequentes ad figuram rectitudinis, quam lineam rectam imaginor, convolemus. Alii peritissimi Trinitati superbenedictae triangulum trium aequalium et rectorum angulorum compararunt; et quoniam talis triangulus necessario est ex infinitis lateribus, ut ostendetur, dici poterit triangulus infinitus; et hos etiam sequemur. Alii, qui unitatem infinitam figurare nisi sunt, Deum circulum dixerunt infinitum. Illi vero, qui actualissimam Dei existentiam considerarunt, Deum quasi sphaeram infinitam affirmarunt. Nos autem istos omnes simul de maximo recte concepisse et unam omnium sententiam ostendemus.
+.. [#f0075_1] Cfr. S. ANSELMO, *De veritate*, cap. 13: « Summa veritas
+   per se subsistens nullius res est, sed cum aliquid secundum illam
+   est, tunc eius dicitur veritas vel rectitudo infinita ».

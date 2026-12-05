@@ -1,0 +1,150 @@
+geometor.cusa.assemble
+======================
+
+.. py:module:: geometor.cusa.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Nicholas of Cusa's *De Docta Ignorantia* (1440).
+
+   Compiles 100% of ``docsrc/de_docta_ignorantia/`` strictly from
+   ``resources/de_docta_ignorantia/`` on every ``publish assemble`` invocation:
+
+   - Book Root and ``liber_i`` / ``liber_ii`` declarative ``.. collection::`` container pages
+     from ``structure_map.json["collections"]`` via ``photon_platform.publish.folio_assemble``
+   - Native Latin title page (``title-la.rst``) from ``resources/de_docta_ignorantia/apparatus/``
+   - Book Root and ``liber_i`` / ``liber_ii`` container summaries from ``summaries/``
+   - All 21 treatise leaf units across 4 synchronized tracks:
+
+     - ``index.rst``: Original GEOMETOR English translation wrapped from ``en/<liber>/<unit>.rst``
+       with footer-only 4-digit ``:folios:`` metadata and inverted archival diagram figures in
+       *Liber I, Caps. XIII–XV*
+     - ``la.rst``: Verbatim Paolo Rotta 1913 Latin witness compiled directly from visually vetted
+       ``folios/<NNNN>.rst`` scans (55 distinct folios across ``0049``–``0214``), with exact
+       mid-page chapter slicing, cross-folio de-pagination, multi-page footnote merging
+       (``#f0153_1`` across folios ``0153``–``0154``), balanced unit footnotes, and Cusa's 5
+       original 1913 geometric diagrams
+     - ``summary.rst``: Analytical synopsis wrapped from ``summaries/<liber>/<unit>.rst``
+     - ``notes.rst``: Editorial commentary from ``notes/<liber>/<unit>.rst`` plus deterministic
+       **Archival Folio Provenance** table linking every folio to Internet Archive (McGill
+       University Library Klibansky copy) and GitHub repository source assets
+
+   - Cusa's 5 cropped 1913 geometric diagrams (``0076.g1.png``, ``0077.g1.png``, ``0077.g2.png``,
+     ``0079.g1.png``, ``0079.g2.png``) deterministically inverted into dark-mode white-on-black
+     ``archival-plate`` PNGs inside ``docsrc/de_docta_ignorantia/liber_i/cap_{13,14,15}/`` while
+     preserving raw un-inverted crops untouched under ``resources/de_docta_ignorantia/folios/``
+   - Live verified edition statistics refreshed in ``docsrc/sources/_stats.rst.inc`` and
+     ``docsrc/sources/de_docta_ignorantia/_stats.rst.inc``.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.cusa.assemble.EDITION_SLUG
+   geometor.cusa.assemble.BOOK_DOCSRC
+   geometor.cusa.assemble.GITHUB_BLOB_BASE
+   geometor.cusa.assemble.IA_ITEM_ID
+   geometor.cusa.assemble.IA_BASE_URL
+   geometor.cusa.assemble.UNIT_TRACKS
+   geometor.cusa.assemble.PROVENANCE_HEADING
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.cusa.assemble.default_repo_root
+   geometor.cusa.assemble.compile_unit_la_rst
+   geometor.cusa.assemble.audit_de_docta_ignorantia_structure
+   geometor.cusa.assemble.assemble_edition
+   geometor.cusa.assemble.assemble_all
+   geometor.cusa.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'de_docta_ignorantia'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'de_docta_ignorantia'
+
+
+.. py:data:: GITHUB_BLOB_BASE
+   :value: 'https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios'
+
+
+.. py:data:: IA_ITEM_ID
+   :value: 'McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860'
+
+
+.. py:data:: IA_BASE_URL
+   :value: 'https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860'
+
+
+.. py:data:: UNIT_TRACKS
+   :value: 'English: index | Latin: la | Summary: summary | Notes: notes'
+
+
+.. py:data:: PROVENANCE_HEADING
+   :value: 'Archival Folio Provenance'
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/cusa`` repository.
+
+
+.. py:function:: compile_unit_la_rst(unit: dict[str, Any], folios_dir: pathlib.Path) -> tuple[str, list[str]]
+
+   Deterministically compile ``la.rst`` for one unit directly from ``folios/<NNNN>.rst``.
+
+   :param unit: Unit metadata dictionary from ``structure_map.json["units"]``.
+   :param folios_dir: Path to ``resources/de_docta_ignorantia/folios/``.
+
+   :returns: Tuple of ``(rendered_rst, referenced_plate_filenames)`` in canonical folio order.
+
+
+.. py:function:: audit_de_docta_ignorantia_structure(ed_dir: pathlib.Path, smap: dict[str, Any] | None = None) -> dict[str, Any]
+
+   Audit 244-scan coverage, folio witnesses, blocked-folio honesty, and diagram crops.
+
+   Transparently reports the 4 non-codex blocked folios (``0011``, ``0032``, ``0139``, ``0140``)
+   while verifying 100% completeness across all 240 non-blocked folios, all 55 folios compiled
+   into the 21 bilingual codex units, all 244 ``.notes.rst`` and ``.json`` manifests, and all
+   6 cropped graphics.
+
+   :param ed_dir: Path to ``resources/de_docta_ignorantia/``.
+   :param smap: Optional pre-loaded ``structure_map.json`` dictionary.
+
+   :returns: Structured audit summary dictionary.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False, notes_only: bool = False) -> dict[str, Any]
+
+   Deterministically assemble ``docsrc/de_docta_ignorantia/`` from ``resources/de_docta_ignorantia/``.
+
+   :param repo_root: Repository root directory (defaults to package checkout root).
+   :param write: When ``True`` (and ``check`` is ``False``), write synchronized files to disk.
+   :param check: When ``True``, run non-mutating verification mode and report any diffs.
+   :param notes_only: When ``True``, regenerate/verify only unit ``notes.rst`` files.
+
+   :returns: Structured JSON-safe summary dictionary conforming to ``photon_platform.publish``.
+
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False, notes_only: bool = False) -> dict[str, Any]
+
+   Assemble all source-backed editions in ``geometor/cusa``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.cusa.assemble``.
+
+

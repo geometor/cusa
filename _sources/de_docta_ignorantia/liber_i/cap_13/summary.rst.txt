@@ -4,7 +4,10 @@
 :title: Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude — Summary
 :canonical_id: DI I.13
 :original_id: DI I.13
-:folio: DI I.13 (1440)
+:excerpt: Proves that the circumference of an infinite circle has minimal curvature and coincides with its tangent straight line, actualizing the finite line's potency as triangle, circle, and sphere.
+:folio: 0075
+:folios: 0075, 0076, 0077
+:page: 27
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _cap_13-summary:
@@ -31,4 +34,3 @@ II. Interactive Diagram Guide (`cusa_circle_line_pencil.svg`)
 --------------------------------------------------------------
 
 - Tangent circles centered at :g:`C1`, :g:`C2`, and higher radii share common tangent :g:`A`–:g:`B` at :g:`O`; along vertical secants through :g:`X` and :g:`W`, exact radical sagittae at :g:`P1`, :g:`P2`, :g:`P4`, :g:`P8` (and symmetric :g:`Q1`–:g:`Q8`) converge monotonically toward :g:`X`.
-

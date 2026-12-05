@@ -4,7 +4,10 @@
 :title: That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit — Summary
 :canonical_id: DI I.14
 :original_id: DI I.14
-:folio: DI I.14 (1440)
+:excerpt: Demonstrates via flattening triangles on a fixed base that as the apex angle approaches two right angles, area vanishes and the infinite triangle resolves into a single infinite straight line.
+:folio: 0078
+:folios: 0078, 0079
+:page: 30
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _cap_14-summary:
@@ -30,4 +33,3 @@ II. Interactive Diagram Guide (`cusa_flattening_triangles.svg`)
 ---------------------------------------------------------------
 
 - Fixed base :g:`B`–:g:`C` with flattening apices :g:`A1`, :g:`A2`, :g:`A4`, :g:`A8` descending to midpoint :g:`M`, illustrating apex spread :math:`s_A \to 0` and triple-quad residual :math:`16/n^2 \to 0`.
-

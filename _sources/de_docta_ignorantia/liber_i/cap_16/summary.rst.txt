@@ -4,7 +4,10 @@
 :title: The Infinite Line as Universal Essence & Most Adequate Measure — Summary
 :canonical_id: DI I.16
 :original_id: DI I.16
-:folio: DI I.16 (1440)
+:excerpt: Transfers the maximal infinite line metaphorically to God as universal essence and most adequate measure (mensura adaequatissima) of all finite beings without excess or defect.
+:folio: 0080
+:folios: 0080, 0081, 0082, 0083, 0084
+:page: 32
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _cap_16-summary:
@@ -31,4 +34,3 @@ II. Interactive Diagram Guide (`cusa_line_unfolding_sphere.svg`)
 ----------------------------------------------------------------
 
 - Fixed pivot :g:`A` at :math:`(0, 0)` and generating segment :g:`A`–:g:`B` illustrate the infinite line acting as the indivisible essence and exact measure of all finite segments.
-

@@ -4,7 +4,10 @@
 :title: That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle — Notes
 :canonical_id: DI I.3
 :original_id: DI I.3
-:folio: DI I.3 (1440)
+:excerpt: Because finite intellect stands to indivisible truth as an inscribed polygon stands to a circle, multiplying polygon angles endlessly never attains exact equality with the circle.
+:folio: 0055
+:folios: 0055, 0056
+:page: 7
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _cap_03-notes:
@@ -40,8 +43,32 @@ Across the constructible tower :math:`n \in \{3, 4, 6, 8, 12\}` modeled in ``geo
 
 Because :math:`r_n < 1` strictly for every finite :math:`n`, the gap between polygon and circle never closes in the finite domain: discursive reason can multiply angles indefinitely without ever reaching identity with the curved continuum.
 
-
 IV. Executable Symbolic Verification
 ------------------------------------
 
 In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+
+Archival Folio Provenance
+-------------------------
+
+Primary archival witness: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913; Internet Archive `McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860>`__, Raymond Klibansky's annotated copy, McGill University Library, 244 archival scans).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 10 10 18 22 40
+
+   * - Folio
+     - 1913 p.
+     - Internet Archive
+     - Diagrams
+     - GitHub Witness Assets
+   * - ``0055``
+     - 7
+     - `leaf n54 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n54/mode/1up>`__
+     - —
+     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0055.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0055.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0055.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0055.json>`__
+   * - ``0056``
+     - 8
+     - `leaf n55 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n55/mode/1up>`__
+     - —
+     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0056.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0056.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0056.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0056.json>`__

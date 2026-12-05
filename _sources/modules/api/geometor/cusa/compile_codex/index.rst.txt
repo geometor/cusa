@@ -20,6 +20,7 @@ Functions
    geometor.cusa.compile_codex.render_liber_i_index_rst
    geometor.cusa.compile_codex.render_liber_ii_index_rst
    geometor.cusa.compile_codex.render_de_mathematicis_complementis_index_rst
+   geometor.cusa.compile_codex.render_de_mathematicis_complementis_summary_rst
    geometor.cusa.compile_codex.compile_all_codex
 
 
@@ -60,6 +61,11 @@ Module Contents
 .. py:function:: render_de_mathematicis_complementis_index_rst() -> str
 
    Render ``docsrc/de_mathematicis_complementis/index.rst``.
+
+
+.. py:function:: render_de_mathematicis_complementis_summary_rst() -> str
+
+   Render ``docsrc/de_mathematicis_complementis/summary.rst``.
 
 
 .. py:function:: compile_all_codex(repo_root: str | pathlib.Path, *, regen_figures: bool = True) -> dict[str, pathlib.Path]

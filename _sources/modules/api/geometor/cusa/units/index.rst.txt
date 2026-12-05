@@ -104,6 +104,12 @@ Module Contents
 
 
 
+   .. py:attribute:: excerpt
+      :type:  str
+      :value: ''
+
+
+
    .. py:property:: doc_rel_dir
       :type: str
 
