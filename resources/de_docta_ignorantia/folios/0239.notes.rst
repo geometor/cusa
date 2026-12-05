@@ -1,0 +1,38 @@
+Folio 0239 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Unnumbered recto leaf following the *Indice* (structurally p. ``[191]``), carrying the printed ``ERRATA-CORRIGE`` of Rotta's 1913 edition. Placed in canonical section ``backmatter`` with ``role: "errata"`` and ``skip: false`` because it carries authentic printed editorial text.
+- **Diplomatic & Orthographic Notes**:
+
+  - Heading ``ERRATA-CORRIGE`` is centered in small capitals, followed by 13 errata entries keyed by page and line (``p. ... l. ...``).
+  - Entry ``p. 122 l. 14`` contains a printer's error inside the correction itself: ``menomari — minonari`` (for *minorari*); retained verbatim.
+  - Entry ``p. 139 l. 15`` ends with a period (``quapropter.``).
+
+- **Klibansky Marginalia**: Three distinct pencil annotations by Raymond Klibansky:
+
+  1. **Upper blank area (on *contrahere* / *contractio*)**:
+
+     .. code-block:: text
+
+        Contrahere   cf. Thom. S. Th. 1 qu. 7 art. 1 c
+                     S. Th. 1 qu. 7 art. 2 c
+                     In l. sent. 1 dist. 43 qu. 1, art. 1 c
+        Librum hunc !
+
+  2. **Inline corrections to *Errata-Corrige***:
+
+     - Underline under ``Bartholemaeum`` (``33, 8``) with ``!`` in the right margin.
+     - Strike-through of the second ``n`` in ``minonari`` (``122, 14``) with right-margin correction ``/ r !`` (i.e., *minorari*).
+
+  3. **Lower half (on *coincidentia oppositorum*, Neoplatonism, and Meister Eckhart)**:
+
+     .. code-block:: text
+
+        Coincidentia oppositorum
+                        Neuplatonism.
+        M. Eckhart : „in Gott ist Icht zugleich auch Nicht, u. um-
+        gekehrt“  Gott ist ein nicht u. Gott ist ein icht. Was icht
+        ist, das ist auch nicht
+
+- **Print Condition**: Clean impression; transparent page-holder clips at top-left and bottom-left; sewing visible along left inner gutter.

@@ -1,0 +1,12 @@
+:folio: 0158
+:page: 110
+:book: Liber II
+:section: liber_ii/cap_12
+:language: la
+
+CAP. XII. De conditionibus terrae.
+----------------------------------
+
+Ad ista iam dicta veteres non attigerunt, quia in docta ignorantia defecerunt. Iam nobis manifestum est terram istam in veritate moveri, licet nobis hoc non appareat, cum non appraehendimus motum nisi per quandam comparationem ad fixum; Si enim quis ignoraret aquam fluere et ripas non videret existens in navi in medio aquae, quomodo appraehenderet navem moveri? Et propter hoc cum semper cuilibet videatur, quod sive ipse fuerit in terra, sive sole, aut alia stella, quod ipse sit in centro quasi immobili et quod alia omnia moveantur, ille certe semper alios polos sibi constitueret, ut existens in sole alios et alios in terra, et alios in luna et Marte, et ita de reliquis. Unde erit machina mundi quasi habens ubique centrum et nullibi circumferentiam, quoniam circumferentia et centrum Deus est, qui est ubique et nullibi.
+
+Terra etiam ista non est sphaerica, ut quidam dixerunt, licet tendat ad sphaeracitatem, nam figura mundi contracta est in eius partibus, sicut et motus; quando autem linea infinita consideratur ut contracta taliter, quod ut contracta perfectior esse nequit atque capacior, tunc est circularis; nam ibi principium coincidit cum fine. Motus igitur perfectior est circularis, et figura corporalis perfectior ex hoc sphaerica. Quare omnis motus partis est propter perfectionem ad totum, ut gravia versus terram, et levia sursum, terra ad terram, aqua ad aquam, aer ad aerem, ignis ad ignem, et motus totius quantum potest circularem concomitatur, et omnis figura sphaericam figuram, ut in animalium partibus et arboribus, et coelo experimur. Unde unus motus est circularior et perfectior alio, ita et figurae sunt differentes.

@@ -1,0 +1,17 @@
+Folio 0084 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 36 (McGill Klibansky copy).
+- **Sections**: Transitions mid-page from conclusion of ``liber_i/cap_16`` (*CAP. XVI*) to opening of ``liber_i/cap_17`` (*CAP. XVII. Ex eodem profundissimae doctrinae.*; breaks mid-sentence onto folio 0085).
+- **Running Header**: ``36`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress; carries overflow continuation of folio 0083 footnote ``(2)``.
+- **Line-Break Hyphenations Joined**: ``infi-nita``, ``cuius-cunque``, ``maxi-mum``, ``divisi-bilis``.
+- **Orthographic Preservation**: ``cuiuscunque``, ``non-lineam`` preserved verbatim from 1913 print.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``unus``): *unus manca in C.*
+- **Overflow Continuation of Folio 0083 Footnote (2)** (printed verbatim on bottom half of p. 36):
+  - p. 63). Il contrasto però, a cui sembra creda anche il FIORENTINO (*Il risorg. filos. nel quattrocento*, Napoli, 1885, pp. 50-1), non esiste come appare evidente a chi mediti su queste parole del Cusano stesso, che si leggono poco prima di quelle poc'anzi citate: « Mens, prima imago complicationis simplicitatis infinitae, vim harum complicationum sua vi complectens, est locus seu regio necessitatis complexionis, quia quae vere sunt abstracta sunt et non sunt materialiter, sed mentaliter ». Il che vuol dire che, data la distinzione tra l'essere ed il pensiero e dato il loro rapporto di somiglianza, in quanto l'essere non è altro che il pensiero entificato di Dio, questi, in quanto è *infinitas*, è misura nell'ordine ontologico, laddove la mente è misura nell'ordine gnoseologico.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Right margin: even line numbers ``2``–``20``.
+  - Inline pencil punctuation edits: semicolon/lowercase on ``duobus. Immo``, period/capital on ``essentiarum, neque``, colon and ``L`` on ``idem; linea``.
+- **Diagrams**: None.

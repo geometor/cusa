@@ -1,0 +1,19 @@
+Folio 0170 Notes (p. 122)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``122`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. I* from folio ``0169`` and continues to folio ``0171``.
+- **Print Condition**: Clear, well-inked verso; faint binding-clip marks at top and bottom margins.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints the Italianate spellings ``partecipare`` (line 4) and ``menomari`` (line 14, for Latin ``minorari``), as well as ``quocunque`` (lines 5, 6–7). All preserved diplomatically.
+  - Sentence begins mid-clause from folio ``0169`` (``ut unumquodque | in proprio numero...``) and breaks across to folio ``0171`` after ``ut sit simpliciter maximum``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``34`` in right margin.
+  - Paragraph-break bracket ``[`` before ``Nullum`` (line 3); ``m`` over ``n`` in ``quocunque`` (lines 5 and 7).
+  - Double exclamation marks ``!!`` in left margin beside line 13–14, with pencil correction above ``menomari`` (flagging Rotta's Italianism for ``minorari``).
+  - Crosses out ``et`` in ``minus et magis`` (line 17) and writes ``aut`` above.
+  - Modifies ``speciei. Nam`` (line 19) to ``speciei; nam`` and ``est. Quare`` (line 27) to ``est, quare``.
+  - Numerous punctuation slashes ``/`` throughout (``excedat/``, ``ut/``, ``dato/``, ``actu/``, ``contractum,/``, ``universi,/``, ``generis,/``, ``speciebus,/``, ``quae/``, ``individuum,/``, ``terminus/``, ``specierum/``, ``generum/``) and mark at ``possit;`` / ``universi,`` / ``omnium;``.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``in finitam`` (line 14): ``A, B: in finitam; C: infinitam.``
+- **Diagrams**: None.

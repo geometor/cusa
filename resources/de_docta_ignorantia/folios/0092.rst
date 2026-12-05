@@ -1,0 +1,30 @@
+:folio: 0092
+:page: 44
+:book: I
+:section: liber_i/cap_19
+:language: la
+
+Oportet enim in divinis simplici conceptu, quantum hoc possibile
+est, complecti contradictoria, ipsa antecedente praeveniendo:
+puta non oportet in divinis concipere distinctionem
+et indistinctionem tantumque duo contradicentia, sed illa ut
+in principio suo simplicissimo antecedentes, ubi non est aliud
+distinctio et indistinctio; et tunc clarius concipitur trinitas
+et unitas esse idem\ [#f0092_1]_. Nam ubi distinctio est indistinctio,
+trinitas est unitas; et e converso, ubi indistinctio est distinctio,
+unitas est trinitas. Et ita de pluralitate personarum
+et unitate essentiae; nam ubi pluralitas est unitas, trinitas
+personarum est idem cum unitate essentiae; et e converso,
+ubi unitas est pluralitas, unitas essentiae est trinitas in personis.
+Et ita clare in nostro exemplo videntur, ubi simplicissima
+linea est triangulus, et e converso simplex triangulus
+est unitas linealis. Hic etiam videtur, quomodo anguli trianguli
+per unum, duo, tria numerari non possunt, cum quilibet
+sit in quolibet, ut ait Filius: Ego in Patre, et Pater
+in me\ [#f0092_2]_. Iterum veritas trianguli requirit tres angulos. Sunt
+igitur hic verissime tres anguli, et unusquisque maximus
+et omnes unum maximum. Requirit insuper veritas trianguli,
+
+.. [#f0092_1] A migliore spiegazione di questo passo può servire quest'altro, pur relativo alla *coincidentia oppositorum*, nel *Liber pius de visione Dei* (cap. IX, p. 189): « Tu es essentia essentiarum dans contractis essentiis ut id sint, quod sunt. Extra te igitur, Domine, nihil est potest. Omnia et singula tu, Domine, vides et cum omnibus quae moventur, moveris, et cum stantibus stas. Et quia reperiuntur qui aliis stantibus moventur, tunc tu, Domine, stas simul et moveris, progrederis simul et quiescis, quia es supra omnem stationem et motum, in simplicissima et absolutissima infinitate, post quam quidem infinitatem est motus et quies, et oppositio, et quicquid dici aut concipi potest. Unde experior quomodo necesse est intrare caliginem et admittere coincidentiam oppositorum super omnem capacitatem rationis et quaerere ibi veritatem, ubi occurrit impossibilitas ». Confronta il *De possest*, (p. 252): « Non est difficile videre Deum esse absolutum ab omni oppositione et quomodo ea quae nobis videntur opposita in ipso sunt idem ».
+
+.. [#f0092_2] Il Cusano si riferisce al versetto del Vangelo di S. Giovanni (X, 38): « Si autem facio, et si mihi non vultis credere, operibus credite, ut cognoscatis, et credatis quia Pater in me est, et ego in Patre ».

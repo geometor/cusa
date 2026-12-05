@@ -1,0 +1,31 @@
+Archival Notes — Folio 0127 (p. 79)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 79.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER II`` (centered) | ``79`` (top right).
+- **Section**: Opening of Liber II, Cap. IV (continues onto fol. 0128 / p. 80).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip impression at top edge.
+- Chapter heading is printed centered across three lines: ``CAP. IV.`` over ``Quomodo universum maximum contractum tantum`` / ``est similitudo absoluti.``
+- Mid-page hyphenations joined in transcription: ``contra-ctum``, ``diffe-rentia``, ``at-que``, ``indi-stincte``, ``exi-stens``, ``con-tracta``.
+- Preserved verbatim: ``tamen`` (line 6), ``absoluta`` (line 16), ``In quo`` (line 20), ``contracte`` (line 24).
+- Sentence at bottom of page (``Unde, quando recte``) continues onto fol. 0128 (p. 80).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``30`` penciled in right margin; ``L`` marks in right margin opposite lines 14–15 and 30.
+- Heading: ``[Cap]itulum`` above ``CAP. IV.``; capitalization mark on ``universum``.
+- Line 6: ``tamen`` crossed out with ``⊢ tantum`` in left margin; line 11: ``concomitatur`` penciled above ``imitatur`` (repeated at bottom right).
+- Line 12: ``V facta`` in right margin after ``nota``; ``et quae ei c)`` crossed out.
+- Line 14: ``; aliqua`` → ``. Aliqua`` (with ``Absatz vor Aliqua`` at bottom left); ``em`` / ``fi`` penciled under ``explicemus d)`` (``exemplificemus``, matching witness A).
+- Lines 16, 20, 24: ``e`` above ``absoluta`` (``absolute``), ``a`` above ``quo`` (``qua``), ``a`` above ``contracte`` (``contracta``); ``contradictoria`` and ``contraria`` underlined.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Seven textual variants ``a)``–``g)`` compare A, B, C (*seu*/*se*, *absoluto*/*ab absoluto*, *illa*/*et quae ei*, *exemplificemus*/*explicemus*, *omnis*/*omnes*, *indistinctione*/*in distinctione*).
+- No numbered commentary footnotes on this page.

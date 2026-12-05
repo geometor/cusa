@@ -1,0 +1,14 @@
+Archival Notes — Folio 0159 (p. 111)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``111`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. XII (*De conditionibus terrae*).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved Rotta's printed text ``mobilis`` (line 1, adopting B, C over A's *nobilis*), ``circa`` (lines 21, 22), ``intra`` (line 30), and ``quod`` (line 32).
+- **Rotta Apparatus & Commentary**: Two textual apparatus notes (``a``, ``b``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: pencil line numbering (2–34).
+  - Right margin: insertion ``aut minimum`` (line 2), ``statim`` (line 3), brace around lines 8–12 with note ``Gedanke des Organismus``.
+  - Interlinear/text pencil markings: corrects ``mobilis`` to ``nobilis`` (line 1), ``potest`` to ``posset`` (line 2), ``esset`` to ``foret`` (line 18), ``circa`` to ``citra`` (lines 21, 22), ``intra`` to ``inter`` (line 30), ``quod`` to ``cum`` (line 32), ``sumus`` to ``simus`` (line 33); strikes ``suae`` (line 19).
+  - Bottom margin: arrow from apparatus ``a)`` to ``nobilis!``, and reference ``zitiert in G. Bruno Spaccio``.
+- **Diagrams**: None.

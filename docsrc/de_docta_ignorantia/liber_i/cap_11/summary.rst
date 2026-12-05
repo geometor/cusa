@@ -4,7 +4,10 @@
 :title: Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths — Summary
 :canonical_id: DI I.11
 :original_id: DI I.11
-:folio: DI I.11 (1440)
+:excerpt: Following Pythagoras, Plato, Boethius, and Augustine, Cusa demonstrates why abstract mathematical signs possess incorruptible certainty as symbols for apprehending divine truth.
+:folio: 0071
+:folios: 0071, 0072, 0073, 0074
+:page: 23
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _cap_11-summary:
@@ -32,4 +35,3 @@ II. Interactive Diagram Guide (`cusa_transsumptio_ascent.svg`)
 - **Step 1 (Finite Ratio)**: Finite chord :g:`B`–:g:`H`–:g:`C` and circles centered at :g:`O1` and :g:`O2` through contact vertex :g:`D` remain mutually distinct under finite :term:`ratio <ratio-et-intellectus>`.
 - **Step 2 (Infinite Limit)**: Tangent horizon :g:`E`–:g:`D`–:g:`G` absorbs expanding circles into coincident rectitude under :term:`intellectus <ratio-et-intellectus>`.
 - **Step 3 (Transsumptive Axis)**: Upper transcendent axis :g:`P`–:g:`Q` marks the leap beyond every spatial figure.
-

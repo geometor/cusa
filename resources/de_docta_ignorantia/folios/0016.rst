@@ -1,0 +1,16 @@
+:folio: 0016
+:page: XII
+:section: prefazione
+:role: frontmatter
+:language: it
+
+Al *De possest* tenne dietro il *De apice theoriae*, che è un dialogo tra il Cusano e un Pietro, decano della chiesa di S. Maria di Aix nella diocesi di Liegi, il quale non è altro che quel Pietro Wymar di Erkelens, che si trova citato come testimonio nel testamento del Cusano, alla morte del quale fu presente a Todi nel 1464.
+
+Del 1460, secondo lo Scharpff\ [#f0016_1]_, è il *Compendium*, breve, ma importante scritto, indirizzato ad un discepolo non pratico, che il Fiorentino sospetta essere quel Pietro Erkelens, di cui si è parlato\ [#f0016_2]_.
+
+Sulla data del *De ludo globi*, composto dopo la prigionia del Cusano a Brunek, subita in seguito alle lotte sostenute col Duca Sigismondo, vi è disparità di opinioni. Il Falckenberg pone la data tra il 1454 e il 59\ [#f0016_3]_; ma a torto, come osserva il Fiorentino; perchè, essendo stata scritta dopo l'andata del Cusano a Roma, quest'opera deve piuttosto collocarsi verso il 1460; a qual data corrisponde bene anche allo svolgimento delle dottrine contenutevi, giacchè non c'è dubbio che col *De ludo globi* siamo ad una delle ultime fasi del pensiero del Cusano. D'altra parte, sappiamo che precisamente verso il 1460 si trovavano a Roma il Duca Giovanni di Baviera e i suoi cugini Duca Alberto e Wolfango, figli di Alberto III di Baviera, ed amici del Cusano, ai quali questi interpretò filosoficamente un certo gioco da lui inventato. Consisteva questo in un cerchio, dentro cui erano inscritti altri nove cerchi, i quali a guisa di spirale andavano a finire nel cerchio, dove c'era il re, cui si doveva far
+
+.. [#f0015_2_cont] e cita di lui un *De usu feudorum*, un *De appellationibus*, ed un libro di lettere (C. Gessner, *Bibliotheca instituta et collecta*, Tiguri, apud Christ. Froschovenum, 1583, p. 399).
+.. [#f0016_1] F\. A. Scharpff, op. cit., pag. 24.
+.. [#f0016_2] F\. Fiorentino, op. cit., p. 120.
+.. [#f0016_3] Falckenberg, op. cit., p. 42.

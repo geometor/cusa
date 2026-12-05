@@ -1,0 +1,45 @@
+:folio: 0061
+:page: 13
+:book: I
+:section: liber_i/cap_06
+:title: CAP. VI. Maximum est absoluta necessitas.
+:language: la
+
+principium et finis. Praeterea nihil esse posset, si maximum simpliciter
+non esset; nam cum omne non maximum sit finitum, est et principiatum;
+erit autem necessarium quod ab alio, alioquin si a seipso fuisset,
+quando non fuisset, nec in principiis et causis est, ut ex regula patet,
+possibile ire in infinitum. Erit igitur maximum simpliciter, sine quo
+nihil esse potest. Praeterea contrahamus maximum ad esse et dicamus:
+maximo esse nihil opponitur; quare nec esse nec minime esse. Quomodo
+igitur intelligi potest maximum non esse posse, cum minime esse sit
+maxime esse? Neque quicquam intelligi potest esse sine esse. Absolutum
+autem esse non potest aliud quam maximum absolute. Nihil igitur potest
+intelligi esse sine maximo\ [#f0061_1]_. Praeterea veritas maxima est
+maximum absolute. Maxime igitur verum est ipsum maximum simpliciter esse
+vel non esse, vel esse et non esse, vel nec esse nec non esse; et plura
+nec dici nec cogitari possunt. Qualecumque horum dixeris maxime verum,
+habeo propositum; nam habeo veritatem maximam, quae est maximum
+simpliciter. Unde etsi per praemissa manifestum sit quod hoc nomen Esse,
+aut aliud quodcunque nomen non sit praecisum nomen Maximi, quod est
+supra omne esse nominabile, tamen esse maxime et innominabiliter per
+nomen maximum super omne esse nominabile, illi convenire necesse
+est\ [#f0061_2]_. Talibus quidem et infinitis consimilibus rationibus ex
+superioribus docta ignorantia apertissime videt maximum simpliciter
+necessario esse, ita
+
+.. [#f0061_1] Intorno alla identificazione della necessità col massimo
+   assoluto confronta quanto più tardi il C. scrisse nel *De visione
+   Dei* (p. 204) « Divinus vero intellectus est ipsa necessitas, non
+   dependens, nec indigens aliquo, sed omnia eo indigent, sine quo non
+   possunt esse », (si pensi al principio del Cusano non essere la
+   realtà che i pensieri entificati di Dio, e quindi il suo intelletto).
+
+.. [#f0061_2] Uno sviluppo più ampio di questa dottrina
+   dell'innominabilità dell'assoluto primo, che il Cusano insieme alla
+   nozione della soprasostanzialità ha mutuato dall'Areopagita e da
+   Boezio, per non parlar d'altri, si trova nel libro *De mente* (cap.
+   II, pp. 150-151) dove anzitutto egli spiega come « l'impositio
+   nominum fit motu rationis, nam motus rationis est circa res, quae
+   sub sensu cadunt, quarum discretionem, concordantiam et differentiam
+   ratio facit, ut nihil sit in ratione

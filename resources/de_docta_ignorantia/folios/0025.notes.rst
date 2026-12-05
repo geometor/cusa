@@ -1,0 +1,8 @@
+Folio 0025 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXI``; running header ``PREFAZIONE``.
+- **Continuity**: Continues the final sentence of folio 0024 (``...legato di / lui in Germania...``); final sentence of section ``IV.`` (``Non staremo a dire``) continues onto folio 0026.
+- **Typography & Print condition**: Mild vertical under-inking band down right-center of type area; all readings clear. Archaic ``sieno`` and unpunctuated ``vol II`` (with small-caps ``II``) in footnote (1) preserved verbatim.
+- **Marginalia**: Handwritten pencil exclamation marks by Raymond Klibansky in the outer right margin: ``!!`` beside the sentence on uninterrupted friendship between Pius II and Cusa, and ``!`` beside Rotta's claim of Cesarini's decisive philosophical influence on Cusa.

@@ -1,0 +1,11 @@
+Folio 0031 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXVII``; running header ``PREFAZIONE``.
+- **Continuity**: Continues the final body sentence (``Il / De Wulf...``) and footnote (6) (``...il quale invece parla / della prima edizione tedesca...``) from folio 0030 (encoded as ``[#f0030_6_cont]``). Final body sentence (``Lo stesso Pallavicino nella``) continues onto folio 0032.
+- **Typography & Textual notes**: Printed spellings ``Maittair`` (for Maittaire), ``D'Ambois`` (for d'Amboise), and ``typograf.`` are reproduced verbatim. Author surnames and Roman numerals (``I``, ``CCCXI``) in footnotes are set in small capitals.
+- **Marginalia**: Handwritten pencil marks by Raymond Klibansky in the outer right margin:
+  - ``!!`` beside lines 12–13 (Rotta's claim that the 1502 Cortemaggiore edition differed notably from the Lefèvre edition).
+  - Vertical stroke and ``?`` beside the Duhem note on a purported 1476 edition of *De staticis experimentis*.
+  - Double vertical strokes ``||`` beside footnote (2) (Sassi / Argelati).

@@ -1,0 +1,5 @@
+:folio: 0006
+:section: frontmatter
+:role: blank
+
+[Verso of series half-title: blank page with faint show-through from folio 0005.]

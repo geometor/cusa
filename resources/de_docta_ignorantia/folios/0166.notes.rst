@@ -1,0 +1,14 @@
+Archival Notes — Folio 0166 (p. 118)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``118`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. XIII (*De admirabili arte divina in mundi et elementorum creatione*). Continues from p. 117 and runs over to p. 119 (``usus est,``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed ``ad arithmetica`` (line 1, missing final *m* for *arithmeticam*), ``costringente`` (lines 2–3, Italianized spelling for *constringente*), ``quasi omnibus`` (line 19), ``Deus qui lux`` (line 24), and ``in ista viventium`` (line 30).
+- **Rotta Apparatus & Commentary**: Three textual apparatus notes (``a``, ``b``, ``c``) and one biblical reference footnote ``(1)`` citing Wisdom 11:21.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: faint note (line 11), insertions ``in`` (line 19) and ``diversae`` (line 20), faint mark (line 30).
+  - Right margin: pencil line numbering (2–32), ``?`` (line 9), ``ut`` (line 32, restoring the edition reading ``ut sine``).
+  - Interlinear/text pencil markings: ``m`` above ``arithmetica`` (line 1), strikes ``ipsis`` (line 22), brackets ``qui`` (line 24), writes ``vita`` over ``ista`` (line 30).
+  - Bottom margin: ``Concept von Doct. vgl. Predigt !! engster Zusammenhang``.
+- **Diagrams**: None.

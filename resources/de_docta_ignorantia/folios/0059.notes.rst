@@ -1,0 +1,18 @@
+Folio 0059 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 11 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_05`` — *CAP. V. Maximum est unum.* (continues from folio 0058; breaks mid-sentence onto folio 0060).
+- **Running Header**: ``LIBER I`` (center) / ``11`` (right).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``maxi-mum``, ``sim-pliciter``, ``exce-dens``, ``maxi-mum``, ``mini-mum``, ``abso-lutam``.
+- **Orthographic Preservation**: ``quocunque`` preserved verbatim from 1913 print.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``reperiretur``): *A: reperietur; B, C: reperiretur.*
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (after ``quia maximum.``): Cross-references *De coniecturis* I.7 p. 79, *De filiatione Dei* pp. 123, 125, and *De mente* cap. 6 p. 155 on unity as dialectical symbol vs. Pythagorean number-ontology; preserved verbatim as ``[#f0059_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: even line numbers ``2``–``24``.
+  - Right margin: variant readings ``foret`` (for both occurrences of ``esset`` at lines 3 and 9), ``/i`` (for ``unitate`` -> ``unitati``), and large ``L`` bracket beside lines 22–23.
+  - Inline pencil marks: strikes/edits on ``esset``, ``etsi``, ``quocunque`` (``m`` above ``n``), ``unitate``, and clause slashes around ``excedens admittens`` and after ``fieri.``, ``convenire,``.
+- **Diagrams**: None.

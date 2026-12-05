@@ -1,0 +1,30 @@
+{
+  "folio": "0212",
+  "printed_page": 164,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_12",
+  "sections_present": [
+    "liber_iii/cap_12"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0212_1",
+      "marker": "a)",
+      "text": "A: recipit ens; B, C: recipiens."
+    },
+    {
+      "id": "f0211_1_cont",
+      "marker": "(1) cont.",
+      "continuation_of": "f0211_1",
+      "text": "per similitudinem est; intellectus autem, cum sit intellectualis viva Dei similitudo, omnia in se uno cognoscit, tunc autem se cognoscit, quando se in ipso Deo, uti est, intuetur, hoc autem tunc est, quando Deus in ipso est ipse. Nihil igitur aliud est omnia cognoscere, quam se similitudinem Dei videre, quae est filiatio; una igitur simplici intuitione cognitiva omnia intuetur, hoc autem in varietate modorum unum ipsum inquirit», (p. 126). Cfr. l'Idiotae de sapientiae, lib. I, specialmente a p. 142."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

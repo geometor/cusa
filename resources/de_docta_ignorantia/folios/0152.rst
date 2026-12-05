@@ -1,0 +1,14 @@
+:folio: 0152
+:page: 104
+:book: Liber II
+:section: liber_ii/cap_10
+:language: la
+
+et terminans possibilitatem. Et ita ex ascensu et descensu motus exoritur connectens utrumque, qui motus est medium connexionis potentiae et actus, quoniam ex possibilitate mobili et motore formali oritur ipsum movere medium.
+
+Est igitur hic spiritus per totum universum et singulas eius partes diffusus et contractus, qui natura dicitur. Unde natura est quasi complicatio omnium, quae per motum fiunt. Quomodo autem hic motus ab universali contrahatur usque in particulare, servato ordine per gradus suos, hoc exemplo consideratur. Nam dum dico: Deus est, quodam motu progreditur haec oratio, sed ordine tali, ut primo proferam litteras, deinde syllabas, deinde dictiones, deinde orationem ultimo, licet auditus hunc ordinem gradatim non discernat; ita quidem motus gradatim de universo in particulare descendit, et ibi contrahitur ordine temporali aut naturali. Hic autem motus sive spiritus descendit a Spiritu divino, qui per ipsum motum cuncta movet\ [#f0152_a]_. Unde sicut in loquente est quidam spiritus, procedens ab eo, qui loquitur, qui contrahitur in orationem, ut praefertur, ita Deus, qui est spiritus, ex quo descendit omnis motus. Ait enim Veritas:\ [#f0152_1]_ Non vos estis, qui loquimini, sed spiritus patris vestri, qui loquitur in vobis. Et ita de aliis omnibus motibus et operationibus. Hic igitur spiritus creatus est spiritus, sine quo nihil est unum, aut subsistere potest, sed totus iste mundus et omnia, quae in eo sunt, per ipsum spiritum, qui replet orbem terrarum, naturaliter id sunt connexe, quod sunt, ut potentia per eius medium sit in actu, et actus eius medio in potentia. Et hic est motus amorosae connexionis omnium ad unitatem, ut sit omnium unum universum; Nam dum\ [#f0152_b]_ omnia moventur singulariter, ut sint\ [#f0152_c]_ hoc, quod sunt, meliori modo et nullum sicut aliud aequaliter, tamen motum cuiuslibet quodlibet suo modo contrahit et participat mediate aut immediate (sicut motum coeli elementa, et
+
+.. [#f0152_a] *Apparatus (Rotta 1913, a)*: A: *movetur*; B, C: *movet*.
+.. [#f0152_b] *Apparatus (Rotta 1913, b)*: A: *deum*; B, C: *dum*.
+.. [#f0152_c] *Apparatus (Rotta 1913, c)*: A: *sint*; B, C: *sunt*.
+.. [#f0152_1] MATTEO, X, 20; cfr. MARCO, XIII, 11; LUCA, XII, 12.

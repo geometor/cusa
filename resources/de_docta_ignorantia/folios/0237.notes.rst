@@ -1,0 +1,29 @@
+Folio 0237 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``189`` (top right); running header ``INDICE`` (centered). Final printed page of the volume.
+- **Content**: Conclusion of the *Indice* covering *De docta ignorantia* Book III, Chapters V–XII (pp. 135–160), the *Peroratio* (p. 166), and J. Dorn's *Appendice* (p. 167), followed by a centered closing printer's rule.
+- **Diplomatic & Orthographic Notes**:
+
+  - ``CAP.`` and ``APPENDICE`` are set in small capitals in the original print; *De docta ignorantia* is italic.
+
+- **Klibansky Marginalia**: Pencil study notes by Raymond Klibansky in the upper and lower blank spaces:
+
+  - Upper margin (partially obscured by the transparent page-holder clip): ``Gegen [Panthe?]ismus II 3 (77)  II 5 (82)``.
+  - Above the closing rule: ``Lb. II 13.`` (underlined).
+  - Below the closing rule:
+
+    .. code-block:: text
+
+       Die Freiheit Gottes / unterscheidend von der
+       alten Philosophie
+
+       quin praecisior II 1 (66)
+
+       nunquam attingeret, licet differentia non percipiatur
+           II 1 (67)
+
+    (``Freiheit``, ``Philosophie``, ``nunquam``, and ``licet`` are underlined.)
+
+- **Print Condition**: Clean impression; transparent page-holder clips at top-left and bottom-left; sewing visible along left inner gutter.

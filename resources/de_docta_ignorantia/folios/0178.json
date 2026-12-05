@@ -1,0 +1,49 @@
+{
+  "folio": "0178",
+  "printed_page": 130,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_03",
+  "sections_present": [
+    "liber_iii/cap_03"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0178_1",
+      "marker": "a)",
+      "text": "A: iste; B, C: ille."
+    },
+    {
+      "id": "f0178_2",
+      "marker": "b)",
+      "text": "A: foret; B, C: esset."
+    },
+    {
+      "id": "f0178_3",
+      "marker": "c)",
+      "text": "A, B: sint; C: sunt."
+    },
+    {
+      "id": "f0178_4",
+      "marker": "d)",
+      "text": "B: tunc cum semota hac via omnia perfectiora esse possent; B, C: tunc semota hac via omnia perfectiora esse possent."
+    },
+    {
+      "id": "f0178_5",
+      "marker": "e)",
+      "text": "A, B, C: est cuius."
+    },
+    {
+      "id": "f0178_6",
+      "marker": "f)",
+      "text": "A: ipsa; B, C: illa."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

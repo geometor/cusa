@@ -1,0 +1,20 @@
+Folio 0218 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``170`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered).
+- **Manuscript Sigla Introduced**:
+
+  - ``T`` = *Tegernseensis* (Clm 18711, Munich).
+  - ``E`` = *Emmeramensis* (Clm 14213, Munich), demonstrated by Dorn to be a direct apograph (*descriptus*) of ``T``.
+
+- **Diplomatic & Orthographic Notes**:
+
+  - Opens with ``gante``, completing ``ele-`` from p. ``[169]`` (folio ``0217``).
+  - Sigla ``T`` and ``E`` are printed in small capitals throughout (except full-cap ``E`` in the final line ``E poi mise nel testo``).
+  - Item 2 prints ``di un errore di lettura o di scrittura chi scrisse E.`` (syntactic lacuna in Italian translation of Dorn's German; retained verbatim); the word ``erroneamente`` shows a faint acute-accent mark or ink fleck over the third ``e`` (``erroneaménte``), transcribed as ``erroneamente``.
+  - Item 3 prints a comma rather than period after ``di E, P. e.:`` (retained verbatim).
+  - ``in istretti rapporti`` preserves the printed Italian prosthetic ``i``.
+
+- **Klibansky Marginalia**: Pencil underline beneath the topic sentence ``Il testo del cod. lat. Mon. 14213 è trascritto dal ms. 18711.``
+- **Print Condition**: Clean impression; slight smudge on the letter ``o`` in ``lettura o di scrittura``; transparent clip at bottom right.

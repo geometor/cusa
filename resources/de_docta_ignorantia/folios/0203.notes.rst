@@ -1,0 +1,18 @@
+Folio 0203 Notes (p. 155)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``155`` (top right); running header ``LIBER III`` (centered). Continues *Liber III, Cap. XI* from folio ``0202`` and continues to folio ``0204``.
+- **Print Condition**: Clean, crisp recto; slight ink defect on ``il`` in footnote ``a)``.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``suavissima`` (line 5), ``coelo`` (lines 13, 19), ``in simplicitatem`` (line 18, accusative for ablative ``simplicitate``), and ``coelestialiter`` (line 21). All preserved diplomatically.
+  - Continues sentence from folio ``0202`` (``opera enarrare | secundum ipsam fidem...``) and breaks across to folio ``0204`` after ``voces et tonitrua``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``34`` in right margin.
+  - Marks ``suavissima`` (line 5); lowercases ``Verbum`` and marks ``quidquam`` -> ``quicquam`` (line 12); strikes ``o`` in ``coelo`` (lines 13, 19) and ``coelestialiter`` (line 21); strikes final ``m`` in ``simplicitatem`` with ``!`` in right margin (line 18); paragraph bracket ``[`` before ``Ducimur`` (line 28); marks ``maiore`` -> ``maiori`` (line 34); punctuation slashes ``/`` throughout.
+  - Bottom margin: writes ``Lüge!`` with vertical stroke pointing up to footnote ``a)`` (``manca il finaliter in C.``).
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``finaliter`` (line 2): ``manca il finaliter in C.``
+  - ``b)`` on ``quidem`` (line 3): ``manca il quidem in C.``
+  - ``c)`` on ``et`` (line 7): ``A: ex; C: et.``
+- **Diagrams**: None.

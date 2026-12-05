@@ -1,0 +1,32 @@
+Archival Notes — Folio 0098 (p. 50)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 50.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``50`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Sections Present**: End of Liber I, Cap. XXI (lines 1–12) and opening of Liber I, Cap. XXII (lines 13–20).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``prin-cipium``, ``prae-missa``, ``cir-culo``, ``manife-stum``, ``contra-dictoriorum``.
+- Line 12 contains a printed compositor's typo ``infnita`` (missing second ``i``, for *infinita*); preserved verbatim.
+- Chapter heading is printed centered across two lines: ``CAP. XXII.`` (with period after ``XXII``) over ``Quomodo Dei providentia contradictoria unit.``
+- Sentence at bottom of page (``sive etiam fecerimus aliquid sive eius oppositum aut nihil, totum``) continues onto fol. 0099 (p. 51).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``4, 6, 8, 10, 12, 14, 16, 18, 20`` penciled in the right margin.
+- Line 5: ``e`` in ``facile`` marked with ``iter`` above (``faciliter``).
+- Line 6: caret before ``possint`` with ``V fieri`` in left margin; correction over ``notandum`` (``notatum``?).
+- Lines 7–8: ``quomodo omnis theologia circularis et in circulo posita existit`` underlined, with left-margin cross-references (``cf. De visione Dei cap. III``, ``Apol. 38v``, ``D. ign. II 3 (48)``).
+- Heading: ``CAP.`` crossed out with ``Capitulum`` written above.
+- Line 20: ``etiam`` crossed out with ``enim`` in left margin.
+- Bottom margin: faint German note ``Abweichung von α``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variant ``a)`` compares A (*complicationum*) with B, C (*complicationem*).
+- Commentary footnotes (1)–(2) cross-reference *De coniecturis* II.5, 7, *Idiota* lib. II (pp. 144–145), *De visione Dei* cap. 3 (pp. 181–183), and *De ludo globi* lib. I (pp. 215–216).

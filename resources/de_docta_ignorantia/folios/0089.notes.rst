@@ -1,0 +1,36 @@
+Archival Notes — Folio 0089 (p. 41)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 41.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER I`` (centered) | ``41`` (top right).
+- **Section**: Liber I, Cap. XVIII (continuing from fol. 0088 / p. 40; continues onto fol. 0090 / p. 42).
+
+Print Condition & Typography
+----------------------------
+- Clean, sharp 1913 letterpress on slightly toned paper; slight shadow along left gutter.
+- Mid-page hyphenations joined in transcription: ``partici-patam``, ``sub-stantiam``.
+- Line 7 prints ``quo ad`` as two separate words; preserved verbatim.
+- Line 21 prints ``Dionysius maximus`` (not *maximum*); preserved verbatim.
+- Footnote (1) reproduces Rotta's verbatim punctuation, including the comma in ``minus in alteritatem, transit`` and the missing closing guillemet ``»`` before ``(I, 12, p. 86)``; typographical line-initial continuation guillemets ``«`` are omitted in reflowed text.
+- Footnote (3) breaks mid-sentence at the bottom of p. 41 (``... la quale``) and continues at the foot of fol. 0090 (p. 42).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22`` penciled in the left margin.
+- Top right: ``[Absatz]`` with bracket before ``Et in hoc aperitur`` (line 1).
+- Line 1: ``m`` penciled above ``n`` in ``qualitercunque`` (*qualitercumque*).
+- Line 2: ``maius`` crossed out with ``magis`` written in right margin.
+- Line 3: ``(est)`` inserted above ``hoc ita``.
+- Line 6: ``m`` penciled above ``n`` in ``unquam`` (*umquam*).
+- Line 9: small insertion (``et`` / ``ut``) above ``sic``; phrasing slashes throughout lines 1–12.
+- Line 11 & bottom margin: collation note flagging a homoeoteleuton omission in Rotta's text, supplied in the bottom margin: ``, sunt nobiliora; et adhuc, quanto magis participant substantiam nobiliorem, tanto adhuc nobiliora``.
+- Line 14: penciled correction over ``aut`` (``et``?) and ``14`` in right margin.
+- Below apparatus ``c)``: German/Latin collation notes regarding ``supersubstantialem`` (``Im Druckfehlerverzeichnis verbessert``, ``Faber: T, supersubstantialem``, ``cfr. D.V. supersubstantialem``).
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``c)`` compare witnesses A, B, C (``adhuc``/``ad``, ``quod``/``quid``, ``supersubstantialem``/``substantialem``).
+- Commentary footnotes (1)–(3) cite Cusa's *De coniecturis* I.12, Aristotle's *Metaphysics* IV.7–8, and Pseudo-Dionysius's *De divinis nominibus* I (ὑπερούσιος).

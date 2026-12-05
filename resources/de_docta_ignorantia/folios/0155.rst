@@ -1,0 +1,13 @@
+:folio: 0155
+:page: 107
+:book: Liber II
+:section: liber_ii/cap_11
+:language: la
+
+necessario illa in omnibus sunt secundum diversissimos gradus adeo differentes, quod nulla duo in universo per omnia aequalia esse possunt simpliciter; propter quod aliquid machinam mundanam habere, aut istam terram sensibilem, aut aerem, vel ignem aliud quodcunque pro centro fixo et immobili, variis motibus orbium consideratis, est impossibile; Non devenitur enim in motu ad minimum simpliciter, puta fixum centrum, quia minimum cum maximo coincidere necesse est. Centrum igitur mundi coincideret cum circumferentia.
+
+Non habet igitur mundus circumferentiam. Nam si centrum haberet et circumferentiam, et sic intra se haberet suum initium et finem et esset ad aliquid aliud ipse mundus terminatus, extra mundum esset aliud et locus, quae omnia veritate carent. Cum igitur non sit possibile mundum claudi intra centrum corporale et circumferentiam, non intelligitur mundus, cuius centrum et circumferentia sunt Deus; et cum hic non sit mundus infinitus, tamen non potest concipi finitus, cum terminis careat, intra quos claudatur. Terra igitur, quae centrum esse nequit, motu omni carere non potest; nam eam moveri taliter etiam necesse est, quod per infinitum minus moveri posset. Sicut igitur terra non est centrum mundi, ita nec sphaera fixarum stellarum\ [#f0155_a]_ eius circumferentia, quamvis, etiam comparando terram ad caelum, ipsa terra videatur centro propinquior et caelum circumferentiae. Non est igitur centrum terra, neque octavae aut alterius sphaerae, neque apparentia sex signorum super horizontem terram concludit in centro esse octavae sphaerae. Nam si esset etiam distantes a centro et circa axem, per polos transeuntem, ita quod una parte esset elevata versus unum polum, et alia depressa versus alium, tunc hominibus tantum a polis distantibus, quantum\ [#f0155_b]_ horizon se estendit, sola medietas sphaerae appareret,\ [#f0155_c]_ ut est manifestum. Neque etiam est ipsum mundi centrum plus intra terram quam extra; neque etiam terra ista, neque aliqua
+
+.. [#f0155_a] *Apparatus (Rotta 1913, a)*: Leviamo seguendo A, le parole *aut alia* che nell'edizione B, C si trovano intercalate tra *stellarum* ed *eius*.
+.. [#f0155_b] *Apparatus (Rotta 1913, b)*: A: *sicut*; B, C: *quantum*.
+.. [#f0155_c] *Apparatus (Rotta 1913, c)*: A: *apparet*; B, C: *appareret*.

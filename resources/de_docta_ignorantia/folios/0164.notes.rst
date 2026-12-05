@@ -1,0 +1,13 @@
+Archival Notes — Folio 0164 (p. 116)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``116`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section Transition**: Concludes Liber II, Cap. XII (lines 1–10) and opens Liber II, Cap. XIII (*De admirabili arte divina in mundi et elementorum creatione*). Text runs over to p. 117 (``dum proportiones rerum``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed ``quicque`` (line 5), ``sapientia`` (Cap. XIII line 1, for *sententia*), ``pulcritudinem`` (Cap. XIII line 2), and Rotta's printed ``nostrae menti`` (for *mentis*) in footnote ``(1)``.
+- **Rotta Apparatus & Commentary**: Three textual apparatus notes (``a``, ``b``, ``c``) and one commentary footnote ``(1)`` referencing *De genesi* (p. 129), *De mente* cap. 3 (p. 192), and *De venatione sapientiae* caps. 10 & 27.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: faint reference to ``Cod. Q 51`` (line 7) and ``...`` (lines 17–19).
+  - Right margin: pencil line numbering (2–20).
+  - Interlinear/text pencil markings: corrects ``enim`` to ``etiam`` (line 1), ``singulariter`` to ``singularius`` (line 3), ``dubitat`` to ``dubitet`` (line 4), ``quicque`` to ``quidquam`` (line 5), ``sapientia`` to ``sententia`` (Cap. XIII line 1), ``pulcritudinem`` to ``pulchritudinem`` (Cap. XIII line 2).
+- **Diagrams**: None.

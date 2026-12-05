@@ -1,0 +1,8 @@
+Folio 0038 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXXIV``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Continues the final body sentence (``...meriterebbe pure di / essere studiata...``) and footnote (4) (``...nel 1496; / ebbe poi parecchie edizioni...``, encoded as ``[#f0037_4_cont]``) from folio 0037.
+- **Typography**: ``XVI`` (body), ``GRAESSE``, ``VI``, ``DE WULF``, and ``GESSNER`` (footnotes) are set in small capitals; ``Heinricpetrus`` preserved verbatim.
+- **Marginalia**: Handwritten pencil marks by Raymond Klibansky in the outer left margin: double vertical strokes ``||`` beside Michele Pontano and Ludovico Fidelis (lines 3–6), and a short vertical stroke beside footnote (1) (M. De Wulf).

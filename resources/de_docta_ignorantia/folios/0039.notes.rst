@@ -1,0 +1,9 @@
+Folio 0039 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXXV``; running header ``PREFAZIONE``.
+- **Continuity**: Final Latin quotation from the 1565 Basel preface breaks mid-sentence (``...principibus``) and continues onto folio 0040.
+- **Marginalia**: Handwritten pencil marks by Raymond Klibansky in the outer right margin:
+  - ``!!!`` beside Rotta's assertion that the 1565 Basel edition offers nothing new and adds none of the works sought by Lefèvre.
+  - Double vertical strokes ``||`` beside the last two lines of the Basel preface quotation.

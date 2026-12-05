@@ -1,0 +1,47 @@
+:folio: 0181
+:page: 133
+:book: III
+:section: liber_iii/cap_04
+:title: Liber III, Cap. IV
+:language: la
+
+Et ad hoc, ut supra omnem intellectualem nostram compraehensionem,
+quasi in docta ignorantia hanc personam concipiamus,
+quae hominem sibi univit, ascendentes in nostro
+intellectu consideremus, cum Deus per omnia sit in omnibus,
+et omnia et per omnia in Deo, ut quodam loco superius
+ostendimus, tunc, cum ista simul copulative consideranda
+sint, sic quod Deus sit in omnibus, ut [#f0181_1]_ quod omnia in Deo,
+et cum esse ipsum divinum sit supremae aequalitatis et simplicitatis,
+hinc Deus, ut est in omnibus, non est secundum gradus
+in ipsis quasi se gradatim et particulariter communicando.
+
+Omnia autem sine diversitate graduali esse non possunt.
+Quapropter in Deo sunt secundum se cum graduum diversitate.
+Hinc cum Deus sit in omnibus, ita ut omnia in eo,
+est manifestum Deum absque sui mutatione in aequalitate
+essendi omnia esse in unitate cum humanitate Iesu maxima.
+Quoniam maximus homo in ipso non aliter quam maxime
+esse potest, et ita in Iesu, qui sic est aequalitas omnia essendi,
+tamque in Filio in divinis, qui [#f0181_2]_ est media persona, Pater
+aeternus et Spiritus Sanctus existunt, et omnia ut in Verbo,
+et omnis creatura in ipsa humanitate summa et perfectissima,
+universaliter omnia creabilia complicante [#f0181_3]_, ut sit
+omnis plenitudo ipsum inhabitans. Manuducamur aequaliter
+ad ista hoc exemplo: sensualis cognitio est quaedam contracta
+cognitio, propter quod sensus non attingit nisi particularia.
+Intellectualis cognitio est universalis, propter quod
+respectu sensualis absoluta existit atque abstracta a contractione
+particulari. Contrahitur autem sensatio varie ad
+varios gradus, per quas quidem contractiones variae animalium
+species exoriuntur, secundum gradus nobilitatis et
+perfectionis; et quamvis ad maximum gradum simpliciter
+non ascendat, ut superius ostendimus, in specie tamen illa,
+quae actu suprema est in genere animalitatis, puta humana,
+ibi sensus tale animal efficit, quod ita est animal, ut et sit
+intellectus. Homo enim est suus intellectus, ubi contractio
+sensualis quodammodo in intellectuali natura suppositatur,
+
+.. [#f0181_1] *a)* A, B: *ita*; C: *ut*.
+.. [#f0181_2] *b)* A, B: *qui*; C: *quod*.
+.. [#f0181_3] *c)* A, B, C: *complicanti*.

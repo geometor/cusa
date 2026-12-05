@@ -1,0 +1,5 @@
+:folio: 0003
+:section: frontmatter
+:role: blank
+
+[Front free endpaper recto: unprinted leaf with handwritten pencil note; no printed text.]

@@ -1,0 +1,21 @@
+Folio 0057 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 9 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_04`` — *CAP. IV. Maximum absolutum incompraehensibiliter intelligitur, cum quo minimum coincidit.* (continues from folio 0056; breaks mid-sentence onto folio 0058).
+- **Running Header**: ``LIBER I`` (center) / ``9`` (right).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``mini-mum``, ``quan-titatem``, ``quan-titas``, ``maxi-mum``, ``super-lativus``, ``qua-cunque``, ``maxi-mitas``.
+- **Orthographic Preservation**: ``subtraendo`` (without ``h``) and ``quacunque`` preserved verbatim from 1913 print.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``intra``): *A: intra; B, C: inter.*
+  - ``b)`` (on ``non est``): *A: absoluta non est; B, C: absoluta quantitas non est.*
+  - ``c)`` (on ``coincidunt``): *A: coincidere; B, C: coincidenter.*
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (on ``non esse``): Quotes *De possest* p. 256 on *esse* and *non esse* coinciding in God; preserved verbatim as ``[#f0057_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: even line numbers ``2``–``28``.
+  - Right margin: checkmarks, ``fit`` (for ``sit``), ``falsch`` beside apparatus/coincidence passage.
+  - Inline pencil marks: underlining under ``maximum absolute, cum sit omne id quod esse potest``, box around ``maius esse``, inserted ``h`` over ``subtraendo``.
+  - Apparatus & bottom margin: ``M`` over ``a)``, ``M T`` over ``b)``, ``est`` under ``c)``, and bottom notes ``d) M, B : fit``, ``e) M : quacumque``, plus faint collation of ``igitur quantitas scilicet maximitas absoluta``.
+- **Diagrams**: None.

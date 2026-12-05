@@ -1,0 +1,22 @@
+Folio 0178 Notes (p. 130)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``130`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. III* from folio ``0177`` and continues to folio ``0179``.
+- **Print Condition**: Clean verso; slight ink smudge on ``i`` of ``principium`` (line 1).
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``tanquam`` (line 1), ``contracta`` (line 7, for ``contracte``), ``aequalis`` (line 8, for ``aequalitas``), ``quacunque`` (line 27), and in footnote ``d)`` misprints ``B: ...; B, C: ...`` (duplicating siglum ``B`` instead of ``A``). All preserved diplomatically.
+  - Continues sentence from folio ``0177`` (``et in absolutum | per medium eiusdem redirent...``) and breaks across to folio ``0179`` after ``Quomodo enim creatura esset``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``34`` in right margin.
+  - Corrects ``tanquam`` -> ``tamquam`` (line 1); paragraph brackets ``[`` before ``Deus`` (line 2), ``Et`` (line 14), and ``Sed`` (line 28); emends ``contracta`` -> ``contracte`` (line 7); strikes ``s`` in ``aequalis`` and writes ``! itas`` in left margin (line 8); marks ``ille`` (line 8) and replaces ``esset`` with ``foret`` (line 10); circles ``non`` (line 19); replaces ``illis`` with ``istis`` (line 20); underlines ``procul omnis invidia`` (line 21); strikes ``et`` (line 22); writes ``et`` over ``ac`` (line 28); replaces ``illa`` with ``ipsa`` (line 30, left margin ``| ipsa``).
+  - Left margin ``!`` beside footnote ``d)``; caret between ``est`` and ``cuius`` in footnote ``e)``.
+  - Bottom margin source citation in pencil: ``< Optimus erat, ab optimo porro invidia longe relegata est (Tim. 29 e = Chalcid. p. 26, 10)``.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``ille`` (line 8): ``A: iste; B, C: ille.``
+  - ``b)`` on ``esset`` (line 10): ``A: foret; B, C: esset.``
+  - ``c)`` on ``sint`` (line 18): ``A, B: sint; C: sunt.``
+  - ``d)`` on ``possent`` (line 19): ``B: tunc cum semota hac via omnia perfectiora esse possent; B, C: tunc semota hac via omnia perfectiora esse possent.``
+  - ``e)`` on ``cuius`` (line 22): ``A, B, C: est cuius.``
+  - ``f)`` on ``illa`` (line 30): ``A: ipsa; B, C: illa.``
+- **Diagrams**: None.

@@ -1,0 +1,18 @@
+{
+  "folio": "0113",
+  "printed_page": 65,
+  "running_header": "",
+  "quire_signature": "CUSANO. 5",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "language": "la",
+  "book": "liber_ii",
+  "section": "liber_ii/cap_01",
+  "sections_present": [
+    "liber_ii/cap_01"
+  ],
+  "contains_book_prologue": true,
+  "has_klibansky_marginalia": true,
+  "footnotes_count": 0,
+  "graphics": [],
+  "status": "transcribed"
+}

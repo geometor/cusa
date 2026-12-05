@@ -1,0 +1,20 @@
+Folio 0179 Notes (p. 131)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``131`` (top right); running header ``LIBER III`` (centered). Chapter transition folio: concludes *Liber III, Cap. III* (lines 1–18) and opens *Cap. IV* (centered ``CAP. IV`` without final period, two-line rubric, 5 body lines).
+- **Print Condition**: Clean recto.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 misprints ``ae`` for ``ac`` in ``hypostatice ae personaliter`` (line 8) and omits siglum ``A:`` in footnote ``a)`` (``aequalitate; B, C: aequalitati.``). Preserved diplomatically.
+  - Continues sentence from folio ``0178`` (``Quomodo enim creatura esset | contracte ab esse divino absoluto...``); Cap. IV paragraph ends cleanly on this page.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``26`` in left margin.
+  - Replaces ``ipsi`` with ``sibi`` in right margin (line 1); changes ``esset? Per`` -> ``esset, per`` (line 2); strikes ``contracta`` (line 3) and ``sit`` (line 6); paragraph bracket ``[`` before ``Hic`` (line 11); punctuation slashes ``/`` throughout.
+  - Cap. IV rubric: strikes ``id``, inserts ``h`` above ``Iesus`` (``Ihesus``), and marks comma after ``benedictus,``; also inserts ``h`` above ``Iesum`` (line 25).
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``aequalitati`` (line 7): ``aequalitate; B, C: aequalitati.``
+  - ``b)`` on ``sic`` (line 8): ``A: sit; B, C: sic.``
+  - ``c)`` on ``sic`` (line 10): ``A: sit; B, C: sic.``
+  - ``d)`` on ``praeteritam`` (line 25): ``A: praeteritum; B, C: praeteritam.``
+  - ``(1)`` on Cap. IV rubric: Italian commentary note citing *De visione Dei* chs. 19–20 (pp. 200–202).
+- **Diagrams**: None.

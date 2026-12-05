@@ -1,0 +1,18 @@
+Folio 0175 Notes (p. 127)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``127`` (top right); running header ``LIBER III`` (centered). Chapter transition folio: concludes *Liber III, Cap. II* (lines 1–24) and opens *Cap. III* (centered ``CAP. III`` without final period, two-line rubric, 2 body lines).
+- **Print Condition**: Clean recto; tiny ink speck on ``e`` of ``ei`` (line 10).
+- **Editorial / Orthographic Notes**:
+  - Notable Rotta 1913 readings preserved diplomatically: ``adiiciens`` (line 10), ``transiliens`` (lines 11–12, for ``transiens``), ``si ipsam esse`` (line 14, omitting ``creaturam``), ``desideret`` (line 16, for ``deserat``), ``possibilius`` (Cap. III rubric), and ``Facile`` (line 25).
+  - Continues sentence from folio ``0174`` (``error; non enim | aliter se habet...``) and breaks across to folio ``0176`` after ``Postquam``.
+  - Explanatory footnote ``(1)`` begins at the bottom of this folio and continues verbatim at the bottom of folio ``0176`` (p. 128).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``24`` in left margin.
+  - Circles ``d`` in ``divinitas`` (line 1); paragraph bracket ``[`` before ``Quis`` (line 5); strikes second ``i`` in ``adiiciens`` (line 10); strikes ``i`` and ``l`` in ``transi-liens`` with ``!`` in right margin (emending to ``transiens``); inserts ``u`` over ``a`` in ``ipsam`` and ``V creaturam`` in right margin (line 14); emends ``desideret`` to ``deserat`` (line 16); adds ``et`` after ``Oportet`` (line 18) and replaces ``igitur`` with ``enim`` (line 19); inserts ``V in`` after ``itaque`` (line 21); replaces ``esset`` with ``foret`` (line 24); corrects ``Facile`` to ``Faciliter`` (Cap. III line 1).
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``si`` (line 16): ``A, B: si; C: sit.``
+  - ``b)`` on ``Facile`` (Cap. III line 1): ``A: faciliter; B, C: facile.``
+  - ``(1)`` on Cap. III rubric: ``Tutte le considerazioni che il Cusano fa in questo capo sulla natura dell'uomo ritornano poi spesso nelle altre sue opere filosofiche;`` (continues on p. 128 / folio ``0176``).
+- **Diagrams**: None.

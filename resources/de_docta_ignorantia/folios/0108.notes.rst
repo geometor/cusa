@@ -1,0 +1,31 @@
+Archival Notes — Folio 0108 (p. 60)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 60.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``60`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber I, Cap. XXV (continuing from fol. 0107 / p. 59; continues onto fol. 0109 / p. 61).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``prop-ter``, ``uni-tatem``, ``con-servat``, ``anima-lia``, ``Vale-rius``, ``omni-potentem``, ``Cu-pidinem``, ``ter-minus``.
+- Preserved verbatim: ``coelo`` (line 1), ``Iupiter`` (line 1), ``foemininum`` (line 12), ``pulcritudinis`` (line 17), Greek ``πάνθεον`` (line 20), and ``sub dio`` (line 21).
+- At the foot of the page, Rotta's note (4) from p. 59 completes (``errore profanarum religionum ...``).
+- Sentence at bottom of page (``nos instruunt paganos``) continues onto fol. 0109 (p. 61).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Top margin: ``Erinnerung an Rom! | vgl. Macrob. Comm. Somn. Scip. I 12, 14 (nicht dasselbe, aber ähnlich) (p. 522)`` and ``Proclus Comm. in Tim. I 45!``.
+- Even line numbers ``2``–``22`` penciled in right margin; left margin cross-references ``cf. Ascl. 56, 2``, ``Asclep. 55, 15``, ``P``.
+- Line 1: ``a`` above ``coelo``, ``p`` above ``Iupiter``; planet names underlined in lines 2–7.
+- Line 19: paragraph mark on ``Templa``; phrasing slashes in lines 14–21.
+- Bottom margin: source identification correcting Rotta's note (2) — ``Valerius Soranus. cf. Augustin. de civitate Dei VII 9, VII 11 = PL 41 col. ...``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- No textual variant apparatus on this page.
+- Continuation of p. 59, note (4) discusses Julius Firmicus Maternus's *De errore profanarum religionum*.
+- Commentary footnotes (1)–(2) cite the Hermetic *Poemander* (*Deus masfoemina*) and note Rotta's inability to identify the poet "Valerius" (later identified by Klibansky as Valerius Soranus via Augustine's *De civitate Dei* VII, 9).

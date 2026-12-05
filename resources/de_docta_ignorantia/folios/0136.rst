@@ -1,0 +1,18 @@
+:folio: 0136
+:page: 88
+:book: Liber II
+:section: liber_ii/cap_07
+:language: la
+
+Sequitur igitur intelligere esse et vivere\ [#f0136_a]_ quoad operationem suam, quoniam per operationem suam nec potest dare esse nec vivere; nec intelligere ipsius intellectus, quoad res intellectas, sequitur esse et vivere et intelligere naturae in similitudine. Quare universalia, quae ex comparatione facit, sunt similitudo universalium contractorum in rebus; quae universalia in ipso intellectu iam sunt contracte, antequam etiam exteris illis notis explicet per intelligere, quod est operari ipsius. Nihil enim intelligere potest, quod non sit iam in ipso contracte ipsum. Intelligendo igitur mundum quendam similitudinarium, qui est in ipso contracte, notis et signis similitudinariis explicat.
+
+De unitate igitur et contractione universi in rebus hoc loco satis dictum est; amplius de trinitate eius subiiciamus.
+
+CAP. VII. De trinitate universi\ [#f0136_1]_.
+---------------------------------------------
+
+Postquam unitas absoluta est necessario trina, non quidem contracte, sed absolute (nam non est aliud absoluta unitas quam trinitas, quae quidem in quadam correlatione familiarius\ [#f0136_b]_ apprehenditur, ut de hoc satis in primo libro dictum est) ita quidem unitas maxima contracta, etiam ut
+
+.. [#f0136_a] *Apparatus (Rotta 1913, a)*: A: *unire*; B, C: *vivere*.
+.. [#f0136_b] *Apparatus (Rotta 1913, b)*: A: *humanius*; B, C: *familiarius*.
+.. [#f0136_1] Nel *De coniecturis* il Cusano piglia argomento dalla trinità che risplende nell'uomo per assurgere alla trinità che si riscontra nel tutto, conchiudendo il suo ragionamento con queste parole: « Nunc tibi haec in teipso notissima sunt, quod nec contractum quodcumque esse aliter esse potes quam per unitatem, in qua aequalitas et connexio; in teipso igitur ad omnium notitiam pergis ut cuncta scias unitrinitatem absolutissimam varie partecipare » (*De con.*, lib. II, cap. 17). Notiamo d'altra parte che spesse volte il Cusano torna sulla nozione di unitrinità nell'universo, dalla quale tratta espressamente e a lungo nel *Cribratio Alchorani* (lib. II, cap. 5 e 6, pp. 900, 901).

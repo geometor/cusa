@@ -1,0 +1,38 @@
+:folio: 0080
+:page: 32
+:book: I
+:section: liber_i/cap_15
+:title: CAP. XV–XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.
+:language: la
+
+est triangulum *a b c* esse circulum maximum; et quia *b c*
+circumferentia est linea recta, non erit maior *a b* infinita, cum
+infinito non sit maius; nec sunt duae lineae, quia duo infinita esse non
+possunt. Quare linea infinita, quae est triangulus, est etiam circulus,
+quod fuit propositum.
+
+Adhuc quod linea infinita sit sphaera, ita manifestum est: linea *a b*
+est circumferentia maximi circuli, immo et circulus, ut iam probatum
+est; et est in triangulo de *b* ducta in *c*, ut supra dictum est; sed
+*b c* est infinita linea, ut etiam statim probatum est. Quare *a b*
+rediit in *c*, supra se reditione completa, et quando hoc est, sequitur
+sphaeram necessario exortam esse ex tali revolutione circuli supra se;
+et quia supra probatum est *a b c* esse circulum, triangulum et lineam,
+habemus nunc probatum esse etiam sphaeram. Et ista sunt quae investigare
+proposuimus.
+
+CAP. XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.
+---------------------------------------------------------------------------------------
+
+Postquam nunc manifestum est, quomodo infinita linea est omnia illa actu
+infinita, quae in potentia sunt finita, habemus translative in maximo
+simpliciter pariformiter, quomodo ipsum maximum est actu maxime omnia
+illa, quae in potentia sunt simplicitatis absolutae. Quidquid enim
+possibile est, hoc est actu ipsum maximum maxime, non ut ex possibili
+est, sed ut maxime est, sicut ex linea triangulus educitur, et infinita
+linea non est triangulus ut ex finita educitur, sed actu est triangulus
+infinitus, qui est idem cum linea. Praeterea ipsa possibilitas absoluta
+non est aliud in maximo quam ipsum maximum actu, sicut linea infinita
+est actu sphaera; secus in non maximo, nam ibi potentia non est actus,
+sicut linea finita non est triangulus. Unde hic videtur magna
+speculatio, quae de maximo ex isto trahi potest,

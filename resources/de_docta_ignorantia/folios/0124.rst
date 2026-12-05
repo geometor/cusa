@@ -1,0 +1,42 @@
+:folio: 0124
+:page: 76
+:book: II
+:section: liber_ii/cap_03
+:language: la
+
+quidem praesentia est ipsa unitas. Ita identitas est diversitatis
+complicatio, aequalitas inaequalitatis et simplicitas
+divisionum sive discretionum. Una est ergo complicatio; et non
+est alia substantiae, alia qualitatis aut quantitatis et ita de
+reliquis complicatio, quoniam non est nisi unum maximum,
+cum quo coincidit minimum, ubi diversitas complicata identitati
+complicanti non opponitur. Sicut enim unitas alteritatem
+praecedit, ita et punctus, qui est perfectio, magnitudinem;
+perfectum enim omne imperfectum antecedit, ita quies motum,
+identitas diversitatem, aequalitas inaequalitatem et ita de
+reliquis, quae cum unitate convertuntur, quae est ipsa aeternitas;
+plura enim aeterna esse non possunt. Deus ergo est
+omnia complicans in hoc quod omnia in eo; est omnia explicans
+in hoc quia ipse in omnibus\ [#f0124_1]_. Et ut in numeris intentionem
+declaremus; numerus est explicatio unitatis; numerus
+autem rationem dicit, ratio autem ex mente est; propterea
+bruta, quae mentem non habent, numerare nequeunt. Sicut
+igitur ex nostra mente, per hoc quod circa unum commune
+multa singulariter intelligimus, numerus exoritur; ita rerum
+pluralitas ex divina mente, in qua sunt plura sine pluralitate,
+quia ex unitate complicante. Per hoc enim quod res non possunt
+ipsam aequalitatem essendi aequaliter participare, Deus
+in aeternitate unam sic, aliam sic intellexit, ex quo pluralitas,
+quae est in ipso unitas, exorta est. Non habet autem pluralitas
+sine numerus aliud esse quam ut est ab ipsa unitate.
+Unitas igitur, sine qua numerus non esset, numerus est in
+pluralitate; et hoc quidem est unitatem explicare, omnia scilicet
+in\ [#f0124_a]_ pluralitate esse. Excedit autem mentem nostram
+modus complicationis et explicationis; quis, rogo, intelligeret
+quomodo ex divina mente rerum sit pluralitas, postquam intelligere
+Dei est esse eius, qui est unitas infinita? Si pergis
+ad numerum, similitudinem considerando, quomodo numerus
+
+.. [#f0124_a] A, B: *in*; C: *e*.
+
+.. [#f0124_1] Anche questa formola torna sovente nel Cusano: cfr. *De coniecturis*, II, 1; *De genesi* (p. 128); *De mente*, II (p. 145) *De visione Dei*, 10 (p. 190) e 14 (p. 194) ecc.

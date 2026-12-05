@@ -1,0 +1,30 @@
+:folio: 0074
+:page: 26
+:book: I
+:section: liber_i/cap_11
+:title: CAP. XI–XII. Quomodo signis mathematicalibus sit utendum in proposito.
+:language: la
+
+sententia, quae et Deum negat et cunctam veritatem collidit, solum a
+Pythagoricis et Peripateticis mathematica demonstratione periit? non
+posse scilicet ad atomos indivisibiles et simplices deveniri, quod ut
+principium Epicurus supposuit. Hac veterum via incedentes, cum ipsis
+concurrentes dicimus, cum ad divina non nisi per symbola accedendi nobis
+via pateat, quod tunc mathematicalibus signis propter ipsorum
+incorruptibilem certitudinem convenientius uti poterimus.
+
+CAP. XII. Quomodo signis mathematicalibus sit utendum in proposito.
+-------------------------------------------------------------------
+
+Verum quoniam ex antehabitis constat maximum simpliciter nihil horum
+esse posse, quae per nos sciuntur aut concipiuntur, hinc, cum ipsum
+symbolice investigare proponimus, simplicem similitudinem transilire
+necesse est. Nam cum omnia mathematicalia sint finita et aliter etiam
+imaginari nequeant, si finitis uti pro exemplo voluerimus ad maximum
+simpliciter ascendendo, primo necesse est figuras mathematicas finitas
+considerare cum suis passionibus et rationibus; secundo ipsas rationes
+correspondenter ad infinitas tales figuras transferre; post haec tertio
+adhuc altius ipsas rationes infinitarum figurarum transumere ad
+infinitum simplex, absolutissimum etiam ab omni figura, et tunc nostra
+ignorantia incompraehensibiliter docebitur, quomodo de altissimo rectius
+et verius sit nobis in aenigmate laborantibus sentiendum.

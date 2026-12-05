@@ -1,0 +1,14 @@
+:folio: 0028
+:page: XXIV
+:section: prefazione
+:role: frontmatter
+:language: it
+
+che a Roma la fama del Cusano si affermò ben presto. Dalla Germania infatti, come vedremo, il Lefèvre ebbe gran parte di quegli scritti del Cusano, ch'egli pubblicò poi nell'edizione di Parigi del 1514.
+
+In Italia, e specialmente a Roma, le discussioni intorno alle dottrine del Cusano continuarono per opera dell'ex segretario suo, quindi diventato pur egli cardinale, che, alla morte dell'amico e protettore, ne aveva scritto un caldissimo elogio; di cui le parti più importanti si possono leggere nella prefazione dell'edizione di Parigi. Fra l'altro vi si leggeva del Cusano: « *In disciplinis mathematicis eo tempore doctior fuit nemo, philosophiae Aristotelicae acerrimus disputator fuit*\ [#f0028_1]_, *theologiae summus interpres et magister, et caelestis arcani antistes sapientissimus...; huius opera nullus non summe admirari poterit tanquam divina potius quam humana* ».
+
+È lecito credere che sostenitore delle dottrine del Cusano sia stato anche quel suo nipote Simone di Wehlen (morto nel 1468, cioè quattro anni dopo la morte dello zio), che volle, come si legge nell'epigrafe che ancora esiste sulla sua tomba a Roma, in S. Pietro in Vincoli, essere sepolto presso il grande suo zio.
+
+.. [#f0027_3_cont] che può aver concorso a diffondere in Germania la fama del nostro filosofo data l'autorità che il Regiomontano godeva colà. Altro amico del Cusano, secondo l'Uzielli, sarebbe stato quel Martinez di Roriz Fernando, canonico portoghese, al quale il Toscanelli ha indirizzato, come a fedelissimo amico, quella famosa lettera, in cui per la prima volta nel secolo XV si espone l'idea di un giro di circumnavigazione intorno al mondo. L'Uzielli anzi dà presenti alla morte del Cusano oltre che il Toscanelli anche il Martinez: G. Uzielli, *Paolo Dal Pozzo Tos. iniziatore della scoperta d'America*, Firenze, 1892, pp. 91, 212.
+.. [#f0028_1] L'\ *acerrimus philosophiae aristotelicae disputator* di Giovanni de Bussi richiama il *grande Platonista* dell'altro contemporaneo del Cusano, Vespasiano da Bisticci, op. cit., p. 169.

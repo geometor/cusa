@@ -1,0 +1,8 @@
+Folio 0043 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXXIX``; running header ``PREFAZIONE``.
+- **Continuity**: Continues the final sentence of folio 0042 (``...del quale pure / già abbiamo avuto...``); final hyphenated word (``espo-``) continues onto folio 0044 (``sizione...``).
+- **Typography**: Printed comma in ``che quegli, possedeva.`` preserved verbatim; Roman numerals ``II`` in footnote (1) are set in small capitals.
+- **Marginalia**: None.

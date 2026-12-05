@@ -1,0 +1,22 @@
+{
+  "folio": "0007",
+  "page": null,
+  "section": "frontmatter",
+  "role": "title",
+  "language": "it",
+  "skip": false,
+  "running_header": null,
+  "signature": null,
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0007.g1.png",
+      "bbox": [530, 1284, 322, 315],
+      "type": "ornament",
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Gius. Laterza & Figli circular interlaced knot printer's device (CONSTANTER ET NON TREPIDE / G L F)"
+    }
+  ]
+}

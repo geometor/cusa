@@ -1,0 +1,30 @@
+Archival Notes — Folio 0116 (p. 68)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 68.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``68`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber II, Cap. I (continuing from fol. 0115 / p. 67; continues onto fol. 0117 / p. 69).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``sim-plicitas``, ``incorruptibi-litate``, ``osten-demus``, ``igno-rantiae``, ``quo-cunque``, ``da-bile``, ``infini-tum``, ``in-finito``, ``in-finita``, ``abso-lutum``.
+- Preserved verbatim: ``et divisione`` (line 11), ``coeteris`` (line 13), ``quocunque`` / ``qualemcunque`` (lines 11–12, 19), ``id ipsum`` (line 20).
+- Apparatus ``b)`` omits a semicolon between ``A: ad infinitum`` and ``B, C: ad in infinitum.``; preserved verbatim.
+- Sentence at bottom of page (``Solum igitur``) continues onto fol. 0117 (p. 69).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``26`` penciled in right margin; ``10`` and ``L`` in left margin.
+- Line 1: ``bi`` inserted above ``rationaliter`` (``rationabiliter``); line 4: ``di`` above ``de`` in ``ostendemus``; line 6: ``igitur`` crossed out.
+- Line 8: ``quod`` crossed out with ``Quoniam`` above; line 11: ``et`` altered to ``ex``, ``. Tunc`` darkened to ``; tunc``.
+- Line 13: ``de`` and ``o`` in ``coeteris`` crossed out; line 15: ``sit`` marked; line 20: ``id`` blackened out; line 23: ``minor esset`` marked for transposition; line 26: ``simpliciter`` penciled above ``esset abso-``; line 27: dotted underline beneath ``in tertio libello``.
+- Bottom margin: theological/Thomistic references — ``negativum infinitum : Negation aller Beschränkung / keine Grenze der Vollkommenheit / Contra gent. I c. 43 / De verit. qu. 2 art. 2, ad 5``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``b)`` compare A (*fuit*, *ad infinitum*) with B, C (*sit*, *ad in infinitum*).
+- Commentary footnote (1) compares the ontological/cosmological focus of *De docta ignorantia* with the epistemological dialectic of *De coniecturis* lib. II, capp. 1–10.

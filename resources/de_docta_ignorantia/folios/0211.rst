@@ -1,0 +1,39 @@
+:folio: 0211
+:page: 163
+:book: III
+:section: liber_iii/cap_12
+:title: Liber III, Cap. XII
+:language: la
+
+Desiderium autem nostrum intellectuale est intellectualiter
+vivere, hoc est continue plus in vitam et gaudium intrare.
+Et quoniam illa infinita est, continue in ipsam beati cum
+desiderio feruntur. Satiantur itaque quasi sitientes de fonte
+vitae potantes; et quia ista potatio non transit in praeteritum,
+cum sit in aeternitate, semper sunt beati potantes et semper
+satiantur, et nunquam biberunt aut saturati fuerunt. Benedictus
+Deus, qui nobis dedit intellectum, qui in tempore satiabilis
+non est; cuius desiderium, cum finem non capiat, se ipsum
+supra corruptibile tempus immortalem apprehendit ex desiderio
+temporaliter insatiabili, cognoscitque se vita desiderata
+intellectuali satiari non posse, nisi in fruitione optimi magni
+boni, nunquam deficientis, ubi fruitio non transit in praeteritum,
+quia appetitus in fruitione non decrescit. Quasi, ut
+corporali exemplo utamur, si quis esuriens ad mensam magni
+regis sederet, ubi sibi ex desiderato cibo ministraretur, ita
+quod alium non appeteret, cuius cibi natura esset, quae satiandi
+acueret appetitum. Si hic cibus nunquam deficeret, manifestum
+est comedentem semper continue satiari et appetere continue
+eundem cibum, et semper desideriose ferri ad cibum, semper
+itaque hic capax esset cibi, cuius virtus esset cibatum continue
+in cibum inflammato desiderio ferre. Haec igitur capacitas
+naturae intellectualis, ut, recipiendo in se vitam, in
+ipsam convertitur, secundum suam naturam convertibilem,
+sicut aer recipiendo in se radium solis in lumen convertitur.
+Propter hoc intellectus, cum sit naturae convertibilis ad intelligibile,
+non intelligit nisi universalia et incorruptibilia et
+permanentia, quoniam veritas incorruptibilis est eius obiectum,
+in quod intellectuabiliter fertur; quam quidem veritatem in
+aeternitate quieta pace in Christo Iesu appraehendit [#f0211_1]_.
+
+.. [#f0211_1] \2A spiegazione di queste parole, giova riscontrare un passo del *De filiatione Dei*, in cui in modo efficace si mettono in luce i rapporti tra Dio e l'intelletto puro (l'espressione è del Cusano stesso, *De fil. Dei*, p. 123): «Sicut Deus ipse est actualis rerum omnium essentia, ita et intellectus separatus et in se vivaciter et convertive unitus, viva est Dei similitudo. Unde ubi Deus est ipsa rerum omnium essentia, ita et intellectus Dei similitudo rerum omnium similitudo. Cognitio autem

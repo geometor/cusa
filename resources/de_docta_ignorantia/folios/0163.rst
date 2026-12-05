@@ -1,0 +1,17 @@
+:folio: 0163
+:page: 115
+:book: Liber II
+:section: liber_ii/cap_12
+:language: la
+
+enim nihil esse videtur nisi ut compositum ad componentia resolvatur; et an talis resolutio solum sit in terrenis incolis, quis scire poterit? Dixerunt quidam tot esse rerum species in terra, quot sunt stellae. Si igitur terra omnium stellarum influentiam ita ad singulares species contrahit, ut\ [#f0163_a]_ similiter non sit in regionibus aliarum stellarum, influentias aliarum recipientium\ [#f0163_b]_ quis scire poterit, an omnes influentiae contractae prius in compositione, in dissolutionem redeant, ut animal nunc existens individuum alicuius speciei in regione terrae contractum ex omni stellarum influentia resolvatur, an\ [#f0163_c]_ ad principia redeat, forma tantum ad propriam stellam redeunte, a qua illa species actuale esse in terra matre recipit, vel an forma tantum redeat ad exemplar, sive animam mundi, ut dicunt Platonici, an ad materiae\ [#f0163_d]_ possibilitatem, remanente spiritu unionis in motu stellarum, qui spiritus dum cessat unire, se retrahit\ [#f0163_e]_ ob organorum indispositione\ [#f0163_f]_, vel alias, ut ex diversitate motus separationem inducat, tunc quasi ad astra rediens, forma supra astrorum influentiam ascendente et morte illa descendente?\ [#f0163_g]_ Aut an formae cuiuslibet regionis in altiori forma, puta intellectuali, quiescant, et per illam illum finem attingant, qui est finis mundi; et quomodo hic finis attingatur\ [#f0163_h]_ per inferiores formas in Deo per illam, et quomodo illa ad circumferentiam, quae Deus est, ascendat, corpore descendente versus centrum, ubi etiam Deus est, ut omnium motus sit ad Deum, in quo aliquando sicut centrum et circumferentia sunt unum in Deo, corpus etiam, quamvis visum sit quasi ad centrum descendere, et anima ad circumferentiam, iterum in Deo uniuntur\ [#f0163_i]_, cessante non omni motu, sed eo, qui ad generationem est, tanquam partes illae mundi essentiales necessario redeant, tunc successiva generatione cessante, sine quibus mundus
+
+.. [#f0163_a] *Apparatus (Rotta 1913, a)*: A, B, C: *quare*.
+.. [#f0163_b] *Apparatus (Rotta 1913, b)*: A, B, C: *et quis*.
+.. [#f0163_c] *Apparatus (Rotta 1913, c)*: A: *ita*; B, C: *an*.
+.. [#f0163_d] *Apparatus (Rotta 1913, d)*: A: *ad materiam ad possibilitatem*; B, C: *an ad materiae possibilitatem*.
+.. [#f0163_e] *Apparatus (Rotta 1913, e)*: A, B, C: *se retrahens*.
+.. [#f0163_f] *Apparatus (Rotta 1913, f)*: A: *ab organorum indispositione*; B, C: *ob organorum indispositionem*.
+.. [#f0163_g] *Apparatus (Rotta 1913, g)*: Qui noi interrompiamo il periodo, che nelle tre edizioni continua aggrovigliandosi in modo da rendersi inintelligibile.
+.. [#f0163_h] *Apparatus (Rotta 1913, h)*: A, B, C: *attingitur*.
+.. [#f0163_i] *Apparatus (Rotta 1913, i)*: A, B, C: *unientur*.

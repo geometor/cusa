@@ -1,0 +1,17 @@
+Folio 0192 Notes (p. 144)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``144`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Concludes *Liber III, Cap. VII* cleanly at the bottom of the page.
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``absolute`` (line 2–3, for ``absoluta``), ``appraehendit`` (line 11), ``caeteris`` (line 19), and ``humanae naturae divinae`` (line 24, omitting ``et``). All preserved diplomatically.
+  - Continues sentence from folio ``0191`` (``et simpliciter | incorruptibilis.``).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``26`` in right margin.
+  - Emends ``absolute`` -> ``absoluta`` (left margin ``/ a``, line 3); paragraph bracket ``[`` before ``Ita`` (line 6); strikes ``a`` in ``appraehendit`` (line 11) and ``caeteris`` (line 19); inserts ``h`` over ``Iesus`` (line 18); inserts caret after ``naturae`` with left-margin ``V et`` (line 24); punctuation slashes ``/`` throughout.
+  - Large pencil loop circling footnote ``a)`` (``A, C: raro; B: ratio.``) with a big ``?`` drawn in the lower margin.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``ratio`` (line 10): ``A, C: raro; B: ratio.``
+  - ``(1)`` after ``dicens`` (line 26): ``Cfr. LUCA, XXIV, 46.``
+- **Diagrams**: None.

@@ -1,0 +1,15 @@
+Archival Notes — Folio 0155 (p. 107)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``107`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. XI (*Correlaria de motu*). Continues from p. 106 and runs over to p. 108 (``neque aliqua``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed ``quodcunque`` (line 5), ``; Non`` (line 6), the 1913 misprint ``distantes`` (line 27, for *distans*), and ``estendit`` (line 31, for *extendit*).
+- **Rotta Apparatus & Commentary**: Three textual apparatus notes (``a``, ``b``, ``c``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin (notable modern physics gloss): ``Welt weder infinitus noch finitus!`` / ``Dies Paradox durch Einstein gelöst! cf. Sammlung Vieweg 38``.
+  - Left margin: pencil line numbering (2–32).
+  - Right margin: insertions ``vel`` (line 5), ``haberet`` (line 11), ``et`` (line 12), double bar ``||`` + ``L`` (lines 15–18), ``vi`` (line 26), ``sicut`` (line 30).
+  - Interlinear/text pencil markings: strikes ``aliquid`` (line 3) and ``hic`` (line 16); corrects ``distantes`` to ``distans`` (line 27) and ``estendit`` to ``extendit`` (line 31); underlines ``et cum hic non sit mundus infinitus, tamen non potest concipi finitus, cum terminis careat, intra quos claudatur.``.
+  - Bottom margin (glossing ``coluros`` on p. 108, line 13): ``108,13 (nächste Seite) coluri, orum (fem.) (κόλουροι), 2 Kreise an der Himmelskugel, die durch die Pole gehen u. sich in rechten Winkeln durchschneiden, die Koluren. Macrob. Somn. Scip. 1, 15 § 14``.
+- **Diagrams**: None.

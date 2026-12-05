@@ -1,0 +1,31 @@
+Archival Notes — Folio 0121 (p. 73)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 73.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER II`` (centered) | ``73`` (top right).
+- **Section**: Liber II, Cap. II (continuing from fol. 0120 / p. 72; continues onto fol. 0122 / p. 74).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip impression at top edge.
+- Mid-page hyphenations joined in transcription: ``me-moria``, ``litte-rarum``, ``alte-rius``.
+- Line 6 prints ``pii`` (verified at pixel level beneath Klibansky's heavy cancellation); line 7 prints ``oboediat``; preserved verbatim.
+- Footnote (1) preserves Rotta's verbatim ``formola``/``formole``, ``per sè``, semicolon before capital ``Tra le altre:``, and ``(11, 191)``.
+- Sentence at bottom of page (``quiescit omne esse creatum``) continues onto fol. 0122 (p. 74).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Top margin: German thematic note ``Schöpfungsgrund hier unentschieden gelassen!``.
+- Even line numbers ``2``–``26`` penciled in right margin.
+- Line 6: ``pii`` heavily blackened out with ``⊢ religiosi`` in right margin.
+- Line 12: ``essent`` crossed out; line 13: ``u`` above ``sint`` (``sunt``).
+- Lines 14–19: underlines under ``imago``, ``creatura sit Deus occasionatus``, ``et mulier vir occasionatus``, ``quasi infinitas finita, aut Deus creatus``; ``non`` crossed out on line 19; quotation marks added around ``Fiat``.
+- Lines 23–26: ``esse`` marked; ``absque diversitate et invidia`` underlined.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- No textual variant apparatus on this page.
+- Commentary footnote (1) defends *quasi infinitas finita, aut Deus creatus* against a pantheistic reading via parallel passages from *De coniecturis* (II, 7 and II, 14) and *De visione Dei* (XI, XV).

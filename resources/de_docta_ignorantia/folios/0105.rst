@@ -1,0 +1,50 @@
+:folio: 0105
+:page: 57
+:book: I
+:section: liber_i/cap_24
+:language: la
+
+ipsum maximum et nomen maximum. Quare in docta ignorantia
+attingimus, licet unitas videatur propinquius nomen
+maximi, tamen a vero nomine maximi, quod est ipsum maximum,
+distat per infinitum. Est itaque ex hoc manifestum
+nomina affirmativa, quae Deo attribuimus, per infinitum diminute
+ei\ [#f0105_a]_ convenire; nam talia secundum aliquid, quod in
+creaturis reperitur, ipsi\ [#f0105_b]_ attribuuntur.
+
+— Cum igitur Deo nihil tale particulare, discretum, habens
+oppositum, sibi\ [#f0105_c]_ nisi diminutissime convenire possit, hinc
+affirmationes sunt incompactae, ut ait Dionysius\ [#f0105_1]_. Nam si
+dicis ipsum veritatem, occurrit falsitas; si dicis ipsum virtutem,
+occurrit vitium; si dicis substantiam, occurrit accidens;
+et ita de reliquis. Cum autem ipse non sit substantia,
+quae non sit omnia et cui nihil opponitur, et non sit veritas,
+quae non sit omnia absque oppositione, non possunt illa particularia
+nomina nisi diminute valde per infinitum ipsi convenire.
+Omnes enim affirmationes quasi in ipso aliquid sui
+significantis ponentes illi convenire non possunt, qui non
+est plus aliquid quam omnia. Et propterea nomina affirmativa,
+si ei conveniunt, non nisi in respectu ad creaturas
+conveniunt; non quod creaturae sint causa, quod ei conveniant,
+quoniam maximum a creaturis nihil habere potest,
+sed ei ex infinita potentia ad creaturas conveniunt\ [#f0105_2]_, nam
+ab aeterno Deus potuit creare, quia nisi potuisset, summa
+potentia non fuisset. Igitur hoc nomen creator, quamvis
+ei\ [#f0105_d]_ in respectu ad creaturas conveniat, tamen etiam convenit
+antequam creatura esset, quoniam ab aeterno creare
+potuit. Ita de iustitia et coeteris omnibus nominibus affirmativis,
+quae nos translative a creaturis Deo attribuimus
+propter quandam perfectionem per ipsa nomina significatam;
+licet illa omnia nomina ab aeterno, antequam etiam nos
+
+.. [#f0105_a] A: *sibi*; B, C: *ei*.
+
+.. [#f0105_b] A: *sibi*; B, C: *ipsi*.
+
+.. [#f0105_c] manca il *sibi* nell'edizioni B, C.
+
+.. [#f0105_d] A: *sibi*; B, C: *ei*.
+
+.. [#f0105_1] Cfr. PS.-AREOPAGITA, *De divinis nominibus*, VII, 3 e *De mystica theologia*, I, 2, II, IV, V, dove appunto si svolge questo concetto.
+
+.. [#f0105_2] A commento di queste parole può servire il *De coniecturis*, I, 10.

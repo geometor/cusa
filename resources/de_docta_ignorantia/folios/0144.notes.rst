@@ -1,0 +1,14 @@
+Archival Notes — Folio 0144 (p. 96)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``96`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Opens Liber II, Cap. IX (*De anima sive forma Universi*). Text runs over to p. 97 (``verum fuit dicere: Deus``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed capitalization ``Universi`` in chapter subtitle, ``coelum`` (line 15), ``tanquam`` (line 15), and ``nunquam`` (line 29).
+- **Rotta Apparatus & Commentary**: Four textual apparatus notes (``a``–``d``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``Zum Fatum u. Necessitas cf. Proclus de Prov. et F. (Cousin 150 sqq.)``; ``Zur Weltseele cf. De ludo glob. I fol. 157r und besonders 159r``; right of title: ``De mente 13``.
+  - Left margin: ``Zu diesem u. nächsten Kap. cf. De Beryllo 23, wo dies zitiert wird.``; line numbering (4–30); ``alii intelligentiam`` (lines 7–9); ``quod`` (line 15); double vertical bar ``||`` (lines 20–23).
+  - Interlinear/text pencil markings: ``ad`` over ``per`` in ``perducere`` (line 3); strikes out ``etiam`` writing ``et ita`` above (line 20); prepends ``t`` to ``aliter`` (line 29).
+  - Bottom margin: Latin quotation attributed to Thierry/Chartres/Shapley? (``Thierry [?], plato in timeo de mundo dicit nos non necessarias sed verisimiles rationes habere que sunt fama aut opinio. de deo tantum necessarias et veras``).
+- **Diagrams**: None.

@@ -1,0 +1,24 @@
+Folio 0219 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``171`` (top right); running header ``APPENDICE`` (centered).
+- **Content**: Conclusion of item 3 from p. 170 (proving that ``E`` derives directly from ``T``), Dorn's *Nota* on the two readings in ``E`` not traced to ``T``, and the siglum legend for the first variant table (``E = Clm. 14213`` for Book I chs. 1–10; ``T = Clm. 18711``; ``+ = addit``; ``— = ommittit``).
+- **Diplomatic & Orthographic Notes**:
+
+  - Greek words ``ωντας`` and ``ων`` are printed without breathings or accents (preserved verbatim).
+  - ``ommittit`` is printed with double ``m`` (preserved verbatim).
+  - Roman numeral ``I`` in ``lib. I`` and sigla ``E``, ``T`` are set in small capitals in the original print.
+
+- **Klibansky Marginalia**: Extensive pencil note by Raymond Klibansky in the blank lower third of the page (with a slight underline under ``— = ommittit`` above):
+
+  .. code-block:: text
+
+     Docta ignorantia
+     In vielen Richtungen; so auch Wissen (docta) um die Schöpfung
+     durch Gott; Nichtwissen des Modus; besonders II 2 u. 3.
+     Wissen um das Das  |  Dies alte Verhältnis, schon von
+     Nichtwissen um das Wie |  Hugo v. St. V. formuliert
+     besonders II 9 [?] (78, 24 sqq)
+
+- **Print Condition**: Clean impression; transparent page-holder clip at upper left; sewing visible along left inner gutter.

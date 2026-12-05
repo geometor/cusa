@@ -2,7 +2,7 @@
 :author: Nicholas of Cusa
 :year: 1453
 :card_image: _static/figures/cusa_aurea_propositio_1459.svg
-:description: Cusa's four constructive treatises on geometric transmutation and circle rectification: De Geometricis Transmutationibus (1445), De Mathematicis Complementis (1453), De Mathematica Perfectione…
+:description: Cusa's four constructive treatises on geometric transmutation and circle rectification: De Geometricis Transmutationibus (1445), De Mathematicis Complementis (1453), De Mathematica Perfectione (1458), and Aurea Propositio in Mathematicis (1459).
 
 .. _sources-de-mathematicis-complementis:
 

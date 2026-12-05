@@ -1,0 +1,14 @@
+:folio: 0005
+:section: frontmatter
+:role: frontmatter
+:language: it
+
+| CLASSICI DELLA FILOSOFIA MODERNA
+| COLLANA DI TESTI E DI TRADUZIONI
+| A CURA DI B. CROCE E G. GENTILE
+|
+| XIX
+|
+| N. CUSANO
+|
+| DELLA DOTTA IGNORANZA

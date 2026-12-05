@@ -1,0 +1,15 @@
+:folio: 0038
+:page: XXXIV
+:section: prefazione
+:role: frontmatter
+:language: it
+
+essere studiata per rintracciare le fonti donde fu tratto il ricco materiale adoperatovi.
+
+Il Lefèvre finalmente ci dà il nome anche di quelli che l'edizione curarono e corressero: Michele Pontano e Ludovico Fidelis, *uterque disciplinarum Cusae studiosissimus*. Intorno ad essi nulla sappiamo dire; solo dalla notizia che ne dà il Lefèvre possiamo argomentare abbiano essi appartenuto a quella scuola dei Fabristi (da *Faber Stapulensis*), che in Francia verso il principio del secolo XVI intesero appunto a studiare e diffondere le dottrine del Cusano\ [#f0038_1]_. Tra essi annoveriamo anche Charles de Bouvelle (Carolus Bovillus, 1470-1553), il quale, un anno prima che il Lefèvre licenziasse dalla tipografia Ascensiana\ [#f0038_2]_ di Parigi l'edizione del Cusano in due volumi, faceva uscire dalla medesima quei suoi sette libri *Quaestionum theologicarum*, che, cogli *Opuscula* pubblicati tre anni prima a Parigi, rappresentano il meglio ch'egli, peritissimo di studi matematici, quale era stato il Cusano, ha saputo darci nel campo delle scienze e della filosofia, nelle quali tra non pochi elementi originali, e sotto la colorazione teosofica dell'indirizzo generale, ben attiva ed evidente si riscontra l'influenza del Cusano.
+
+La quarta edizione delle opere del Nostro è quella completa uscita a Basilea nel 1565 dall'officina di Sebastiano Heinricpetrus.
+
+.. [#f0037_4_cont] ebbe poi parecchie edizioni; ricordiamo che fu tradotta anche in italiano da G. P. Gallucci, e stampata a Venezia nel 1600 (cfr. Graesse, op. cit., tomo VI, p. 73).
+.. [#f0038_1] Cfr. M. De Wulf, op. cit., p. 479.
+.. [#f0038_2] Il nome deriva dall'editore: Iodoco Badio Ascensio, il quale fu alla sua volta buon letterato, e specialmente buon commentatore dei principali classici latini (cfr. Gessner, op. cit., p. 514).

@@ -1,0 +1,55 @@
+:folio: 0073
+:page: 25
+:book: I
+:section: liber_i/cap_11
+:title: CAP. XI. Quod mathematica nos iuvet plurimum in diversorum divinorum appraehensione.
+:language: la
+
+nostri etiam primi in tantum secuti sunt, ut Augustinus\ [#f0073_1]_
+noster et post ipsum Boethius\ [#f0073_2]_ affirmarent indubie numerum
+creandarum rerum in animo conditoris principale exemplar fuisse. Quomodo
+Aristoteles, qui singularis videri voluit priores
+confutando\ [#f0073_3]_, aliter nobis in mathematicis specierum
+differentiam tradere potuit quam quod ipsas numeris compararet? Et idem
+dum de formis naturalibus, quomodo una sit in alia, scientiam tradere
+vellet, ad formas mathematicas necessario convolavit dicens: sicut
+trigonus in tetragono, ita inferior in superiori\ [#f0073_4]_. Taceo de
+innumeris exemplis eius similibus. Aurelius etiam Augustinus
+platonicus\ [#f0073_5]_, quando de quantitate animae et eiusdem
+immortalitate et caeteris altissimis investigavit, ad mathematica pro
+adiutoro convolavit. Ista via Boethio\ [#f0073_6]_ nostro adeo placere
+visa est ut constanter assereret omnem veritatis doctrinam in
+multitudine et magnitudine compraehendi. Et si velis ut compendiosus
+dicam, nonne Epicureorum de atomis et inani
+
+.. [#f0073_1] Il passo più esplicito di S. Agostino che possiamo in
+   proposito citare è questo: « Numerum costituendum apud se vidit
+   omnium naturarum creaturarum conditor Deus (S. AGOSTINO, *Ad Orosium
+   contra Priscil. et Origen.* », cap. 8).
+
+.. [#f0073_2] « Arithmeticam ille huius mundanae molis conditor Deus
+   primam suae habuit ratiocinationis exemplar » (BOEZIO, *De arith.*,
+   I, 1).
+
+.. [#f0073_3] Il Cusano si riferisce specialmente alla *Metafisica*, I,
+   5, dove Aristotele, dopo aver esposte le dottrine dei Pitagorici sul
+   numero, brevemente le confuta.
+
+.. [#f0073_4] Si riferisce ad Aristotele *Etica Eud.* (II, cap. 6), dove
+   si mette appunto in rapporto il trigono al tetragono come inferiore a
+   superiore.
+
+.. [#f0073_5] Veramente in S. Agostino è frequentissimo il ricorrere ad
+   entità matematiche *pro adiutorio*, anzi in lui c'è tutta
+   un'interpretazione mistica di moltissimi numeri; ma il Cusano si
+   riferisce in modo speciale al trattatello ps.-agostiniano *De
+   quantitate animae*, nel quale specialmente dal capo 7 al capo 12 si
+   continua a pigliar motivo da figure geometriche e da entità
+   matematiche (tra cui importatissimo il punto) per lo svolgimento
+   dottrinale dell'argomento.
+
+.. [#f0073_6] Anche qui il Cusano si riferisce al *De arithmetica*, I, 1
+   di Boezio, dove questi sulla base della distinzione tra quantità
+   continue e quantità discrete fa consistere ogni conoscenza nella
+   dottrina della *magnitudo* e della *multitudo*. Tale opinione si
+   ripete poi in tutti i libri di matematica

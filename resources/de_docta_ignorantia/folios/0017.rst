@@ -1,0 +1,20 @@
+:folio: 0017
+:page: XIII
+:section: prefazione
+:role: frontmatter
+:language: it
+
+di tutto per avvicinarsi: chi lanciava la palla, guadagnava tanti punti quanti erano i giri dei cerchi che la palla faceva; riusciva vincitore il primo che faceva trentaquattro (gli anni di Cristo).
+
+L'ultimo documento dell'attività filosofica del Cusano è il *De venatione sapientiae*, la cui data è segnata dall'autore stesso, dove dice che ormai ha passato i sessantun'anni: si tratta dunque del 1462.
+
+Del tutto incerto è l'anno di composizione del *De Deo abscondito*, piccolo dialogo tra un cristiano e un pagano. Ma dalle opinioni che vi si svolgono si può credere ch'esso stia tra il *De quaerendo Deum* e il *De possest*: composto perciò poco dopo il 1450.
+
+Oltre le citate, altre opere filosofiche furono attribuite al Cusano; intorno alle quali è opportuno che spendiamo qualche parola, perchè non sempre quel che dice in proposito la tradizione, ci sembra attendibile.
+
+Giovanni Trittenhem nel suo *Catalogus scriptorum ecclesiasticorum sive illustrium virorum usque ad annum Domini 1494*\ [#f0017_1]_ cita come opera del Cusano un trattato in un libro dal titolo *De fortuna*. Anche il Gessner lo ricorda\ [#f0017_2]_, e dopo di lui il Warthon\ [#f0017_3]_, dal quale ha attinto il Fabricio\ [#f0017_4]_. Questo accordo tra
+
+.. [#f0017_1] Edizione di Colonia *apud Petrum Quentel*, 1531. Notiamo che questa di Colonia è la seconda edizione, chè l'opera del Trittenhem già era stata stampata nel 1494 a Magonza coi tipi di Pietro Tridberg. Il Lefèvre adunque, che scriveva la sua prefazione all'edizione del Cusano nel 1514, può aver conosciuto, per le grandissime conoscenze che aveva in Germania, il *Catalogus* del Trittenhem, nel qual caso l'esclusione voluta del presunto *De fortuna*, sarebbe un argomento di più per dubitare della sua esistenza.
+.. [#f0017_2] C\. Gessner, op. cit., p. 623.
+.. [#f0017_3] Il Warthon è citato dal Fabricio, *Bibliotheca latina*, Patavii, 1754, apud Joannem Manfrè, vol. I, p. 440.
+.. [#f0017_4] Io. Alb. Fabricio, op. cit., p. 439.

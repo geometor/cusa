@@ -1,0 +1,15 @@
+Folio 0195 Notes (p. 147)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``147`` (top right); running header ``LIBER III`` (centered). Continues *Liber III, Cap. VIII* from folio ``0194`` and continues to folio ``0196``.
+- **Print Condition**: Clean, crisp recto.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``coecitate`` (line 3), ``Obcoecati`` (line 22), ``defitentes`` (line 23), ``coelos`` / ``coelorum`` (lines 27, 28, 33), ``unquam`` (line 31), ``coetera`` (line 31), ``apprehendibilis`` (lines 33–34), and ``diffinibilis`` (line 34). All preserved diplomatically.
+  - Note the geometric formulation on lines 34–35: ``Ipse centrum atque circumferentia intellectualis naturae est``.
+  - Sentence breaks across to folio ``0196`` after ``qui sunt``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``36`` in right margin.
+  - Strikes ``secus`` and ``ut`` with right-margin ``sibi`` (line 4); left-margin ``media`` beside line 11 and ``?`` beside line 12; right-margin insertions ``V universum`` (line 11) and ``V non`` (line 14); strikes ``haec`` (line 19); strikes ``o`` in ``Obcoecati``, ``coelos``, ``coelorum``, ``coetera``; writes ``m`` over ``n`` in ``unquam`` (line 31); corrects ``non`` -> ``nec`` with ``!`` in right margin (line 33) and ``apprehendibilis`` -> ``apprehensibilis`` (``s`` in left margin, line 34); paragraph bracket ``[`` before ``Ipse`` and underlines ``Ipse centrum atque circumferentia intellectualis naturae est`` (lines 34–35); changes ``est; in`` -> ``est. In`` (line 36); marks ``qui`` -> ``quae`` (``ae`` below, line 37).
+- **Rotta Apparatus / Footnotes**: None on this page.
+- **Diagrams**: None.

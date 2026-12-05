@@ -1,0 +1,13 @@
+:folio: 0138
+:page: 90
+:book: Liber II
+:section: liber_ii/cap_07
+:language: la
+
+atque absoluta rerum necessitas, possibilitatem per ipsum tale contrahens necessitat et constringit;
+
+Hinc ipsum contrahens quidam formam aut anima mmundi, et possibilitatem materiam vocaverunt; Alii fatum in substantia, alii, ut Platonici, necessitatem complexionis, quoniam a necessitate absoluta descendit, ut sit quasi quaedam contracta necessitas, et forma contracta, in qua sint omnes formae in veritate, de quo infra dicetur. Est deinde nexus contrahentis et contrahibilis, sive materiae et formae, aut possibilitatis et necessitatis complexionis, qui actu perficitur quasi quodam spiritu amoris motu quodam illa unientis. Et hic nexus determinata possibilitas a quibusdam nominari consuevit, quoniam posse esse ad actu esse hoc vel illud determinatur ex unione ipsius determinantis formae et determinabilis materiae. Hinc autem nexum a Spiritu Sancto, qui est nexus infinitus, descendere manifestum est.
+
+Est igitur unitas universi trina, quoniam ex possibilitate, necessitate complexionis et nexu, quae potentia, actus et nexus dici possunt. Et ex hoc quattuor modos universales essendi collige. Nam est modus essendi, qui absoluta necessitas dicitur, ut scilicet Deus est forma formarum, ens entium, rerum ratio, sive quidditas; et in hoc essendi modo omnia in Deo sunt ipsa necessitas absoluta. Alius modus est, ut res sunt in necessitate complexionis, in qua sunt rerum formae in se verae cum distinctione et ordine naturae, sicut in mente; an autem hoc ita sit, videbimus infra. Alius modus essendi est, ut res sunt in possibilitate determinata actu, hoc vel illud. Et infimus modus essendi est, ut res possunt esse, et est possibilitas pura\ [#f0138_a]_. Tres modi essendi ultimi sunt in una universitate, quae est maximum contractum; ex quibus est unus universalis modus essendi, quoniam nihil sine ipsis esse potest. Dico essendi modos, quoniam non est universalis essendi modus, quasi ex tribus illis, ut partibus, taliter compositus, sicut domus ex tecto, fundamento et pariete; sed ex essendi modis, quoniam rosa,
+
+.. [#f0138_a] *Apparatus (Rotta 1913, a)*: A: *absoluta*; B, C: *pura*

@@ -1,0 +1,7 @@
+Folio 0007 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Description**: Main title page of Paolo Rotta's 1913 Bari (Gius. Laterza & Figli) edition of *Nicolai Cusani De docta ignorantia libri tres*. Features Laterza's circular interlaced knot printer's device (*Accademia Vinciana* motif) bearing the motto ``CONSTANTER ET NON TREPIDE`` and monogram ``G L F``, cropped as ``0007.g1.png``.
+- **Print condition**: Clean, crisp typography with minor speckling on the paper and slight wear along the lower-right leaf corner.
+- **Marginalia**: None.

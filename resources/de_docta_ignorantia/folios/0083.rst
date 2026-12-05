@@ -1,0 +1,44 @@
+:folio: 0083
+:page: 35
+:book: I
+:section: liber_i/cap_16
+:title: CAP. XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.
+:language: la
+
+appraehensioni eius. Et propterea idem alibi concludens dicit: laudetur
+creator, in cuius essentiae comprehensione inquisitio scientiarum
+abbreviatur, et sapientia ignorantia reputatur, et elegantia verborum
+fatuitas. Et ista est illa docta ignorantia, quam inquirimus, per quam
+Dionysius ipsum solum inveniri posse, non alio arbitror principio quam
+praefato, multipliciter ostendere nisus est.
+
+Sit igitur nostra speculatio quam ex isto, quod infinita curvitas est
+infinita rectitudo, elicimus, transumptive in maximo, de simplicissima
+et infinitissima eius essentia; quoniam ipsa est omnium essentiarum
+simplicissima essentia; ac quomodo omnes rerum essentiae, quae sunt,
+fuerunt, aut erunt, actu semper et aeternaliter sunt in ipsa ipsa
+essentia, et ita omnes essentiae sunt ipsa omnium essentia; ac quomodo
+ipsa omnium essentia ita est quaelibet quod simul omnes et nullo
+singulariter\ [#f0083_1]_; ac quomodo ipsa maxima essentia, uti infinita
+linea est omnium linearum adaequatissima mensura, pariformiter est
+omnium essentiarum adaequatissima mensura. Maximum enim, cui non
+opponitur minimum, necessario est omnium adaequatissima mensura; non
+maior quia minimum, non minor quia maximum. Omne autem mensurabile
+cadit inter maximum et minimum. Est igitur adaequatissima et
+praecisissima omnium essentiarum mensura infinita essentia\ [#f0083_2]_.
+
+.. [#f0083_1] Anche questa formola, mutuata dallo Pseudo-Areopagita:
+   *Deus omnia et nihil omnium*, ricorre spesse volte nelle opere del
+   Cusano; come uno dei passi più espliciti in proposito possiamo citare
+   il cap. XII del *De visione Dei* (p. 192), dove la formola si
+   giustifica con la nozione della *docta ignorantia*.
+
+.. [#f0083_2] Pare in contrasto con quanto dice qui il Cusano
+   dell'*infinita essentia* misura di tutte l'essenze, quanto afferma
+   nel *De mente* a proposito della mente come misura del tutto:
+   « Quando enim attendis mentem esse absolutam quandam mensuram, quae
+   non potest esse maior nec minor, cum sit incontracta ad quantum, et
+   cum hoc attendis illam mensuram esse vivam, ut per seipsam mensuret,
+   quasi si circinus vivus per se mensuraret, tunc attingis quomodo se
+   faciat notionem, seu exemplar, ut se in omnibus attingat ». (*De
+   mente*, cap. IX,

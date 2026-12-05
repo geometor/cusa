@@ -1,0 +1,39 @@
+{
+  "folio": "0191",
+  "printed_page": 143,
+  "page_printed": true,
+  "running_header": "LIBER III",
+  "book": "III",
+  "section": "liber_iii/cap_07",
+  "sections_present": [
+    "liber_iii/cap_07"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0191_1",
+      "marker": "a)",
+      "text": "A: absolutoque amplius; B, C: absoluto et amplius."
+    },
+    {
+      "id": "f0191_2",
+      "marker": "b)",
+      "text": "A: fuisse; B, C: fuisset."
+    },
+    {
+      "id": "f0191_3",
+      "marker": "(1)",
+      "text": "Il Cusano si riferisce ancora al versetto già citato di GIOV., XII, 24."
+    },
+    {
+      "id": "f0191_4",
+      "marker": "c)",
+      "text": "A: ille; B, C: illa."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

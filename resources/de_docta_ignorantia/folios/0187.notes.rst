@@ -1,0 +1,14 @@
+Folio 0187 Notes (p. 139)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``139`` (top right); running header ``LIBER III`` (centered). Continues *Liber III, Cap. VI* from folio ``0186`` and continues to folio ``0188``.
+- **Print Condition**: Clean, crisp recto.
+- **Editorial / Orthographic Notes**:
+  - Notable Rotta 1913 readings/misprints preserved diplomatically: ``subiiceretur`` (line 7), ``Quaproter`` (line 15, missing ``p`` for ``Quapropter``), ``unquam`` (line 24), ``coelestia`` / ``coelo`` (line 27), ``in qua`` (line 28, for ``in quo``), and lowercase ``dominus`` (line 35).
+  - Sentence breaks across to folio ``0188`` after ``penitus mortificare, et``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``36`` in left margin.
+  - Marks ``in ratione`` with ``!`` in right margin and paragraph bracket ``[`` before ``Intellectus`` (line 6); strikes second ``i`` in ``subiiceretur`` (line 7); emends ``Quaproter`` -> ``Quapropter`` (right margin ``/ pt``, line 15); inserts caret after ``Deum`` with right-margin ``V patrem`` (line 22); writes ``m`` over ``n`` in ``unquam`` (line 24); strikes ``o`` in ``coelo`` (line 27); emends ``qua`` -> ``quo`` (right margin ``/ o !``, line 28); inserts caret after ``quin`` with right-margin ``V et !`` (line 30); capitalizes ``Dominus`` (line 35); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**: None on this page.
+- **Diagrams**: None.

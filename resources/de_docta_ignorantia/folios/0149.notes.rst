@@ -1,0 +1,13 @@
+Archival Notes — Folio 0149 (p. 101)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``101`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Concludes Liber II, Cap. IX (*De anima sive forma Universi*). Continues from p. 100 (``Unde necessitas com-`` / ``plexionis``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed Greek ``λόγος`` (line 3), ``quantuncunque`` (line 13), and the 1913 printed readings ``sufficientes`` (line 22, for *sufficienter*) and ``sive contractione`` (line 24, for *sine contractione*).
+- **Rotta Apparatus & Commentary**: One textual apparatus note (``a``) and the opening of commentary footnote ``(1)`` on the intellect in *De coniecturis*, which continues across most of p. 102.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``scilicet`` (caret inserted before ``mens minor``, line 1).
+  - Right margin: pencil line numbering (2–30).
+  - Interlinear/text pencil markings: strikes ``nation`` in ``imaginationibus`` (line 4), ``enim`` (line 15), ``est`` writing ``sint`` above (line 28); corrects ``sufficientes`` to ``sufficienter`` (line 22) and ``sive`` to ``sine`` (line 24); underlines ``Aristoteles``.
+- **Diagrams**: None.

@@ -1,0 +1,49 @@
+{
+  "folio": "0172",
+  "printed_page": 124,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_01",
+  "sections_present": [
+    "liber_iii/cap_01"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0172_1",
+      "marker": "(1)",
+      "text": "Il Cusano si riferisce specialmente al cap. 10 del lib. II De coniecturis."
+    },
+    {
+      "id": "f0172_2",
+      "marker": "a)",
+      "text": "A: species; B, C: spiritus."
+    },
+    {
+      "id": "f0172_3",
+      "marker": "b)",
+      "text": "A: vincat; B, C: unicat."
+    },
+    {
+      "id": "f0172_4",
+      "marker": "c)",
+      "text": "A: sibi; B, C: illi."
+    },
+    {
+      "id": "f0172_5",
+      "marker": "d)",
+      "text": "A: coniecturarum; B, C: coniecturis."
+    },
+    {
+      "id": "f0172_6",
+      "marker": "(2)",
+      "text": "Il Cusano si riferisce in modo speciale al De coniecturis, lib. I, c. 10."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

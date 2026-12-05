@@ -1,0 +1,24 @@
+{
+  "folio": "0174",
+  "printed_page": 126,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_02",
+  "sections_present": [
+    "liber_iii/cap_02"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0174_1",
+      "marker": "a)",
+      "text": "B, C: ut vitam, formam, rationem atque veritatem."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

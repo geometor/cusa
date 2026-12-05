@@ -1,0 +1,14 @@
+Archival Notes — Folio 0137 (p. 89)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``89`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. VII (*De trinitate universi*). Continues from p. 88 and runs over to p. 90 (``quod est ratio et idea``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed capitalization ``; Et`` (line 6), ``, Ita`` (line 15), ``; Neque`` (line 18), and printed lowercase ``trinitas`` (line 12), ``deus`` (lines 12–13), and ``verbum`` (lines 34–35).
+- **Rotta Apparatus & Commentary**: Two textual apparatus notes (``a``, ``b``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: double vertical bar ``||`` beside lines 23–29.
+  - Right margin: pencil line numbering (2–34), references (``15``, ``18?``), and critical notes ``cum`` (lines 25–26).
+  - Interlinear/text pencil markings: capitalizes ``nam``, ``trinitas``, ``deus``, ``verbum``; writes ``aliud`` over ``illud`` (line 33); underlines ``Ens enim et unum convertuntur`` and ``nihil enim praecedere videtur posse``.
+  - Bottom margin: German textual note ``entweder cum streichen oder habeatur ergänzen!`` (faint).
+- **Diagrams**: None.

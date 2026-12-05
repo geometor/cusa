@@ -1,0 +1,43 @@
+:folio: 0063
+:page: 15
+:book: I
+:section: liber_i/cap_07
+:title: CAP. VII. De trina et una aeternitate.
+:language: la
+
+iuxta praemissa. Id quod omnem alteritatem praecedit aeternum esse nemo
+dubitat: alteritas enim idem est quod mutabilitas, sed omne quod
+mutabilitatem naturaliter praecedit immutabile est, quare aeternum.
+Alteritas vero constat ex uno et altero, quare alteritas, sicut numerus,
+posterior est unitate\ [#f0063_1]_. Unitas ergo natura prior est
+alteritate, et quoniam eam naturaliter praecedit, est unitas aeterna.
+
+.. [#f0063_1] La nozione di alterità ha una parte importantissima nelle
+   dottrine del Cusano, il quale con essa cerca di spiegare il passaggio
+   dall'infinito al finito, dall'indifferenziato al differenziato,
+   dall'uno al molteplice, senza per questo ammettere una passività o
+   materia indipendente ab origine dall'unità prima assoluta. La nozione
+   di alterità è concepibile in rapporto con le altre due nozioni di
+   *complicatio et explicatio*, che si troveranno più avanti e
+   specialmente nel libro II, cap. 3. Fra i tanti passi, che potremmo
+   riportare a proposito dell'*alteritas* (ed importante dal lato
+   gnoseologico è quanto dice il Cusano nel *De coniecturis*, II, 12,
+   p. 87) il più significativo ci sembra questo, in cui si mettono a
+   confronto unità ed alterità: « Omnia creat Deus etiam alterabilia et
+   mutabilia et corruptibilia; tamen alteritatem et mutabilitatem
+   corruptionemque non creat, cum ipse sit ipsa entitas, non creat
+   interitum, sed esse. Quod autem intereant aut alterentur non habent a
+   creante, sed sic contingit. Deus est causa efficiens materiae, non
+   privationis et carentiae, sed opportunitatis seu possibilitatis, quam
+   carentia sequitur, ita quod non sit opportunitas absque carentia, quae
+   contingenter se habet. Malum igitur et posse peccare et mori et
+   alterari non sunt creaturae Dei, qui est entitas. De essentia igitur
+   cuiuscunque non potest esse alteritas, cum in ipsa non sit entitas,
+   nec sit in ipsa entitate. Nec est de essentia binarii alteritas,
+   licet ab ipso quod est binarius contingat adesse alteritatem. Sicut
+   enim plura pisa una proiectione, super planum pavimentum proiecta,
+   sic se habent, quod nullum pisum ant moveatur aut quiescat acqualiter
+   cum alio, et alius sit locus et motus cuiuslibet, tamen illa
+   alteritas et variatio non est a proiiciente omnia simul aequaliter,
+   sed ex contingenti, quando non est possibile ipsa aequaliter moveri
+   aut eodem in loco moveri » (*De ludo globi*, II, p. 229).

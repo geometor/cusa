@@ -1,0 +1,8 @@
+Folio 0035 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXXI``; running header ``PREFAZIONE``.
+- **Continuity**: Top of footnote block continues footnote (1) from folio 0034 (``...un'edi- / zione delle opere matematiche di Boezio...``, encoded as ``[#f0034_1_cont]``). Final body sentence (``...per così dire, i``) continues onto folio 0036.
+- **Typography**: Printed French orthography in titles (``evangiles``, ``ecrits``, ``d'Ètaples``) and ``Nerac`` preserved verbatim. ``BAYLE``, ``II``, and ``GRAF`` in footnote (1) are set in small capitals.
+- **Marginalia**: Handwritten pencil exclamation mark ``!`` by Raymond Klibansky in the outer right margin beside the continued footnote noting Boethius's mathematical works as a copious source for Cusa.

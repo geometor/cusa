@@ -1,0 +1,32 @@
+Archival Notes — Folio 0112 (p. 64)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 64.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``64`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber I, Cap. XXVI — concluding page of Book I (Liber II opens on fol. 0113 / p. 65).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``at-tribuitur``, ``secun-dum``, ``considera-tionem``, ``persona-rum``, ``quo-niam``, ``com-praehendere``, ``ne-gationes``, ``ebrie-tatem``, ``igno-rantiae``, ``infi-nitae``, ``valea-mus``.
+- Preserved verbatim: ``Sancto; Infinitas`` (semicolon before capital ``Infinitas``, line 2), ``solus`` (line 3, for *plus*), ``personarum, sit, et converso`` (set ``sit,et`` without space on line 9), ``compraehendere`` / ``incompraehensibiliter`` / ``incompraehensibilem`` (archaic ``ae``), ``explicuimus`` (line 30).
+- Apparatus ``a)`` line-initial continuation guillemet ``«`` omitted in reflowed prose.
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``32`` penciled in the right margin.
+- Line 3: ``solus`` crossed out with ``plus`` in left margin.
+- Lines 8–9: ``et aeternitas`` crossed out (``sicut`` penciled above), ``et`` altered to ``e`` in ``sit,et converso``.
+- Lines 15–16: ``quod`` corrected to ``quae``; ``um`` in ``notum`` blackened out (``notus``); ``a)`` struck.
+- Line 17: ``/ et`` inserted at end of line in right margin; ``V quod`` in left margin opposite line 18.
+- Lines 20 & 22: ``; ut`` → ``. Ut``; ``, contrarium`` → ``. Contrarium``.
+- Line 30: ``av`` penciled above ``u`` in ``explicuimus`` (``explicavimus``); ``b)`` darkened on line 33.
+- Bottom margin: source citation ``Dionysius Areop., De myst. theol.``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``b)`` record B, C's extended clause (*obtenebratur, sed sibi soli notus est*) and concluding *Amen*.
+- No numbered commentary footnotes on this page.

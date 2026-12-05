@@ -1,0 +1,12 @@
+:folio: 0042
+:page: XXXVIII
+:section: prefazione
+:role: frontmatter
+:language: it
+
+il resto del suo corpo fu, com'è noto, sepolto in Roma nella chiesa di S. Pietro in Vincoli. Nessuno dei tre manoscritti è di mano del Cusano; il più importante dei tre è quello di Cues (cod. N. 218), il quale pare sia dovuto, secondo il Marx\ [#f0042_1]_, a quel Pietro di Erkelens che già abbiamo avuto occasione di annoverare tra gli amici ed i corrispondenti del Cusano. Se tale manoscritto è importante per sè, non ha però un vero valore per un'edizione critica del *De docta ignorantia*, in quanto esso, per il confronto fatto dal Marx, coincide perfettamente coll'edizione parigina del 1514; il che vuol dire che, se non esso, altro analogo ad esso è stato tenuto sott'occhio dal Lefèvre. Ricordiamo infatti a tal proposito che il Lefèvre dichiara nella sua prefazione di aver ricevuto i manoscritti delle opere del Cusano da alcuni amici di Germania; d'altra parte la concordanza fra l'edizione del 1514 ed il manoscritto di Cues è controprova di quanto abbiamo in altro luogo affermato, che cioè è da escludere che il Lefèvre si sia giovato per la sua edizione della edizione fatta nei primi anni del secolo XVI in Italia per opera del Marchese Pallavicino.
+
+I due manoscritti di Monaco (1620-18711, 14213-1206) sono senza dubbio del secolo XV; il primo\ [#f0042_2]_ contiene le seguenti opere del Cusano: *De quaerendo Deum* (f. 1-10); *De docta ignorantia* (f. 13-73); e l'\ *Apologia doctae ignorantiae* (f. 73-89); oltre a ciò, contiene una *Laudatorium doctae ignorantiae* (f. 10-13), opera di Bernardo di Waging, priore del convento di Tegernsee, del quale pure
+
+.. [#f0042_1] I\. Marx, *Verzeichnis der Handschriften-Sammlung des Hospitals zu Cues*, Trier, 1905, p. 212.
+.. [#f0042_2] *Catalogus codicum latinorum Bibliothecae regiae Monacensis*, Monaco, 1878, tomo II, parte III, p. 200.

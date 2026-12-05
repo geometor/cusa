@@ -1,0 +1,28 @@
+Archival Notes — Folio 0125 (p. 77)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 77.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER II`` (centered) | ``77`` (top right).
+- **Section**: Liber II, Cap. III (continuing from fol. 0124 / p. 76; continues onto fol. 0126 / p. 78).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip impression at top edge.
+- Mid-page hyphenations joined in transcription: ``pos-sibile``, ``multipli-cari``, ``multi-plicationem``, ``in-dividuis``, ``intel-lectum``, ``consi-deras``.
+- Line 6 prints lowercase ``aut`` after question mark (``multiplicatione? aut``); line 19 prints ``a maximi`` (with Klibansky's pencil ``b`` added after ``a``); preserved verbatim.
+- Footnote (1) displays a full-sized opening guillemet before ``Sicut enim`` (marking an omitted paragraph break inside *De coniecturis* II, 16); typographical line-initial continuation guillemets ``«`` are omitted in reflowed prose.
+- Sentence at bottom of page (``Non``) continues onto fol. 0126 (p. 78).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``20`` penciled in right margin; right-margin annotations ``V unius`` (line 6), ``Aristoteles`` (line 9), ``⊢ aliud`` (line 18).
+- Line 6: ``aut`` capitalized to ``Aut``; caret before ``multiplicatione``.
+- Lines 18–19: ``capite`` altered to ``capitulo``; ``aliquid`` crossed out (``⊢ aliud``); ``maximi b)`` crossed out and ``b`` added to ``a`` (``ab esse``, matching witness A).
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``b)`` note the omission of *a rebus* in B, C and Rotta's defense of retaining *maximi* despite its absence in A.
+- Commentary footnote (1) quotes *De coniecturis* II, 16 on the immortality of the rational soul in the intellect.

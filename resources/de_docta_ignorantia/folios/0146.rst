@@ -1,0 +1,16 @@
+:folio: 0146
+:page: 98
+:book: Liber II
+:section: liber_ii/cap_09
+:language: la
+
+ipsa omnes animas complicari voluerunt, sive in corporibus, sive extra, quoniam per totum universum eam diffusam dixerunt, non per partes, quia simplex et impartibilis, sed totam in terra, ubi terram connectit, totam in lapide, ubi partium tenacitatem operatur, totam in aqua, totam in arboribus, et ita de singulis; quoniam ipsa est prima explicatio circularis (mente divina se ut puncto centrali habente, et anima mundi ut circulo centrum explicante) et complicatio\ [#f0146_a]_ naturalis omnis temporalis ordinis rerum. Ideo ipsam, propter discretionem et ordinem, numerum se moventem dixerunt, ac esse ex eodem et diverso affirmarunt; quam etiam solo numero ab anima hominis differre putabant, ut sicut hominis anima ad hominem se habet, ita ipsa ad universum, credentes omnes animas ab ipsa et in ipsam finaliter resolvi, si demerita non obstarent.
+
+Multi Christianorum illi viae Platonicae aequieverunt; ex eo praesertim, cum alia sit ratio lapidis, alia hominis, et in Deo non cadat distinctio et alietas, necessarium putabant has rationes distinctas, secundum quas res distinctae sunt, post Deum et ante res esse, cum ratio rem praecedat; et hoc in intelligentia rectrice orbium; quodque ipsae tales distinctae rationes, notiones sint rerum in ipsa anima mundi nunquam delebiles. Immo ipsam animam ex omnibus omnium notionibus esse voluerunt, ita quod omnes notiones in ipsa substantia sint ipsius, licet dictu et cognitu hoc asserant difficile.
+
+Hoc quidem auctoritate divinae Scripturae astruunt. Dixit enim Deus: fiat lux et lux facta est. Si enim lucis veritas prius naturaliter non fuisset, quomodo dixisset: fiat lux? Postquam autem temporaliter fuit explicata illa lux, quare potius dicta lux quam aliquod aliud fuisset, si non fuisset prius lucis veritas? Et multa consimilia tales adducunt pro fortificatione huius.
+
+Peripatetici vero, quamvis fateantur opus naturae esse opus intelligentiae, exemplaria tamen illa non admittunt; quos certe, nisi per intelligentiam Deum intelligant\ [#f0146_b]_, deficere puto. Nam
+
+.. [#f0146_a] *Apparatus (Rotta 1913, a)*: A, B: *et complicatio*; C: *explicatio*.
+.. [#f0146_b] *Apparatus (Rotta 1913, b)*: A: *intelligant*; B, C: *intelligunt*.

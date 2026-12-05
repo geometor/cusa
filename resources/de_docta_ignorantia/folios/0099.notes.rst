@@ -1,0 +1,32 @@
+Archival Notes — Folio 0099 (p. 51)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 51.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER I`` (centered) | ``51`` (top right).
+- **Section**: Liber I, Cap. XXII (continuing from fol. 0098 / p. 50; continues onto fol. 0100 / p. 52).
+
+Print Condition & Typography
+----------------------------
+- Clean 1913 letterpress; a slight vertical paper crease near the right margin visually narrows single characters along lines 2–30 (e.g., ``potuis-``, ``etiam``, ``potest``, ``numquam``, ``sicut``, ``complicat``, ``licet``, ``eveniet``, ``homines``), all cleanly legible as standard Latin words.
+- Mid-page hyphenations joined in transcription: ``potuis-set``, ``com-plicat``, ``pos-sibiliter``, ``quae-cumque``, ``pro-videntia``, ``num-quam``, ``immuta-biliter``, ``exce-dere``, ``ne-cessitatem``.
+- Line 17 contains a 1913 compositor's typo ``sequtur`` (for *sequitur*); preserved verbatim.
+- Sentence at bottom of page (``ut eveniant et``) continues onto fol. 0100 (p. 52).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34`` and collation marks in the left margin; ``L`` and ``a`` in the right margin; vertical line beside lines 29–31.
+- Line 7: ``s`` inserted above ``ex`` in ``expectabatur`` (*exspectabatur*); ``naturae`` circled/marked.
+- Line 11: ``potuerint`` marked with ``u`` above ``i``; ``a)`` blackened out.
+- Line 13: second ``ea`` blackened out; comma inserted after first ``ea``.
+- Line 16: ``et`` penciled above ``si`` before ``evenire``.
+- Line 25: ``; et`` altered to ``. Et``.
+- Line 32: ``necessitas absoluta`` underlined.
+- Below apparatus ``a)``: ``Aber α`` with arrow to ``eveniret``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variant ``a)`` compares A (*evenire*) with B, C (*eveniret*).
+- No numbered commentary footnotes on this page.

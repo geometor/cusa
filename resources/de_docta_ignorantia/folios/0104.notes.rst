@@ -1,0 +1,35 @@
+Archival Notes — Folio 0104 (p. 56)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 56.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``56`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber I, Cap. XXIV (continuing from fol. 0103 / p. 55; continues onto fol. 0105 / p. 57).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``nomi-namus``, ``con-tradictoria``, ``plu-ralitas``, ``oppo-nitur``, ``compli-cans``, ``com-positione``.
+- Line 4 prints semicolon followed by capital ``Immo`` (``uniter; Immo``); preserved verbatim.
+- Lines 6–8 print the biblical quotations ``Quomodo in illa die erit Deus, et nomen eius unum`` and ``Audi, Israel`` ... ``quoniam Deus tuus unus est`` letterspaced (*Sperrdruck*) without quotation marks.
+- Line 24 prints ``coelum``; line 28 sets ``omnia,et`` without a space after the comma (normalized to ``omnia, et`` in prose).
+- Footnote (2) preserves Rotta's verbatim comma in ``Dominus, Deus noster``.
+- Sentence at bottom of page (``qui est``) continues onto fol. 0105 (p. 57).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``30`` penciled in the right margin.
+- Line 6: wavy underline beneath ``Quomodo`` with ``?`` and ``unus`` inserted above ``Deus, et``.
+- Line 12: ``qui`` altered to ``quae`` (``/ ae`` in left margin).
+- Lines 13 & 15: ``; quoniam`` → ``. Quoniam``, ``; quare`` → ``. Quare``.
+- Line 17: ``Haec b)`` crossed out with ``Hinc`` written in left margin (matching witness A).
+- Line 23: ``(unitatis)`` inserted above ``simplicitate complicata``.
+- Line 26: ``ipsamet`` marked with ``/ ipsum`` in left margin.
+- Bottom margin: German philosophical note (``Name ist der erste Fall von Gleichheit, von Andersheit : ist das Urphänomen von Sehnsucht``?).
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``b)`` record *videns* (A, B, C) for printed *vide* and *hinc* (A) vs. *haec* (B, C).
+- Commentary footnotes (1)–(2) identify Zechariah 14:9 and Deuteronomy 6:4.

@@ -1,0 +1,38 @@
+:folio: 0072
+:page: 24
+:book: I
+:section: liber_i/cap_11
+:title: CAP. XI. Quod mathematica nos iuvet plurimum in diversorum divinorum appraehensione.
+:language: la
+
+sunt, quoniam omnia ad se invicem quandam nobis tamen occultam et
+incompraehensibilem habent proportionem, ut ex omnibus unum exurgat
+universum, et omnia in uno maximo sint ipsum unum. Et quamvis omnis
+imago accedere videatur ad similitudinem exemplaris, tamen praeter
+maximam imaginem, quae est hoc ipsum quod exemplar in unitate naturae,
+non est imago adeo similis aut etiam aequalis exemplari, quin per
+infinitum similior atque aequalior esse possit, ut iam ista ex
+superioribus nota facta sunt. Quando autem ex imagine inquisitio fit,
+necesse est nihil dubii apud imaginem esse, in cuius transsumptiva
+proportione incognitum investigatur, cum via ad incerta non nisi per
+praesupposita et certa esse possit. Sunt autem omnia sensibilia in
+quadam continua instabilitate propter possibilitatem materialem in ipsis
+abundantem. Abstractiora autem istis, ubi de rebus consideratio habetur,
+non ut appendiciis materialibus, sine quibus imaginari nequeunt, penitus
+careant, neque penitus possibilitati fluctuanti subsint, firmissima
+videmus atque nobis certissima, ut sunt ipsa mathematicalia, quare in
+illis sapientes exempla indagandarum rerum per intellectum solertes
+quaesiverunt, et nemo antiquorum, qui magnus habitus est, res
+difficiles alia similitudine quam mathematica aggressus est, ita ut
+Boethius\ [#f0072_1]_, ille Romanorum literatissimus, assereret neminem
+divinorum scientiam, qui penitus in mathematicis exercitio careret,
+attingere posse. Nonne Pythagoras, primus et nomine et re philosophus,
+omnem veritatis inquisitionem in numeris posuit? Quem Platonici et
+
+.. [#f0072_1] Cfr. BOEZIO, *De arithmetica*, lib. I: « Quibus quatuor
+   partibus (della Matematica) si careat inquisitor, verum invenire non
+   possit, ac sine hac quidem speculatione veritatis nulli recte
+   sapiendum est ». Per ciò poi che si riferisce alla scienza di Dio,
+   potremmo citare anche il primo libro del *De Trinitate* di Boezio,
+   opera che per molti motivi dobbiamo ritenere fonte di primo ordine
+   per il Cusano.

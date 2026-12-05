@@ -1,0 +1,10 @@
+Folio 0045 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XLI``; running header ``PREFAZIONE``.
+- **Continuity**: Continues the final sentence of folio 0044 (``...si trovano / del Petrarca...``); final sentence (``...riportiamo solo questo,``) continues onto folio 0046.
+- **Typography**: Section heading ``VI`` is printed without a trailing period (matching ``V`` on p. XXXVII).
+- **Marginalia**: Extensive, emphatic pencil annotations by Raymond Klibansky in the outer right margin and body:
+  - Vertical pencil stroke beside the Petrarch / *De sapientia* discussion (Uebinger, Borinski).
+  - Section ``VI``: underline beneath ``scarsa importanza dei manoscritti`` with a long vertical pencil bar and ``!!`` in the right margin; underline beneath ``se, come ci pare molto probabile, l'edizione di Parigi è da considerare come una riproduzione di quella tedesca.`` with heavy double vertical bars and ``!!!`` in the right margin; underline beneath ``confronto accuratissimo`` with ``!`` in the right margin.

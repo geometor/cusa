@@ -1,0 +1,45 @@
+:folio: 0197
+:page: 149
+:book: III
+:section: liber_iii/cap_09
+:title: Liber III, Cap. IX
+:language: la
+
+iudicium materialis ignis, cuncta examinans. Iudicantur
+autem in Christo omnes rationales spiritus, quasi ignibile in
+igne, quorum aliud persistenter in ipso transformatur in similitudinem
+ignis, ut aurum optimum atque perfectissimum
+ita est aurum et adeo vehementer ignitum, ut appareat non
+plus aurum quam ignis, et aliud non intantum participat de
+intensitate ignis, uti argentum depuratum, aut aes, aut ferrum.
+Omnia tamen transformata in ignem [#f0197_1]_ videntur, licet
+quodlibet in gradu suo. Et hoc iudicium est ignis tantum,
+non ignitorum, cum quodlibet ignitum in quolibet ignito
+ignem illum ardentissimum tantum apprehendat et non differentiam
+[#f0197_2]_ ignitorum, quasi uti nos, si fusum aurum et
+argentum atque cuprum in maximo igne conspiceremus, differentias
+metallorum, postquam in ignis formam transformata
+sunt, non apprehendimus. Ignis autem ipse si intellectualis
+esset, gradus perfectionis cuiusque sciret, et ad quantum
+secundum gradus ipsos capacitas intensitatis ignis in quolibet
+differenter se haberet.
+
+Unde, uti quaedam ignibilia sunt in igne incorruptibiliter
+perseverantia, capacia [#f0197_3]_ lucis et caloris, quae in similitudinem
+ignis sunt transformabilia propter sui puritatem, et hoc differenter
+secundum plus et minus, quaedam vero sunt, quae propter
+impuritatem suam, etiam si calefactibilia, non tamen in
+lucem transformabilia, ita Christus iudex, secundum unicum
+simplicissimum atque indistinctum [#f0197_4]_ iudicium in uno momento
+omnibus iustissime et absque invidia, quasi ordine
+naturae, non temporis, calorem creatae rationis communicat,
+ut, recepto calore, lumen intellectuale divinum desuper infundat;
+ut sit Deus omnia in omnibus, et omnia per ipsum mediatorem
+in Deo, et aequalia ei [#f0197_5]_, quanto hoc secundum capacitatem
+cuiusque possibilius fuerit. Sed quod quaedam propter
+
+.. [#f0197_1] *a)* A, B: *ignem*; C: *igne*.
+.. [#f0197_2] *b)* A: *differentia*; B, C: *differentiam*.
+.. [#f0197_3] *c)* A: *capabilia*; B, C: *capacia*. La differenza tra *capax* e *capabilis* ci è data da BEDA (nel *De ortographia*): *capax, qui facile capit; capabilis, qui facile capitur*; in base a tale differenza preferiamo *capacia* al *capabilia* di A, quantunque non sempre, come si può vedere nel Glossario del DU CANGE, negli scritti medievali il *capabilis* abbia conservato il significato di cui sopra.
+.. [#f0197_4] *d)* A: *indiversum*; B, C: *indistinctum*.
+.. [#f0197_5] *e)* A: *aequales ipsi*; B, C: *aequales ei*.

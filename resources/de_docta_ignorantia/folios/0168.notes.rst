@@ -1,0 +1,13 @@
+Archival Notes — Folio 0168 (p. 120)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``120`` (verso); running header ``DE DOCTA IGNORANTIA``; centered horizontal rule below apparatus closing Liber II; no quire signature.
+- **Section**: Concludes Liber II, Cap. XIII (*De admirabili arte divina in mundi et elementorum creatione*) and concludes Book II (*Liber II*). Continues from p. 119 (``qui fecit nos, solus`` / ``scit``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed guillemets ``»``, ``« ... »``, and closing ``Amen.``.
+- **Rotta Apparatus & Commentary**: One textual apparatus note (``a``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: insertion ``et nos`` (line 9, after ``est,``).
+  - Right margin: pencil line numbering (2–10) and insertion ``docta`` (line 4, after ``nostra``).
+  - Interlinear/text pencil markings: underlines ``cum summo desiderio quaerendi;`` (line 8), strikes ``Amen.`` (line 11), and draws a line from line 10 down to a ``?`` below the apparatus.
+- **Diagrams**: None.

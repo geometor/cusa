@@ -1,0 +1,15 @@
+:folio: 0134
+:page: 86
+:book: Liber II
+:section: liber_ii/cap_06
+:language: la
+
+unitas est denaria, decem uniens praedicamenta, erit universum unum explicans primam absolutam unitatem simplicem denaria contractione. Complicantur autem omnia in denario, quoniam non est numerus\ [#f0134_a]_ supra ipsum. Quare unitas universi denaria pluralitatem omnium contractorum complicat. Et quia illa universi unitas ut principium contractum omnium est in omnibus, tunc, ut denarius est radix quadrata centenarii et cubica millenarii, ita unitas universi est radix universorum. A qua quidem radice primo oritur quasi numerus quadratus, ut unitas tertia, et cubicus numerus oritur, ut unitas ultima, sive quarta. Et est unitatis universi (quae est secunda unitas) prima explicatio unitas tertia, centenaria; et ultima explicatio unitas quarta, millenaria.
+
+Et ita reperimus tres universales unitates gradatim descendentes ad particulare, in quo contrahuntur, ut sint actu ipsum. Prima absoluta unitas omnia complicat absolute, prima contracta omnia contracte; sed ordo se\ [#f0134_b]_ habet, ut absoluta unitas videatur quasi primam contractam complicare, ut per eius medium alia omnia; et contracta prima videatur secundam contractam complicare, et eius medio tertiam contractam; et secunda contracta tertiam contractam, quae est ultima universalis unitas et quarta a prima, ut eius medio in particulare deveniat. Et sic videmus, quomodo universum per gradus tres in quolibet particulari contrahitur\ [#f0134_c]_.
+
+Est igitur universum quasi decem generalissimorum universitas et deinde genera, deinde species, et ita universalia sunt illa secundum gradus suos, quae ordine quodam naturae gradatim ante rem, quae actu ipsa contrahit, existunt. Et quoniam universum est contractum, tunc non reperitur nisi in generibus explicatum, et genera non reperiuntur nisi in speciebus; Individua sunt actu, in quibus sunt contracte universa, et in ista consideratione videtur, quomodo universalia non sunt nisi contracte actu;
+
+.. [#f0134_a] *Apparatus (Rotta 1913, a)*: A: *numerus*; B, C: *numerum*.
+.. [#f0134_b] *Apparatus (Rotta 1913, b)*: Crediamo per questione di senso di interpolare questo *se* che manca in tutte le edizioni.
+.. [#f0134_c] *Apparatus (Rotta 1913, c)*: L'ediz. B ha *contrahatur*, mentre A, C hanno *contrahitur*, che preferiamo essendo solito nel Nostro l'indicativo in tale nesso sintattico.

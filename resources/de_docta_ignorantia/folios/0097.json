@@ -1,0 +1,17 @@
+{
+  "folio": "0097",
+  "printed_page": 49,
+  "running_header": "LIBER I",
+  "quire_signature": "CUSANO. 4",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "language": "la",
+  "book": "liber_i",
+  "section": "liber_i/cap_21",
+  "sections_present": [
+    "liber_i/cap_21"
+  ],
+  "has_klibansky_marginalia": true,
+  "footnotes_count": 1,
+  "graphics": [],
+  "status": "transcribed"
+}

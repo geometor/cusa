@@ -1,0 +1,17 @@
+:folio: 0143
+:page: 95
+:book: Liber II
+:section: liber_ii/cap_08
+:language: la
+
+Epicurus. Quod enim hic mundus prodiit rationabiliter ex possibilitate, ex eo necessario fuit, quod possibilitas ad essendum mundum istum tantum aptitudinem habuit.
+
+— Contracta igitur et non absoluta fuit aptitudo possibilitatis; ita de terra, et sole, et caeteris, quae, nisi quadam contracta possibilitate latitassent in materia, non maior ratio fuisset cur ad actum potius quam non prodiissent. Unde, quamvis Deus infinitus sit, et mundum secundum hoc creare infinitum potuisset, tamen, quia possibilitas necessario contracta fuit, et non penitus absoluta nec infinita aptitudo, hinc secundum possibilitatem essendi mundus actu infinitus aut maior vel aliter esse non potuit.
+
+Contractio autem possibilitatis ex actu est, actus autem ab ipso maximo actu est. Quare, cum contractio possibilitatis sit ex Deo et contractio actus ex contingenti, hinc mundus, necessario contractus ex contingenti, finitus est. Unde ex notitia possibilitatis videmus, quomodo maximitas contracta evenit ex possibilitate necessario contracta; quae quidem contractio non est ex contingenti, quia per actum, et ita universum rationalem et necessariam causam contractionis habet, ut mundus, qui non est nisi esse contractum, non sit contingenter a Deo, qui est maximitas absoluta.
+
+Et hoc quidem singularius considerandum. Unde, cum possibilitas absoluta sit Deus, si mundum consideramus, ut in ipsa est, tunc est ut in Deo, et est ipsa aeternitas; si ut est in possibilitate contracta consideramus, tunc possibilitas natura tantum mundum praecedit, et non est illa possibilitas contracta, aeternitas, nec Deo coeterna, sed cadens ab ipsa, ut contractum ab absoluto, quae distant per infinitum.
+
+Hoc enim modo ea, quae de potentia aut possibilitate sive materia dicuntur, secundum regulas doctae ignorantiae limitare necesse est. Quomodo autem possibilitas gradatim progrediatur, libro De coniecturis\ [#f0143_1]_ tangendum relinquimus.
+
+.. [#f0143_1] L'argomento è svolto nel libro I del *De coniecturis*, e precisamente dal cap. 5, che porta appunto il titolo: *De naturali progressione*, in avanti.

@@ -1,0 +1,41 @@
+:folio: 0176
+:page: 128
+:book: III
+:section: liber_iii/cap_03
+:title: Liber III, Cap. III
+:language: la
+
+enim ipsum necessario est unum, sicut unitas absoluta est
+maximitas absoluta, et cum hoc contractum ad hoc vel illud,
+primo quidem manifestum est ordinem rerum necessario
+deposcere, ut quaedam res sint inferioris naturae comparatione
+aliarum, ut sunt illae [#f0176_1]_ quae carent vita et intelligentia,
+quaedam superioris naturae, quae sunt intelligentia, ac quaedam
+mediae. Si igitur maximitas absoluta est omnium entitas
+universalissime, ita ut non magis unius quam alterius, clarum
+est hoc ens magis maximo sociabile, quod magis universalitati
+entium est comune. Si enim ipsa inferiorum natura
+consideretur [#f0176_2]_, et aliquod talium entium ad maximitatem
+elevetur, erit tale Deus et ipsum, ut in linea maxima exemplum
+datur. Nam ipsa cum sit infinita per infinitatem absolutam
+et maxima per maximitatem, necessario ea, cui unitur
+maxima [#f0176_3]_, Deus erit per maximitatem, et remanet linea per
+contractionem, et ita erit actu omne id, quod ex linea fieri
+potest. Linea autem non includit neque vitam neque intellectum,
+quomodo ergo linea ad ipsum maximum gradum
+poterit assumi, si plenitudinem naturarum non attingit?
+Esset [#f0176_4]_ enim maximum quod maius esse posset, et perfectionibus
+careret. Pariformiter de suprema natura dicendum,
+quae inferiorem non complectitur, nisi ita [#f0176_5]_ ut maior
+sit inferioris et superioris adunatio quam separatio. Maximo
+autem, cui minimum coincidit, conveniet ita unum
+
+.. [#f0176_1] *a)* A: *ipsae*; B, C: *illae*.
+.. [#f0176_2] *b)* A, B, C: *consideratur*.
+.. [#f0176_3] *c)* A: *cui necessario unitur, si maxima est*; B, C: *necessario ea, cui unitur maxima*.
+.. [#f0176_4] *d)* A, B: *esset*; C: *esse*.
+.. [#f0176_5] *e)* A: *ita*; B, C: *nisi ita*.
+
+.. container:: footnote-continuation
+
+   *(Continuation of footnote (1) from p. 127)*: importantissimo in proposito il cap. 14 del lib. II del *De coniecturis*, in cui la natura specialissima dell'uomo è esaurientemente dimostrata sulla base gnoseologica della *mens hominis imago Dei*; su ciò si ritorna espressamente nel *De mente*, in modo speciale nel cap. 4. Nel *De beryllo* l'argomento è ripreso, svolgendovisi la tesi: *In se homo repperit quasi in ratione mensurante omnia creata* (cap. 5, p. 268); nel *De venatione sapientiae* poi un'altra volta si discute su tale questione per conchiudere: *Homo copula universi in se connectens ut in medio inferiora temporalia et superiora perpetua* (*De ven. sapient.*, cap. 32, p. 324).

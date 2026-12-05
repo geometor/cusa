@@ -1,0 +1,9 @@
+Folio 0215 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Nicolai Cusani *De docta ignorantia* libri tres, ed. Paolo Rotta, Bari: Gius. Laterza & Figli, 1913; Raymond Klibansky's annotated copy at McGill University Library).
+- **Pagination**: Unnumbered recto half-title page of the Appendix, structurally p. ``[167]`` (no printed page number or running header).
+- **Layout & Typography**: Centered title ``APPENDICE`` with superscript footnote reference ``(1)``, short centered horizontal rule, centered subtitle ``VARIANTI DI TRE MANOSCRITTI`` / ``DEL`` *``DE DOCTA IGNORANTIA``* / ``A CURA DI`` / ``J. DORN.``, and Italian editorial footnote ``(1)`` at the foot of the page crediting J. Dorn, assistant at the Munich library (*assistente della biblioteca di Monaco*).
+- **Orthography**: Preserves printed ``poichè`` (grave accent) and ``quest'appendice``.
+- **Klibansky Marginalia**: Pencil note in Raymond Klibansky's hand above the centered heading ``APPENDICE`` reading ``Zum Verständnis [?] III 10 !`` (written in German cursive; the word after ``Zum`` appears abbreviated or hastily written as ``Verstandn)`` / ``Verständnis``, followed by Roman numeral ``III`` and ``10 !``).
+- **Print Condition**: Clean impression on slightly toned paper; slight diagonal crease along upper-left gutter; binding sewing visible along inner left edge; clear archival page-holder clips visible at top-left and bottom-left margins.

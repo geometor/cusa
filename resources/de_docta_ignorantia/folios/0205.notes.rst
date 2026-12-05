@@ -1,0 +1,16 @@
+Folio 0205 Notes (p. 157)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``157`` (top right); running header ``LIBER III`` (centered). Continues *Liber III, Cap. XI* from folio ``0204`` and continues to folio ``0206``.
+- **Print Condition**: Clean, crisp recto.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``charitate`` (line 14), ``ad ipsum ad tantum rectitudinis`` (line 22, for ``certitudinis``), and ``in alio quocunque`` (line 24). All preserved diplomatically.
+  - Continues sentence from folio ``0204`` (``Omnis vox corporalis | verbi mentalis signum.``) and breaks across to folio ``0206`` after ``actu maxime credat. Et``.
+  - Carries the continuation of Rotta's explanatory footnote ``(1)`` begun on p. 156 (folio ``0204``), citing *De filiatione Dei* (p. 121).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``30`` in left margin.
+  - Inserts ``h`` over ``Iesu`` / ``Iesus`` (lines 7, 8, 11, 20); strikes ``h`` in ``charitate`` (line 14); marks ``quidquam`` -> ``quicquam`` (line 15); right-margin insertions ``V et`` (line 18), ``V se, !`` (line 21), ``V omni`` (line 24), ``V quod`` (line 25); corrects ``ad`` -> ``eius`` and ``rectitudinis`` -> ``certitudinis`` (line 22); corrects ``alio`` -> ``aliquo`` and ``quocunque`` -> ``quocumque`` (line 24); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - Continuation of explanatory footnote ``(1)`` from p. 156 (verbatim in ``0205.rst``).
+- **Diagrams**: None.

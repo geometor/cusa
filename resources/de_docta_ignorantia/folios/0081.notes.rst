@@ -1,0 +1,20 @@
+Folio 0081 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 33 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_16`` — *CAP. XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.* (continues from folio 0080; breaks mid-sentence onto folio 0082; footnote ``(5)`` continues onto folio 0082).
+- **Running Header**: ``LIBER I`` (center) / ``33`` (right).
+- **Quire Signature**: ``CUSANO.`` (bottom-left) / ``3`` (bottom-right).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``super-greditur``, ``ve-ritates``, ``theo-logia``, ``abso-lutus``, ``Epi-stola``, ``intel-ligentiam``.
+- **Orthographic Preservation**: ``appraehensibilis``, ``Barptolemaeum`` preserved verbatim from 1913 print.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``veritates``): *A, B: veritates; C: veritatis.*
+- **Rotta Italian Commentary Footnotes**:
+  - ``(1)``–``(4)`` citing Pseudo-Dionysius (*De mystica theologia* I.3, V; *De divinis nominibus* VII.3; *Epistola ad Gaium* I) and ``(5)`` attempting to identify *Rabbi Salomon* with Rashi (continues onto folio 0082); all preserved verbatim as ``[#f0081_1]_``–``[#f0081_5]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: ``T, α, B : om. et``.
+  - Left margin: even line numbers ``2``–``20``.
+  - Below apparatus: ``b) B : Barptolemaeum / α : Bartholomaeum``.
+  - Right & bottom margins: ``!!`` beside Rotta's misidentification of Rabbi Salomon, correcting it immediately to ``Maimonides, Moreh I 59``, ``cf. cap. 24, 26``, ``cf. Bernard de Waging, Defensorium p. 178``.
+- **Diagrams**: None.

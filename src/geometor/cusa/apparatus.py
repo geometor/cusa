@@ -250,8 +250,9 @@ GLOSSARY_DATA: dict[str, dict[str, str]] = {
         "loci": "De geom. trans. §§2–10; De math. compl. §§1–8; Aurea prop. §§1–6",
         "definition": (
             "Constructing a square equal in area to a circle or a straight segment equal "
-            "in length to an arc; via Archimedes' Dimensio circuli Prop. 1 and Euclid VI.13, "
-            "Cusa reduces area quadrature directly to perimeter rectification."
+            "in length to an arc; via Archimedes' Dimensio circuli Prop. 1 and "
+            ":ref:`Euclid VI.13 <euclid:VI.13>`, Cusa reduces area quadrature directly "
+            "to perimeter rectification."
         ),
     },
     "ratio-et-intellectus": {
@@ -974,6 +975,8 @@ def write_apparatus_artifacts(repo_root: str | Path) -> dict[str, Path]:
         ("bibliography.rst", render_bibliography_rst()),
     ):
         if filename == "persons.rst" and (rst_dir / "people" / "index.rst").is_file():
+            continue
+        if filename == "bibliography.rst" and (rst_dir / "bibliography" / "index.rst").is_file():
             continue
         target = rst_dir / filename
         target.write_text(content, encoding="utf-8")

@@ -1,0 +1,38 @@
+{
+  "folio": "0076",
+  "printed_page": 28,
+  "page": "28",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Rotta 1913 (Bari: Laterza)",
+  "language": "la",
+  "book": "I",
+  "section": "liber_i/cap_13",
+  "sections_present": [
+    "liber_i/cap_13"
+  ],
+  "title": "CAP. XIII. De passionibus lineae maximae et infinitae.",
+  "running_header": "DE DOCTA IGNORANTIA",
+  "signature": null,
+  "status": "ok",
+  "kind": "body",
+  "has_diagram": true,
+  "has_klibansky_marginalia": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0076.g1.png",
+      "svg_file": "",
+      "bbox": [
+        357,
+        625,
+        708,
+        385
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "caption": "Coaxial tangent circular arcs (g h, e f, c d) approaching the infinite straight line a b",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

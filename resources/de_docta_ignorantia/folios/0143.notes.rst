@@ -1,0 +1,14 @@
+Archival Notes — Folio 0143 (p. 95)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``95`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Concludes Liber II, Cap. VIII (*De possibilitate sive materia universi*). Continues from p. 94 (``ut falso voluit`` / ``Epicurus``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed leading em-dash ``— Contracta`` (line 4), ``caeteris`` (line 5), ``coeterna`` (line 28), and roman ``De coniecturis`` in body text (line 33).
+- **Rotta Apparatus & Commentary**: No textual apparatus notes; one commentary footnote ``(1)`` referencing *De coniecturis* I, 5 (*De naturali progressione*).
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``Die endliche Welt!``.
+  - Left margin: pencil line numbering (2–32).
+  - Right margin: ``Kein Absatz`` (line 4), angle mark ``L`` (line 8), double vertical bar ``||`` (lines 14–16), caret ``ad actum`` (line 32).
+  - Interlinear/text pencil markings: transposition loop around ``creare infinitum`` (line 8), caret ``nec`` before ``aeternitas`` (line 28), underlines throughout.
+- **Diagrams**: None.

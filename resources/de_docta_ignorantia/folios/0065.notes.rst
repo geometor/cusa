@@ -1,0 +1,16 @@
+Folio 0065 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 17 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_07`` — *CAP. VII. De trina et una aeternitate.* (continues from folio 0064 and concludes Cap. VII).
+- **Running Header**: ``LIBER I`` (center) / ``17`` (right).
+- **Quire Signature**: ``CUSANO.`` (bottom-left) / ``2`` (bottom-right).
+- **Print Condition**: Clean 1913 letterpress; no printed textual apparatus on this page.
+- **Line-Break Hyphenations Joined**: ``con-nexio``, ``phi-losophorum``, ``ado-randam``.
+- **Rotta Italian Commentary Footnotes**:
+  - ``(1)`` (on ``unitas``): Surveys Cusa's evolving Trinitarian triads (*De docta ignorantia*, *De coniecturis*, *De mente*, *De possest* p. 260, *De venatione sapientiae* 21–26); preserved verbatim as ``[#f0065_1]_``.
+  - ``(2)`` (on ``adorandam``): Rotta self-citation to his 1911 monograph on Cusa and Pythagoreanism; preserved verbatim as ``[#f0065_2]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: even line numbers ``2``–``8``.
+  - Bottom margin: source identifications — ``Boethius de Trinitate / De arithmetica I 20, 32 II`` and ``Joh. v. Salisb., De septenis VII PL 199, 961 B: Haec est illa trium unitas : quam solam adorandam esse docuit Pythagoras. + cap. X`` (identifying Cusa's exact medieval source for the Pythagoras *trina unitas* sentence!).
+- **Diagrams**: None.

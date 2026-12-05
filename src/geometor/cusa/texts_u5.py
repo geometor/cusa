@@ -1421,8 +1421,8 @@ UNIT_5_SECTIONS: tuple[BilingualSectionData, ...] = (
         figure_svg="cusa_aurea_propositio_1459.svg",
         figure_caption=(
             "Aurea Propositio in Mathematicis (1459, §§1–2) — Exact Q(sqrt(3)) Construction at "
-            "theta = pi/6: Three-Ray Sum |AI| + |AK| + |AL| = 3 Equals Three Unit Radii, with "
-            "Endpoint Ascent |AI| - 1 = (11 - 6 sqrt(3))/13 Matching Midpoint Descent 1 - |AK| "
+            "theta = pi/6: Three-Ray Sum :math:`|AI| + |AK| + |AL| = 3` Equals Three Unit Radii, with "
+            "Endpoint Ascent :math:`|AI| - 1 = (11 - 6\\sqrt{3})/13` Matching Midpoint Descent :math:`1 - |AK|` "
             "and Fifth-Order Residual theta^5/180."
         ),
         la_paragraphs=(

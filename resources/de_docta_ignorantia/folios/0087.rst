@@ -1,0 +1,41 @@
+:folio: 0087
+:page: 39
+:book: I
+:section: liber_i/cap_17
+:title: CAP. XVII. Ex eodem profundissimae doctrinae.
+:language: la
+
+Praeterea, linea infinita non est maior in bipedali quam bipedalis,
+neque minor, ut superius dictum est, et ita de tripedali et ultra; et
+cum sit indivisibilis et una, est tota in qualibet finita, sed non est
+tota in qualibet finita secundum participationem et finitationem,
+alioquin quando esset tota in bipedali, non posset esse in tripedali,
+sicut bipedalis non est tripedalis. Quare est ita tota in qualibet, quod
+est in nulla, ut una est ab aliis distincta per finitationem. Est igitur
+linea infinita in qualibet linea tota, ita quod quaelibet in ipsa. Et
+hoc quidem coniunctim considerandum est. Et clare videtur quomodo
+maximum est in qualibet re et in nulla, et hoc non est aliud nisi
+maximum cum sit in eadem ratione in qualibet re, sicut quaelibet res in
+ipso, et sit ipsamet ratio, quod tunc maximum sit in seipso. Non est
+ergo aliud esse maximum metrum et mensura omnium quam maximum simpliciter
+esse in seipso, sive maximum. Nulla igitur res est in seipsa nisi
+maximum, et omnis res, ut in sua ratione, est in seipsa, quia sua ratio
+est maximum.
+
+Ex his quidem potest se intellectus iuvare et in similitudine lineae
+infinitae ad maximum simpliciter super omnem intellectum in sacra
+ignorantia plurimum proficere, nam hoc nunc clare videmus quomodo Deum
+per remotionem participationis entium invenimus. Omnia enim entia
+entitatem participant. Sublata igitur ab omnibus entibus participatione,
+remanet ipsa simplicissima entitas, quae est essentia omnium entium, et
+non conspicimus ipsam talem entitatem, nisi in doctissima ignorantia,
+quoniam cum omnia participantia entitatem ab animo removeo, nihil
+remanere videtur. Et propterea magnus Dionysius dicit intellectum Dei
+magis accedere ad nihil quam ad aliquid\ [#f0087_1]_. Sacra autem
+ignorantia me instruit, hoc quod intellectui nihil videtur esse maximum
+incompraehensibile.
+
+.. [#f0087_1] Ripetute volte, come già si è detto, si trova tale
+   opinione negli scritti dello Pseudo-Dionigi; un passo evidentissimo
+   in proposito è quello che si legge nel *De divinis nominibus*, cap.
+   II, § 7.

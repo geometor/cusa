@@ -1,0 +1,16 @@
+:folio: 0150
+:page: 102
+:book: Liber II
+:section: liber_ii/cap_10
+:language: la
+
+CAP. X. De spiritu universorum.
+-------------------------------
+
+Motum, per quem est connexio formae et materiae, spiritum quendam esse quasi inter formam et materiam medium quidam opinati sunt, et hunc in aplane\ [#f0150_a]_, in planetis
+
+.. [#f0150_a] *Apparatus (Rotta 1913, a)*: A: *applane*; B, C: *aplane* (ἀπλανής, *firmamentum*).
+
+.. container:: footnote-continuation
+
+   *(Continuation of Rotta footnote (1) from p. 101):* credere si riferisca principalmente il Cusano sono i seguenti: « In divina complicatione omnia absque differentia coincidunt, in intellectuali contradictoria se compatiuntur, in rationali contraria ut oppositae differentiae in genere (II, 1, p. 94) ». « Intellectualis vero [natura], in se tenebrositates alterabiles absorbens,... subtilis, unissima, atque nobilissima est, nec est intelligentiae natura quanta, nec motus intellectualis generis quantus, nisi intellectualiter sen virtualiter, cui non obsistit simplicitas indivisibilitas, et ad genus quae intellectualis sunt unitatis. Non enim est motus eius inalteritatem aliter, quam ut alteritas in unitatem absolutius pergat. Descendit enim unitas eius in rationale intelligibile, ut intelligibile ipsum in unitatem ascendat intellectus. Est enim intellectus principium atque finis rationalis intelligibilis, sicut eius principium finisque eius unitas est absoluta, ad cuius unionem pergere est, secundum naturam suam intellectualem sursum agere atque in hoc motu quiescere (II, 13, p. 107) »; « Cum [intellectus] a sensibilibus ortum capiat, absolutus verus esse nequit, sed secundum quid; nam in ratione verus est secundum rationem, in imaginatione secundum imaginationem, in sensu secundum sensum. Dum autem res abstractius extra omnem rationis alteritatem in sua simplici intellectuali natura intuetur, eas extra ipsa phantasmata in claritate veritatis amplectitur. Intellectus enim alteritas est infinitae veritatis. Quanto igitur ipse intellectus a sua alteritate se altius abstrahit, ut in unitatem simplicissimam plus ascendere queat, tanto perfectior altiorque existit. Nam cum omnis alteritas non nisi in unitate attingibilis sit, non potest intellectus seipsum, qui alteritas est, cum non sit divinus absolutissimus intellectus, sed humanus, nisi in ipsa divinissima unitate, uti est, intueri,... Sed intellectus non potest ipsam unitatem infinitam intueri nisi in intellectuali alteritate. In seipso igitur intellectus intuetur unitatem illam non uti est, sed uti humaniter intelligitur, et per ipsam, quam sic intelligit in alteritate, se elevat ut absolutius in eam, uti est, pergat ad veritatem, aeternitatem et infinitatem (II, 16, p. 115) ».

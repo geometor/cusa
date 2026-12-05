@@ -1,0 +1,49 @@
+{
+  "folio": "0202",
+  "printed_page": 154,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_11",
+  "sections_present": [
+    "liber_iii/cap_11"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0202_1",
+      "marker": "a)",
+      "text": "A: apprehenduntur; C: apprehendendum."
+    },
+    {
+      "id": "f0202_2",
+      "marker": "(1)",
+      "text": "Questa importanza della fede affermata dal Cusano rappresenta uno dei motivi più frequenti della sua speculazione; per non dire altro, ricordiamo solo che il De filiatione Dei non tende ad altro che a svolgere questa tesi, che vi è proposta con le parole seguenti perfettamente analoghe a queste del De docta ignorantia: «Qui non credit, nequaquam ascendet, sed seipsum indicavit ascendere non posse, sibi ipsi viam praecludendo; nihil enim sine fede attingitur, quae primo in itinere viatorum collocat» (De filiatione Dei, p. 119)."
+    },
+    {
+      "id": "f0202_3",
+      "marker": "(2)",
+      "text": "Cfr. ISAIA, VII, 9 (vers. dei Settanta)."
+    },
+    {
+      "id": "f0202_4",
+      "marker": "(3)",
+      "text": "Il Cusano non si riferisce ad un passo preciso di GIOVANNI, ma in genere alla sua dottrina, qual'è specialmente espressa nel cap. XV, 8."
+    },
+    {
+      "id": "f0202_5",
+      "marker": "b)",
+      "text": "A, B, C: aperit."
+    },
+    {
+      "id": "f0202_6",
+      "marker": "c)",
+      "text": "A: enarrare; B, C: enarrat."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

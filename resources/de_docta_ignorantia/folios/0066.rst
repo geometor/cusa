@@ -1,0 +1,35 @@
+:folio: 0066
+:page: 18
+:book: I
+:section: liber_i/cap_08
+:title: CAP. VIII–IX. De generatione aeterna; De connexionis aeterna processione.
+:language: la
+
+CAP. VIII. De generatione aeterna.
+----------------------------------
+
+Ostendamus nunc brevissime ab unitate gigni unitatis aequalitatem,
+connexionem vero ab unitate procedere et ab unitatis aequalitate. Unitas
+dicitur quasi ontitas ab ὄν graeco vocabulo, quod latine ens dicitur, et
+est unitas entitas. Deus namque est ipsa rerum entitas, forma enim
+essendi est, quare et entitas. Aequalitas vero unitatis quasi aequalitas
+entitatis, id est aequalitas essendi sive exsistendi. Aequalitas vero
+essendi est quod in re neque plus neque minus est, nihil ultra, nihil
+infra. Si enim in re magis est, monstrosum est, si minus est, nec est
+generatio aequalitatis ab unitate; quod clare conspicitur, quando quid
+sit generatio attenditur; generatio enim unitatis repetitio est, vel
+eiusdem naturae multiplicatio a patre procedens in filium. Et haec
+quidem generatio in solis rebus caducis invenitur; generatio autem
+unitatis ab unitate est una unitatis repetitio, id est unitas semel,
+quod si bis, vel ter, vel deinceps unitatem multiplicavero, iam unitas ex
+se aliud procreabit ut binarium, vel ternarium, vel alium numerum;
+unitas vero semel repetita solum gignit unitatis aequalitatem, quod
+nihil aliud intelligi potest quam quod unitas gignit unitatem, et haec
+quidem generatio aeterna est.
+
+CAP. IX. De connexionis aeterna processione.
+--------------------------------------------
+
+Quemadmodum generatio unitatis ab unitate est una unitatis repetitio,
+ita processio ab utraque est repetitio repetitionis illius unitatis,
+sive mavis dicere unitatis et aequalitatis

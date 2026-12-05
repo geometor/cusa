@@ -240,6 +240,7 @@ def _render_unit_en_rst(unit: CodexUnitSpec, order_num: int) -> str:
         f":title: {unit.title}",
         f":canonical_id: {unit.canonical_id}",
         f":original_id: {unit.canonical_id}",
+        *([f":excerpt: {unit.excerpt}"] if unit.excerpt else []),
         f":folio: {unit.locus_summary}",
         ":tracks: English: index | Latin: la | Summary: summary | Notes: notes",
         "",
@@ -313,6 +314,7 @@ def _render_unit_la_rst(unit: CodexUnitSpec, order_num: int) -> str:
         f":title: {heading_main}",
         f":canonical_id: {unit.canonical_id}",
         f":original_id: {unit.canonical_id}",
+        *([f":excerpt: {unit.excerpt}"] if unit.excerpt else []),
         f":folio: {unit.locus_summary}",
         ":tracks: English: index | Latin: la | Summary: summary | Notes: notes",
         "",
@@ -380,6 +382,7 @@ def _render_unit_summary_rst(unit: CodexUnitSpec, order_num: int) -> str:
         f":title: {unit.title} — Summary",
         f":canonical_id: {unit.canonical_id}",
         f":original_id: {unit.canonical_id}",
+        *([f":excerpt: {unit.excerpt}"] if unit.excerpt else []),
         f":folio: {unit.locus_summary}",
         ":tracks: English: index | Latin: la | Summary: summary | Notes: notes",
         "",
@@ -416,6 +419,7 @@ def _render_unit_notes_rst(unit: CodexUnitSpec, order_num: int) -> str:
         f":title: {unit.title} — Notes",
         f":canonical_id: {unit.canonical_id}",
         f":original_id: {unit.canonical_id}",
+        *([f":excerpt: {unit.excerpt}"] if unit.excerpt else []),
         f":folio: {unit.locus_summary}",
         ":tracks: English: index | Latin: la | Summary: summary | Notes: notes",
         "",
@@ -654,7 +658,12 @@ def render_de_mathematicis_complementis_index_rst() -> str:
         ":author: Nicholas of Cusa",
         ":year: 1453",
         ":book_theme: classical-serif",
+        ":tracks: English: index | Latin: title-la | Summary: summary",
         ":excerpt: Nicholas of Cusa's constructive mathematical treatises on isoperimetric transmutations, Archimedes' spiral, circle quadrature, and the Golden Proposition.",
+        ":kicker: Mathematical Opuscula · 1445–1459 · 4 Treatises · 4 Tracks",
+        ":description: Cusa's four constructive treatises on geometric transmutation and circle rectification: De Geometricis Transmutationibus (1445), De Mathematicis Complementis (1453), De Mathematica Perfectione (1458), and Aurea Propositio in Mathematicis (1459).",
+        ":card_image: _static/figures/cusa_aurea_propositio_1459.svg",
+        ":media_style: vector",
         "",
         ".. _de-mathematicis-complementis:",
         "",
@@ -687,14 +696,71 @@ def render_de_mathematicis_complementis_index_rst() -> str:
         ".. collection::",
         "   :sort: order",
         "",
-        ".. toctree::",
-        "   :hidden:",
-        "   :maxdepth: 2",
+    ]
+    return "\n".join(lines)
+
+
+def render_de_mathematicis_complementis_summary_rst() -> str:
+    """Render ``docsrc/de_mathematicis_complementis/summary.rst``."""
+    h1 = "De Mathematicis Complementis (1445–1459) — Synopsis"
+    lines = [
+        ":layout: book",
+        ":type: summary",
+        ":canonical_id: DMC (Summary)",
+        ":breadcrumb_title: Summary",
+        ":tracks: English: index | Latin: title-la | Summary: summary",
         "",
-        "   transmutatio_1445/index",
-        "   complementa_1453/index",
-        "   perfectio_1458/index",
-        "   aurea_propositio_1459/index",
+        ".. _de-mathematicis-complementis-summary:",
+        "",
+        "=" * len(h1),
+        h1,
+        "=" * len(h1),
+        "",
+        ".. rubric:: Constructive Circle Rectification, Isoperimetry & Fifth-Order Arc Laws",
+        "",
+        ".. picture:: /_static/figures/cusa_aurea_propositio_1459.svg",
+        "   :alt: Aurea Propositio in Mathematicis (1459) Three-Ray Sector Construction",
+        "   :caption: Aurea Propositio (1459) — Balanced rectifying segment I–K–L with :math:`|AI| + |AK| + |AL| = 3R` and fifth-order Maclaurin residual theta^5/180.",
+        "",
+        "I. Four Constructive Treatises (1445–1459)",
+        "------------------------------------------",
+        "",
+        (
+            "Across four compact treatises composed between 1445 and 1459, :person:`Nicholas of Cusa <cusanus>` "
+            "translates the speculative coincidence of straight and curved from *De Docta Ignorantia* into "
+            "explicit compass-and-straightedge rectifications:"
+        ),
+        "",
+        (
+            "1. **:doc:`De Geometricis Transmutationibus (1445) </de_mathematicis_complementis/transmutatio_1445/index>`**: "
+            "Applies :term:`isoperimetric <isoperimetra>` extrema and the :term:`sesquiquarta <proportio-sesquiquarta>` "
+            "(5:4) radial extension to construct a circle nearly equal in perimeter to an inscribed equilateral triangle "
+            "(:math:`\\pi_{\\text{Cusa},1445} = \\frac{24\\sqrt{21}}{35}`)."
+        ),
+        (
+            "2. **:doc:`De Mathematicis Complementis (1453) </de_mathematicis_complementis/complementa_1453/index>`**: "
+            "Dedicated to :person:`Pope Nicholas V <nicholas-v>` upon receiving Latin :person:`Archimedes <archimedes>`, "
+            "introduces the :term:`first and second lines <prima-et-secunda-linea>` (inradius and circumradius) of regular "
+            "polygons and critiques the kinematic postulate of Archimedes' spiral."
+        ),
+        (
+            "3. **:doc:`De Mathematica Perfectione (1458) </de_mathematicis_complementis/perfectio_1458/index>`**: "
+            "Invokes :term:`intellectual vision <ratio-et-intellectus>` at the vanishing :term:`sagitta <sagitta>` "
+            "to relate chord and arc by the harmonic ratio :math:`3\\sin\\theta / (2 + \\cos\\theta)`."
+        ),
+        (
+            "4. **:doc:`Aurea Propositio in Mathematicis (1459) </de_mathematicis_complementis/aurea_propositio_1459/index>`**: "
+            "Completes the three-ray radial invariance proof later rediscovered by :person:`Snellius and Huygens <snellius>`, "
+            "achieving fifth-order accuracy with residual :math:`\\theta^5 / 180`."
+        ),
+        "",
+        "II. Symbolic Verification",
+        "-------------------------",
+        "",
+        (
+            "Exact ``geometor.model`` SymPy constructions and Maclaurin error proofs for these treatises "
+            "live in ``src/geometor/cusa/polygon_exhaustion_and_complementa.py`` and :doc:`/demos/index`."
+        ),
         "",
     ]
     return "\n".join(lines)
@@ -753,30 +819,47 @@ def compile_all_codex(repo_root: str | Path, *, regen_figures: bool = True) -> d
     written.update(write_apparatus_artifacts(root))
     written.update(write_concordance_artifacts(root))
 
-    # Container pages
-    di_index = codex_dir / "index.rst"
-    di_index.write_text(render_de_docta_ignorantia_index_rst(), encoding="utf-8")
-    written[str(di_index.relative_to(root))] = di_index
-
-    lib_i_dir = codex_dir / "liber_i"
-    lib_i_dir.mkdir(parents=True, exist_ok=True)
-    lib_i_index = lib_i_dir / "index.rst"
-    lib_i_index.write_text(render_liber_i_index_rst(), encoding="utf-8")
-    written[str(lib_i_index.relative_to(root))] = lib_i_index
-
-    lib_ii_dir = codex_dir / "liber_ii"
-    lib_ii_dir.mkdir(parents=True, exist_ok=True)
-    lib_ii_index = lib_ii_dir / "index.rst"
-    lib_ii_index.write_text(render_liber_ii_index_rst(), encoding="utf-8")
-    written[str(lib_ii_index.relative_to(root))] = lib_ii_index
-
+    # Container pages & atomic units
     dmc_index = dmc_dir / "index.rst"
     dmc_index.write_text(render_de_mathematicis_complementis_index_rst(), encoding="utf-8")
     written[str(dmc_index.relative_to(root))] = dmc_index
 
+    dmc_summary = dmc_dir / "summary.rst"
+    dmc_summary.write_text(render_de_mathematicis_complementis_summary_rst(), encoding="utf-8")
+    written[str(dmc_summary.relative_to(root))] = dmc_summary
+
+    has_source_first_ddi = (
+        root / "resources" / "de_docta_ignorantia" / "structure_map.json"
+    ).is_file()
+    if has_source_first_ddi:
+        from geometor.cusa.assemble import assemble_edition
+
+        assemble_edition(root, write=True)
+        for p in sorted(codex_dir.rglob("*")):
+            if p.is_file():
+                written[str(p.relative_to(root))] = p
+    else:
+        di_index = codex_dir / "index.rst"
+        di_index.write_text(render_de_docta_ignorantia_index_rst(), encoding="utf-8")
+        written[str(di_index.relative_to(root))] = di_index
+
+        lib_i_dir = codex_dir / "liber_i"
+        lib_i_dir.mkdir(parents=True, exist_ok=True)
+        lib_i_index = lib_i_dir / "index.rst"
+        lib_i_index.write_text(render_liber_i_index_rst(), encoding="utf-8")
+        written[str(lib_i_index.relative_to(root))] = lib_i_index
+
+        lib_ii_dir = codex_dir / "liber_ii"
+        lib_ii_dir.mkdir(parents=True, exist_ok=True)
+        lib_ii_index = lib_ii_dir / "index.rst"
+        lib_ii_index.write_text(render_liber_ii_index_rst(), encoding="utf-8")
+        written[str(lib_ii_index.relative_to(root))] = lib_ii_index
+
     # Atomic leaf units across 4 tracks
     for idx, unit in enumerate(CODEX_UNITS, start=1):
         verify_unit_parity(unit)
+        if has_source_first_ddi and unit.book_slug.startswith("de_docta_ignorantia/"):
+            continue
         unit_dir = root / "docsrc" / unit.doc_rel_dir
         unit_dir.mkdir(parents=True, exist_ok=True)
 

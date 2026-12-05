@@ -1,0 +1,11 @@
+Folio 0028 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXIV``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Continues the final body sentence (``...dove non meno / che a Roma...``) and footnote (3) (``...amicizia / che può aver concorso...``) from folio 0027 (encoded as ``[#f0027_3_cont]``).
+- **Typography**: ``XV``, ``UZIELLI``, and ``VESPASIANO DA BISTICCI`` in the footnotes are set in small capitals.
+- **Marginalia**: Handwritten pencil notes by Raymond Klibansky in the outer left margin:
+  - ``!!`` beside Rotta's erroneous statement that Giovanni Andrea de' Bussi became a cardinal.
+  - ``Hat Faber Platon ausgelassen ?`` beside the Bussi quotation ``philosophiae Aristotelicae acerrimus disputator fuit`` (querying whether Faber Stapulensis omitted *Platonicae*).
+  - Exclamation mark ``!`` beside footnote (1) comparing Bussi's formula with Vespasiano da Bisticci's *grande Platonista*.

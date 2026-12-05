@@ -1,0 +1,15 @@
+:folio: 0130
+:page: 82
+:book: Liber II
+:section: liber_ii/cap_05
+:language: la
+
+est unitas simplicissima, existendo in uno universo, est quasi ex consequenti mediante universo in omnibus, et pluralitas rerum, mediante uno universo, in Deo.
+
+CAP. V. Quodlibet in quolibet\ [#f0130_1]_.
+-------------------------------------------
+
+Si acute iam dicta attendis, non erit tibi difficile videre veritatis illius Anaxagoricae\ [#f0130_a]_ quodlibet esse in quolibet fundamentum, fortassis altius Anaxagora. Nam, cum manifestum sit ex libro primo Deum ita esse in omnibus, quod omnia sunt in ipso, et nunc constet Deum quasi mediante universo esse in omnibus, hinc omnia in omnibus esse constat, et quodlibet in quolibet; universum enim, quasi ordine naturae, ut perfectissimum praecessit omnia, ut quodlibet in quolibet esse posset. In qualibet enim creatura universum est ipsa creatura, et ita quodlibet recipit omnia, ut in ipso sint ipsum contracte; cum quodlibet non possit esse actu omnia, cum sit contractum, contrahit omnia, ut sint ipsum. Si igitur omnia sunt in omnibus, omnia videntur quodlibet praecedere. Non igitur omnia sunt plura, quoniam pluralitas non praecedit
+
+.. [#f0130_a] *Apparatus (Rotta 1913, a)*: A: *Anaxagorici*; B, C: *Anaxagoricae*.
+.. [#f0130_1] Anche questo principio del *quodlibet in quolibet*, mutuato nella sua espressione verbale (ἐν τῷ σύμπαντι χρὴ δοκεῖν ἐνεῖναι πάντα χρήματα: fr. 4 Diels) non però nella sua portata sostanziale, da Anassagora, il Cusano ha nel *De coniecturis*, applicandolo alla gnoseologia. « Mens humana, rationis medio investigans, infinitum ab omni appraehensionis suae circulo eiciens, ait nullam rem dabilem ab alia quacumque per infinitum differre, omnemque dabilem differentiam infinita minorem, atque ipsam infinitam non plus differentiam, quam concordantiam esse, quodque de ipse concipit concordantia. Quodlibet igitur cum quolibet concordat atque differt, sed aqualiter praecise hoc est impossibile, absoluta est enim haec praecisio » (*De con.*, II, 3, p. 96).

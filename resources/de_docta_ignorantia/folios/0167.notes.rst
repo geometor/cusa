@@ -1,0 +1,13 @@
+Archival Notes — Folio 0167 (p. 119)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``119`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. XIII (*De admirabili arte divina in mundi et elementorum creatione*). Continues from p. 118 and runs over to p. 120 (``qui fecit nos, solus``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed ``ipsam`` (line 4), ``proportionabiliter`` (line 8), ``nulla`` (line 29), ``aut ad quod`` (line 32, for *aut ad quid*), and opening guillemet ``« Ex nobis`` (line 33).
+- **Rotta Apparatus & Commentary**: None on this page.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: pencil line numbering (4–36).
+  - Right margin: insertions ``scito`` (line 23), ``omnia`` (line 31), and ``?`` (lines 33–34).
+  - Interlinear/text pencil markings: inserts ``sic`` (line 4), strikes ``m`` in ``ipsam`` (line 4), strikes ``bi`` in ``proportionabiliter`` (line 8), corrects ``nulla`` to ``nullam`` (line 29) and ``quod`` to ``quid`` (line 32); underlines ``ipsam lucem inaccessibilem`` (line 27) and ``aliud`` (line 33).
+- **Diagrams**: None.

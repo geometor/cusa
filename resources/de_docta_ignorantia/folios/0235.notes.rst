@@ -1,0 +1,22 @@
+Folio 0235 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Unnumbered opening recto page of the *Indice*, structurally p. ``[187]`` (no running header or printed page number).
+- **Content**: Table of Contents (*Indice*) covering Rotta's *Prefazione* (p. VII), Cusa's dedicatory letter to Cardinal Julian Cesarini (p. 1), and *De docta ignorantia* Book I, Chapters I–XVIII (pp. 2–40).
+- **Diplomatic & Orthographic Notes**:
+
+  - ``PREFAZIONE``, ``DE DOCTA IGNORANTIA LIBER``, ``CAP.``, and ``VII`` are set in small capitals in the original print.
+  - Preserves ``incompraehensibilis`` (Cap. III), ``incompraehensibiliter`` and terminal period ``coincidit.`` (Cap. IV), and ``appraehensione`` (Cap. XI), as well as ``ivi`` ("ibid.") and ditto marks ``»`` in the page-number column.
+
+- **Klibansky Marginalia**: Pencil note by Raymond Klibansky in the blank upper margin above ``INDICE`` concerning the Chartrian/Victorian sources of the term *intellectibilitas* (cf. Book II, Cap. III on the facing verso):
+
+  .. code-block:: text
+
+     intellectibilitas
+         Clarembaldus 54 ; 36
+             (Boethius - H. v. St. Victor)
+         cf. De ludo globi !
+
+  (``intellectibilitas`` and ``36`` are underlined; ``intellectibilitas`` shows a mid-word pencil correction over ``-bili-``.)
+- **Print Condition**: Clean impression; sewing visible along left inner gutter.

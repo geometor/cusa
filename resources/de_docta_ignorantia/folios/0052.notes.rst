@@ -1,0 +1,21 @@
+Folio 0052 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 4 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_01`` — *CAP. I. Quomodo scire est ignorare.* (continues sentence from folio 0051 and concludes Cap. I; footnote ``(4)`` continues onto folio 0053).
+- **Running Header**: ``4`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress; extensive pencil collation notes by Raymond Klibansky.
+- **Line-Break Hyphenations Joined**: ``sapien-tissimo``, ``profundissi-mus``, ``nycti-coraci``, ``asseque-mur``.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``nycticoraci``): *A: nocticoraci; B, C: nycticoraci.*
+- **Rotta Italian Commentary Footnotes**:
+  - ``(1)`` (on ``inexplicabiles``): Cites *Ecclesiastes* I, 8; preserved verbatim as ``[#f0052_1]_``.
+  - ``(2)`` (on ``vir``): Conjectures Hermes Trismegistus (note: scholars now identify Job 28:21); preserved verbatim as ``[#f0052_2]_``.
+  - ``(3)`` (on ``Aristoteles``): Cites Aristotle *Metaphysics* I.1 with Greek quotation (note: the bat/owl simile is actually *Metaphysics* II.1, 993b9, which Klibansky notes in the right margin!); preserved verbatim as ``[#f0052_3]_``.
+  - ``(4)`` (on ``assumpsi``): Lists parallel passages on *docta ignorantia* in *De coniecturis* (continues onto folio 0053); preserved verbatim as ``[#f0052_4]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: ``cf. De ludo gl. II``, ``adeo / E T C. B.``.
+  - Left margin: ``α M temptanti``, ``cf. de D. P. Lum. cap. I``.
+  - Right margin: line numbers ``2``–``16``; next to Aristotle citation ``I 2 / 29``, and beside footnote ``(3)`` the exact Bekker reference ``993b`` (correcting Rotta's I.1 to *Metaph.* α 1, 993b!).
+  - Below apparatus and bottom margin: collation notes ``b) A / α : sibi``, ``c) A α : doctissimus``, ``d) α, T : se sciverit magis / A``, and ``nycticorax : De dato p. l. 193v``.
+- **Diagrams**: None.

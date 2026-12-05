@@ -1,0 +1,35 @@
+:folio: 0098
+:page: 50
+:book: I
+:section: liber_i/cap_21
+:language: la
+
+et circularium operationum et motuum super se et ad principium
+redeuntium, et consimilium omnium, quorum unitas
+in quadam circulari perpetuitate consistit\ [#f0098_1]_.
+
+Multa hic de perfectione unitatis ex hac figura circulari
+trahi possent, quae, cum facile per unumquemque iuxta praemissa
+possint, brevitatis causa transeo. Hoc tantum notandum
+esse admoneo, quomodo omnis theologia circularis et in circulo
+posita existit\ [#f0098_2]_, adeo etiam quod vocabula attributorum
+de se invicem verificentur circulariter, ut summa iustitia est
+summa veritas et summa veritas est summa iustitia et ita
+de omnibus; ex quo, si extendere inquisitionem volueris, tibi
+infnita theologicalia iam occulta manifestissima fieri poterunt.
+
+CAP. XXII. Quomodo Dei providentia contradictoria unit.
+-------------------------------------------------------
+
+Ad hoc autem, ut etiam experiamur, quomodo ad altam
+ducimur intelligentiam per praemissa, ad Dei providentiam
+inquisitionem applicemus. Et quoniam ex prioribus manifestum
+est Deum esse omnium complicationem\ [#f0098_a]_, etiam contradictoriorum,
+tunc nihil potest eius effugere providentiam; sive
+etiam fecerimus aliquid sive eius oppositum aut nihil, totum
+
+.. [#f0098_a] A: *complicationum*; B, C: *complicationem*.
+
+.. [#f0098_1] A proposito di questo moto circolare dai principii agli individui e da questi a quelli si veda quanto il Cusano ha scritto nei capi 5 e 7 del lib. II del *De coniecturis*.
+
+.. [#f0098_2] Questo motivo della teologia circolare, in rapporto con le sue giustificazioni d'ordine metafisico, è ripreso e svolto dal Cusano nel lib. II dell'*Idiota* (pp. 144-145) e nel *De visione Dei* (cap. 3, pp. 181-183). Nel *De ludo globi* poi egli allarga la nozione di circolare anche all'anima, trasportando tale nozione dal campo ontologico al campo gnoseologico; il che gli è permesso da quell'intimo rapporto tra ontologia e gnoseologia, che forma una delle più luminose novità di tutto il suo sistema (cfr.: *De ludo globi*, lib. I, pp. 215-216).

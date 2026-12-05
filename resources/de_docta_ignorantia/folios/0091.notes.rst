@@ -1,0 +1,31 @@
+Archival Notes — Folio 0091 (p. 43)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 43.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER I`` (centered) | ``43`` (top right).
+- **Section**: Liber I, Cap. XIX (continuing from fol. 0090 / p. 42; continues onto fol. 0092 / p. 44).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; faint paperclip shadow at top edge.
+- Mid-page hyphenations joined in transcription: ``infi-nitum``, ``ac-tualitas``, ``possi-bile``, ``vide-mus``, ``tri-niter``.
+- Line 19 shows a stray ink fleck after ``simplicissimam`` before ``lineam`` on line 20; omitted as non-punctuation.
+- Line 27 prints the Augustinian quotation ``Dum incipis numerare trinitatem, exis veritatem`` letterspaced (*Sperrdruck*) without printed quotation marks; preserved without injected quotation marks.
+- Footnote (1) preserves Rotta's grave accent in ``poichè``.
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26`` penciled in the left margin; ``L`` in right margin opposite line 3; ``18`` in right margin opposite line 23; ``100`` in left margin opposite line 24.
+- Line 1: ``potest`` crossed out with ``posset`` written above (matching witness A in apparatus ``a)``).
+- Lines 7–9: ``essentiam``, ``trinitas``, ``unitas``, and ``actualis existentia`` underlined in pencil.
+- Line 18: ``Kein Absatz`` written after ``attingibile est.`` (suppressing Rotta's paragraph break).
+- Lines 25–26: ``. Sed`` altered in pencil to ``, sed`` and ``; quare`` altered to ``. Quare``; ``Augustinus`` underlined.
+- Line 27: quotation marks ``“`` ... ``”`` added in pencil around the Augustinian dictum, with editorial instruction ``Nicht sperren`` below.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variant ``a)`` compares A (*posset*) with B, C (*potest*).
+- Commentary footnote (1) notes that Augustine never uses this exact dictum verbatim, citing *De Trinitate* generally and *De musica* I, cap. 12 as the closest parallel.

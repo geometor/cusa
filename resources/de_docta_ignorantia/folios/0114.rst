@@ -1,0 +1,50 @@
+:folio: 0114
+:page: 66
+:book: II
+:section: liber_ii/cap_01
+:language: la
+
+et posse non deveniri. Hinc in prioribus ostendimus praecisam
+aequalitatem soli Deo convenire; ex quo sequitur omnia dabilia
+praeter ipsum differre. Non potest igitur unus motus
+cum alio aequalis esse nec unus alteri mensura esse, cum
+mensura a mensurato necessario differat.
+
+Haec quidem, etsi ad infinita tibi deserviant, tamen si ad
+astronomiam te transfers, apprehendis calculatoriam artem
+praecisione carere, quoniam per solis motum omnium aliorum
+planetarum motum mensurari posse praesupponit. Coeli
+etiam\ [#f0114_a]_ dispositio, quoad qualemcunque locum sive quoad
+ortus et occasus signorum sive poli elevationem, ac quae
+circa hoc sunt, praecise scibilis non est. Et cum nulla duo loca
+in tempore et situ praecise concordent, manifestum est iudicia
+astrorum longe in sua particularitate a praecisione esse.
+
+Si consequenter hanc regulam mathematicae adaptas in
+geometricis figuris, aequalitatem actu impossibilem vides et
+nullam rem cum alia in figura praecise posse concordare
+nec in magnitudine. Et quamvis regulae verae sint in sua
+ratione datae figurae aequalem describendi\ [#f0114_b]_, in actu tamen
+aequalitas impossibilis est in quibuscunque\ [#f0114_c]_ diversis. Ex
+quo ascendis, quomodo veritas abstracta a materialibus ut in
+ratione aequalitatem videt, quam in rebus experiri per omnia
+impossibile est, quoniam ibi non est nisi cum defectu.
+
+Age: in musica ex regula praecisio non est. Nulla ergo
+res cum alia in pondere concordat neque longitudine neque
+spissitudine; neque est possibile proportiones harmonicas inter
+varias voces fistularum, campanarum, hominum et coeterorum
+instrumentorum praecise reperiri, quin praecisior dari
+possit; neque in diversis instrumentis idem gradus veritatis
+proportionis est, sicut nec in diversis hominibus; sed in omnibus
+secundum locum, tempus, complexionem et alia diversitas
+necessaria est. Praecisa itaque proportio in ratione sua
+videtur tantum; et non possumus in rebus sensibilibus dulcissimam
+harmoniam absque defectu reperire, quia ibi non est.
+Ascende hic quomodo praecisissima maxima harmonia est
+
+.. [#f0114_a] B, C: *enim*.
+
+.. [#f0114_b] A, B, C: *describere*.
+
+.. [#f0114_c] Manca il *quibuscunque* nell'ediz. A.

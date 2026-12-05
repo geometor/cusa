@@ -1,0 +1,15 @@
+Folio 0224 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``176`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered).
+- **Layout**: Two-column critical apparatus of ``T`` (Clm 18711; with one explicit comparison to ``E`` at ``51, 3``) for Rotta pp. 48–63 (Book I, chs. 21–26). Column 1 ends at ``56, 23``; Column 2 continues p. ``56,`` at line ``25`` through ``63, 13-14``.
+- **Diplomatic & Orthographic Notes**:
+
+  - ``53, 18`` prints ``— in ca T`` (compositor misprint for ``in ea``; preserved verbatim).
+  - ``59, 16`` prints the unvocalized Hebrew Tetragrammaton ``יהוה`` followed by ``ioth, he, uau, he T``.
+  - ``61, 22`` prints ``Tulium``; ``63, 10`` prints ``Hylarius Pictavensis``; ``59, 17`` prints ``Ieronimus`` and ``Rabi``.
+  - Siglum ``T`` is set in small capitals throughout (``E`` in ``51, 3`` is italic inside Dorn's italic parenthetical).
+
+- **Klibansky Marginalia**: Pencil marks by Raymond Klibansky: underline under ``quomodo]`` and ``? ?`` at ``50, 7``; ``?`` at ``51, 16``, ``54, 4``–``7`` (``? ?``), and ``63, 2``; bottom-margin index list ``50, 7. / 19 / 51, 3 / 16`` and ``54, 4 / 7 / 62, 9. / 63, 2.`` (with very faint digits underneath).
+- **Print Condition**: Clean impression; transparent page-holder clips at top and bottom.

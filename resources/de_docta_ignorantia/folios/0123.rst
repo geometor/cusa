@@ -1,0 +1,29 @@
+:folio: 0123
+:page: 75
+:book: II
+:section: liber_ii/cap_03
+:language: la
+
+Hoc quidem dicitur unitas, quae omnia unit, et non solum
+ut unitas numeri complicatio est, est maxima, sed quia
+omnium; Et sicut in numero explicante unitatem non reperitur
+nisi unitas, ita in omnibus, quae sunt, non nisi maximum
+reperitur. Ipsa quidem unitas punctus dicitur respectu quantitatis
+ipsam unitatem explicantis, quando nihil in quantitate
+reperitur nisi punctus. Sicut ubique in linea est punctus, ubicunque
+diviseris, ita in superficie et corpore. Nec est plus quam
+unus punctus, qui non est aliud quam ipsa unitas infinita,
+quoniam ipsa punctus, qui est terminus, perfectio et totalitas
+lineae et quantitatis ipsam complicans; cuius prima explicatio
+linea est, in qua non reperitur nisi punctus. Ita quidem quies
+est unitas motum complicans, qui est quies seriatim ordinata,
+si subtiliter advertis. Motus igitur est explicatio quietis. Ita
+nunc sive praesentia complicat tempus, praeteritum fuit
+praesens, futurum erit praesens; nihil ergo reperitur in tempore,
+nisi praesentia ordinata. Praeteritum igitur et futurum
+est explicatio praesentis, praesens est omnium praesentium
+temporum complicatio et praesentia tempora illius seriatim
+sunt explicatio et non reperitur in ipsis nisi praesens. Una
+est ergo praesentia omnium temporum complicatio; et illa
+
+.. [f0122_2_cont] *(cont. from p. 74, n. 2)* possit id quod est, scilicet ut est anima, in se notionaliter omnia complicans. In unitate igitur, quae Deus est, omnia ut et cognosci possunt complicantur, cum idem sit in Deo unitas et entitas. Ideo ibi esse at cognosci similiter idem sunt. Unitas autem, quae est anima rationalis, non est idem cum ipsa entitate, quae est essendi forma, per quam habet et ipsa anima, quod est. Sed bene convertitur unitas animae cum sua propria entitate, licet non cum absoluta entitate, quia nec unitas animae est absoluta, sed est ipsius animae propria, sicut et sua entitas. Unde anima rationalis est vis complicativa omnium notionalium complicationum. Complicat enim complicationem multitudinis e complicationem magnitudinis, scilicet unius et puncti, nam sine illis, scilicet multitudinis et magnitudinis, nulla sit discretio. Complicat complicationem motuum, quae complicatio quies dicitur, nihil enim in motu, nisi quies videtur, complicat enim complicationem temporis, quae nunc seu praesentia dicitur. Et ita de omnibus complicationibus dicendum, quod anima rationalis est simplicitas omnium complicationum notionalium ».

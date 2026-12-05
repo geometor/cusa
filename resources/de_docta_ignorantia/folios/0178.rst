@@ -1,0 +1,48 @@
+:folio: 0178
+:page: 130
+:book: III
+:section: liber_iii/cap_03
+:title: Liber III, Cap. III
+:language: la
+
+per medium eiusdem redirent tanquam per principium emanationis
+et per finem reductionis. Deus autem, ut est aequalitas
+essendi omnia, creator est universi, cum ipsum sit ad
+ipsum creatum. Aequalitas igitur summa atque maxima essendi
+omnia absolute illa est, cui ipsa humanitatis natura
+uniretur, ut ipse Deus per assumptam humanitatem ita esset
+omnia contracta in ipsa humanitate, quemadmodum est
+aequalis essendi omnia absolute. Homo igitur ille [#f0178_1]_ cum in
+ipsa maxima aequalitate essendi per unionem subsisteret,
+filius Dei esset [#f0178_2]_, sicut Verbum, in quo omnia facta sunt,
+aut ipsa essendi aequalitas, quae Dei filius nominatur secundum
+ostensa in prioribus; nec tamen desineret esse filius
+hominis, sicut nec desineret esse homo, prout infra dicetur.
+Et quoniam Deo optimo atque perfectissimo non repugnant
+ista, quae absque sui variatione, diminutione aut minoratione
+per ipsum fieri possunt, sed potius immensae bonitati conveniunt,
+ut optime atque perfectissime congruo ordine universa
+ab ipso et ad ipsum creata sint [#f0178_3]_, tunc, cum semota
+hac via omnia perfectiora esse non possent [#f0178_4]_, nemo nisi aut
+Deum aut ipsum optimum negans ab illis rationabiliter poterit
+dissentire. Relegata est enim procul omnis invidia ab
+eo, qui summe bonus est, et cuius [#f0178_5]_ operatio defectuosa esse
+nequit, sed sicut ipse est maximus, ita et opus eius, quanto
+hoc possibilius est, ad maximum accedit. Potentia autem maxima
+non est terminata nisi in seipsa, quoniam nihil extra
+ipsam est, et ipsa est infinita. In nulla igitur creatura terminatur,
+quin data quacunque ipsa infinita potentia possit
+creare meliorem ac perfectiorem. Sed si homo elevatur ad
+unitatem ipsius potentiae, ut non sit homo in se subsistens
+creatura, sed in unitate cum infinita potentia, non est illa [#f0178_6]_
+potentia in creatura, sed in se ipsa terminata. Haec autem
+est perfectissima operatio maximae Dei potentiae infinitae
+et interminabilis, in qua deficere nequit, alioquin neque
+creator esset neque creatura. Quomodo enim creatura esset
+
+.. [#f0178_1] *a)* A: *iste*; B, C: *ille*.
+.. [#f0178_2] *b)* A: *foret*; B, C: *esset*.
+.. [#f0178_3] *c)* A, B: *sint*; C: *sunt*.
+.. [#f0178_4] *d)* B: *tunc cum semota hac via omnia perfectiora esse possent*; B, C: *tunc semota hac via omnia perfectiora esse possent*.
+.. [#f0178_5] *e)* A, B, C: *est cuius*.
+.. [#f0178_6] *f)* A: *ipsa*; B, C: *illa*.

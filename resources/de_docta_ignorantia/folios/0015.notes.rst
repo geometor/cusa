@@ -1,0 +1,13 @@
+Folio 0015 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XI``; running header ``PREFAZIONE``.
+- **Continuity**: Continues the final sentence of folio 0014 (``...opera di uno / degli scolari...``). Footnote (2) breaks at the semicolon (``...questioni di diritto;``) and continues at the top of the footnote area on folio 0016.
+- **Typography**: ``FIORENTINO`` in footnote (1) is set in small capitals. Rotta's 1913 orthography (``perchè``) is preserved verbatim.
+- **Marginalia**: Extensive chronological corrections in pencil by Raymond Klibansky in the outer right margin:
+  - Beside ``la venuta del Cusano in Italia, avvenuta l'8 agosto di quell'anno`` (with ``la venuta del Cusano in`` underlined): ``!! Falsch`` (underlined).
+  - Beside ``Fra il 1453-54 cade il De visione Dei``: faint underline under ``il 1453-54``.
+  - Beside ``Del 1454 è il De beryllo``: vertical stroke and ``1458`` (double-underlined).
+  - Beside ``Poco dopo il Nostro scrisse il De possest``: ``1460``.
+  - Beside ``che fu anche segretario della Biblioteca apostolica``: faint exclamation mark ``!``.

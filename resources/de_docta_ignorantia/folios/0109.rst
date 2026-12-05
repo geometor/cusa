@@ -1,0 +1,47 @@
+:folio: 0109
+:page: 61
+:book: I
+:section: liber_i/cap_25
+:language: la
+
+Deum secundum respectum ad creaturas varie nominasse,
+quae quidem omnia nomina unius ineffabilis nominis complicationem
+sunt explicantia et secundum quod nomen proprium
+est infinitum, ita infinita nomina talia particularium
+perfectionum complicat.
+
+Quare et explicantia possunt\ [#f0109_a]_ esse multa et numquam
+tot et tanta, quin possent esse plura, quorum quodlibet se habet
+ad proprium et ineffabile, ut finitum ad infinitum. Deridebant
+veteres pagani Iudeos, qui Deum unum infinitum, quem ignorabant,
+adorabant\ [#f0109_b]_, quem tamen ipsi in explicationibus venerabantur,
+ipsum scilicet ibi venerantes, ubi divina sua opera
+conspiciebant. Et ista inter omnes homines differentia tunc
+fuit ut omnes Deum unum maximum, quo maius esse non
+posset, crederent, quem alii, ut Iudaei et Sissennii\ [#f0109_1]_ in sua
+simplicissima unitate, ut est rerum omnium complicatio, colebant;
+alii vero in his colebant, ubi explicationem divinitatis
+reperiebant, recipiendo notum sensibiliter pro manuductione
+ad causam et principium. Et in hac ultima via seducti sunt simplices
+populares, qui non sunt usi explicatione ut imagine, sed
+ut veritate, ex qua re idolatria introducta est in vulgus, sapientibus
+ut plurimum de unitate Dei recte credentibus, uti
+haec nota cuique esse possunt, qui Tullium de deorum natura,\ [#f0109_2]_
+philosophos veteres diligenter perspexerit.
+
+Non negamus tamen quosdam ex paganis non intellexisse
+Deum, cum sit entitas rerum, aliter quam per abstractionem
+extra res esse, sicut materia prima extra res non nisi per
+abstrahentem intellectum existit, et hi tales Deum in creaturis
+adorarunt, qui etiam idolatriam astruebant. Quidam etiam
+Deum devocabilem putarunt, quorum quidam in angelis eum
+devocabant, ut Sissennii; Gentiles vero devocabant eum in
+arboribus, qualia de arbore solis et lunae leguntur; et quidam
+
+.. [#f0109_a] A: *possent*; B, C: *possunt*.
+
+.. [#f0109_b] A: *adorarunt*; B, C: *adorabant*.
+
+.. [#f0109_1] Sui Sissennii vedi sopra p. 14, n. 1.
+
+.. [#f0109_2] Il Cusano si riferisce specialmente al lib. II del *De natura deorum*, dove Cicerone espone le dottrine teologiche degli Stoici.

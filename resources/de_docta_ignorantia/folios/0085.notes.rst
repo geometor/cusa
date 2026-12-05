@@ -1,0 +1,19 @@
+Folio 0085 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 37 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_17`` — *CAP. XVII. Ex eodem profundissimae doctrinae.* (continues from folio 0084; breaks mid-sentence onto folio 0086; footnote ``(3)`` continues onto folio 0086).
+- **Running Header**: ``LIBER I`` (center) / ``37`` (right).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``relin-quitur``, ``maxi-mum``.
+- **Diplomatic Preservation**: Stray ``in`` printed in ``Quare recte ait in Aristoteles in Metaphysicis`` (line 5, deleted in pencil by Klibansky) preserved verbatim.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``hoc``): *A: haec; B, C: hoc.*
+- **Rotta Italian Commentary Footnotes**:
+  - ``(1)`` (on ``ratio``): Quotes Aristotle *Metaphysics* (cited as IX, 1052b15–20, i.e., Book X/Iota) in polytonic Greek; preserved verbatim as ``[#f0085_1]_``.
+  - ``(2)`` (on ``incorruptibilem``): Cites Pseudo-Dionysius *De divinis nominibus* cap. 13, § 3; preserved verbatim as ``[#f0085_2]_``.
+  - ``(3)`` (on ``dixit``): Discusses Plato's *Phaedo* and Calcidius *In Timaeum Platonis* cap. 301 sqq. (continues onto folio 0086); preserved verbatim as ``[#f0085_3]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: even line numbers ``2``–``12``.
+  - Inline pencil edits: deletes ``enim`` (line 2) and stray ``in`` (line 5), underlines ``ratione``, ``ratio lineae finitae``, ``Aristoteles``, and adds parentheses around ``quae est Deus benedictus``.
+- **Diagrams**: None.

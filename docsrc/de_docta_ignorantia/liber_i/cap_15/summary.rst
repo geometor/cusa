@@ -4,7 +4,10 @@
 :title: That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding — Summary
 :canonical_id: DI I.15
 :original_id: DI I.15
-:folio: DI I.15 (1440)
+:excerpt: Sweeps an infinite radius to prove that the infinite triangle's arc-chord is simultaneously the complete circumference of the maximal circle and, by revolution, the infinite sphere.
+:folio: 0079
+:folios: 0079, 0080
+:page: 31
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 
 .. _cap_15-summary:
@@ -28,4 +31,3 @@ II. Interactive Diagram Guide (`cusa_mobius_inversion.svg`)
 -----------------------------------------------------------
 
 - Conformal inversion in unit circle centered at pole :g:`S` maps the unbounded tangent pencil to finite rational circles centered at :g:`M1`, :g:`M2`, :g:`M4` converging to the inverted horizon circle centered at :g:`Minf`.
-

@@ -1,0 +1,32 @@
+ERRATA-CORRIGE
+==============
+
+.. list-table::
+   :widths: 30 70
+
+   * - p\. 22 l. 15
+     - intellectcus — intellectus
+   * - » 31 » 27
+     - maximu creari, meuius — maximum creari cuius
+   * - » 33 » 8
+     - Barptolemaeum — Bartholemaeum
+   * - » 38 » 13
+     - partecipetur — participetur
+   * - » » » 25
+     - linae — lineae
+   * - » 67 » 13
+     - convenirem — convenire
+   * - » 70 » »
+     - esset — est
+   * - » 76 » 25
+     - sine — sive
+   * - » 107 » 31
+     - estendit — extendit
+   * - » 109 » 24
+     - ite — ita
+   * - » 122 » 14
+     - menomari — minonari
+   * - » 124 » 29
+     - individua — individuo
+   * - » 139 » 15
+     - quaproter — quapropter.

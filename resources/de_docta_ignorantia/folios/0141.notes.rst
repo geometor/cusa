@@ -1,0 +1,14 @@
+Archival Notes — Folio 0141 (p. 93)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``93`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. VIII (*De possibilitate sive materia universi*). Continues from p. 92 (``quam`` / ``stirpem``) and runs over to p. 94 (``interminata``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed Greek ``ὕλην`` (line 8) and ``ὕλη`` (footnote 1), trailing em-dash at end of paragraph 2 (line 12), and Rotta's printed form ``Ermete Trimegisto`` in footnote ``(1)``.
+- **Rotta Apparatus & Commentary**: Four textual apparatus notes (``a``–``d``) and one commentary footnote ``(1)`` referencing Hermes Trismegistus lib. X on *hyle*.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``von Scharpff mit Homer übersetzt (p. 52¹)`` (noting Scharpff's mistranslation of *Hermes* as *Homer*!).
+  - Left margin: pencil line numbering (2–30).
+  - Right margin: ``cf. Macrob. ...`` (faint, beside line 10); angle mark ``L`` beside line 27.
+  - Interlinear/text pencil markings: circles ``a`` above ``stirpem``; writes ``bilitate`` above ``motu`` (line 4); writes ``yle`` above ``ὕλην`` (line 8); marks ``in`` over ``ex`` (line 20); underlines ``Hermes``, ``Stoici``, ``Peripatetici``, ``materiam formarum``.
+- **Diagrams**: None.

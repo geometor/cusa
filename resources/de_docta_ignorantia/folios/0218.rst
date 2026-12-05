@@ -1,0 +1,23 @@
+gante diversa, il *Laudatorium doctae ignorantiae per quondam monachum in Tegernsee*. Chi sia questo *quidam monachus* di Tegernsee, ce lo dice un monaco, che non aveva gran familiarità con la calligrafia e la grammatica, e che scarabocchiò nel margine: « patrem Bernhardus de Bägingen, priorem nostrum ». Al *De docta ignorantia* segue subito, non considerando alcune note non dovute al Cusano (fol. 71\ :sup:`v` e 72\ :sup:`r`) l'*Apologia doctae ignorantiae discipuli ad discipulum* (fol. 73\ :sup:`r` - 88\ :sup:`v`).
+
+Per gli altri scritti compresi nella raccolta cfr. *Catal. cod. lat. Bibl. Reg. Monac.*, II, 3, pp. 200-201 n. 18711.
+
+Il testo del cod. lat. Mon. 14213 è trascritto dal ms. 18711. Già nel raffronto dei primi capitoli mi colpì la frequente coincidenza delle varianti dei due mss. Uno studio più esatto diede per risultato, che i due testi non erano soltanto affini tra loro, ma che l'uno, quello del clm. 14213, è derivato direttamente dall'altro, cioè dal clm. 18711 proveniente dal convento di Tegernsee, con cui il Cusano fu, come s'è detto, in istretti rapporti.
+
+Ciò è provato dai seguenti fatti:
+
+1. Tutte le varianti di T (= Tegernseensis, clm. 18711) si trovano anche in E (= Emmeramensis, clm. 14213).
+
+2. Dove E si allontana da T, si ha, quando non si tratta di trasposizioni senza significato, di un errore di lettura o di scrittura chi scrisse E. P. e.:
+
+   - **Pag. 6, lin. 25** E scioglie erroneamente un'abbreviazione di T in *super* invece che in *semper*.
+   - **» 7, » 24** In E, per non aver veduto un segno d'abbreviazione, spunta un *sic* invece di *sicut*.
+   - **» 10, » 26** T esattamente: *numero*, E: *uno*.
+   - **» 18, » 28** T esattamente: *mavis*, E: *maius*.
+
+   In E si hanno pure omissioni per identità di desinenza, come 9, 24 *non magis non esse* — 9, 25 *concipitur non esse*, o 20, 25: *ita quod illa*; così l'omissione 9, 6 *cum sit* — 9, 7 *non potest* è nata da ciò, che nel modello T due righe consecutive cominciano con la stessa parola *minus*.
+
+3. Correzioni di T sono state tenute in conto dallo scrittore di E, e note marginali di T sono passate nel testo di E, P. e.:
+
+   - **Pag. 4, lin. 1** in T sopra *corporalibus* è aggiunto d'altra mano *bi* ed E mette *corporabilibus*;
+   - **» 9, » 15** lo scrittore di T aveva omesso *quantitas*; altri ha avvertito la lacuna, e aggiunto in margine: *quantitas s. maximitas*; E poi mise nel testo *quantitas scilicet maximitas*.

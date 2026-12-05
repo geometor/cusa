@@ -1,0 +1,8 @@
+Folio 0046 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XLII``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Continues the final sentence of folio 0045 (``...riportiamo solo questo, / che è forse...``); final sentence (``...od insostenibili``) continues onto folio 0047.
+- **Typography & Textual notes**: Extraneous hyphen in ``questo-errore`` (line 5) and grave accent in ``dèfectueux`` (line 28) are preserved diplomatically as printed.
+- **Marginalia**: None (only a tiny stray ink/pencil fleck over the comma after ``1502,``).

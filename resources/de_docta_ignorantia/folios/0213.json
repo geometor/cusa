@@ -1,0 +1,24 @@
+{
+  "folio": "0213",
+  "printed_page": 165,
+  "page_printed": true,
+  "running_header": "LIBER III",
+  "book": "III",
+  "section": "liber_iii/cap_12",
+  "sections_present": [
+    "liber_iii/cap_12"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0213_1",
+      "marker": "(1)",
+      "text": "Cfr. GIOV., IVII, 22, 23."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

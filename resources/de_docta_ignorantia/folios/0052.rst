@@ -1,0 +1,48 @@
+:folio: 0052
+:page: 4
+:book: I
+:section: liber_i/cap_01
+:title: CAP. I. Quomodo scire est ignorare.
+:language: la
+
+combinationum in rebus corporalibus ac adaptatio congrua noti ad ignotum
+humanam rationem supergreditur, ita ut Socrati visum sit se nihil scire,
+nisi quod ignoraret, sapientissimo Salomone asserente cunctas res
+difficiles et sermone inexplicabiles\ [#f0052_1]_. Et alius quidam
+divini spiritus vir\ [#f0052_2]_ ait absconditam esse sapientiam et locum
+intelligentiae ab oculis omnium viventium. Si igitur ita est, ut etiam
+profundissimus Aristoteles\ [#f0052_3]_ in prima philosophia affirmat,
+in natura manifestissimis talem nobis difficultatem accidere, ut
+nycticoraci solem videre attentanti, profecto cum appetitus in nobis
+frustra non sit, desideramus scire nos ignorare. Hoc si ad plenum
+assequi poterimus, doctam ignorantiam assequemur. Nihil enim homini,
+etiam studiosissimo, in doctrina perfectius adveniet quam in ipsa
+ignorantia, quae ipsi propria est, doctissimum reperiri, et tanto quis
+doctior erit quanto se magis sciverit ignorantem. In quem finem de ipsa
+docta ignorantia pauca quaedam scribendi labores assumpsi\ [#f0052_4]_.
+
+.. [#f0052_1] Cfr. il versetto dell'*Ecclesiaste* I, 8: « Cunctae res
+   difficiles; non potest eas homo explicare sermone ».
+
+.. [#f0052_2] Molto probabilmente qui il Cusano vuol alludere ad Ermete
+   Trimegisto, ch'egli cita parecchie volte nelle sue opere, per nulla
+   dubitando dell'autorità sua. Ciò noi crediamo non solo perchè quello
+   della *sapientia abscondita* è un motivo che ricorre spesso nelle
+   opere del presunto Trimegisto, ma anche perchè è proprio in un passo
+   di queste, pubblicate da Francesco Patrizio, che ricorre
+   l'espressione: *homines divini spiritus* (cfr.: HERMETIS TRIMEGISTI,
+   *libelli XX et fragmenta eius discipuli, lib. III a Franc. Patritio
+   emendati*, Ferrariae, MDXCI, p. 14 bis).
+
+.. [#f0052_3] Probabilmente qui il Cusano si riferisce al cap. 1 del
+   lib. I della *Metaf.* di Aristotele, dove questi riconosce
+   difficilissimo (χαλεπώτατα ταῦτα γνωρίζειν τοῖς ἀνθρώποις, τὰ μάλιστα
+   καθόλου) l'acquisto della sapienza; e dove più avanti riporta
+   l'opinione di coloro che il possesso della filosofia credono degno
+   degli Dei e non degli uomini, pur non condividendo egli tale opinione.
+
+.. [#f0052_4] Spesse volte il Cusano, anche nelle altre sue opere,
+   ritorna sulla sua nozione della *docta ignorantia*; tra i moltissimi
+   passi, che potremmo citare, i più significativi ci sembrano quelli
+   che si possono leggere nel *De coniecturis*, I, 7, p. 79; I, 12, 13,
+   p. 87; II, 1, p. 92; II, 16, p. 114;

@@ -1,0 +1,15 @@
+Folio 0211 Notes (p. 163)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``163`` (top right); running header ``LIBER III`` (centered). Continues *Liber III, Cap. XII* from folio ``0210`` and continues to folio ``0212`` (body paragraph ends cleanly on this folio; footnote ``(1)`` continues onto folio ``0212``).
+- **Print Condition**: Clean, crisp recto.
+- **Editorial / Orthographic Notes**:
+  - Notable Rotta 1913 readings preserved diplomatically: ``nunquam`` (lines 7, 13, 18), ``magni`` (lines 12–13, for ``maximi``), ``quae satiandi`` (line 17, misprint for ``quod satiando``), ``desiderio ferre.`` (line 22, for ``ferri``), ``intellectuabiliter`` (line 29), and ``appraehendit`` (line 30).
+  - Rotta's explanatory footnote ``(1)`` quoting *De filiatione Dei* (pp. 123–126) begins at the bottom of this folio and continues verbatim on folio ``0212`` (p. 164).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``30`` in left margin.
+  - Underlines ``vitam et gaudium`` (line 2); strikes ``et semper`` with right-margin ``V et semper / nunquam / potaverunt`` (line 6); paragraph bracket ``[`` before ``Benedic-`` (line 7); emends ``magni`` -> ``maximi`` (line 13), ``ex`` -> ``de`` (line 16), ``esset, quae satiandi`` -> ``foret, quod satiando`` with ``!`` in right margin (line 17), ``ferre`` -> ``ferri`` and right-margin ``V est`` after ``Haec`` (line 22), ``convertitur`` -> ``convertatur`` (line 24); ``!`` beside ``intellectuabiliter`` (line 29); strikes ``a`` in ``appraehendit`` (line 30); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``(1)`` on ``appraehendit`` (line 30): Italian note quoting *De filiatione Dei* (p. 123); continues on p. 164 (folio ``0212``).
+- **Diagrams**: None.

@@ -1,0 +1,19 @@
+Folio 0051 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 3 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_01`` — *CAP. I. Quomodo scire est ignorare.* (continues sentence from folio 0050; breaks mid-sentence onto folio 0052).
+- **Running Header**: ``LIBER I`` (center) / ``3`` (right).
+- **Print Condition**: Clean 1913 letterpress with light pencil annotations.
+- **Line-Break Hyphenations Joined**: ``exo-ritur``, ``dif-ficilius``, ``propor-tionem``, ``pos-sunt``, ``nume-rorum``.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``quod``): *A, B, C: quid.*
+- **Rotta Italian Commentary Footnotes**:
+  - ``(1)`` (on ``est``): Cites *De visione Dei* cap. XXIII p. 204 (*finiti ad infinitum nulla est proportio*) and quotes *De possest* p. 258; preserved verbatim as ``[#f0051_1]_``.
+  - ``(2)`` (on ``differre``): Cross-references *proporzione* across *De docta ignorantia*, *De coniecturis* II.4, and *Idiota de mente* III.4; preserved verbatim as ``[#f0051_2]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: even line numbers ``2``–``14``; emphatic ``Falsch!`` opposite apparatus note ``a)``.
+  - Below apparatus: collation note ``M · α : qd  qd  C : qd  A : qd`` refuting Rotta's claim that A, B, C read ``quid``.
+  - Right margin: vertical pencil bar beside lines 9–11 (``Non est igitur numerus...``).
+  - Inline pencil marks: box/bracket around ``Uti``, slash after ``existit;``, underline beneath ``ut`` in ``infinitum ut infinitum``, line through ``Non``.
+- **Diagrams**: None.

@@ -1,0 +1,11 @@
+Folio 0029 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXV``; running header ``PREFAZIONE``.
+- **Continuity**: Final sentence (``A tale``) continues onto folio 0030 (``accademia...``).
+- **Typography**: Chapter numerals ``III``, ``V`` and author names ``LUCAS PACIOLUS``, ``GESSNER`` in footnotes are set in small capitals.
+- **Marginalia**: Handwritten pencil marks by Raymond Klibansky:
+  - Line 1: underline beneath ``cardinale di Aleria`` (repeating his objection from p. XXIV that Giovanni Andrea de' Bussi was bishop, not cardinal).
+  - Lines 17–18: underline beneath ``il 9 febbraio 1498`` with ``!!`` in the right margin.
+  - Footnotes (2) and (3): two sets of double vertical pencil strokes ``||`` in the right margin beside Luigi Marliani's *De fortuna* and Gabriele Pirovano's *Astronomiae defensio*.

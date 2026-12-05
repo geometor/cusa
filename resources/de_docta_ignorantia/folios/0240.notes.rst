@@ -1,0 +1,49 @@
+Folio 0240 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Unnumbered verso of the *Errata-Corrige* leaf (structurally p. ``[192]``). Classified as ``backmatter`` / ``flyleaf_notes`` (``skip: true``).
+- **Content**: No printed text. Filled from top to bottom with four horizontally ruled sections of handwritten pencil notes by Raymond Klibansky recording four Wolfenbüttel (*Herzog August Bibliothek*) Helmstedt codices containing writings and documents of Nicholas of Cusa:
+
+  1. **Cod. guelferbyt. Helmst. 367 (402), XV saec.** (with ``Flacius`` noted at lower left):
+
+     .. code-block:: text
+
+        Cod. guelferbyt. Helmst. 367 (402)        XV sc.
+            fol. 18-26v  Tractat. Nicolai de Cusa contra
+                defensores scismatis Basilee facti
+                Frankvorde 1442, Iun 1441 [?].
+        Flacius
+
+  2. **Cod. guelferbyt. Helmst. 630b (680), saec. XV** (*Idiota de sapientia*):
+
+     .. code-block:: text
+
+        Cod. guelferbyt. Helmst. 630b (680)    sc. XV
+            fol. 212-219v
+            Nicolai de Cusa (Cusani) Ydeota de
+        sapientia. Schlussschrift: Explicit Ydeota
+        de sapientia Dominus Nicolaus de Cusa
+        cardinalis et legatus a latere per totam Alma-
+        niam composuit.
+
+  3. **Cod. guelferbyt. Helmst. 797 (893), 1449 [or 1444]** (*De concordantia catholica* excerpts & Basel Council *protestatio*):
+
+     .. code-block:: text
+
+        Cod. guelferbyt. Helmst. 797 (893)        1449 [?]
+            fol. 53v-55v  Articuli excerpti de tractatu
+            Katholice concordancie Nycolai Cusa.
+            fol. 135-136. N. de Cusa protestacio
+            für Basler Konzil wichtig!
+
+  4. **Cod. guelferbyt. Helmst. 382 (417)** (Mainz provincial statutes confirmation):
+
+     .. code-block:: text
+
+        Cod. guelferbyt. Helmst. 382 (417)
+            fol. 234-40  Littera confirmacionis statutorum
+        provincialium provincie Maguntin. per reverend.
+        p. dom. Nicolaum card. et legat. facte.
+
+- **Physical Condition**: Toned paper with a small dark inkblot near the bottom center; sewing visible along right inner gutter; transparent page-holder clips at top and bottom.

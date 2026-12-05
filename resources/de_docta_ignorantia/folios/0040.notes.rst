@@ -1,0 +1,8 @@
+Folio 0040 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXXVI``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Continues the 1565 Basel preface quotation from folio 0039 (``...principibus / praescripsit...``); final sentence (``...in Norimberga nel``) continues onto folio 0041.
+- **Typography**: ``Heinric Petrus`` (two words, versus ``Heinricpetrus`` on p. XXXIV) preserved verbatim.
+- **Marginalia**: Faint vertical pencil stroke by Raymond Klibansky in the outer left margin beside the mention of *Cribratio Alchorani* (1543) and *De circuli quadratura* with Regiomontanus.

@@ -1,0 +1,25 @@
+{
+  "folio": "0205",
+  "printed_page": 157,
+  "page_printed": true,
+  "running_header": "LIBER III",
+  "book": "III",
+  "section": "liber_iii/cap_11",
+  "sections_present": [
+    "liber_iii/cap_11"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0204_3_cont",
+      "marker": "(1) cont.",
+      "continuation_of": "f0204_3",
+      "text": "del creatore del mondo, o cosmografo assoluto, che è in imagine veritas, et in signo signatus. Chi perciò aspira a una concezione filosofica del tutto, non deve fermarsi allo studio dei segni, perchè, dice esplicitamente il Cusano nel De filiatione Dei (p. 121): «Qui in signis potius delectatur, ad magisterium philosophiae non pertinget, quia sensibilia sunt tantum aenigmatica signa veri»."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

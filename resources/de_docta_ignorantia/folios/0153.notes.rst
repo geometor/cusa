@@ -1,0 +1,13 @@
+Archival Notes — Folio 0153 (p. 105)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``105`` (recto); running header ``LIBER II``; no quire signature.
+- **Section Transition**: Concludes Liber II, Cap. X (lines 1–21) and opens Liber II, Cap. XI (*Correlaria de motu*). Text runs over to p. 106 (``et nihil universorum esse, quod``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed heading spelling ``Correlaria`` (for *Corollaria*) and Rotta's spelling ``SCHIAPPARELLI`` in footnote ``(1)``.
+- **Rotta Apparatus & Commentary**: Three textual apparatus notes (``a``, ``b``, ``c``) and the opening of a long cosmographical commentary footnote ``(1)`` (continuing across p. 106).
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: double vertical bar ``||`` beside lines 12–16.
+  - Right margin: pencil line numbering (2–26), insertions ``in`` (line 5) and ``motus`` (line 8), manuscript reference ``cf. Cod. Q 51 Wimar. fol. 81v`` beside ``CAP. XI``.
+  - Below apparatus ``a)``: ``Lüge!`` with arrow pointing to ``A: sit; B, C: sint.``.
+- **Diagrams**: None.

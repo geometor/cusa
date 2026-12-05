@@ -1,0 +1,12 @@
+Archival Notes — Folio 0131 (p. 83)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``83`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. V (*Quodlibet in quolibet*). Continues from p. 82 and runs over to p. 84 (``In``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved Rotta's printed spelling ``compraehenduntur`` (line 14) and ``perchè`` in apparatus note ``c)``.
+- **Rotta Apparatus & Commentary**: Four textual apparatus notes (``a``, ``b``, ``c``, ``d``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Right margin: pencil line numbering (2–30) and double vertical bars ``||`` beside lines 8–12 (``cum universum ... in Deo``).
+  - Interlinear/text pencil markings: underlines on ``Actus autem est perfectio et finis potentiae``, ``Deum, qui est in universo, esse in quolibet...``, heavy strikethroughs on ``est`` and ``ut autem est linea, triangulus, circulus, sphaera, est linea finita d).`` linked to bottom-margin pencil note ``etc. — est id quod est ...`` and ``falsch!`` referring to Rotta's textual reading in apparatus ``d)``.
+- **Diagrams**: None.

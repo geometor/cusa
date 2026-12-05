@@ -1,0 +1,45 @@
+:folio: 0170
+:page: 122
+:book: III
+:section: liber_iii/cap_01
+:title: Liber III, Cap. I
+:language: la
+
+in proprio numero, pondere et mensura subsistat. Quapropter
+universa ab invicem gradibus distinguuntur, ut nullum
+cum alio coincidat. Nullum igitur contractum gradum contractionis
+alterius praecise partecipare potest, ita ut necessario
+quodlibet excedat aut excedatur a quocunque alio. Consistunt
+igitur inter maximum et minimum omnia contracta, ut quocunque
+dato possit dari maior et minor contractionis gradus,
+absque hoc quod hic processus fiat in infinitum actu, quia
+infinitas graduum est impossibilis, cum non sit aliud dicere
+infinitos gradus esse actu quam nullum esse, ut de numero
+in primo diximus. Non potest igitur ascensus vel descensus
+in contractis esse ad maximum vel minimum absolute. Hinc
+sicut divina natura, quae est absolute maxima, non potest
+menomari, ut transeat in finitam [#f0170_1]_ et contractam, ita nec
+contracta potest in contractione minui, ut fiat penitus absoluta.
+
+Omne igitur contractum, cum possit esse minus et magis
+contractum, terminum non attingit neque universi, neque
+generis, neque speciei. Nam universi prima generalis contractio
+per generum pluralitatem est, quae gradualiter differre
+necesse est. Non autem subsistunt genera, nisi contracta in
+speciebus, neque species nisi in individuis, quae solum actu
+existunt. Sicut igitur non est dabile secundum naturam contractorum
+individuum, nisi infra terminum suae speciei, sic
+etiam omne individuum terminum generis et universi attingere
+nequit. Inter plura etenim eiusdem speciei individua
+diversitatem graduum perfectionis cadere necesse est. Quare
+nullum secundum datam speciem erit maxime perfectum,
+quo perfectius dari non possit; neque etiam adeo imperfectum
+est dabile, quod imperfectius dabile non sit. Terminum igitur
+speciei nullum attingit.
+
+Non est igitur nisi unus terminus aut specierum aut
+generum aut universi, qui est centrum, circumferentia atque
+connexio omnium; et universum non evacuat ipsam infinitam
+absolute maximam Dei potentiam, ut sit simpliciter maximum
+
+.. [#f0170_1] *a)* A, B: *in finitam*; C: *infinitam*.

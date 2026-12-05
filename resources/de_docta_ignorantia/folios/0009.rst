@@ -1,0 +1,8 @@
+:folio: 0009
+:section: frontmatter
+:role: frontmatter
+:language: it
+
+| A
+|
+| BENEDETTO CROCE

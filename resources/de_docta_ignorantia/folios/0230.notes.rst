@@ -1,0 +1,15 @@
+Folio 0230 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``182`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered).
+- **Layout**: Two-column critical apparatus of ``T`` (Clm 18711, with two printed occurrences of ``E``) for Rotta pp. 128 (cont.)–137 (Book III, chs. 3–6). Column 1 opens with lines ``11``–``22`` continuing p. ``128,`` from folio ``0229`` and ends at ``133, 7``; Column 2 continues p. ``133,`` at line ``19`` through ``137, 27``.
+- **Diplomatic & Orthographic Notes**:
+
+  - ``132`` is printed without a trailing comma (``132 3-4 perhibentes T``); preserved verbatim.
+  - ``131, 10`` prints ``In E è dubbio se si debba leggere sic o sit`` and ``134, 10`` prints ``hominibus + possibiliter E`` (likely compositor slips for ``T``, or isolated cross-checks against ``E``; preserved verbatim).
+  - ``134, 26`` prints ``gnanus``; ``134, 30`` prints ``fatiga``; ``136, 1`` prints ``spiritaliter``; ``136, 19`` prints ``foecunditatis``.
+  - Manuscript sigla ``T`` and ``E`` are set in small capitals throughout the original print.
+
+- **Klibansky Marginalia**: None on this folio.
+- **Print Condition**: Clean impression; transparent page-holder clips at top and bottom.

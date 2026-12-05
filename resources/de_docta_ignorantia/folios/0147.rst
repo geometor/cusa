@@ -1,0 +1,13 @@
+:folio: 0147
+:page: 99
+:book: Liber II
+:section: liber_ii/cap_09
+:language: la
+
+si non est notitia in intelligentia, quomodo haec movet secundum propositum? Si est notitia res explicandae temporaliter, quae est ratio motus, talis a re, quae nondum est temporaliter, abstrahi non potuit. Si igitur est notitia sine abstractione, certe tunc est illa, de qua loquuntur Platonici, quae non est a rebus, sed res secundum eam. Unde Platonici non voluerunt tales rerum rationes esse quid distinctum et diversum ab ipsa intelligentia, sed potius quod tales distinctae inter se unam quandam intelligentiam simplicem, in se omnes rationes complicantem, efficerent; ut, quamvis ratio hominis non sit ratio lapidis, sed sint distinctae rationes, tamen ipsa humanitas, a qua descendit homo, sicut ab albedine album, non habet aliud esse quam in ipsa intelligentia secundum naturam intelligentiae intelligibiliter, et in ipsa re realiter; non quod sit alia humanitas Platonis et alia separata, sed eadem secundum diversos modos essendi, existens prius naturaliter in intelligentia quam in materia, non prius tempore, sed sicut ratio rem natura praecedit.
+
+Acute satis atque rationabiliter locuti sunt Platonici, forte irrationabiliter per Aristotelem repraehensi, qui potius in cortice verborum quam medullari intelligentia eos redarguere nisus est\ [#f0147_1]_. Sed utrum\ [#f0147_a]_ sit verius, per doctam ignorantiam eliciemus\ [#f0147_b]_. Nam ostensum est non perveniri ad maximum simpliciter, et ita non posse esse aut absolutam potentiam, aut absolutam formam sive actum, quod non sit Deus, et quod non sit ens, praeter Deum, non contractum, et quod non nisi una forma formarum, et veritas veritatum, et non est alia veritas maxima circuli et quadranguli. Unde formae rerum non sunt distinctae, nisi ut sunt contracte; ut sunt absolute, sunt una indistincta, quae est Verbum in divinis. Anima igitur mundi non habet esse nisi cum possibilitate, per quam contrahitur,
+
+.. [#f0147_a] *Apparatus (Rotta 1913, a)*: A: *quid*; B, C: *utrum*.
+.. [#f0147_b] *Apparatus (Rotta 1913, b)*: A: *eliciemus*; B, C: *elicimus*.
+.. [#f0147_1] Probabilmente qui il Cusano si riferisce ai quattro ben noti argomenti opposti da Aristotele alla teoria delle idee di Platone (*Metaphys.*, I, 9).

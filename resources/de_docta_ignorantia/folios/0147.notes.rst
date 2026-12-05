@@ -1,0 +1,13 @@
+Archival Notes — Folio 0147 (p. 99)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``99`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. IX (*De anima sive forma Universi*). Continues from p. 98 (``Nam``) and runs over to p. 100 (``per quam contrahitur,``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved the 1913 printed misprint ``res explicandae`` (line 2, for *rei explicandae*) and ``repraehensi`` (line 20).
+- **Rotta Apparatus & Commentary**: Two textual apparatus notes (``a``, ``b``) and one commentary footnote ``(1)`` pointing to Aristotle's critique of Platonic Forms in *Metaphys.* I, 9.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: triple vertical bar ``|||`` beside lines 3–6.
+  - Right margin: pencil line numbering (2–30), double bar ``||`` beside lines 19–22, and ``quid`` beside line 22.
+  - Interlinear/text pencil markings: strikes out ``haec`` (line 1) and ``in`` before ``materia`` (line 17); slashes ``s`` in ``res`` (line 2, correcting to ``rei``); writes ``quam`` over ``et`` in ``circuli et quadranguli`` (line 28); underlines lines 4–6 and 20–22.
+- **Diagrams**: None.

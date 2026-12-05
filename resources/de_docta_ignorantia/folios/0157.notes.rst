@@ -1,0 +1,13 @@
+Archival Notes — Folio 0157 (p. 109)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``109`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Concludes Liber II, Cap. XI (*Correlaria de motu*). Continues from p. 108 (``hinc terra ipsa adhuc`` / ``minus omnibus``).
+- **Print Condition & Diplomatic Notes**: Clean impression. On line 14, ``circulus`` is printed with a turned ``u`` sort (appearing as ``circnlus``); transcribed as ``circulus`` per diplomatic practice for turned sorts. Preserved printed spellings ``unquam`` (line 15), ``coelum`` (line 24), ``ubicunque`` (line 25), ``praefertur`` (line 31), and ``— licet nobis aliud videatur —`` (line 12).
+- **Rotta Apparatus & Commentary**: None on this page.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: pencil line numbering (2–30) and ``velis`` (line 19).
+  - Right margin: double vertical bar ``||`` beside lines 11–13 with long arrow descending to bottom margin note: ``Hier knüpft astrolog. Notiz an.``.
+  - Interlinear/text pencil markings: strikes ``aut alia`` (line 3), ``etiam`` (line 14); corrects ``unquam`` to ``umquam`` (line 15), ``coelum`` to ``caelum`` (line 24), ``ubicunque`` to ``ubicumque`` (line 25), ``e converso`` to ``de converso`` (line 27), ``ac`` to ``atque`` (line 29); underlines lines 12 and 17.
+- **Diagrams**: None.

@@ -1,0 +1,13 @@
+Archival Notes — Folio 0133 (p. 85)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``85`` (recto); running header ``LIBER II``; no quire signature.
+- **Section Transition**: Concludes Liber II, Cap. V (*Quodlibet in quolibet*) and opens Liber II, Cap. VI (*De complicatione et gradibus contractionis universi*). Text runs over to p. 86 (``secunda``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed reduplications ``manus manus`` (line 1) and ``pes pes`` (line 2), spaced ``quam libet`` (line 7), and roman ``De coniecturis`` in body text.
+- **Rotta Apparatus & Commentary**: Two textual apparatus notes (``a``, ``b``) and one commentary footnote ``(1)`` pointing to *De coniecturis* I, 8 (*De secunda unitate*).
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: pencil line numbering (2–18) and ``uli`` under ``tibus`` (for *capitulis*, line 19).
+  - Interlinear/text pencil markings: strikes out second ``manus`` and ``pes`` (lines 1–2); corrects ``qua`` to ``quo`` (line 10); writes ``(Erkenntnislehre)`` beside ``CAP. VI``; marks ``d``, ``c`` below ``De coniecturis``; writes ``Schwindel!`` beneath Rotta's apparatus note ``b)`` on *manuductio*.
+  - Bottom margin: ``cf. De Coniecturis``.
+- **Diagrams**: None.

@@ -1,0 +1,15 @@
+Archival Notes — Folio 0135 (p. 87)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``87`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. VI (*De complicatione et gradibus contractionis universi*).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed leading em-dash ``— Et eo``, the 1913 misprint ``uniersalia`` (line 1, missing ``v`` for *universalia*), ``universalia: Non``, ``appraehendit``, ``caetera``, and Rotta's printed citation ``II, 33`` in footnote ``(2)`` (misprint for *De coniecturis* II, 13).
+- **Rotta Apparatus & Commentary**: Three textual apparatus notes (``a``, ``b``, ``c``) and two commentary footnotes ``(1)`` and ``(2)`` on universals and *De coniecturis*, *De filiatione Dei*, and *De mente*.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``Nominalist. Lösung wird abgelehnt, resp. modifiziert``.
+  - Left margin: pencil line numbering (2–26).
+  - Right margin: ``universale`` (line 6), ``omnia`` (line 10), ``universalia`` (line 12), ``per abstractionem`` (lines 18–21).
+  - Interlinear/text pencil markings: caret ``v`` above ``uniersalia`` (line 1); strikes out ``non`` and ``ideo est solum`` (line 9) and ``etiam`` (line 25); underlines ``Peripatetici``, ``ordine naturae``, ``entia rationis``, ``abstractio``, ``Universale enim penitus absolutum Deus est``, ``Platonis``.
+  - Bottom margin: ``Anti-Platon!``.
+- **Diagrams**: None.

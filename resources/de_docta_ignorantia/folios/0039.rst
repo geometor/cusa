@@ -1,0 +1,9 @@
+:folio: 0039
+:page: XXXV
+:section: prefazione
+:role: frontmatter
+:language: it
+
+La fama del Cusano si era nel frattempo allargata: il Calcagnini aveva potuto finalmente con somma sua soddisfazione leggere le opere sue; Giordano Bruno, il Cesalpino e Paracelso lo stavano studiando; Cartesio, Keplero, Paolo Antonio Foscarini pochi anni dopo lo ammireranno; nulla di strano quindi che si sentisse il bisogno, solo dopo cinquant'anni d'intervallo, di una ristampa delle sue opere, e che il nuovo editore potesse, nella dedica al Rettore ed ai membri dell'accademia di Basilea, dire: « *Antea, doctissimi prudentissimique viri, alias saepe, potissimum vero hoc anno, non solum ex vobis nonnulli, sed multi alii docti piique viri Germani, Galli, Itali, Hispani, Angli et Poloni avide haec, quae hic habetis, opera de Cusa percupientes, me vehementer rogarunt ut per me impressa in plurimorum manus pervenirent* ».
+
+L'edizione di Basilea nulla ci offre di nuovo, nessun nome di erudito o di studioso ce la presenta, e nessuna di quelle opere, invano cercate dal Lefèvre, vi si aggiunge. Lo scopo dell'editore è da lui stesso indicato in queste parole: « *Nos igitur intelligentes et sperantes cum tot doctis et bonis viris hos libros tantum salutis reipublicae civili, ecclesiasticae et scholasticae doctrinae et disciplinae allaturos, efflagitantibus enixe plurimis piis viris nostrum officium negare non potuimus* ». Ma c'era anche uno scopo pratico, che convien pur rilevare a illustrazione del concetto in cui era tenuto in quel tempo Cusano: « *Plerique pii sapientesque viri ex nationibus, quae adhuc christianae reliquae sunt, deplorantes et expendentes miserum et periculosum rerum statum, iudicant et nimium recte iudicant de ecclesia et imperio christiano esse (quod Deus avertat) actum, Cusani sapientissimi et sanctissimi viri saluberrimas nisi rationes et consilia (quae antea CXL annos principibus*

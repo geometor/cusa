@@ -1,0 +1,54 @@
+Folio 0243 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Rear endpaper / inside back cover pastedown (no printed text). Classified as ``backmatter`` / ``flyleaf_notes`` (``skip: true``).
+- **Library Provenance Marks**:
+
+  - Top margin (pencil): ``KLIBANSKY B765 N53 D6 1913`` (McGill University Library Rare Books & Special Collections call number for the Raymond Klibansky Collection).
+  - Bottom margin (pencil): ``2577423``.
+
+- **Klibansky Handwritten Notes**: Four horizontally separated sections of pencil scholarly notes:
+
+  1. **Ramon Llull reference (W. Brambach, 1893)**:
+
+     .. code-block:: text
+
+        W. Brambach
+          Des R. Lullus
+          Leben u. Werke
+                in
+          Bildern d. XIV. Jh.
+          Karlsruhe 1893
+
+  2. **Nicholas of Cusa on :math:`\pi` (K. Kommerell, 1916)**, followed by a small hand-drawn pencil sketch of a circle with internal chord/diameter lines:
+
+     .. code-block:: text
+
+        Kommerell über π bei Cusanus
+                Archiv Bd XXV 1916
+
+  3. **Albertus Magnus, *De causis et processu universitatis* on *mens* and *mensura*** (noting Cusa's own marginal approval in Vat. lat. 1245):
+
+     .. code-block:: text
+
+        Si autem natura simplex est et universalis, haec
+        in mente mensuratur.
+        Mens enim a metiendo dicitur, eo quod rerum
+        simplices naturas metiendo certificat: et haec me-
+        ditatio vocatur.
+            De Causis et Processu Univ. lib. II Tract. 1   ! ! !
+          Borgnet X p. 474  !    ! ! !   Dies von Cusanus
+        nous-mensura (Protagoras Heraclit X 519 | anerkannt
+                                                | Vat. Lat. 1245, fol. 72v
+
+  4. **Albertus Magnus parallels to the *Apologia doctae ignorantiae***:
+
+     .. code-block:: text
+
+        Apologia : Calodaemones et cacodaemones.
+                Albert De Causis II 2. Borgnet X 477
+        In tali cognitione potius cognoscimus quid non est quam
+        quid est / X 492
+
+- **Physical Condition**: Lightly toned rear pastedown showing dark cloth corner turn-ins at upper right and lower right; transparent page-holder clips at top-left and bottom-left.

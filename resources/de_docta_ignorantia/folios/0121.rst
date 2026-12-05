@@ -1,0 +1,34 @@
+:folio: 0121
+:page: 73
+:book: II
+:section: liber_ii/cap_02
+:language: la
+
+noster solum Deo et nobis cognitus, qui, dum in cogitationem
+venerit, ex quibusdam phantasiis formam quandam in memoria
+recipit coloris aut soni aut alterius, qui prius informis
+fuit; et post hoc aliam assumens signorum, vocum aut litterarum
+formam se aliis insinuat. Nam quamvis Deus propter
+suam cognoscendam bonitatem, ut pii volunt, aut ex eo, quia
+maxima absoluta necessitas creavit mundum, qui ei oboediat,
+ut sint qui cogantur et eum timeant et quos iudicet, vel aliter;
+tamen manifestum est eum nec aliam formam induere, cum
+sit forma omnium formarum, nec in positivis signis apparere,
+cum ipsa signa pariformiter in eo quod sunt alia requirerent,
+in quibus essent et ita in infinitum. Quis ista intelligere
+posset, quomodo omnia illius unicae infinitae formae sint
+imago, diversitatem ex contingenti habendo, quasi creatura
+sit Deus occasionatus, sicut accidens substantia occasionata,
+et mulier vir occasionatus? Quoniam ipsa forma infinita non
+est nisi finite recepta, ut omnis creatura sit quasi infinitas
+finita, aut Deus creatus\ [#f0121_1]_, ut sit eo modo, quo hoc melius
+esse non possit; ac si dixisset creator: Fiat, et quia Deus fieri
+non potuit, qui est ipsa aeternitas, hoc factum est, quod fieri
+potuit Deo similius. Ex quo subinfertur omnem creaturam
+ut talem perfectam, etiam si alterius respectu minus perfecta
+videatur. Communicat enim piissimus Deus esse omnibus eo
+modo quo percipi potest. Cum igitur Deus absque diversitate
+et invidia communicet et recipiatur, ita quod aliter et alterius
+contingentia recipi non sinat, quiescit omne esse creatum
+
+.. [#f0121_1] Questa formola del Cusano, che, come quella che si legge nel medesimo capo più avanti: *Deus in rebus multiplicatus*, male intesa o presa per sè, si potrebbe interpretare in senso panteistico, richiama altre formole, che non meno si presterebbero ad una tale interpretazione; Tra le altre: *Deus est in mundo, mundus est in Deo* del *De coniecturis* (II, 7, p. 101), *Deus materia formabilis* del *De visione Dei* (XV, p. 196); *Deus invisibilis ut in se et visibilis ut creatura* pure del *De visione* (11, 191). Per la retta interpretazione di queste e simili formole si veda il capo 14 del lib. II del *De coniecturis*, dove il Cusano spiegando il detto: *homo humanus Deus*, addita una spiegazione trascendentale di tutte le formole analoghe.

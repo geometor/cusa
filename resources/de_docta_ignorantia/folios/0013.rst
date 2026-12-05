@@ -1,0 +1,13 @@
+:folio: 0013
+:page: IX
+:section: prefazione
+:role: frontmatter
+:language: it
+
+ardito che non sia l'Unità prima assoluta, di cui si parla nelle altre opere del Cusano.
+
+Anche in ordine di tempo il *De docta ignorantia* ed il *De coniecturis* precedono tutte le altre opere. L'occasione per quello fu il viaggio di ritorno da Costantinopoli, dove il Cusano era stato mandato nel 1437 da Papa Eugenio IV per persuadere l'imperatore Giovanni Paleologo a partecipare al Congresso di Ferrara, in cui si doveva trattare dell'unione delle Chiese greca e latina: argomento che stette sempre a cuore al Cusano, come fanno fede il *Concordantia catholica* e le sette importantissime lettere ai Boemi, nelle quali cerca di richiamare questi all'ortodossia, da cui si erano allontanati seguendo le dottrine di Giovanni Huss e di Gerolamo da Praga.
+
+È probabile che col *De docta ignorantia* il Cusano abbia concepito come opera gemella il *De coniecturis*; ma sta di fatto che il *De docta ignorantia*, che contiene accenni espliciti al *De coniecturis*, rimandandovi talvolta il lettore per questioni specialmente d'ordine gnoseologico, è stato finito prima, ossia circa due anni dopo la sua prima concezione, e precisamente verso la fine del 1439 e il principio del 1440\ [#f0013_1]_; il *De coniecturis* deve esser tosto susseguito; certamente anch'esso dev'essere stato finito prima del 1444, anno della morte del cardinale Giuliano Cesarini, a cui pure, come il *De docta ignorantia*, è dedicato.
+
+.. [#f0013_1] Per scriverlo, il Cusano « si chiuse il 19 dicembre 1439, nel chiostro dei Canonici di Münster-Mainfeld nell'Eifel, dove era prevosto. E vi pose l'ultima mano il 12 febbraio 1440 nel borgo nativo di Cues » (Fiorentino, *Il Risorgimento filosofico nel quattrocento*, pp. 27-8). Per il *terminus a quo* cfr. Scharpff, *Der Kard. u. Bischof Nicolaus v. Cusa*, Mainz, 1843, I, 123; pel *terminus ad quem* lo stesso, *Der Kard. u. Bisch. N. v. C. als Reformator*, Tübingen, 1871, p. 111.

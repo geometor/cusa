@@ -1,0 +1,33 @@
+Archival Notes — Folio 0107 (p. 59)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 59.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER I`` (centered) | ``59`` (top right).
+- **Sections Present**: End of Liber I, Cap. XXIV (lines 1–18) and opening of Liber I, Cap. XXV (lines 19–24).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip impression at top edge.
+- Mid-page hyphenations joined in transcription: ``per-ficitur``, ``ve-stigia``, ``ter-ram``, ``di-citur``, ``cogni-tionis``.
+- Lines 7–8 print ``In principio creavit Deus coelum et terram`` letterspaced (*Sperrdruck*) without quotation marks; line 8 prints ``principio`` (verified at pixel level beneath Klibansky's pencil ``a``).
+- Line 11 prints ``quoad`` solid; line 15 prints ``quatuor literarum`` (single ``t`` in both); line 16 prints pointed Hebrew Tetragrammaton ``יְהוָה``; line 17 prints ``Hieronimus``; line 24 prints ``Iupiter`` (single ``p``); all preserved verbatim.
+- Chapter heading is printed centered across three lines: ``CAP. XXV`` (no period after ``XXV``) over ``Gentiles Deum varie nominabant`` / ``creaturarum respectu.``
+- Footnote (4) breaks mid-title at the bottom of p. 59 (``... nel De``) and continues at the foot of fol. 0108 (p. 60).
+- Sentence at bottom of page (``adeo prosperum sidus``) continues onto fol. 0108 (p. 60).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Top margin: ``ioth-he-vau-he`` (connected by a long margin line down to Hebrew ``יְהוָה`` on line 16).
+- Even line numbers ``2``–``24`` penciled in the left margin.
+- Lines 1–8: pencil capitalization of ``spiritus sanctus``, ``pater``, ``filius``; ``, et`` → ``. Et`` (line 5); ``Nicht sperren`` in right margin beside lines 7–8; ``est,`` crossed out and ``o`` in ``principio`` altered to ``a`` (``principia``) on line 8.
+- Line 17–18: ``i`` in ``Hieronimus`` corrected to ``y``; ``ducis neutrorum`` underlined and capitalized, with notes below (``u. de Genesi p. 133 (1447)``, ``1445 im gleichen Zusammenhang ... (358)``).
+- Lines 23–24: ``Iovem`` and ``Iulius Firmicus`` underlined; ``; ait`` → ``. Ait``; ``p`` penciled under ``Iupiter`` (``Iuppiter``).
+- Bottom margin: German theological remark (``Die Vielnamigkeit der Götter ist entstanden aus falscher Explication der Vielheit.``).
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variant ``a)`` compares A (*magni*) with B, C (*pagani*).
+- Commentary footnotes (1)–(4) cite Augustine (*De Genesi ad litteram* I, 6), Jerome (*Comment. in Ezechielem* IX, 28), Rabbi Salomon (Maimonides, cross-ref p. 33 n. 5), and Julius Firmicus Maternus (continuing onto p. 60).

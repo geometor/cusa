@@ -1,0 +1,14 @@
+Archival Notes — Folio 0160 (p. 112)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``112`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. XII (*De conditionibus terrae*), opening with the celebrated formula ``Est igitur terra stella nobilis``. Runs over to p. 113 (``et cum non``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed ``videndi: Ita`` (line 9), ``eclypsibus`` (line 22), ``eclypsium`` (line 26), ``praefertur`` (line 31), and the Greek *Timaeus* 30b quotation in footnote ``(1)``.
+- **Rotta Apparatus & Commentary**: Two textual apparatus notes (``a``, ``b``) and one commentary footnote ``(1)`` quoting Plato, *Timaeus* 30b in Greek.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: insertion ``et`` (line 17) and ``ei`` (line 24).
+  - Right margin: pencil line numbering (2–28).
+  - Interlinear/text pencil markings: strikes ``aliis`` (line 2) and ``ex`` (line 21); writes ``et`` over ``ac`` (line 13); underlines ``absque immersione`` (line 16).
+  - Bottom margin: long downward lines from apparatus ``b)`` to ``recepit``.
+- **Diagrams**: None.

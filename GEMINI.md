@@ -25,7 +25,8 @@ Scholarly 4-track Bilingual Book Codex (*De Docta Ignorantia* [1440] & *Scripta 
   - *De Geometricis Transmutationibus* (1445 `§§9–11`) quarter-side *sesquiquarta* ($\frac{5}{4}$) compass-and-straightedge rectification yielding $|AH| = \frac{5\sqrt{7}}{16}$ and $\pi_{\text{Cusa,1445}} = \frac{24\sqrt{21}}{35}$.
   - *De Mathematica Perfectione* (1458) & *Aurea Propositio* (1459) exact $\mathbb{Q}(\sqrt{3})$ three-ray chord/arc/tangent construction ($IKL$ with $AK = \frac{3\cos\theta}{2+\cos\theta}$) and SymPy Maclaurin proof of the fifth-order Snellius–Cusa residual $\theta - \frac{3\sin\theta}{2+\cos\theta} = \frac{\theta^5}{180} + \frac{\theta^7}{1512} + O(\theta^9)$.
 - `render.py`: Theme-adaptive `.euclid-graphic` SVG exporter generating 9 dark/light interactive figures in `docsrc/_static/figures/`.
-- `texts.py`, `apparatus.py`, `concordance.py`, `compile_codex.py`: Structured public-domain Latin sources, 100% original GEOMETOR English translations, glossary, prosopography, bibliography, cross-corpus concordance, and deterministic 4-track Codex compiler.
+- `assemble.py`: Deterministic source-first Book Codex assembler (`assemble_edition()`, `assemble_all()`, discovered by `publish assemble`) compiling 100% of `docsrc/de_docta_ignorantia/` directly from `resources/de_docta_ignorantia/` (244 archival scans of Paolo Rotta's 1913 Laterza edition — Raymond Klibansky's annotated McGill copy, 55 codex unit folios across 21 bilingual chapters, 5 deterministically inverted dark-mode `archival-plate` 1913 diagrams in `liber_i/cap_{13,14,15}/`, declarative `.. collection::` containers, universal container summaries, footer-only 4-digit `:folios:` badges, Archival Folio Provenance tables in `notes.rst`, and live `docsrc/sources/**/_stats.rst.inc` metrics; 4 non-codex folios `0011`, `0032`, `0139`, `0140` transparently recorded as `transcription_blocked: true`).
+- `texts_u1_u3.py`, `texts_u4.py`, `texts_u5.py`, `commentary.py`, `units.py`, `apparatus.py`, `concordance.py`, `compile_codex.py`: Structured public-domain Latin sources, 100% original GEOMETOR English translations, glossary, prosopography, bibliography, cross-corpus concordance, and *De Mathematicis Complementis* / unified CLI compiler (delegating `de_docta_ignorantia/` to `assemble.py`).
 - `sphinx_ext.py`: Sphinx extension labeling the `-la` companion track `"Latin (1440 / 1514–1913)"` in `photon_platform.publish.book`.
 - `cli.py`: Rich CLI (`geometor-cusa compile|figures|concordance|verify`).
 
@@ -34,15 +35,18 @@ Scholarly 4-track Bilingual Book Codex (*De Docta Ignorantia* [1440] & *Scripta 
 ## 3. Architectural & Copyright Mandates
 
 1. **100% Exact Symbolic Precision**: Zero `float` or `sp.Float` in `geometor.model.Model`; always construct with `Model(..., auto_intersect=False)` and explicit intersections/subconstructions.
-2. **Strict Content / Code Separation**: Zero inline `py_file` or `.. code-block:: python` directives inside `docsrc/de_docta_ignorantia/`. Executable symbolic constructions live strictly in `src/geometor/cusa/`, `demos/`, and `docsrc/demos/`.
-3. **100% Public-Domain Latin & Original English**: Latin texts are collated directly from the public-domain witnesses (Paris 1514 Faber Stapulensis, Basel 1565 Henricpetri, Paolo Rotta 1913 Laterza with Klibansky marginalia, and Heidelberg textual witness) with SHA-256 verification in `resources/cusa/sources_manifest.json`. All English translations are authored 100% originally for GEOMETOR directly from the Latin.
+2. **Strict Content / Code Separation**: Zero inline `py_file` or `.. code-block:: python` directives inside `docsrc/de_docta_ignorantia/` or `docsrc/de_mathematicis_complementis/`. Executable symbolic constructions live strictly in `src/geometor/cusa/`, `demos/`, and `docsrc/demos/`.
+3. **Source-First Archival Provenance & Original English**: *De Docta Ignorantia* compiles deterministically from visually vetted archival scans under `resources/de_docta_ignorantia/` (Paolo Rotta 1913 Laterza — McGill Klibansky copy, 244 scans, with 4 non-codex recitation-blocked folios `0011`, `0032`, `0139`, `0140` honestly flagged and never fabricated), complemented by public-domain witnesses (Paris 1514 Faber Stapulensis, Basel 1565 Henricpetri, Heidelberg concordance) with SHA-256 verification in `resources/cusa/sources_manifest.json`. All English translations are authored 100% originally for GEOMETOR directly from the Latin.
 
 ---
 
 ## 4. Verification Commands (Python 3.13 / Offline Sandbox)
 
 ```bash
-ruff check src demos tests
+publish assemble --repo /home/phi/PROJECTS/geometor/cusa --check --json
+publish audit-book --repo /home/phi/PROJECTS/geometor/cusa --strict --json
+publish folio-links --repo /home/phi/PROJECTS/geometor/cusa --json
+ruff check --no-cache src demos tests
 uv run --no-sync pytest
-publish build
+publish build --repo /home/phi/PROJECTS/geometor/cusa
 ```

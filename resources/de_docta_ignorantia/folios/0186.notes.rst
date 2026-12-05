@@ -1,0 +1,17 @@
+Folio 0186 Notes (p. 138)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``138`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Opens *Liber III, Cap. VI* (centered ``CAP. VI`` without final period, one-line rubric, body paragraph lines 3–22 ending cleanly on this folio).
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Note the astronomical/geometric metaphor of reason (*ratio*) on lines 9–10: ``in horizonte est, quoad intellectum, sed in auge, quoad sensum``.
+  - Paragraph ends cleanly at ``privetur.``; Cap. VI continues on folio ``0187``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``22`` in right margin.
+  - Replaces ``prae`` in ``praemitti`` with ``ante`` (line 3); paragraph bracket ``[`` before ``Sensus`` (line 11); left margin note ``V existens / animalis,`` beside line 12; changes ``existat, et`` -> ``existat. Et`` (line 14); marks ``participatione`` (line 18); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``spirituali`` (line 21): ``A: spirituali; B, C: spiritali.``
+  - ``(1)`` on ``existere`` (line 6): Italian commentary note on Cusa's tripartition (*sensus, ratio, intellectus*) across *De coniecturis*, *Idiota de sapientia*, and *Excitationes* lib. VIII (p. 604).
+  - ``(2)`` on ``Dei sunt`` (line 13): ``Cfr. PAOLO, I Cor., II, 14`` with Vulgate quotation.
+- **Diagrams**: None.

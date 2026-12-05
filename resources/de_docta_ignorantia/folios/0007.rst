@@ -1,0 +1,19 @@
+:folio: 0007
+:section: frontmatter
+:role: title
+:language: it
+
+| NICOLAI CUSANI
+|
+| DE DOCTA IGNORANTIA
+| LIBRI TRES
+|
+| TESTO LATINO
+| CON NOTE
+| DI
+| PAOLO ROTTA
+|
+| BARI
+| GIUS. LATERZA & FIGLI
+| TIPOGRAFI-EDITORI-LIBRAI
+| 1913

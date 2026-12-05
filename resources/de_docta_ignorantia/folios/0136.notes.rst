@@ -1,0 +1,14 @@
+Archival Notes — Folio 0136 (p. 88)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``88`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section Transition**: Concludes Liber II, Cap. VI (lines 1–14) and opens Liber II, Cap. VII (*De trinitate universi*). Text runs over to p. 89 (``etiam ut``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed ``subiiciamus`` (line 14) and in Rotta's footnote ``(1)`` the printed readings ``esse aliter esse potes``, ``partecipare``, and ``dalla quale``.
+- **Rotta Apparatus & Commentary**: Two textual apparatus notes (``a``, ``b``) and one commentary footnote ``(1)`` quoting *De coniecturis* II, 17 and citing *Cribratio Alchorani* II, 5–6.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``; sed intelligere`` (with caret referencing line 3) and ``Gegen Geistes-Philosophie!`` (or ``Gegen Geist-Philosophie!``).
+  - Left margin: double vertical bar ``||`` beside lines 8–13; ``— :`` below apparatus.
+  - Right margin: pencil line numbering (2–22).
+  - Interlinear/text pencil markings: strikes out ``universalia`` (line 7), ``igitur`` (line 13), and one ``i`` in ``subiiciamus`` (line 14); writes ``us`` above ``contracte`` (line 11); underlines ``Nihil enim intelligere potest, quod non sit iam in ipso contracte ipsum`` and ``absoluta``.
+- **Diagrams**: None.

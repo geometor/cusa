@@ -1,0 +1,15 @@
+Folio 0194 Notes (p. 146)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``146`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. VIII* from folio ``0193`` and continues to folio ``0195`` (final paragraph ends cleanly at ``anhelamus.``).
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``appraehendit`` / ``appraehensione`` (lines 11, 34), ``charitatem`` (line 17), ``caelos`` (line 23), ``Obcoecati`` (line 24), ``gustabant`` (line 31), and ``Machumetis`` (line 31). All preserved diplomatically.
+  - Continues sentence from folio ``0193`` (``resuscitasse; qui cum | Deus et homo esset...``).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``34`` in left margin.
+  - Right-margin insertion ``V et`` after ``qui`` (line 2); left-margin insertion ``V nostra`` before ``humana`` (line 5); strikes ``a`` in ``appraehendit`` (line 11) and ``appraehensione`` (line 34), ``h`` in ``charitatem`` (line 17), ``o`` in ``Obcoecati`` (line 24); underlines ``viam, vitam et veritatem.`` and adds paragraph bracket ``[`` before ``Age`` (line 21); left-margin insertions ``V Christi`` (line 29), ``V exspectant`` (line 31), ``V ad`` (line 34), and right-margin ``(nos)`` (line 32); strikes ``sunt`` (line 33); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``(1)`` on ``credulitas`` (line 22): ``Ciò che il Cusano dice qui dei Saraceni e di Maometto, fu poi svolto più ampiamente nell'opera De cribratione Alchorani.``
+- **Diagrams**: None.

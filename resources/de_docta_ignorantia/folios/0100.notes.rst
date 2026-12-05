@@ -1,0 +1,34 @@
+Archival Notes — Folio 0100 (p. 52)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 52.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``52`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Sections Present**: End of Liber I, Cap. XXII (lines 1–12) and opening of Liber I, Cap. XXIII (lines 13–24).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``pro-videntia``, ``opposi-tum``, ``complica-tione``, ``qua-litercunque``, ``cir-cumferentiae``, ``sci-licet``.
+- Line 12 prints archaic ``appraehendimus``; preserved verbatim.
+- Chapter heading is printed centered across three lines: ``CAP. XXIII,`` (with bruised period/comma after ``XXIII``) over ``Transumptio sphaerae infinitae ad actualem`` / ``existentiam Dei (¹).`` (single ``s`` in ``Transumptio``, footnote callout ``(¹)`` inside the chapter title).
+- Lines 20–22 contain a major 1913 compositor's dittography: ``diametro et circumferentiae. Igitur illis tribus lineis infinita sphaera aequatur`` is repeated verbatim; preserved faithfully in ``.rst``.
+- Line 24 prints ``et`` (heavily struck through in pencil by Klibansky, possibly ``ut``?); preserved verbatim.
+- Sentence at bottom of page (``omnis longitudo, latitudo et``) continues onto fol. 0101 (p. 53).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22`` penciled in the right margin.
+- Line 5: ``u`` written above ``i`` in ``possim`` (``possum``), matching witness A.
+- Heading: ``CAP.`` crossed out with ``[C]apitulum`` written above; ``(s)`` inserted above ``Transumptio``.
+- Line 17: ``V ; et`` in left margin for ``.`` after ``speculari``.
+- Lines 20–22: Klibansky bracketed the dittography ``[diametro et circumferentiae. Igitur illis tribus lineis infinita sphaera aequatur]``, wrote ``V in infinita`` and ``Unsinn.`` in the left margin, and wrote ``um`` above ``o`` in ``centro`` (``centrum``).
+- Line 23–24: ``; erit`` altered to ``. Erit``; ``et`` heavily crossed out on line 24 with ``/ om`` (?) in left margin.
+- Bottom margin: faint pencil citation ``cf. Dies Sanctificatus``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variant ``a)`` compares A (*possum*) with B, C (*possim*).
+- Commentary footnote (1) refers readers to *De coniecturis* lib. II, cap. 16 and Cusa's *Complementum theologicum*.

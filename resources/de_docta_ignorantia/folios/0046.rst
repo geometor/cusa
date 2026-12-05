@@ -1,0 +1,11 @@
+:folio: 0046
+:page: XLII
+:section: prefazione
+:role: frontmatter
+:language: it
+
+che è forse il più tipico ed il più significativo: ad un certo punto (verso la fine) del primo capitolo del libro 2° nell'edizione parigina per un evidente errore tipografico si legge, invece di *ad infinitum*, *ad in infinitum*. Orbene questo-errore passa tale e quale nell'edizione di Basilea.
+
+Pure abbiamo creduto di tener conto anche dell'edizione del 1565 per quelle poche varianti, che essa presenta. Abbiamo indicato con *A* l'edizione del 1502, con *B* quella del 1514, e con *C* quella del 1565, e le rispettive varianti sono riportate in calce. Non abbiamo creduto (salvo rari casi) di dover giustificare la lezione da noi preferita, ma si è quasi sempre accennato perchè, non contentandoci nessuna delle edizioni *A*, *B*, *C*, in qualche punto abbiamo creduto di introdurre una nostra correzione, per rendere intelligibile il testo.
+
+La prima difficoltà che abbiamo dovuto vincere è stata quella della punteggiatura, che s'è visto come è stata giudicata dal Lachelier. Il quale si riferiva all'edizione di Basilea; ma la difficoltà non è minore nelle due precedenti, quantunque per una ragione diversa, giacchè se nell'edizione *C* (e quindi anche nella *B*) la punteggiatura esageratamente abbonda a sproposito, nella edizione *A* essa è deficientissima, cosicchè difficile ci è stato l'orientarci tra le due correnti, una così errata per eccesso, l'altra così pericolosa per difetto. Abbiamo perciò atteso a questa parte con la massima cura, convinti che un'interpunzione adeguata fosse un grande aiuto all'intelligenza del testo. Il Lachelier afferma anche, come si è visto, che il testo già per se stesso è « *visiblement dèfectueux* »; ed è vero; ed a tale difetto abbiamo creduto di poter rimediare, oltre che con la migliore interpunzione collo spezzare qualche volta in due periodi o troppo involuti nella forma, od insostenibili

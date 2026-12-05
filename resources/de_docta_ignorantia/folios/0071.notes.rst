@@ -1,0 +1,17 @@
+Folio 0071 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 23 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_11`` — *CAP. XI. Quod mathematica nos iuvet plurimum in diversorum divinorum appraehensione.* (opening; breaks mid-sentence onto folio 0072).
+- **Running Header**: ``LIBER I`` (center) / ``23`` (right).
+- **Print Condition**: Clean 1913 letterpress; no printed textual apparatus on this page.
+- **Line-Break Hyphenations Joined**: ``san-ctissimique``, ``creatu-ris``, ``sym-bolice``.
+- **Orthographic & Diplomatic Preservation**: ``appraehensione`` in heading; in footnote ``(1)``, Rotta prints ``costituendis`` (missing ``n``) and omits the closing ``»`` before ``(p. 260).`` — both preserved diplomatically.
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (attached to the chapter heading): Quotes *De coniecturis* I.4 p. 77 and *De possest* pp. 257, 260 on mathematical number as symbolic exemplar vs. Pythagorean ontology; preserved verbatim as ``[#f0071_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: even line numbers ``2``–``8``.
+  - Above ``CAP. XI``: ``Capitulum``.
+  - Inline pencil marks: strikes through ``sanctissimique`` and ``nostrum``, ``h`` beneath ``iis`` (``his``), ``tt`` mark on ``inattingibilia``.
+  - Bottom margin: biblical & Cusan cross-references — ``2) I. Korinth. 13``, ``cf. Apologia``, ``citatur a Cusano in Apologia``.
+- **Diagrams**: None.

@@ -1,0 +1,46 @@
+:folio: 0077
+:page: 29
+:book: I
+:section: liber_i/cap_13
+:title: CAP. XIII. De passionibus lineae maximae et infinitae.
+:language: la
+
+linea est rectitudo, et hoc est primum probandum. Secundo dictum est
+lineam infinitam esse triangulum maximum, circulum et sphaeram, et ad hoc
+ostendendum oportet, ut in lineis finitis videamus, quid sit in potentia
+finitae lineae; et quia quidquid finita est in potentia, hoc infinita
+est actu, erit nobis clarius id, quod inquirimus. Et primo scimus quod
+linea finita in longitudine potest esse longior et rectior, et iam
+probatum est maximam esse longissimam atque rectissimam.
+
+Secundo, si linea *a b*, remanente puncto *a* immobili, circumduceretur
+quousque *b* veniret in *c*, ortus est triangulus; si perficitur
+circumductio, quousque *b* redeat ad initium, ubi incepit, fit circulus.
+
+.. figure:: 0077.g1.png
+   :class: archival-plate
+   :alt: Circle with center a, radii a b and a c, and opposite point d on the circumference
+
+   Rotation of finite line *a b* about center *a* through *c* to form a
+   triangle and circle with opposite point *d* (Rotta 1913, p. 29).
+
+Si iterum *a*, remanente immobili *b*, circumducitur quousque perveniat
+ad locum oppositum, ubi incepit, qui sit *d*, est ex linea *a b* et *a
+d* effecta una continua linea, et semicirculus descriptus, et si,
+remanente *b d* diametro immobili, circumducatur semicirculus, exoritur
+sphaera, et ipsa sphaera est ultimum de potentia lineae totaliter
+existens in actu, quoniam sphaera non est in potentia ad aliquam figuram
+ulteriorem.
+
+.. figure:: 0077.g2.png
+   :class: archival-plate
+   :alt: Semicircle on diameter d a b rotated to generate a sphere
+
+   Semicircle on diameter *d a b* whose revolution generates the sphere
+   (Rotta 1913, p. 29).
+
+Si igitur in potentia lineae finitae sunt istae figurae, et linea
+infinita est omnia actu, ad quae finita est in potentia, sequitur
+infinitum esse triangulum, circulum et sphaeram, quod erat probandum. Et
+quia fortassis clarius hoc videre velles quomodo quae in potentia est
+finitum, ea est actu infinitum, adhuc de hoc te certissimum reddam.

@@ -1,0 +1,21 @@
+Folio 0070 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 22 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_10`` — *CAP. X. Quomodo intellectus trinitatis in unitate supergreditur omnia.* (continues from folio 0069 and concludes Cap. X).
+- **Running Header**: ``22`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``prin-cipio``, ``ima-ginabilia``, ``uni-tatem``, ``dixi-mus``.
+- **Orthographic Preservation**: ``comprehendere`` (line 10) vs. ``appraehendere`` (line 12) and ``incompraehensibile`` (line 22) preserved verbatim from 1913 print.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``principium de principio``): *Nell'edizione A manca tutta la frase.*
+  - ``b)`` (on ``copulatio``): *A: copulatio; B, C: copula.*
+  - ``c)`` (on ``acuatur``): *A: acuetur.*
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (on ``dico`` line 1): Opening 3 lines were printed at the foot of p. 21 (folio 0069), continuing on p. 22 from ``« tellectum, Dei tamen donum optimum...``; united cleanly as ``[#f0070_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: ``cf. PL 95 col. 402``, ``dico:``, ``dico``, ``cf. Joh. v. Salisb.``.
+  - Left margin: ``copulo`` (for ``copulatio``), ``L``, ``19``, ``11/12``, ``155``.
+  - Right margin: even line numbers ``2``–``22`` and vertical bars beside lines 7–13.
+  - Bottom margin: ``Falsch! : C. hat copulo ! / E. T. M.`` (refuting Rotta's apparatus note ``b)``).
+- **Diagrams**: None.

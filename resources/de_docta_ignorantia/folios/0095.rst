@@ -1,0 +1,43 @@
+:folio: 0095
+:page: 47
+:book: I
+:section: liber_i/cap_20
+:language: la
+
+possit veraciter, sed per infinitum et improportionabiliter
+supra. Ita maximum simpliciter, cum sit omnium mensura,
+ipsum illa esse dicimus, sine quibus ipsum omnium metrum
+posse esse non intelligimus. Unde maximum, licet sit supra
+omnem trinitatem per infinitum, trinum dicimus, quia aliter
+ipsum rerum, quarum unitas essendi est trinitas, sicut in
+figuris unitas triangularis in trinitate angulorum consistit,
+causam simplicem, metrum et mensuram esse non intelligeremus,
+licet in veritate et nomen et conceptus noster trinitatis
+semoto illo respectu maximo nequaquam conveniat,
+sed per infinitum ab illa maxima et incompraehensibili veritate
+deficiat. Habemus itaque maximum triangulum omnium
+triniter subsistentium mensuram simplicissimam, quemadmodum
+sunt operationes actiones in potentia, obiecto, actu triniter
+subsistentes; similiter visiones, intellectiones, volitiones,
+similitudines, dissimilitudines, pulchritudines, proportiones,
+correlationes, appetitus naturales et caetera omnia, quorum
+essendi unitas consistit in pluralitate, sicut est principaliter
+esse et operatio naturae consistens in correlatione agentis,
+patientis et communis ex illis resultantis.
+
+CAP. XXI. Transumptio circuli infiniti ad unitatem.
+---------------------------------------------------
+
+Habuimus de triangulo maximo pauca quaedam; similiter
+de infinito circulo subiungamus. Circulus est figura perfecta
+unitatis et simplicitatis. Et iam ostensum est superius triangulum
+esse circulum, et ita trinitas est unitas. Ista autem
+unitas est infinita, sicut circulus infinitus; quare est, si ita
+loqui licet\ [#f0095_a]_, unior aut identior omni expressibili unitate\ [#f0095_b]_
+atque per nos appraehensibili per infinitum; nam tanta est
+ibi identitas, quod omnes etiam relativas oppositiones antecedit,
+quoniam ibi aliud et diversum identitati non opponuntur;
+
+.. [#f0095_a] L'inciso: *si ita loqui licet* manca in A.
+
+.. [#f0095_b] A: *unitati*; B, C: *unitate*.

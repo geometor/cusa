@@ -1,0 +1,14 @@
+Folio 0232 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``184`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered).
+- **Layout**: Two-column critical apparatus of ``T`` (Clm 18711, with one printed occurrence of ``E``) for Rotta pp. 152 (cont.)–165 (Book III, chs. 10–12 and Epistola auctoris). Column 1 opens with line ``29`` continuing p. ``152,`` from folio ``0231`` and ends at ``159, 31``; Column 2 runs from ``160, 9`` through ``165, 14``.
+- **Diplomatic & Orthographic Notes**:
+
+  - ``156, 22 »`` prints small-caps ``E`` (``rectitudinis] certitudinis E``; likely a compositor slip for ``T``, preserved verbatim).
+  - ``160, 10-11`` prints ``paenultimum``; ``165, 14`` prints ``alietatis``; ``154, 8`` prints ``Ysaias``.
+  - Manuscript sigla ``T`` and ``E`` are set in small capitals throughout the original print.
+
+- **Klibansky Marginalia**: Pencil underline beneath ``Explicatio`` at ``154, 10``.
+- **Print Condition**: Clean impression; transparent page-holder clips at top and bottom.

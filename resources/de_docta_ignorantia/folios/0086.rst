@@ -1,0 +1,31 @@
+:folio: 0086
+:page: 38
+:book: I
+:section: liber_i/cap_17
+:title: CAP. XVII. Ex eodem profundissimae doctrinae.
+:language: la
+
+unum esse omnium rerum exemplar, sive ideam, uti in se est; in respectu
+vero rerum, quae plures sunt, plura videntur exemplaria. Nam cum lineam
+bipedalem, et aliam tripedalem, et sic deinceps, considero, duo
+occurrunt, scilicet ratio lineae, quae est in utraque et omnibus una et
+aequalis, et diversitas, quae est inter bipedalem et tripedalem. Et ita
+alia videtur ratio bipedalis et alia tripedalis. Manifestum autem est in
+infinita linea non esse aliam bipedalem et tripedalem, et illa est ratio
+finitae. Unde ratio est una ambarum linearum, et diversitas rerum sive
+linearum non est ex diversitate rationis, quae est una, sed ex
+accidenti, quia non aeque rationem participant, unde non est nisi una
+omnium ratio, quae diversimode partecipatur. Quod autem diversimode
+partecipetur, hoc evenit quia probatum est superius non posse esse duo
+aeque similia, et per consequens praecise aequaliter participantia unam
+rationem. Nam non est ratio in summa aequalitate participabilis nisi per
+maximum, quod est ipsa ratio infinita; sicut non est nisi una unitas
+maxima, ita non potest esse nisi una unitatis aequalitas. Quae quia est
+aequalitas maxima, est ratio omnium, sicut enim non est nisi una linea
+infinita, quae est ratio omnium finitarum, et per hoc, quod finita linea
+cadit necessario ab ipsa quae est infinita, tunc etiam per hoc non
+potest esse sui ipsius ratio, sicut non potest esse finita pariter et
+infinita. Unde sicut nullae duae linae finitae possunt esse praecise
+aequales, cum praecise aequalitas, quae est maxima, non sit nisi ipsum
+maximum, ita esse non reperiuntur duae lineae aequaliter rationem unam
+omnium partecipantes.

@@ -1,0 +1,38 @@
+:folio: 0090
+:page: 42
+:book: I
+:section: liber_i/cap_18
+:language: la
+
+vocat, potius quam superaccidentalem, quoniam multo magis
+est aliquid dicere supersubstantiale esse, quam superaccidentale;
+propterquod illud maximo\ [#f0090_a]_ convenientius attribuitur.
+Dicitur autem supersubstantiale, hoc est scilicet non substantiale,
+quia hoc inferius eo, sed supra substantiam, et ita est
+negativum verius maximo conveniens, ut infra de nominibus
+Dei dicemus. Posset quis ex superioribus multa circa accidentium
+et substantiarum diversitatem et nobilitatem inquirere,
+de quibus hoc locus tractandi non existit\ [#f0090_1]_.
+
+CAP. XIX. Transumptio trianguli ad trinitatem maximam.
+------------------------------------------------------
+
+Nunc de eo, quod dictum et ostensum est maximam
+lineam esse triangulum maximum ignorantia doceamur. Ostensum
+est maximam lineam triangulum; et quia linea est
+simplicissima, erit simplicissimum trinum. Erit omnis angulus
+trianguli linea, cum totus triangulus sit linea; quare linea
+infinita est trina. Non est autem possibile plura esse infinita;
+quare illa trinitas est unitas. Praeterea, cum angulus maiori
+lateri oppositus sit maior, ut in geometria ostenditur, et hoc
+sit triangulus, qui non habet latus nisi infinitum, erunt anguli
+maximi et infiniti. Quare unus non est minor aliis nec
+duo maiores tertio, sed quia\ [#f0090_b]_ extra infinitam quantitatem
+
+.. [#f0090_a] B: *hinc maximo*.
+
+.. [#f0090_b] A: *quia*; B, C: *sicut*.
+
+.. [f0089_3_cont] *(cont. from p. 41, n. 3)* si applica nel *De mystica theologia* (cap. 3) anche a Cristo. Tra tutti i passi citiamo questo, che gioverà anche a mostrare gli stretti rapporti di pensiero tra l'Areopagita ed il Cusano: « Supra substantias est illa supersubstantialis infinitas, et supra mentes illa supra mentem unitas, et omnibus ratiocinationibus inscrutabile est illud supra ratiocinationibus unum; omnique verbo ineffabile est illud supra verbum » (*De divinis nom.*, cap. I, § 1).
+
+.. [#f0090_1] Della sostanza e degli accidenti e dei loro rapporti parla espressamente il Cusano nel *De mente* (cap. XI, p. 166) ed al principio del lib. II del *De ludo globi* (p. 225).

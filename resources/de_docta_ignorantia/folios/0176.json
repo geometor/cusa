@@ -1,0 +1,50 @@
+{
+  "folio": "0176",
+  "printed_page": 128,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "liber_iii/cap_03",
+  "sections_present": [
+    "liber_iii/cap_03"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0176_1",
+      "marker": "a)",
+      "text": "A: ipsae; B, C: illae."
+    },
+    {
+      "id": "f0176_2",
+      "marker": "b)",
+      "text": "A, B, C: consideratur."
+    },
+    {
+      "id": "f0176_3",
+      "marker": "c)",
+      "text": "A: cui necessario unitur, si maxima est; B, C: necessario ea, cui unitur maxima."
+    },
+    {
+      "id": "f0176_4",
+      "marker": "d)",
+      "text": "A, B: esset; C: esse."
+    },
+    {
+      "id": "f0176_5",
+      "marker": "e)",
+      "text": "A: ita; B, C: nisi ita."
+    },
+    {
+      "id": "f0175_2_cont",
+      "marker": "(1) cont.",
+      "continuation_of": "f0175_2",
+      "text": "importantissimo in proposito il cap. 14 del lib. II del De coniecturis, in cui la natura specialissima dell'uomo è esaurientemente dimostrata sulla base gnoseologica della mens hominis imago Dei; su ciò si ritorna espressamente nel De mente, in modo speciale nel cap. 4. Nel De beryllo l'argomento è ripreso, svolgendovisi la tesi: In se homo repperit quasi in ratione mensurante omnia creata (cap. 5, p. 268); nel De venatione sapientiae poi un'altra volta si discute su tale questione per conchiudere: Homo copula universi in se connectens ut in medio inferiora temporalia et superiora perpetua (De ven. sapient., cap. 32, p. 324)."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

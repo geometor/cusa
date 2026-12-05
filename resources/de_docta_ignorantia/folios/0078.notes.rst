@@ -1,0 +1,16 @@
+Folio 0078 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 30 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_14`` — *CAP. XIV. Quomodo infinita linea sit triangulus.* (opening; breaks mid-sentence onto folio 0079).
+- **Running Header**: ``30`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``cuius-libet``, ``pari-formiter``, ``ve-rissimus``, ``ascen-sionem``.
+- **Diplomatic Orthographic Preservation**: ``trascendit`` (line 1, Rotta misprint for ``transcendit``, noted with ``(n)`` by Klibansky) preserved verbatim.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``non``): *A: non ad.*
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Above title: ``Capitulum``, strikes ``Quomodo`` and writes ``Quod`` in box above it.
+  - Right margin: even line numbers ``2``–``30``.
+  - Inline pencil marks: ``(n)`` above ``trascendit``, ``em``/``um`` above ``omnis trianguli``, underlines on ``exclusive`` and ``usque ad duos rectos inclusive``, ``est`` boxed in line 29.
+- **Diagrams**: None.

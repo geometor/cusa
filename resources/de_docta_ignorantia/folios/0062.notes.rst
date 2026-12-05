@@ -1,0 +1,22 @@
+Folio 0062 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 14 (McGill Klibansky copy).
+- **Sections**: Transitions mid-page from conclusion of ``liber_i/cap_06`` (*CAP. VI*) to opening of ``liber_i/cap_07`` (*CAP. VII. De trina et una aeternitate.*; breaks mid-sentence onto folio 0063; footnote ``(1)`` continues onto folio 0063).
+- **Running Header**: ``14`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress; middle of page carries overflow continuation of folio 0061 footnote ``(2)``.
+- **Line-Break Hyphenations Joined**: ``maxi-mum``, ``irrefra-gabili``.
+- **Orthographic Preservation**: ``unquam``, ``Minar``, ``Sissennios`` preserved verbatim from 1913 print.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``autem``): *A: autem; B, C: enim.*
+  - ``b)`` (on ``eum``): *A, B, C: quem.*
+  - ``c)`` (on ``maxime``): *A: maximo.*
+- **Overflow Continuation of Folio 0061 Footnote (2)** (printed verbatim on p. 14 above footnote ``(1)``):
+  - « quod prius non fuerit in sensu. Sic igitur vocabula imponit et movetur ratio ad dandum hoc nomen uni et aliud alteri rei ». Partendo da questo concetto, di origine evidentemente aristotelica, il Cusano arriva alla sua dottrina dell'innominabilità: « Est solum una et simplicissima forma, quae in omnibus rebus resplendet tanquam omnium et singulorum formabilium adaequatissimum exemplar. Unde etiam verissimum erit non esse multa separata exemplaria, ac multas omnium rerum ideas. Quam quidem infinitam formam, nulla ratio attingere potest. Hinc per omnia vocabula, rationis motu imposita, ineffabilis non comprehenditur. Unde res ut sub vocabulum cadit, imago est ineffabilis exemplaris sui proprii et adaequati. Unum est igitur verbum ineffabile, quod est praecisum nomen omnium rerum, ut motu rationis sub vocabulum cadunt ». Nel *De beryllo* (cap. XII, p. 269) il Cusano corrobora la dottrina di cui stiamo parlando coll'autorità, allora indiscussa, di Ermete Trimegisto. Di essa discute a lungo anche nel *De Deo abscondito* (pp. 338, 339); e ne tocca anche a proposito del *possest*: (cfr. *De possest*, p. 262).
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (on ``Minar``): Rotta confesses inability to identify *Minar* and *Sissennii* and conjectures Macrobius / Assyrians (continues onto folio 0063); preserved verbatim as ``[#f0062_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: ``Schwindel`` beside Rotta's apparatus note ``a)``; identifies *Minar* as ``M. Varro`` (Marcus Varro, *Antiquitates*!) with note ``M. Varr[o] / Marcum Varronem``.
+  - Right margin: even line numbers ``2``–``10``.
+  - Bottom margin: philological notes identifying *Sissennii* / *Essenier* via ``cf. Stephanus (Cappadocier heissen so)``, ``Augustin``, ``Josephus``, ``Hieronymus in Jovin.``, ``cod. Cusan. 29``, ``Transcription cod. harl.``.
+- **Diagrams**: None.

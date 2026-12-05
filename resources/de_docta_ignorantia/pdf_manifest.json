@@ -1,0 +1,1473 @@
+{
+  "edition": "de_docta_ignorantia",
+  "source": "Internet Archive: McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "title": "Nicolai Cusani De docta ignorantia libri tres (1913)",
+  "total_scans": 244,
+  "total_mb": 172.62,
+  "scans": [
+    {
+      "folio": "0001",
+      "leaf": 0,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$0/full/1600,/0/default.jpg",
+      "bytes": 2609244
+    },
+    {
+      "folio": "0002",
+      "leaf": 1,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$1/full/1600,/0/default.jpg",
+      "bytes": 1351893
+    },
+    {
+      "folio": "0003",
+      "leaf": 2,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$2/full/1600,/0/default.jpg",
+      "bytes": 1205293
+    },
+    {
+      "folio": "0004",
+      "leaf": 3,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$3/full/1600,/0/default.jpg",
+      "bytes": 1278751
+    },
+    {
+      "folio": "0005",
+      "leaf": 4,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$4/full/1600,/0/default.jpg",
+      "bytes": 1695400
+    },
+    {
+      "folio": "0006",
+      "leaf": 5,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$5/full/1600,/0/default.jpg",
+      "bytes": 1806728
+    },
+    {
+      "folio": "0007",
+      "leaf": 6,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$6/full/1600,/0/default.jpg",
+      "bytes": 1756208
+    },
+    {
+      "folio": "0008",
+      "leaf": 7,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$7/full/1600,/0/default.jpg",
+      "bytes": 1738260
+    },
+    {
+      "folio": "0009",
+      "leaf": 8,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$8/full/1600,/0/default.jpg",
+      "bytes": 409953
+    },
+    {
+      "folio": "0010",
+      "leaf": 9,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$9/full/1600,/0/default.jpg",
+      "bytes": 506962
+    },
+    {
+      "folio": "0011",
+      "leaf": 10,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$10/full/1600,/0/default.jpg",
+      "bytes": 552796
+    },
+    {
+      "folio": "0012",
+      "leaf": 11,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$11/full/1600,/0/default.jpg",
+      "bytes": 652758
+    },
+    {
+      "folio": "0013",
+      "leaf": 12,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$12/full/1600,/0/default.jpg",
+      "bytes": 634643
+    },
+    {
+      "folio": "0014",
+      "leaf": 13,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$13/full/1600,/0/default.jpg",
+      "bytes": 650006
+    },
+    {
+      "folio": "0015",
+      "leaf": 14,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$14/full/1600,/0/default.jpg",
+      "bytes": 605965
+    },
+    {
+      "folio": "0016",
+      "leaf": 15,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$15/full/1600,/0/default.jpg",
+      "bytes": 694146
+    },
+    {
+      "folio": "0017",
+      "leaf": 16,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$16/full/1600,/0/default.jpg",
+      "bytes": 600469
+    },
+    {
+      "folio": "0018",
+      "leaf": 17,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$17/full/1600,/0/default.jpg",
+      "bytes": 688446
+    },
+    {
+      "folio": "0019",
+      "leaf": 18,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$18/full/1600,/0/default.jpg",
+      "bytes": 629590
+    },
+    {
+      "folio": "0020",
+      "leaf": 19,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$19/full/1600,/0/default.jpg",
+      "bytes": 683801
+    },
+    {
+      "folio": "0021",
+      "leaf": 20,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$20/full/1600,/0/default.jpg",
+      "bytes": 635437
+    },
+    {
+      "folio": "0022",
+      "leaf": 21,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$21/full/1600,/0/default.jpg",
+      "bytes": 738706
+    },
+    {
+      "folio": "0023",
+      "leaf": 22,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$22/full/1600,/0/default.jpg",
+      "bytes": 638874
+    },
+    {
+      "folio": "0024",
+      "leaf": 23,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$23/full/1600,/0/default.jpg",
+      "bytes": 684143
+    },
+    {
+      "folio": "0025",
+      "leaf": 24,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$24/full/1600,/0/default.jpg",
+      "bytes": 682331
+    },
+    {
+      "folio": "0026",
+      "leaf": 25,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$25/full/1600,/0/default.jpg",
+      "bytes": 753321
+    },
+    {
+      "folio": "0027",
+      "leaf": 26,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$26/full/1600,/0/default.jpg",
+      "bytes": 690541
+    },
+    {
+      "folio": "0028",
+      "leaf": 27,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$27/full/1600,/0/default.jpg",
+      "bytes": 724397
+    },
+    {
+      "folio": "0029",
+      "leaf": 28,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$28/full/1600,/0/default.jpg",
+      "bytes": 671938
+    },
+    {
+      "folio": "0030",
+      "leaf": 29,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$29/full/1600,/0/default.jpg",
+      "bytes": 741135
+    },
+    {
+      "folio": "0031",
+      "leaf": 30,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$30/full/1600,/0/default.jpg",
+      "bytes": 704246
+    },
+    {
+      "folio": "0032",
+      "leaf": 31,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$31/full/1600,/0/default.jpg",
+      "bytes": 755638
+    },
+    {
+      "folio": "0033",
+      "leaf": 32,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$32/full/1600,/0/default.jpg",
+      "bytes": 701019
+    },
+    {
+      "folio": "0034",
+      "leaf": 33,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$33/full/1600,/0/default.jpg",
+      "bytes": 736318
+    },
+    {
+      "folio": "0035",
+      "leaf": 34,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$34/full/1600,/0/default.jpg",
+      "bytes": 691049
+    },
+    {
+      "folio": "0036",
+      "leaf": 35,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$35/full/1600,/0/default.jpg",
+      "bytes": 669917
+    },
+    {
+      "folio": "0037",
+      "leaf": 36,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$36/full/1600,/0/default.jpg",
+      "bytes": 669289
+    },
+    {
+      "folio": "0038",
+      "leaf": 37,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$37/full/1600,/0/default.jpg",
+      "bytes": 666400
+    },
+    {
+      "folio": "0039",
+      "leaf": 38,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$38/full/1600,/0/default.jpg",
+      "bytes": 699514
+    },
+    {
+      "folio": "0040",
+      "leaf": 39,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$39/full/1600,/0/default.jpg",
+      "bytes": 696144
+    },
+    {
+      "folio": "0041",
+      "leaf": 40,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$40/full/1600,/0/default.jpg",
+      "bytes": 652911
+    },
+    {
+      "folio": "0042",
+      "leaf": 41,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$41/full/1600,/0/default.jpg",
+      "bytes": 653595
+    },
+    {
+      "folio": "0043",
+      "leaf": 42,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$42/full/1600,/0/default.jpg",
+      "bytes": 676454
+    },
+    {
+      "folio": "0044",
+      "leaf": 43,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$43/full/1600,/0/default.jpg",
+      "bytes": 688731
+    },
+    {
+      "folio": "0045",
+      "leaf": 44,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$44/full/1600,/0/default.jpg",
+      "bytes": 667606
+    },
+    {
+      "folio": "0046",
+      "leaf": 45,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$45/full/1600,/0/default.jpg",
+      "bytes": 710084
+    },
+    {
+      "folio": "0047",
+      "leaf": 46,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$46/full/1600,/0/default.jpg",
+      "bytes": 604093
+    },
+    {
+      "folio": "0048",
+      "leaf": 47,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$47/full/1600,/0/default.jpg",
+      "bytes": 584640
+    },
+    {
+      "folio": "0049",
+      "leaf": 48,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$48/full/1600,/0/default.jpg",
+      "bytes": 586169
+    },
+    {
+      "folio": "0050",
+      "leaf": 49,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$49/full/1600,/0/default.jpg",
+      "bytes": 708576
+    },
+    {
+      "folio": "0051",
+      "leaf": 50,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$50/full/1600,/0/default.jpg",
+      "bytes": 681136
+    },
+    {
+      "folio": "0052",
+      "leaf": 51,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$51/full/1600,/0/default.jpg",
+      "bytes": 714796
+    },
+    {
+      "folio": "0053",
+      "leaf": 52,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$52/full/1600,/0/default.jpg",
+      "bytes": 671529
+    },
+    {
+      "folio": "0054",
+      "leaf": 53,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$53/full/1600,/0/default.jpg",
+      "bytes": 723827
+    },
+    {
+      "folio": "0055",
+      "leaf": 54,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$54/full/1600,/0/default.jpg",
+      "bytes": 677296
+    },
+    {
+      "folio": "0056",
+      "leaf": 55,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$55/full/1600,/0/default.jpg",
+      "bytes": 732510
+    },
+    {
+      "folio": "0057",
+      "leaf": 56,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$56/full/1600,/0/default.jpg",
+      "bytes": 691211
+    },
+    {
+      "folio": "0058",
+      "leaf": 57,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$57/full/1600,/0/default.jpg",
+      "bytes": 692539
+    },
+    {
+      "folio": "0059",
+      "leaf": 58,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$58/full/1600,/0/default.jpg",
+      "bytes": 668891
+    },
+    {
+      "folio": "0060",
+      "leaf": 59,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$59/full/1600,/0/default.jpg",
+      "bytes": 729504
+    },
+    {
+      "folio": "0061",
+      "leaf": 60,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$60/full/1600,/0/default.jpg",
+      "bytes": 682899
+    },
+    {
+      "folio": "0062",
+      "leaf": 61,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$61/full/1600,/0/default.jpg",
+      "bytes": 714426
+    },
+    {
+      "folio": "0063",
+      "leaf": 62,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$62/full/1600,/0/default.jpg",
+      "bytes": 692024
+    },
+    {
+      "folio": "0064",
+      "leaf": 63,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$63/full/1600,/0/default.jpg",
+      "bytes": 725846
+    },
+    {
+      "folio": "0065",
+      "leaf": 64,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$64/full/1600,/0/default.jpg",
+      "bytes": 666297
+    },
+    {
+      "folio": "0066",
+      "leaf": 65,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$65/full/1600,/0/default.jpg",
+      "bytes": 714242
+    },
+    {
+      "folio": "0067",
+      "leaf": 66,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$66/full/1600,/0/default.jpg",
+      "bytes": 698943
+    },
+    {
+      "folio": "0068",
+      "leaf": 67,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$67/full/1600,/0/default.jpg",
+      "bytes": 700045
+    },
+    {
+      "folio": "0069",
+      "leaf": 68,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$68/full/1600,/0/default.jpg",
+      "bytes": 717768
+    },
+    {
+      "folio": "0070",
+      "leaf": 69,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$69/full/1600,/0/default.jpg",
+      "bytes": 700078
+    },
+    {
+      "folio": "0071",
+      "leaf": 70,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$70/full/1600,/0/default.jpg",
+      "bytes": 675602
+    },
+    {
+      "folio": "0072",
+      "leaf": 71,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$71/full/1600,/0/default.jpg",
+      "bytes": 695709
+    },
+    {
+      "folio": "0073",
+      "leaf": 72,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$72/full/1600,/0/default.jpg",
+      "bytes": 683161
+    },
+    {
+      "folio": "0074",
+      "leaf": 73,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$73/full/1600,/0/default.jpg",
+      "bytes": 683427
+    },
+    {
+      "folio": "0075",
+      "leaf": 74,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$74/full/1600,/0/default.jpg",
+      "bytes": 666679
+    },
+    {
+      "folio": "0076",
+      "leaf": 75,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$75/full/1600,/0/default.jpg",
+      "bytes": 681127
+    },
+    {
+      "folio": "0077",
+      "leaf": 76,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$76/full/1600,/0/default.jpg",
+      "bytes": 610793
+    },
+    {
+      "folio": "0078",
+      "leaf": 77,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$77/full/1600,/0/default.jpg",
+      "bytes": 667153
+    },
+    {
+      "folio": "0079",
+      "leaf": 78,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$78/full/1600,/0/default.jpg",
+      "bytes": 617886
+    },
+    {
+      "folio": "0080",
+      "leaf": 79,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$79/full/1600,/0/default.jpg",
+      "bytes": 677014
+    },
+    {
+      "folio": "0081",
+      "leaf": 80,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$80/full/1600,/0/default.jpg",
+      "bytes": 679595
+    },
+    {
+      "folio": "0082",
+      "leaf": 81,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$81/full/1600,/0/default.jpg",
+      "bytes": 682007
+    },
+    {
+      "folio": "0083",
+      "leaf": 82,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$82/full/1600,/0/default.jpg",
+      "bytes": 668779
+    },
+    {
+      "folio": "0084",
+      "leaf": 83,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$83/full/1600,/0/default.jpg",
+      "bytes": 668471
+    },
+    {
+      "folio": "0085",
+      "leaf": 84,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$84/full/1600,/0/default.jpg",
+      "bytes": 680757
+    },
+    {
+      "folio": "0086",
+      "leaf": 85,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$85/full/1600,/0/default.jpg",
+      "bytes": 703799
+    },
+    {
+      "folio": "0087",
+      "leaf": 86,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$86/full/1600,/0/default.jpg",
+      "bytes": 643064
+    },
+    {
+      "folio": "0088",
+      "leaf": 87,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$87/full/1600,/0/default.jpg",
+      "bytes": 679843
+    },
+    {
+      "folio": "0089",
+      "leaf": 88,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$88/full/1600,/0/default.jpg",
+      "bytes": 671936
+    },
+    {
+      "folio": "0090",
+      "leaf": 89,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$89/full/1600,/0/default.jpg",
+      "bytes": 656029
+    },
+    {
+      "folio": "0091",
+      "leaf": 90,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$90/full/1600,/0/default.jpg",
+      "bytes": 625169
+    },
+    {
+      "folio": "0092",
+      "leaf": 91,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$91/full/1600,/0/default.jpg",
+      "bytes": 714119
+    },
+    {
+      "folio": "0093",
+      "leaf": 92,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$92/full/1600,/0/default.jpg",
+      "bytes": 643554
+    },
+    {
+      "folio": "0094",
+      "leaf": 93,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$93/full/1600,/0/default.jpg",
+      "bytes": 674329
+    },
+    {
+      "folio": "0095",
+      "leaf": 94,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$94/full/1600,/0/default.jpg",
+      "bytes": 616359
+    },
+    {
+      "folio": "0096",
+      "leaf": 95,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$95/full/1600,/0/default.jpg",
+      "bytes": 695070
+    },
+    {
+      "folio": "0097",
+      "leaf": 96,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$96/full/1600,/0/default.jpg",
+      "bytes": 652101
+    },
+    {
+      "folio": "0098",
+      "leaf": 97,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$97/full/1600,/0/default.jpg",
+      "bytes": 676931
+    },
+    {
+      "folio": "0099",
+      "leaf": 98,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$98/full/1600,/0/default.jpg",
+      "bytes": 687649
+    },
+    {
+      "folio": "0100",
+      "leaf": 99,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$99/full/1600,/0/default.jpg",
+      "bytes": 686652
+    },
+    {
+      "folio": "0101",
+      "leaf": 100,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$100/full/1600,/0/default.jpg",
+      "bytes": 678756
+    },
+    {
+      "folio": "0102",
+      "leaf": 101,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$101/full/1600,/0/default.jpg",
+      "bytes": 671028
+    },
+    {
+      "folio": "0103",
+      "leaf": 102,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$102/full/1600,/0/default.jpg",
+      "bytes": 690052
+    },
+    {
+      "folio": "0104",
+      "leaf": 103,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$103/full/1600,/0/default.jpg",
+      "bytes": 684813
+    },
+    {
+      "folio": "0105",
+      "leaf": 104,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$104/full/1600,/0/default.jpg",
+      "bytes": 644740
+    },
+    {
+      "folio": "0106",
+      "leaf": 105,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$105/full/1600,/0/default.jpg",
+      "bytes": 702539
+    },
+    {
+      "folio": "0107",
+      "leaf": 106,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$106/full/1600,/0/default.jpg",
+      "bytes": 692340
+    },
+    {
+      "folio": "0108",
+      "leaf": 107,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$107/full/1600,/0/default.jpg",
+      "bytes": 686812
+    },
+    {
+      "folio": "0109",
+      "leaf": 108,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$108/full/1600,/0/default.jpg",
+      "bytes": 650772
+    },
+    {
+      "folio": "0110",
+      "leaf": 109,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$109/full/1600,/0/default.jpg",
+      "bytes": 652917
+    },
+    {
+      "folio": "0111",
+      "leaf": 110,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$110/full/1600,/0/default.jpg",
+      "bytes": 716615
+    },
+    {
+      "folio": "0112",
+      "leaf": 111,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$111/full/1600,/0/default.jpg",
+      "bytes": 686632
+    },
+    {
+      "folio": "0113",
+      "leaf": 112,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$112/full/1600,/0/default.jpg",
+      "bytes": 608598
+    },
+    {
+      "folio": "0114",
+      "leaf": 113,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$113/full/1600,/0/default.jpg",
+      "bytes": 663836
+    },
+    {
+      "folio": "0115",
+      "leaf": 114,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$114/full/1600,/0/default.jpg",
+      "bytes": 680112
+    },
+    {
+      "folio": "0116",
+      "leaf": 115,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$115/full/1600,/0/default.jpg",
+      "bytes": 703849
+    },
+    {
+      "folio": "0117",
+      "leaf": 116,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$116/full/1600,/0/default.jpg",
+      "bytes": 650060
+    },
+    {
+      "folio": "0118",
+      "leaf": 117,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$117/full/1600,/0/default.jpg",
+      "bytes": 677616
+    },
+    {
+      "folio": "0119",
+      "leaf": 118,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$118/full/1600,/0/default.jpg",
+      "bytes": 675092
+    },
+    {
+      "folio": "0120",
+      "leaf": 119,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$119/full/1600,/0/default.jpg",
+      "bytes": 698814
+    },
+    {
+      "folio": "0121",
+      "leaf": 120,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$120/full/1600,/0/default.jpg",
+      "bytes": 662180
+    },
+    {
+      "folio": "0122",
+      "leaf": 121,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$121/full/1600,/0/default.jpg",
+      "bytes": 626132
+    },
+    {
+      "folio": "0123",
+      "leaf": 122,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$122/full/1600,/0/default.jpg",
+      "bytes": 685354
+    },
+    {
+      "folio": "0124",
+      "leaf": 123,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$123/full/1600,/0/default.jpg",
+      "bytes": 686970
+    },
+    {
+      "folio": "0125",
+      "leaf": 124,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$124/full/1600,/0/default.jpg",
+      "bytes": 650952
+    },
+    {
+      "folio": "0126",
+      "leaf": 125,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$125/full/1600,/0/default.jpg",
+      "bytes": 673168
+    },
+    {
+      "folio": "0127",
+      "leaf": 126,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$126/full/1600,/0/default.jpg",
+      "bytes": 661768
+    },
+    {
+      "folio": "0128",
+      "leaf": 127,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$127/full/1600,/0/default.jpg",
+      "bytes": 693739
+    },
+    {
+      "folio": "0129",
+      "leaf": 128,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$128/full/1600,/0/default.jpg",
+      "bytes": 678497
+    },
+    {
+      "folio": "0130",
+      "leaf": 129,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$129/full/1600,/0/default.jpg",
+      "bytes": 651063
+    },
+    {
+      "folio": "0131",
+      "leaf": 130,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$130/full/1600,/0/default.jpg",
+      "bytes": 671426
+    },
+    {
+      "folio": "0132",
+      "leaf": 131,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$131/full/1600,/0/default.jpg",
+      "bytes": 664752
+    },
+    {
+      "folio": "0133",
+      "leaf": 132,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$132/full/1600,/0/default.jpg",
+      "bytes": 628967
+    },
+    {
+      "folio": "0134",
+      "leaf": 133,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$133/full/1600,/0/default.jpg",
+      "bytes": 734993
+    },
+    {
+      "folio": "0135",
+      "leaf": 134,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$134/full/1600,/0/default.jpg",
+      "bytes": 692563
+    },
+    {
+      "folio": "0136",
+      "leaf": 135,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$135/full/1600,/0/default.jpg",
+      "bytes": 629258
+    },
+    {
+      "folio": "0137",
+      "leaf": 136,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$136/full/1600,/0/default.jpg",
+      "bytes": 704839
+    },
+    {
+      "folio": "0138",
+      "leaf": 137,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$137/full/1600,/0/default.jpg",
+      "bytes": 721926
+    },
+    {
+      "folio": "0139",
+      "leaf": 138,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$138/full/1600,/0/default.jpg",
+      "bytes": 695122
+    },
+    {
+      "folio": "0140",
+      "leaf": 139,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$139/full/1600,/0/default.jpg",
+      "bytes": 699919
+    },
+    {
+      "folio": "0141",
+      "leaf": 140,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$140/full/1600,/0/default.jpg",
+      "bytes": 674770
+    },
+    {
+      "folio": "0142",
+      "leaf": 141,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$141/full/1600,/0/default.jpg",
+      "bytes": 663739
+    },
+    {
+      "folio": "0143",
+      "leaf": 142,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$142/full/1600,/0/default.jpg",
+      "bytes": 664745
+    },
+    {
+      "folio": "0144",
+      "leaf": 143,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$143/full/1600,/0/default.jpg",
+      "bytes": 680870
+    },
+    {
+      "folio": "0145",
+      "leaf": 144,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$144/full/1600,/0/default.jpg",
+      "bytes": 706163
+    },
+    {
+      "folio": "0146",
+      "leaf": 145,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$145/full/1600,/0/default.jpg",
+      "bytes": 694881
+    },
+    {
+      "folio": "0147",
+      "leaf": 146,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$146/full/1600,/0/default.jpg",
+      "bytes": 703126
+    },
+    {
+      "folio": "0148",
+      "leaf": 147,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$147/full/1600,/0/default.jpg",
+      "bytes": 649559
+    },
+    {
+      "folio": "0149",
+      "leaf": 148,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$148/full/1600,/0/default.jpg",
+      "bytes": 665053
+    },
+    {
+      "folio": "0150",
+      "leaf": 149,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$149/full/1600,/0/default.jpg",
+      "bytes": 653524
+    },
+    {
+      "folio": "0151",
+      "leaf": 150,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$150/full/1600,/0/default.jpg",
+      "bytes": 684900
+    },
+    {
+      "folio": "0152",
+      "leaf": 151,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$151/full/1600,/0/default.jpg",
+      "bytes": 657527
+    },
+    {
+      "folio": "0153",
+      "leaf": 152,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$152/full/1600,/0/default.jpg",
+      "bytes": 655420
+    },
+    {
+      "folio": "0154",
+      "leaf": 153,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$153/full/1600,/0/default.jpg",
+      "bytes": 677216
+    },
+    {
+      "folio": "0155",
+      "leaf": 154,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$154/full/1600,/0/default.jpg",
+      "bytes": 696947
+    },
+    {
+      "folio": "0156",
+      "leaf": 155,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$155/full/1600,/0/default.jpg",
+      "bytes": 677006
+    },
+    {
+      "folio": "0157",
+      "leaf": 156,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$156/full/1600,/0/default.jpg",
+      "bytes": 669133
+    },
+    {
+      "folio": "0158",
+      "leaf": 157,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$157/full/1600,/0/default.jpg",
+      "bytes": 657936
+    },
+    {
+      "folio": "0159",
+      "leaf": 158,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$158/full/1600,/0/default.jpg",
+      "bytes": 699556
+    },
+    {
+      "folio": "0160",
+      "leaf": 159,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$159/full/1600,/0/default.jpg",
+      "bytes": 628634
+    },
+    {
+      "folio": "0161",
+      "leaf": 160,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$160/full/1600,/0/default.jpg",
+      "bytes": 722750
+    },
+    {
+      "folio": "0162",
+      "leaf": 161,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$161/full/1600,/0/default.jpg",
+      "bytes": 652962
+    },
+    {
+      "folio": "0163",
+      "leaf": 162,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$162/full/1600,/0/default.jpg",
+      "bytes": 671453
+    },
+    {
+      "folio": "0164",
+      "leaf": 163,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$163/full/1600,/0/default.jpg",
+      "bytes": 564499
+    },
+    {
+      "folio": "0165",
+      "leaf": 164,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$164/full/1600,/0/default.jpg",
+      "bytes": 653605
+    },
+    {
+      "folio": "0166",
+      "leaf": 165,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$165/full/1600,/0/default.jpg",
+      "bytes": 670252
+    },
+    {
+      "folio": "0167",
+      "leaf": 166,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$166/full/1600,/0/default.jpg",
+      "bytes": 661269
+    },
+    {
+      "folio": "0168",
+      "leaf": 167,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$167/full/1600,/0/default.jpg",
+      "bytes": 511949
+    },
+    {
+      "folio": "0169",
+      "leaf": 168,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$168/full/1600,/0/default.jpg",
+      "bytes": 592092
+    },
+    {
+      "folio": "0170",
+      "leaf": 169,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$169/full/1600,/0/default.jpg",
+      "bytes": 629019
+    },
+    {
+      "folio": "0171",
+      "leaf": 170,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$170/full/1600,/0/default.jpg",
+      "bytes": 679301
+    },
+    {
+      "folio": "0172",
+      "leaf": 171,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$171/full/1600,/0/default.jpg",
+      "bytes": 630844
+    },
+    {
+      "folio": "0173",
+      "leaf": 172,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$172/full/1600,/0/default.jpg",
+      "bytes": 628982
+    },
+    {
+      "folio": "0174",
+      "leaf": 173,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$173/full/1600,/0/default.jpg",
+      "bytes": 666170
+    },
+    {
+      "folio": "0175",
+      "leaf": 174,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$174/full/1600,/0/default.jpg",
+      "bytes": 632908
+    },
+    {
+      "folio": "0176",
+      "leaf": 175,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$175/full/1600,/0/default.jpg",
+      "bytes": 654249
+    },
+    {
+      "folio": "0177",
+      "leaf": 176,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$176/full/1600,/0/default.jpg",
+      "bytes": 683672
+    },
+    {
+      "folio": "0178",
+      "leaf": 177,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$177/full/1600,/0/default.jpg",
+      "bytes": 727497
+    },
+    {
+      "folio": "0179",
+      "leaf": 178,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$178/full/1600,/0/default.jpg",
+      "bytes": 683629
+    },
+    {
+      "folio": "0180",
+      "leaf": 179,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$179/full/1600,/0/default.jpg",
+      "bytes": 708249
+    },
+    {
+      "folio": "0181",
+      "leaf": 180,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$180/full/1600,/0/default.jpg",
+      "bytes": 725213
+    },
+    {
+      "folio": "0182",
+      "leaf": 181,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$181/full/1600,/0/default.jpg",
+      "bytes": 733119
+    },
+    {
+      "folio": "0183",
+      "leaf": 182,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$182/full/1600,/0/default.jpg",
+      "bytes": 708451
+    },
+    {
+      "folio": "0184",
+      "leaf": 183,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$183/full/1600,/0/default.jpg",
+      "bytes": 705089
+    },
+    {
+      "folio": "0185",
+      "leaf": 184,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$184/full/1600,/0/default.jpg",
+      "bytes": 725939
+    },
+    {
+      "folio": "0186",
+      "leaf": 185,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$185/full/1600,/0/default.jpg",
+      "bytes": 677234
+    },
+    {
+      "folio": "0187",
+      "leaf": 186,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$186/full/1600,/0/default.jpg",
+      "bytes": 710499
+    },
+    {
+      "folio": "0188",
+      "leaf": 187,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$187/full/1600,/0/default.jpg",
+      "bytes": 686413
+    },
+    {
+      "folio": "0189",
+      "leaf": 188,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$188/full/1600,/0/default.jpg",
+      "bytes": 692746
+    },
+    {
+      "folio": "0190",
+      "leaf": 189,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$189/full/1600,/0/default.jpg",
+      "bytes": 698411
+    },
+    {
+      "folio": "0191",
+      "leaf": 190,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$190/full/1600,/0/default.jpg",
+      "bytes": 708513
+    },
+    {
+      "folio": "0192",
+      "leaf": 191,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$191/full/1600,/0/default.jpg",
+      "bytes": 673094
+    },
+    {
+      "folio": "0193",
+      "leaf": 192,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$192/full/1600,/0/default.jpg",
+      "bytes": 673195
+    },
+    {
+      "folio": "0194",
+      "leaf": 193,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$193/full/1600,/0/default.jpg",
+      "bytes": 699252
+    },
+    {
+      "folio": "0195",
+      "leaf": 194,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$194/full/1600,/0/default.jpg",
+      "bytes": 717667
+    },
+    {
+      "folio": "0196",
+      "leaf": 195,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$195/full/1600,/0/default.jpg",
+      "bytes": 667708
+    },
+    {
+      "folio": "0197",
+      "leaf": 196,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$196/full/1600,/0/default.jpg",
+      "bytes": 680690
+    },
+    {
+      "folio": "0198",
+      "leaf": 197,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$197/full/1600,/0/default.jpg",
+      "bytes": 708660
+    },
+    {
+      "folio": "0199",
+      "leaf": 198,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$198/full/1600,/0/default.jpg",
+      "bytes": 638423
+    },
+    {
+      "folio": "0200",
+      "leaf": 199,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$199/full/1600,/0/default.jpg",
+      "bytes": 714902
+    },
+    {
+      "folio": "0201",
+      "leaf": 200,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$200/full/1600,/0/default.jpg",
+      "bytes": 622825
+    },
+    {
+      "folio": "0202",
+      "leaf": 201,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$201/full/1600,/0/default.jpg",
+      "bytes": 638857
+    },
+    {
+      "folio": "0203",
+      "leaf": 202,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$202/full/1600,/0/default.jpg",
+      "bytes": 661014
+    },
+    {
+      "folio": "0204",
+      "leaf": 203,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$203/full/1600,/0/default.jpg",
+      "bytes": 656443
+    },
+    {
+      "folio": "0205",
+      "leaf": 204,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$204/full/1600,/0/default.jpg",
+      "bytes": 644673
+    },
+    {
+      "folio": "0206",
+      "leaf": 205,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$205/full/1600,/0/default.jpg",
+      "bytes": 693598
+    },
+    {
+      "folio": "0207",
+      "leaf": 206,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$206/full/1600,/0/default.jpg",
+      "bytes": 636425
+    },
+    {
+      "folio": "0208",
+      "leaf": 207,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$207/full/1600,/0/default.jpg",
+      "bytes": 681016
+    },
+    {
+      "folio": "0209",
+      "leaf": 208,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$208/full/1600,/0/default.jpg",
+      "bytes": 655433
+    },
+    {
+      "folio": "0210",
+      "leaf": 209,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$209/full/1600,/0/default.jpg",
+      "bytes": 702105
+    },
+    {
+      "folio": "0211",
+      "leaf": 210,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$210/full/1600,/0/default.jpg",
+      "bytes": 652317
+    },
+    {
+      "folio": "0212",
+      "leaf": 211,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$211/full/1600,/0/default.jpg",
+      "bytes": 662873
+    },
+    {
+      "folio": "0213",
+      "leaf": 212,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$212/full/1600,/0/default.jpg",
+      "bytes": 639787
+    },
+    {
+      "folio": "0214",
+      "leaf": 213,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$213/full/1600,/0/default.jpg",
+      "bytes": 617728
+    },
+    {
+      "folio": "0215",
+      "leaf": 214,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$214/full/1600,/0/default.jpg",
+      "bytes": 459237
+    },
+    {
+      "folio": "0216",
+      "leaf": 215,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$215/full/1600,/0/default.jpg",
+      "bytes": 461542
+    },
+    {
+      "folio": "0217",
+      "leaf": 216,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$216/full/1600,/0/default.jpg",
+      "bytes": 575188
+    },
+    {
+      "folio": "0218",
+      "leaf": 217,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$217/full/1600,/0/default.jpg",
+      "bytes": 621280
+    },
+    {
+      "folio": "0219",
+      "leaf": 218,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$218/full/1600,/0/default.jpg",
+      "bytes": 502087
+    },
+    {
+      "folio": "0220",
+      "leaf": 219,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$219/full/1600,/0/default.jpg",
+      "bytes": 631076
+    },
+    {
+      "folio": "0221",
+      "leaf": 220,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$220/full/1600,/0/default.jpg",
+      "bytes": 588452
+    },
+    {
+      "folio": "0222",
+      "leaf": 221,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$221/full/1600,/0/default.jpg",
+      "bytes": 579558
+    },
+    {
+      "folio": "0223",
+      "leaf": 222,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$222/full/1600,/0/default.jpg",
+      "bytes": 588733
+    },
+    {
+      "folio": "0224",
+      "leaf": 223,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$223/full/1600,/0/default.jpg",
+      "bytes": 561031
+    },
+    {
+      "folio": "0225",
+      "leaf": 224,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$224/full/1600,/0/default.jpg",
+      "bytes": 569373
+    },
+    {
+      "folio": "0226",
+      "leaf": 225,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$225/full/1600,/0/default.jpg",
+      "bytes": 527042
+    },
+    {
+      "folio": "0227",
+      "leaf": 226,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$226/full/1600,/0/default.jpg",
+      "bytes": 565999
+    },
+    {
+      "folio": "0228",
+      "leaf": 227,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$227/full/1600,/0/default.jpg",
+      "bytes": 535709
+    },
+    {
+      "folio": "0229",
+      "leaf": 228,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$228/full/1600,/0/default.jpg",
+      "bytes": 552958
+    },
+    {
+      "folio": "0230",
+      "leaf": 229,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$229/full/1600,/0/default.jpg",
+      "bytes": 521119
+    },
+    {
+      "folio": "0231",
+      "leaf": 230,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$230/full/1600,/0/default.jpg",
+      "bytes": 577260
+    },
+    {
+      "folio": "0232",
+      "leaf": 231,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$231/full/1600,/0/default.jpg",
+      "bytes": 536538
+    },
+    {
+      "folio": "0233",
+      "leaf": 232,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$232/full/1600,/0/default.jpg",
+      "bytes": 571959
+    },
+    {
+      "folio": "0234",
+      "leaf": 233,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$233/full/1600,/0/default.jpg",
+      "bytes": 437143
+    },
+    {
+      "folio": "0235",
+      "leaf": 234,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$234/full/1600,/0/default.jpg",
+      "bytes": 557172
+    },
+    {
+      "folio": "0236",
+      "leaf": 235,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$235/full/1600,/0/default.jpg",
+      "bytes": 558704
+    },
+    {
+      "folio": "0237",
+      "leaf": 236,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$236/full/1600,/0/default.jpg",
+      "bytes": 504419
+    },
+    {
+      "folio": "0238",
+      "leaf": 237,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$237/full/1600,/0/default.jpg",
+      "bytes": 493370
+    },
+    {
+      "folio": "0239",
+      "leaf": 238,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$238/full/1600,/0/default.jpg",
+      "bytes": 507348
+    },
+    {
+      "folio": "0240",
+      "leaf": 239,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$239/full/1600,/0/default.jpg",
+      "bytes": 482042
+    },
+    {
+      "folio": "0241",
+      "leaf": 240,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$240/full/1600,/0/default.jpg",
+      "bytes": 1272515
+    },
+    {
+      "folio": "0242",
+      "leaf": 241,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$241/full/1600,/0/default.jpg",
+      "bytes": 1375091
+    },
+    {
+      "folio": "0243",
+      "leaf": 242,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$242/full/1600,/0/default.jpg",
+      "bytes": 1522792
+    },
+    {
+      "folio": "0244",
+      "leaf": 243,
+      "url": "https://iiif.archive.org/iiif/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860$243/full/1600,/0/default.jpg",
+      "bytes": 2462850
+    }
+  ]
+}

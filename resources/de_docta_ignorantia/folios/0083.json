@@ -1,0 +1,21 @@
+{
+  "folio": "0083",
+  "printed_page": 35,
+  "page": "35",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Rotta 1913 (Bari: Laterza)",
+  "language": "la",
+  "book": "I",
+  "section": "liber_i/cap_16",
+  "sections_present": [
+    "liber_i/cap_16"
+  ],
+  "title": "CAP. XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.",
+  "running_header": "LIBER I",
+  "signature": null,
+  "status": "ok",
+  "kind": "body",
+  "has_diagram": false,
+  "has_klibansky_marginalia": true,
+  "graphics": []
+}

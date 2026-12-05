@@ -1,0 +1,42 @@
+:folio: 0101
+:page: 53
+:book: I
+:section: liber_i/cap_23
+:language: la
+
+profunditas, quae in ipso sunt unum simplicissimum, indivisibile
+maximum, Et ut centrum praecedit omnem latitudinem,
+longitudinem atque profunditatem et est finis omnium
+illorum atque medium, quoniam in sphaera infinita centrum,
+crassitudo et circumferentia idem sunt, et sicut sphaera infinita
+est penitus in actu et simplicissima, ita maximum est
+penitus in actu simplicissime. Et sicut sphaera est actus lineae,
+trianguli et circuli, ita maximum est omnium actus.
+Quare omnis actualis existentia ab ipso habet, quidquid actualitatis
+existit, et omnis existentia pro tanto existit actu,
+pro quanto in ipso infinito actu est, et hinc maximum est et
+forma essendi sive maxima actualis entitas. Unde Parmenides
+subtilissime considerans aiebat: Deum esse, cui esse quodlibet
+quod est, est esse omne id quod est\ [#f0101_1]_. Sicut
+igitur sphaera est ultima perfectio figurarum, qua maior non
+est, ita maximum est omnium perfectio perfectissima, adeo
+quod omne imperfectum in ipso est perfectissimum, sicut infinita
+linea est sphaera et in ea curvitas est rectitudo et
+compositio simplicitas et diversitas identitas et alteritas
+unitas et ita de reliquis. Quomodo enim posset esse ibi
+aliquid imperfectionis, ubi imperfectio est infinita perfectio
+et possibilitas infinitus actus et ita de reliquis?
+
+Videmus nunc clare, cum maximum sit ut sphaera maxima,
+quomodo totius universi et omnium in universo existentium
+sit\ [#f0101_a]_ unica simplicissima mensura adaequatissima,
+quoniam in ipso non est maius totum quam pars, sicut non
+est maior sphaera quam linea infinita. Deus igitur est unica
+simplicissima ratio totius universi, et sicut post infinitas circulationes
+exoritur sphaera, ita Deus omnium circulationum,
+uti sphaera maxima, est simplicissima mensura; omnis enim
+vivificatio, motus et intelligentia ex ipso, in ipso, et per ipsum,
+
+.. [#f0101_a] A, C: *est*; B: *sit*.
+
+.. [#f0101_1] Nei frammenti di Parmenide non si trova un'espressione come è lui attribuita dal C., il quale probabilmente ha creduto riferirsi a Dio ciò che qua e là Parmenide ha attribuito solo all'essere.

@@ -1,0 +1,20 @@
+Folio 0056 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 8 (McGill Klibansky copy).
+- **Sections**: Transitions mid-page from conclusion of ``liber_i/cap_03`` (*CAP. III*) to opening of ``liber_i/cap_04`` (*CAP. IV. Maximum absolutum incompraehensibiliter intelligitur, cum quo minimum coincidit.*; breaks mid-sentence onto folio 0057).
+- **Running Header**: ``8`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``ve-ritas``, ``philo-sophos``, ``attin-gimus``.
+- **Orthographic Preservation**: ``incompraehensibiliter``, ``compraehendi``, ``quaecunque`` preserved verbatim from 1913 print.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``habente``): *A: se habent; B, C: se habente.*
+  - ``b)`` (on ``intellectui``): *A, B, C: intellectu.*
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (attached to the heading of *CAP. IV*): Quotes parallel definitions of maximum/minimum coincidence in *De mente* II p. 146 and *De possest* p. 251; preserved verbatim as ``[#f0056_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Right margin: even line numbers ``2``–``16``.
+  - Below apparatus: ``(bloss Druckfehler)`` and ``α`` under ``a)``; ``α · M`` under ``b)``.
+  - Inline pencil marks: ``i`` beneath ``e`` in ``accedemus`` (``accedimus``); strikes through ``a`` in ``comprae-`` / ``incomprae-``; ``m`` above ``n`` in ``quaecunque``.
+  - Bottom margin: theological source note — *Zur Lehre vom Maximum : Außer Anselm cf. Thomas S, Th, p. 1 qu. 2 art. 3*.
+- **Diagrams**: None.

@@ -1,0 +1,13 @@
+:folio: 0135
+:page: 87
+:book: Liber II
+:section: liber_ii/cap_06
+:language: la
+
+— Et eo quidem modo\ [#f0135_a]_ verum dicunt Peripatetici uniersalia extra res non esse actu, solum enim singulare actu est, in quo universalia sunt contracte ipsum. Habent tamen universalia ordine naturae quoddam esse universale contrahibile per singulare, non quod sint actu ante contractionem aliter quam naturali ordine, ut contrahibile in se non subsistens, sed in eo quod actu est; sicut punctus, linea, superficies, ordine progressivo, corpus, in quo actu tantum sunt, praecedunt. Universum enim, non quia non est actu nisi contracte, ideo est solum ens rationis\ [#f0135_b]_; ita universalia: Non sunt solum entia rationis\ [#f0135_1]_, licet non reperiantur extra singularia actu; sicut linea, et superficies, licet extra corpus non reperiantur, propterea non sunt entia rationis tantum, quoniam sunt in corpore, sicut universalia in singularibus. Intellectus tamen facit ea extra res per abstractionem esse. Quae quidem abstractio est ens rationis, quoniam absolutum esse eis convenire non potest. Universale enim penitus absolutum Deus est. Quomodo autem universale sit in intellectu, in libro Coniecturarum videbimus\ [#f0135_2]_, licet ex superioribus hoc satis patere possit, cum non sint ibi nisi intellectus, et ita intellectualiter contracte; cuius intelligere, cum non sit esse clarius et altius, appraehendit universalium contractionem in se et in aliis. Canis enim et caetera animalia eiusdem speciei uniuntur propter naturam communem\ [#f0135_c]_ specificam, quae in eis est, quae et in ipsis contracta esset, etiam si Platonis intellectus species ex comparatione similitudinum sibi non fabricaret.
+
+.. [#f0135_a] *Apparatus (Rotta 1913, a)*: A: *quodammodo*; B, C: *quidem modo*.
+.. [#f0135_b] *Apparatus (Rotta 1913, b)*: Manca questa frase in A; B e C danno: *Universum enim non quia est nisi contracte ideo est ens rationis*; dove evidentemente manca un *non*.
+.. [#f0135_c] *Apparatus (Rotta 1913, c)*: A: *naturam communem*; B, C: *naturae communitatem*.
+.. [#f0135_1] La questione degli universali, toccata qui dal Cusano, è da lui ripresa e svolta, in conformità a questo accenno nel *De coniecturis* (II, 13) nel *De filiatione Dei* (p. 120), e nel *De mente* (*Idiotae de sapientia*, lib. III, cap. 2).
+.. [#f0135_2] Il Cusano si riferisce specialmente al cap. *De coniecturis*, II, 33, dove si parla appunto *De natura intellectuali*.

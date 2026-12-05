@@ -1,0 +1,31 @@
+Archival Notes — Folio 0124 (p. 76)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 76.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``76`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber II, Cap. III (continuing from fol. 0123 / p. 75; continues onto fol. 0125 / p. 77).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``diversi-tatis``, ``iden-titati``, ``aeter-nitas``, ``expli-cans``, ``in-tentionem``, ``nume-rus``, ``pos-sunt``, ``plura-litas``, ``sci-licet``, ``in-telligere``.
+- Preserved verbatim: ``quia ex unitate`` (line 21), compositor's typo ``sine numerus`` (line 25, for *sive numerus*).
+- Apparatus ``a)`` prints the final italic ``e`` upside-down (turned letterpress sort ``ə``, without period); transcribed as ``C: *e*.``.
+- Footnote (1) omits a semicolon between ``(p. 145)`` and ``*De visione Dei*``; preserved verbatim.
+- Sentence at bottom of page (``quomodo numerus``) continues onto fol. 0125 (p. 77).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``32`` penciled in left margin; double vertical bar in left margin opposite line 28.
+- Line 3: caret before ``complicatio`` with ``V omnium`` in left margin.
+- Line 9: ``P`` penciled before ``perfectum``; line 12–14: ``Deus ergo est omnia complicans ... ipse in omnibus`` underlined.
+- Line 16: ``, ratio`` darkened toward ``; Ratio``; line 21: ``ex`` blackened out with ``in`` written above.
+- Lines 28–31: ``Excedit autem mentem nostram ... unitas infinita?`` underlined; ``est`` crossed out with ``sit`` above on line 31.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variant ``a)`` compares A, B (*in*) with C (*e*).
+- Commentary footnote (1) cross-references *De coniecturis* II, 1, *De genesi* (p. 128), *De mente* II (p. 145), and *De visione Dei* 10, 14.

@@ -1,0 +1,48 @@
+INDICE
+======
+
+.. list-table::
+   :widths: 85 15
+
+   * - PREFAZIONE
+     - pag. VII
+   * - Nicolaus De Cusa Cardinalis Reverendissimo Patri Iuliano Cardinali praeceptori suo metuendo s.
+     - » 1
+   * - DE DOCTA IGNORANTIA LIBER I
+     - » 2
+   * - CAP. I. Quomodo scire est ignorare
+     - » ivi
+   * - CAP. II. Elucidatio praeambularis subsequentium
+     - » 5
+   * - CAP. III. Quod praecisa veritas sit incompraehensibilis
+     - » 7
+   * - CAP. IV. Maximum absolutum incompraehensibiliter intelligitur cum quo minimum coincidit.
+     - » 8
+   * - CAP. V. Maximum est unum
+     - » 10
+   * - CAP. VI. Maximum est absoluta necessitas
+     - » 12
+   * - CAP. VII. De trina et una aeternitate
+     - » 14
+   * - CAP. VIII. De generatione aeterna
+     - » 18
+   * - CAP. IX. De connexionis aeterna processione
+     - » ivi
+   * - CAP. X. Quomodo intellectus trinitatis in unitate supergreditur omnia
+     - » 20
+   * - CAP. XI. Quod mathematica nos iuvet plurimum in diversorum divinorum appraehensione
+     - » 23
+   * - CAP. XII. Quomodo signis mathematicalibus sit utendum in proposito
+     - » 26
+   * - CAP. XIII. De passionibus lineae maximae et infinitae
+     - » 27
+   * - CAP. XIV. Quomodo infinita linea sit triangulus
+     - » 30
+   * - CAP. XV. Quod ille triangulus sit circulus
+     - » 31
+   * - CAP. XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas
+     - » 32
+   * - CAP. XVII. Ex eodem profundissimae doctrinae
+     - » 36
+   * - CAP. XVIII. Quomodo ex eodem manuducimur ad intellectum participationis entitatis
+     - » 40

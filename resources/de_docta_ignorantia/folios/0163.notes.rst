@@ -1,0 +1,14 @@
+Archival Notes — Folio 0163 (p. 115)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``115`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. XII (*De conditionibus terrae*). Continues from p. 114 (``Mors`` / ``enim``) and runs over to p. 116 (``sine quibus mundus``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved Rotta's 1913 misprint ``morte illa descendente`` (line 19, for *materia illa descendente*), ``ob organorum indispositione`` (lines 16–17), and ``tanquam`` (line 30).
+- **Rotta Apparatus & Commentary**: Nine textual apparatus notes (``a``–``i``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: pencil line numbering (2–15) and faint note ``ita`` (line 11).
+  - Right margin: corrections ``quare`` (line 5), ``et`` (line 7), ``ad`` (line 14), ``materia`` underlined (line 19), ``quodam`` (line 26).
+  - Interlinear/text pencil markings: corrects ``sit`` to ``fit`` (line 6), ``recipit`` to ``recepit`` (line 13), ``retrahit`` to ``retrahens`` (line 16); strikes ``morte`` (line 19).
+  - Bottom margin: exclamation ``unglaublich!!`` and ``Z. 19 statt materia morte!``.
+- **Diagrams**: None.

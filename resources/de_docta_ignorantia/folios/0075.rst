@@ -1,0 +1,44 @@
+:folio: 0075
+:page: 27
+:book: I
+:section: liber_i/cap_12
+:title: CAP. XII–XIII. De passionibus lineae maximae et infinitae.
+:language: la
+
+Ita igitur agentes et sub directione maximae veritatis incipientes
+dicimus, quod sancti viri et elevatissimi ingenii, qui se figuris
+applicarunt, varie locuti sunt. Anselmus devotissimus veritatem maximam
+rectitudini infinitae comparavit\ [#f0075_1]_; quem nos sequentes ad
+figuram rectitudinis, quam lineam rectam imaginor, convolemus. Alii
+peritissimi trinitati superbenedictae triangulum trium aequalium et
+rectorum angulorum compararunt; et quoniam talis triangulus necessario
+est infinitis lateribus (ut ostendetur) dici poterit triangulus
+infinitus; et hos etiam sequimur. Alii, qui unitatem infinitam figurare
+nisi sunt, Deum circulum dixerunt infinitum. Illi vero, qui
+actualissimam Dei existentiam considerarunt, Deum quasi sphaeram
+infinitam affirmarunt. Nos autem istos omnes simul de maximo recte
+concepisse et unam omnium sententiam ostendemus.
+
+CAP. XIII. De passionibus lineae maximae et infinitae.
+------------------------------------------------------
+
+Dico igitur si esset linea infinita\ [#f0075_2]_ illa esset recta, illa
+esset triangulus, illa esset circulus, et esset sphaera; et pariformiter
+si esset sphaera infinita, illa esset triangulus, circulus, et linea; et
+ita de triangulo infinito atque circulo infinito idem dicendum est.
+Primum autem quod linea infinita sit recta patet. Diameter circuli est
+linea recta, et circumferentia est linea curva maior diametro; si igitur
+curva
+
+.. [#f0075_1] Cfr. S. ANSELMO, *De veritate*, cap. 13: « Summa veritas
+   per se subsistens nullius res est, sed cum aliquid secundum illam
+   est, tunc eius dicitur veritas vel rectitudo infinita ».
+
+.. [#f0075_2] Spesse volte ritorna il Cusano sulla nozione di linea
+   infinita che complica in sè tutte le figure, per ragionare della
+   complicazione del tutto nella Unità prima assoluta; e fra tutti i
+   passi, che potremmo citare, giova riferir questo dell'*Id. de sap.*,
+   II, p. 147 in cui meglio si comprende il valore simbolico della linea
+   infinita in rapporto al valore dell'*infinitas* reale: « Quando te de
+   rectitudine, ad lineam contracta, transfers ad absolutam infinitam
+   rectitudinem, tunc in ipsa rectitu-

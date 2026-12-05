@@ -1,0 +1,15 @@
+Archival Notes — Folio 0129 (p. 81)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``81`` (recto); running header ``LIBER II``; bottom quire signature ``CUSANO. 6``.
+- **Section**: Continuation of Liber II, Cap. IV (*Quomodo universum, quod est maximum tantum contractum, est similitudo absoluti*). Sentence continues from p. 80 (``hoc est unitatem plurium;``) and runs over to p. 82 (``quomodo Deus, qui``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed capitalization ``; Propter`` (line 1) and ``; Universum`` (line 20), and printed spelling ``aliquod`` (line 22).
+- **Rotta Apparatus & Commentary**: Three textual apparatus notes (``a``, ``b``, ``c`` comparing witnesses A, B, C) and one commentary footnote ``(1)`` on simultaneous creation, Avicenna (*De anima*, *De diffinitionibus et quaesitis*), Averroes, *Excitationes* VII, and *De mente* cap. 12.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``Emanatio``.
+  - Left margin: pencil line numbering (2–22) and collation marks.
+  - Right margin: ``L``, double vertical bar ``||`` alongside ``per simplicem emanationem ... totum universum prodiit in esse``, pencil variant note ``tamen`` beside ``sicut a)``.
+  - Interlinear collation pencil annotations: lowercase ``p`` over ``Propter``, ``quia`` over ``cum``, ``sset`` over ``potest``, mark on ``sit`` and ``aliquod``, textual slashes for Heidelberg edition collation.
+  - Bottom margin: ``Über Avicenna cf. De beryllo``; ``"alii philosophi": Macrobius Comm. in Somnium Scip. I 14, 6-8 (p. 528-29) I 17, 12 (542) Plotin folgend``; faint ``Proclus Theol. Plat.`` at lower left.
+- **Diagrams**: None.

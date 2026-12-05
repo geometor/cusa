@@ -1,0 +1,16 @@
+Folio 0206 Notes (p. 158)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``158`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. XI* from folio ``0205`` and continues to folio ``0207``.
+- **Print Condition**: Clean, crisp verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``ad haec`` (line 2, for ``adhuc``), ``oboedientiam`` / ``oboediant`` (lines 3, 10), ``cum id se`` (line 3), ``charitatem`` / ``charitate`` / ``Charitas`` (lines 12, 13, 18, 19), and inserts conjectural ``Christus`` (line 30, acknowledged in footnote ``a)``). Preserved diplomatically.
+  - Continues sentence from folio ``0205`` (``actu maxime credat. Et | tunc is...``) and breaks across to folio ``0207`` after ``sed sempiternam eis``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``28`` in left margin.
+  - Emends ``ad haec`` -> ``adhuc`` (line 2); replaces ``se`` with ``ipse`` in right margin (line 3); lowercases ``Verbi`` (line 4); strikes ``adest`` and replaces ``illi`` with ``sibi`` (line 7); strikes ``h`` in ``charitatem`` / ``charitate`` / ``Charitas``; transposition marks on ``potest esse fides`` (line 12) and ``Iesus esse`` (line 16); strikes first ``et`` (line 21); changes ``Christo;`` -> ``Christo?`` (line 26); strikes Rotta's conjectural ``Christus`` (line 30); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``Christus`` (line 30): ``Manca in tutte le edizioni Christus, che come soggetto di deserit e praestat ci par necessario.``
+  - ``(1)`` after ``sortiretur,`` (line 2): ``Cfr. l'espressione evangelica: «Si habueritis fidem sicut granum sinapis»: MATTEO, XVII, 19; LUCA, XVII, 6.``
+- **Diagrams**: None.

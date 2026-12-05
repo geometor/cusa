@@ -1,0 +1,18 @@
+Folio 0171 Notes (p. 123)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``123`` (top right); running header ``LIBER III`` (centered). Continues *Liber III, Cap. I* from folio ``0170`` and continues to folio ``0172``.
+- **Print Condition**: Clean recto; minor ink blot/smudge on ``commu-`` at right end of line 30.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``quia ille Deus est`` (line 16; Klibansky collates ``illa``), ``ostraies`` → printed ``ostraeis et in conchis marinis`` (line 27), ``commixionem`` (line 33), and lowercase ``in de coniecturis`` (line 35). All preserved diplomatically.
+  - Continues sentence from folio ``0170`` (``ut sit simpliciter maximum | terminans Dei potentiam.``) and breaks across to folio ``0172`` after ``in de coniecturis``.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``34`` in left margin.
+  - Right margin insertions: ``V universi`` (line 2, after ``terminum``) and ``V quidem`` (line 4, after ``meliori``); three vertical emphasis bars ``|||`` beside lines 13–14.
+  - Emends ``ille`` to ``illa`` (line 16); changes ``differunt,`` to ``differunt;`` (line 19, ``;`` in margin) and ``positum. Sed`` to ``positum; sed`` (line 21, ``s`` in margin); inserts pencil comma after ``unam`` (line 25); strikes through ``in`` before ``conchis`` (line 27).
+  - Line 31: marks ``minima`` with ``axi`` (for ``maxima``) and writes omitted homeoteleuton clause in bottom margin: ``V; et pariformiter de maxima, quae commutatur in aliam``.
+  - Marks ``commixionem`` (line 33, ``t`` for ``commixtionem``) and capitalizes ``De`` in ``de coniecturis`` (line 35), with numerous punctuation slashes ``/``.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``minima`` (line 31): ``A: maxima; B, C: minima.``
+- **Diagrams**: None.

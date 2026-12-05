@@ -1,0 +1,26 @@
+:folio: 0076
+:page: 28
+:book: I
+:section: liber_i/cap_13
+:title: CAP. XIII. De passionibus lineae maximae et infinitae.
+:language: la
+
+linea in sua curvitate recipit minus, quanto circumferentia fuerit
+maioris circuli; igitur circumferentia maximi circuli, quae maior esse
+non potest, est minime curva, quare maxime recta. Coincidit igitur cum
+maximo minimum, ita ut ad oculum videatur necessarium esse, quod maxima
+linea sit recta maxime et minime curva. Nec hic potest remanere scrupulus
+dubii, quando in figura hic lateraliter videtur, quomodo arcus *c d*
+maioris circuli plus recedit a curvitate quam arcus *e f* minoris
+circuli, quare linea recta *a b* erit arcus maximi circuli, qui maior
+esse non potest.
+
+.. figure:: 0076.g1.png
+   :class: archival-plate
+   :alt: Coaxial tangent circles (arcs g h, e f, c d) approaching the infinite straight line a b
+
+   Coaxial tangent circular arcs (*g h*, *e f*, *c d*) approaching the
+   tangent straight line *a b* (Rotta 1913, p. 28).
+
+Ita videtur, quomodo maxima et infinita linea necessario est rectissima,
+cui curvitas non opponitur, immo curvitas ipsa maxima

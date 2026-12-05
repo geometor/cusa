@@ -1,0 +1,13 @@
+Archival Notes — Folio 0146 (p. 98)
+===================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``98`` (verso); running header ``DE DOCTA IGNORANTIA``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. IX (*De anima sive forma Universi*). Continues from p. 97 and runs over to p. 99 (``Nam``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved the 1913 printed misprint ``aequieverunt`` (line 16, for *acquieverunt*), ``alietas`` (line 18, for *alteritas*), ``nunquam`` (line 22), and ``aliquod`` (line 30).
+- **Rotta Apparatus & Commentary**: Two textual apparatus notes (``a``, ``b``); no numbered commentary footnotes.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Left margin: pencil line numbering (2–34) and double vertical bar ``||`` beside lines 8–11.
+  - Interlinear/text pencil markings: inserts ``est`` after ``impartibilis`` (line 3), writes ``ac`` over ``ae`` in ``aequieverunt`` (line 16), ``m`` over first ``n`` in ``nunquam`` (line 22); underlines ``numerum se moventem``, ``ex eodem et diverso``.
+  - Bottom margin: ``Macrob. Comm. Somnium I 14, 19 (p. 543)`` (with faint reference above).
+- **Diagrams**: None.

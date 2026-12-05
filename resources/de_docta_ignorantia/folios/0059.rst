@@ -1,0 +1,41 @@
+:folio: 0059
+:page: 11
+:book: I
+:section: liber_i/cap_05
+:title: CAP. V. Maximum est unum.
+:language: la
+
+Si igitur ascendendo in numeris devenitur actu ad maximum, quoniam
+finitus est numerus, non devenitur tamen ad maximum, quo maior esse non
+possit, quoniam hic esset infinitus. Quare manifestum est ascensum
+numeri esse finitum actu, et illum in potentia fore ad alium, etsi in
+descensu pariter se numerus haberet, ut dato quocunque parvo numero
+actu, quod tunc per subtractionem semper dabilis esset minor, sicut in
+ascensu per additionem maior, adhuc idem; quoniam nulla rerum discretio
+esset, neque ordo, neque pluralitas, neque excedens et excessum in
+numeris reperiretur, immo non esset numerus. Quapropter necessarium est
+in numero ad minimum deveniri, quo minus esse nequit, uti est unitas. Et
+quoniam unitate minus esse nequit, erit unitas minimum simpliciter, quod
+cum maximo coincidit per statim ostensa. Non potest autem unitas numerus
+esse, quoniam numerus excedens admittens nequaquam simpliciter minimum
+nec maximum esse potest; sed est principium omnis numeri, quia minimum,
+est finis omnis numeri, quia maximum.\ [#f0059_1]_ Est igitur unitas
+absoluta, cui nihil opponitur, ipsa absoluta maximitas, quae est Deus
+benedictus. Haec unitas, cum maxima sit, non est multiplicabilis,
+quoniam est omne id, quod esse potest. Non potest igitur ipsa numerus
+fieri. Vide per numerum ad hoc nos deductos, ut intelligamus
+innominabili Deo unitatem absolutam propius convenire, quodque Deus ita
+est unus, ut sit
+
+.. [#f0059_1] Tutto ciò che qui il Cusano afferma intorno all'unità,
+   principio e fine di ogni numero, e simbolo trasparente per la
+   determinazione dell'unità prima assoluta, è svolto più ampiamente nel
+   *De coniecturis* (lib. I, cap. 7, p. 79), nel *De filiatione Dei*
+   (pp. 123, 125) e nel *De mente* (o terzo libro dell'*Idiotae de
+   sapientia*, cap. 6, p. 155). Il Cusano in tali passi esplicitamente
+   dichiara che non si può identificare, come hanno fatto i Pitagorici,
+   il numero colla realtà; sostiene cioè che il ragionare sui numeri, e
+   quindi sul loro principio, che è l'unità, equivale ad usufruire dei
+   simboli dialetticamente più perspicui per determinare le realtà e il
+   loro principio. È stato egli sempre coerente a tale distinzione tra
+   schema dialettico e posizione ontologica?

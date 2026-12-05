@@ -1,0 +1,8 @@
+Folio 0036 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``XXXII``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Continues the final sentence of folio 0035 (``...per così dire, i / più alti...``); final sentence (``...opera minore del``) continues onto folio 0037.
+- **Typography**: ``GESSNER`` in footnote (1) is set in small capitals; ``p. 825.`` (with period before parenthesis) preserved verbatim.
+- **Marginalia**: Faint vertical pencil stroke by Raymond Klibansky in the outer left margin beside lines 6–7 (Lefèvre's connection with the Brethren of the Common Life at Cologne / Deventer).

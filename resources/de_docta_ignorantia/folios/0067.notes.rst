@@ -1,0 +1,21 @@
+Folio 0067 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 19 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_09`` — *CAP. IX. De connexionis aeterna processione.* (continues from folio 0066; breaks mid-sentence onto folio 0068).
+- **Running Header**: ``LIBER I`` (center) / ``19`` (right).
+- **Print Condition**: Clean 1913 letterpress; extensive source-critical pencil notes by Klibansky in top, right, and bottom margins.
+- **Line-Break Hyphenations Joined**: ``quae-dam``, ``uni-tatis``, ``pro-cedere``, ``di-cimus``, ``repeti-tionem``, ``pro-cedat``, ``pos-semus``, ``unita-tem``.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``unitio``): *A: unitas; B, C: unitio. Preferiamo unitio, perchè nel testo si vuol esprimere un concetto diverso da quello espresso da unitas. Unitio ricorre anche in Boezio nel trattatello: De unitate et uno.*
+  - ``b)`` (on ``utraque``): *A, B, C: utroque.*
+  - ``c)`` (on ``ita ut``): *Manca l'ita ut in A.*
+- **Rotta Italian Commentary Footnotes**:
+  - ``(1)`` (on ``iditas``): Cross-references *De genesi* p. 127; preserved verbatim as ``[#f0067_1]_``.
+  - ``(2)`` (on ``Sanctum``): Cites Augustine, Bonaventure, and Aquinas; preserved verbatim as ``[#f0067_2]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: Patrologia Latina reference ``PL 95 col. 400``.
+  - Left margin: even line numbers ``2``–``24`` and double vertical bar beside lines 24–25.
+  - Right margin: textual insertions ``V ab``, ``V quidem``, plus vertical note citing ``PL 95, 413`` (*quovis modo stringere quod ineffabile erat et incompraehensibile, confugit ad mathematicam*).
+  - Bottom margin: quotation of Augustine (*Ad hanc enim [trinitatem] pro modulo capacitatis nostrae declarandam dixit Augustinus: "In Patre unitas, in Filio aequalitas, in Spiritu sancto unitatis aequalitatisque connexio vel concordia"...*).
+- **Diagrams**: None.

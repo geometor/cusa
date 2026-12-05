@@ -1,0 +1,29 @@
+Archival Notes — Folio 0109 (p. 61)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 61.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER I`` (centered) | ``61`` (top right).
+- **Section**: Liber I, Cap. XXV (continuing from fol. 0108 / p. 60; continues onto fol. 0110 / p. 62).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip mark at top edge.
+- Mid-page hyphenations joined in transcription: ``com-plicationem``, ``pro-prium``, ``igno-rabant``, ``ve-nerabantur``, ``co-lebant``, ``sim-plices``, ``sa-pientibus``, ``na-tura``.
+- Line 9 prints ``Iudeos`` (without ``a``, contrasted with ``Iudaei`` on line 14); line 14 omits a closing comma after ``Sissennii (¹)``; line 23 places the comma before footnote ``(²)`` in ``natura, (²)``; all preserved verbatim.
+- Line 26 prints the final ``r`` of ``per`` upside-down (turned letterpress sort ``peɹ``); transcribed as ``per``.
+- Sentence at bottom of page (``et quidam``) continues onto fol. 0110 (p. 62).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``30`` penciled in the left margin.
+- Line 6: small mark on ``Q`` of ``Quare``; line 30: slash on ``G`` of ``Gentiles``.
+- Beside apparatus ``b)``: ``adorabant.`` underlined with German exclamation ``Lüge!``.
+- Bottom margin: source citation ``cf. Chalcidius CXXXII (Hebraei ...)``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``b)`` compare A (*possent*, *adorarunt*) with B, C (*possunt*, *adorabant*).
+- Commentary footnotes (1)–(2) cross-reference p. 14, n. 1 on the *Sissennii* and Cicero's *De natura deorum* lib. II.

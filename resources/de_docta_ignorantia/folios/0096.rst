@@ -1,0 +1,36 @@
+:folio: 0096
+:page: 48
+:book: I
+:section: liber_i/cap_21
+:language: la
+
+quare\ [#f0096_a]_ cum maximum sit infinitae unitatis, tunc omnia quae
+ei conveniunt sunt ipsum absque diversitate et alietate, ut
+non sit alia bonitas eius et alia sapientia, sed idem. Omnis
+enim diversitas in ipso est identitas; unde eius potentia cum
+sit, ut sic dicam,\ [#f0096_b]_ unissima, est et fortissima et infinitissima.
+Tanta quidem est eius unissima duratio, quod praeteritum
+non est aliud a futuro et futurum non est aliud a praesenti
+in eo, sed sunt unissima duratio\ [#f0096_1]_ sive aeternitas sine
+principio et fine; nam tantum est in ipso principio, quod et
+finis est in ipso principium. Haec autem omnia ostendit circulus
+infinitus sine principio et fine, aeternus indivisibiliter
+unissimus et capacissimus. Et quia ille circulus est maximus,
+eius diameter etiam est maximus\ [#f0096_c]_. Et quoniam plura\ [#f0096_d]_ maxima
+esse non possunt, est intantum ille circulus unissimus,
+quod diameter est circumferentia. Infinitus vero diameter
+habet infinitum medium. Medium vero est centrum. Patet ergo
+centrum, diametrum et circumferentium idem esse. Ex quo
+docetur ignorantia incompraehensibile maximum esse, cui
+minimum non opponitur, sed centrum est in ipso circumferentia.
+Vides quomodo totum maximum perfectissime est intra
+
+.. [#f0096_a] A, B: *quare et*; C: *quare*.
+
+.. [#f0096_b] Anche questo inciso: *ut ita dicam* manca in A.
+
+.. [#f0096_c] A: *maximus*; B, C; *maxima*. Preferiamo il maschile, perchè anche Boezio nei commenti agli *Anal. pr.*, di Aristotele (I, 23) usa la forma *diameter* al maschile, mentre femminile è ripetutamente nelle opere matematiche di Boezio la forma *diametrus*.
+
+.. [#f0096_d] A: *plurima*; B, C: *plura*.
+
+.. [#f0096_1] È anche questo un motivo che, sulle tracce di S. Agostino, ritorna spesso nelle opere filosofiche del Cusano, sempre a proposito della nozione di *complicatio*; nel *De mente* (cap. 9, p. 263) si legge per esempio: « Motus est explicatio quietis, quia nihil reperitur in motu, nisi quies; sic Nunc explicatur per tempus, quia nihil reperitur in tempore nisi Nunc ». E nel *De ludo globi* (lib. II, p. 232): « Anima rationalis est vis complicativa omnium notionalium complicationum; complicat enim complicationem multitudinis et complicationem magnitudinis, scilicet unius et puncti; complicat complicationem motuum, quae complicatio quies dicitur; nihil enim in motu, nisi quies videtur; motus enim est de quiete in quietem. Complicat etiam complicationem temporis, quae Nunc dicitur. Nihil enim in tempore nisi Nunc reperitur ».

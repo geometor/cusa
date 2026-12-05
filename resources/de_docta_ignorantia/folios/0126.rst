@@ -1,0 +1,43 @@
+:folio: 0126
+:page: 78
+:book: II
+:section: liber_ii/cap_03
+:language: la
+
+restat nisi dicere, quod pluralitas rerum exoriatur eo quod
+Deus est in nihilo. Nam tolle Deum a creatura, et remanet
+nihil; tolle substantiam a composito, et non remanet aliquod
+accidens, et ita nihil remanet. Quomodo hoc possit per
+nostrum intellectum attingi? nam quamvis accidens pereat,
+sublata substantia, non est propterea accidens nihil, perit
+autem quia accidentis esse est adesse. Et propterea sicut quantitas
+non est nisi per esse substantiae, tamen quia adest,
+tunc substantia per quantitatem est quanta. Non sic est hic,
+nam creatura non ita Deo adest; nihil enim confert Deo,
+sicut accidens substantiae; immo accidens in tantum confert
+substantiae, quod quamvis ab eo habeat esse, tamen ex consequenti
+substantia sine omni accidente esse nequit; hoc quidem
+in Deo similiter esse nequit.
+
+Quomodo igitur intelligere poterimus creaturam, ut creaturam,
+quae a Deo est et nihil etiam ex consequenti ei tribuere
+potest, qui est maximus? et si ut creatura non habet
+etiam tantum entitatis sicut accidens, sed est penitus nihil,
+quomodo intelligitur pluralitatem rerum per hoc explicari,
+quod Deus est in nihilo, cum nihil non sit alicuius entitatis?
+Si dicis: eius voluntas omnipotens causa est, et voluntas et
+omnipotentia sunt suum esse, nam tota est in circulo theologia,
+necesse est igitur fateri te penitus et complicationem
+et explicationem, quomodo fiat, ignorare; et hoc tantum scire,
+quod tu ignoras modum, licet etiam scias Deum omnium rerum
+complicationem et explicationem, et, ut est complicatio,
+omnia in ipso esse ipsum\ [#f0126_a]_, et, ut est explicatio, ipsum in
+omnibus esse id quod sunt, sicut veritas in imagine; ac si
+facies esset in imagine propria, quae ab ipsa multiplicatur
+distanter et propinque, quoad imaginis multiplicationem, non
+dico secundum distantiam localem, sed gradualem a veritate
+faciei, cum aliter multiplicari non possit; in ipsis multiplicatis
+ab una facie diversis imaginibus diversimode et multipliciter
+una facies appareret, supra omnem sensum et mentem inintelligibiliter.
+
+.. [#f0126_a] A: *ipse*; B, C: *ipsum*.

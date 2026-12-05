@@ -1,0 +1,15 @@
+Folio 0221 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``173`` (top right); running header ``APPENDICE`` (centered).
+- **Layout**: Two-column critical apparatus for Rotta pp. 9 (cont.)–19 (Book I, chs. 4–9). Column 1 opens with lines ``26`` and ``28`` continuing p. ``9,`` from folio ``0220`` and ends at ``14, 7``; Column 2 continues p. ``14,`` at line ``8`` through ``19, 16``.
+- **Diplomatic & Orthographic Notes**:
+
+  - ``11, 8`` prints ``sequetur`` in the variant and ``sequeretur`` in Dorn's Italian gloss (*In T il sequeretur è scritto d'altra mano sul rigo*, without terminal period); preserved verbatim.
+  - ``18, 5`` prints ``ὄν`` with smooth breathing and acute accent in the first line, whereas ``ωντας`` and ``ων`` in the second line are printed without breathings or accents (preserved verbatim).
+  - ``18, 11`` prints ``monstruosum``; ``14, 9`` prints ``Pitagoras``; ``14, 8`` prints ``Syssenios``.
+  - Manuscript sigla ``E`` and ``T`` are set in small capitals in the original print.
+
+- **Klibansky Marginalia**: Pencil collation marks by Raymond Klibansky: ``M`` beside ``10, 1`` and ``10, 2``; underline and long diagonal stroke from ``10, 3``; pencil parentheses and underline around ``10, 14 absolute ET``; ``M = Cus`` beside ``10, »``; ``N`` and underlined ``α ? ? ?`` beside ``16, 32``; ``= M = Cus`` beside ``18, 6 »``; ``α ? ?`` beside ``18, 27 »``; ``?`` beside ``19, 10``.
+- **Print Condition**: Clean impression; transparent page-holder clip at upper left; sewing visible along left inner gutter.

@@ -1,0 +1,31 @@
+Archival Notes — Folio 0122 (p. 74)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 74.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``74`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Sections Present**: End of Liber II, Cap. II (lines 1–5) and opening of Liber II, Cap. III (lines 6–16).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``quod-dam``, ``com-plicatum``, ``Ma-ximum``.
+- Chapter heading is printed centered across three lines: ``CAP. III`` (no period after ``III``) over ``Quomodo maximum complicet et explicet`` / ``omnia intellectibiliter (¹).`` (footnote callout ``(¹)`` inside title; printed ``intellectibiliter`` preserved verbatim).
+- Line 12 prints archaic ``caetera``; preserved verbatim.
+- Footnote (1) preserves Rotta's grave accents ``da sè``, ``nè più nè meno`` and title ``De idiotae sapientia``.
+- Footnote (2) breaks mid-sentence at the bottom of p. 74 (``... ut esse``) and continues at the foot of fol. 0123 (p. 75); line-initial continuation guillemets ``«`` omitted in reflowed prose.
+- Sentence at bottom of page (``omnium complicatio (²);``) continues onto fol. 0123 (p. 75).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``16`` penciled in left margin.
+- Line 10: ``(de qua in prima parte) quod in prima veritate`` struck through with ``quod`` written in left margin.
+- Line 11: ``; omnia`` → ``. Omnia``; line 12: ``a`` struck in ``caetera``.
+- Beneath apparatus ``a)``: German exclamation ``Schwindel!``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variant ``a)`` compares A (*cogitari*) with B, C (*investigari*).
+- Commentary footnotes (1)–(2) discuss *complicatio* in *De coniecturis*, *De idiotae sapientia* (II, p. 144), and *De ludo globi* (II, p. 231, continuing onto p. 75).

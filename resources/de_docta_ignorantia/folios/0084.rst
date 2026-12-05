@@ -1,0 +1,28 @@
+:folio: 0084
+:page: 36
+:book: I
+:section: liber_i/cap_16
+:title: CAP. XVI–XVII. Ex eodem profundissimae doctrinae.
+:language: la
+
+Et adhuc, ut hoc clarius videas, considera, si linea infinita
+constitueretur ex infinitis pedalibus et alia ex infinitis bipedalibus,
+illas nihilominus aequales esse necesse esset, cum infinitum non sit
+maius infinito. Sicut igitur unus pes non est minor in linea infinita
+quam duo pedes, ita infinita linea non est maior plus uno pede quam
+duobus. Immo, cum quaelibet pars infiniti sit infinita, tunc unus pes
+lineae infinitae ita cum tota infinita convertitur sicut duo pedes.
+Pariformiter cum omnis essentia in maxima sit ipsa maxima, non est
+maximum nisi adaequatissima mensura omnium essentiarum, neque reperitur
+alia praecisa mensura cuiuscunque essentiae quam illa; nam omnes aliae
+deficiunt et praecisiores esse possunt, ut hoc superius est clarissime
+ostensum.
+
+CAP. XVII. Ex eodem profundissimae doctrinae.
+---------------------------------------------
+
+Adhuc circa idem; linea finita est divisibilis et infinita indivisibilis,
+quia infinitum non habet partes, in quo maximum coincidit cum minimo.
+Sed finita linea non est divisibilis in non-lineam, quoniam in
+magnitudine non devenitur ad minimum, quo minus esse non possit, ut
+superius est

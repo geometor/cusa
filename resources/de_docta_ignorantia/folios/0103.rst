@@ -1,0 +1,27 @@
+:folio: 0103
+:page: 55
+:book: I
+:section: liber_i/cap_24
+:language: la
+
+opponitur, nullum nomen ei proprie posse convenire\ [#f0103_1]_. Omnia
+enim nomina ex quadam singularitate rationis, per quam
+discretio fit unius ab alio, imposita sunt; ubi vero omnia sunt
+unum, nullum nomen proprium esse potest.
+
+Unde recte ait Hermes Trimegistus\ [#f0103_2]_: Quoniam Deus est
+universitas unum, tunc nullum nomen proprium est eius,
+Quoniam aut\ [#f0103_a]_ necesse esset omni nomine Deum aut omnia
+eius nomine nuncupari, cum ipse in sua simplicitate complicet
+omnium rerum universitatem; unde secundum ipsum\ [#f0103_b]_ proprium
+nomen quod ineffabile per nos dicitur et τετραγράμματον,
+sive quatuor litterarum est, et ex eo proprium, quia non
+convenit Deo secundum aliquam habitudinem ad creaturas,
+
+.. [#f0103_a] A: *autem*; B, C: *aut*.
+
+.. [#f0103_b] A: *ipsorum*; B, C: *ipsum*.
+
+.. [#f0103_1] Questo dell'innominabilità di Dio è un argomento che, mutuato dalla Pseudo-Dionigi, il Cusano ripete e svolge con particolare predilezione. Tra i molti passi, che potremmo citare (importante il cap. 2 del *De mente*, in cui si espone la teorica della nominabilità), giova fermare l'attenzione sul *De coniecturis*, I, 8, dove, trattandosi della seconda unità (e cioè l'intellettuale che vien subito dopo la prima, cioè l'assoluta) si parla dell'innominabilità anche di essa, in quanto anch'essa complica il conoscibile, come l'unità prima complica l'entificabile: « Quod si ad intellectualem veritatem inquisitionem dirigere instituis, necesse est ut intellectualibus fruaris terminis, qui nullum incompatibilem habent oppositum, cum incompatibilitas de natura illiusi intellectualis unitatis esse ne queat. Unde usuales termini, qui rationis sunt entia, intelligentiam non attingunt. Intelligentia enim neque stat, neque movetur, neque quiescit, neque in loco est; immo neque forma est, neque substantia aut accidens, eo modo quo termini illi, per rationem impositi, significant. Sicut enim intellectus radix est rationis, ita quidem termini intellectuales radices sunt rationalium. Unde verbum intellectuale ratio est, in quo ut in imagine intellectus relucet; radix igitur vocalium terminorum sermo est intellectualis ».
+
+.. [#f0103_2] Il passo di Ermete Trimegisto, a cui molto probabilmente si riferisce il Cusano, nella traduzione di Francesco Patrizio, suona così: « Nihil in universo mundo quod non sit ipse Deus; et ob hoc ipse nomina habet omnia, et ob hoc in se nomen non habet, quoniam omnium pater » (Cfr. HERMETIS TRIMEGISTI, *Libelli XX et fragmenta Asclepii eius discipuli a Franc. Patricio emendata*, Ferrarae, 1591, lib. V, p. 13 bis).

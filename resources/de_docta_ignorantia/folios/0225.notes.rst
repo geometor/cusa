@@ -1,0 +1,15 @@
+Folio 0225 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Printed page ``177`` (top right); running header ``APPENDICE`` (centered); quire signature ``CUSANO.`` (bottom left) and ``12`` (bottom right).
+- **Layout**: Two-column critical apparatus of ``T`` (Clm 18711) for Rotta pp. 63 (cont.)–76 (end of Book I, ch. 26; Book II, Prologue and chs. 1–4). Column 1 opens with line ``21`` continuing p. ``63,`` from folio ``0224`` and ends at ``68, 15``; Column 2 continues p. ``68,`` at line ``20`` through ``76, 3``.
+- **Diplomatic & Orthographic Notes**:
+
+  - ``64, 33`` prints ``benedictus. + Finit de docta ignorantia liber primus.`` without a trailing siglum ``T``; ``71, 11`` prints ``compositum`` without ``T``; both preserved verbatim.
+  - ``67, 13`` prints the line number ``13`` twice rather than using a ditto mark ``»``.
+  - ``67, 12`` prints ``arismetricae``; ``67, 24`` prints ``alkymia``; ``71, 12`` prints ``transsilire``.
+  - Siglum ``T`` and Roman numeral ``II`` (``65, 1-2``) are set in small capitals in the original print.
+
+- **Klibansky Marginalia**: No annotations on this folio itself (a clipped edge of the facing verso's right-margin ``?`` from folio ``0224`` peeks at the extreme far-left gutter).
+- **Print Condition**: Clean impression; transparent page-holder clips at top-left and bottom-left; sewing along left gutter.

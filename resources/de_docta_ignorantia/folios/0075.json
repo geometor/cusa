@@ -1,0 +1,22 @@
+{
+  "folio": "0075",
+  "printed_page": 27,
+  "page": "27",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Rotta 1913 (Bari: Laterza)",
+  "language": "la",
+  "book": "I",
+  "section": "liber_i/cap_12",
+  "sections_present": [
+    "liber_i/cap_12",
+    "liber_i/cap_13"
+  ],
+  "title": "CAP. XII–XIII. De passionibus lineae maximae et infinitae.",
+  "running_header": "LIBER I",
+  "signature": null,
+  "status": "ok",
+  "kind": "body",
+  "has_diagram": false,
+  "has_klibansky_marginalia": true,
+  "graphics": []
+}

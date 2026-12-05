@@ -1,0 +1,25 @@
+{
+  "folio": "0193",
+  "printed_page": 145,
+  "page_printed": true,
+  "running_header": "LIBER III",
+  "signature": "CUSANO. 10",
+  "book": "III",
+  "section": "liber_iii/cap_08",
+  "sections_present": [
+    "liber_iii/cap_08"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0193_1",
+      "marker": "(1)",
+      "text": "Cfr. GIOV., X, 17, 18: «Propterea me diligit Pater, quia ego pono animam meam, ut iterum sumam eam; nemo tollit eam a me, sed ego pono eam a meipso et potestatem habeo ponendi eam et potestatem habeo iterum sumendi eam»."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

@@ -1,0 +1,15 @@
+:folio: 0031
+:page: XXVII
+:section: prefazione
+:role: frontmatter
+:language: it
+
+De Wulf\ [#f0031_1]_ pone quella prima edizione nel 1488, e fissa come luogo di edizione Strasburgo, ma negli *Annales typographici* del Maittair nessuno accenno abbiamo trovato che ci possa far accettare una tale ipotesi. Il Brunet dà come data probabile il 1480, nè noi abbiamo argomenti per rifiutarla.
+
+Dalla descrizione dell'Hain sappiamo che gli opuscoli teologici e matematici contenuti nella prima edizione tedesca sono precisamente quelli che apparvero poi nella edizione italiana di Corte Maggiore; la quale però non fu eseguita su quella tedesca, giacchè non solo distribuisce le varie opere in un ordine ben diverso, ma, quel che è più, presenta differenze non lievi dall'edizione Lefèvre, condotta sulla traccia di quei libri, che lo stesso Lefèvre dice *a Germanorum diligentia pridem coimpressos*.
+
+Non più fortunata fu l'edizione italiana fatta a spese del marchese Rolando Pallavicino, signore di Corte Maggiore in quel di Piacenza, nell'anno 1502. Secondo il Sassi, il marchese Pallavicino potè avere i manoscritti del Cusano per opera di Gerolamo Tornielli, vicario generale dell'ordine dei frati minori dell'osservanza; l'edizione fu pubblicata a Milano dal tipografo Stefano Dolcino nel 1502, e dedicata dal Pallavicino al card. Giorgio D'Ambois, legato apostolico, venuto a Milano nel 1500 come luogotenente di Luigi XII\ [#f0031_2]_. Lo stesso Pallavicino nella
+
+.. [#f0030_6_cont] della prima edizione tedesca, come della seconda italiana (*Études sur Léonard de Vinci*, Paris, 1909, p. 102). Sbaglia però il Duhem quando pone l'edizione di Basilea nel 1575. Il Duhem (pp. 104 e 238) parla anche di un'edizione del solo *De staticis experimentis*, che non è che il quarto libro dell'opera *Idiotae de sapientia*, uscita nel 1476: di tale notizia egli però non ci dà la fonte, nè noi siamo riusciti a trovarla.
+.. [#f0031_1] M\. De Wulf, *Histoire de la philosophie médiévale*, Louvain-Paris, 1905, p. 489.
+.. [#f0031_2] Cfr.: Sassi, *Hist. liter. typograf. Mediol.*, premessa alla *Bibl. Script. Med.* dell'Argelati, t. I, Milano, 1745, CCCXI.

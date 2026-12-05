@@ -1,0 +1,9 @@
+:folio: 0043
+:page: XXXIX
+:section: prefazione
+:role: frontmatter
+:language: it
+
+già abbiamo avuto occasione di parlare. Tale *Laudatorium* si trova anche in fine dell'altro codice\ [#f0043_1]_, il quale è molto più voluminoso, in quanto in 140 fogli contiene quasi tutte le opere filosofiche del Cusano e cioè: il *De docta ignorantia*, l'\ *Apologia*, il *De coniecturis*, il *De quaerendo Deum*, il *De filiatione Dei*, il *De dato Patris luminum*, i *Dialogi de sapientia*, il *Dialogus de staticis experimentis* (che così sta a sè, e non come libro dell'\ *Idiotae de sapientia*), il *De visione Dei*, ed altri opuscoli d'argomento matematico. Il secondo manoscritto è importante anche perchè ci dà la data precisa di ciascun'opera, data che per il *De docta ignorantia* è fissata al 12 febbraio 1440. Notiamo che il primo dei due codici di Monaco viene dalla biblioteca del monastero di Tegernsee, mentre il secondo deriva dalla biblioteca del monastero benedettino di Ratisbona. Il trovarsi in entrambi il *Laudatorium* di Bernardo da Waging, è per noi argomento probabile per dedurre che tutti e due quei codici sieno dovuti allo stesso Bernardo o per lo meno sieno copie di quell'esemplare delle opere del Cusano che quegli, possedeva. Ciò che sarebbe confermato anche dal fatto che in nessun altro dei codici che contengono opere del Cusano o che ad opere del Cusano si riferiscono tale *Laudatorium* si trova nè riportato nè citato. La maggior parte di tali codici si conservano a Monaco; in discreto numero però si trovano anche a Cues, tra i quali importante è tutto il Cartulario del Cusano contenente gran parte dei documenti relativi all'aspra contesa sostenuta da lui, come vescovo di Brixen, col marchese Sigismondo d'Austria; codici di minore importanza, in quanto contengono solo alcune lettere del Cusano ed una sua espo-
+
+.. [#f0043_1] *Catalogus* etc., tomo II, parte II, Monaco, 1876, p. 144.

@@ -1,0 +1,39 @@
+Archival Notes — Folio 0096 (p. 48)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 48.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``48`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber I, Cap. XXI (continuing from fol. 0095 / p. 47; continues onto fol. 0097 / p. 49).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``cir-culus``, ``ma-xima``, ``circumfe-rentia``.
+- Line 1 begins with lowercase ``quare`` continuing the clause from p. 47.
+- Line 5 prints ``ut sic dicam,`` whereas apparatus ``b)`` cites it as ``ut ita dicam``; both are preserved verbatim.
+- Line 14 prints ``intantum`` solid; line 17 prints the compositor's typo ``circumferentium`` (for *circumferentiam*); line 18 prints ``incompraehensibile``; all preserved verbatim.
+- Apparatus ``c)`` prints a semicolon in ``B, C; maxima.`` and grave accent ``perchè``; preserved verbatim.
+- Footnote (1) prints the second ``Nunc`` in the *De mente* quotation letterspaced (``N u n c``); line-initial continuation guillemets ``«`` are omitted in reflowed prose.
+- Sentence at bottom of page (``perfectissime est intra``) continues onto fol. 0097 (p. 49).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2, 4, 6, 8, 10, 12, 14, 16, 18, 20`` penciled in the right margin; collation markings in left margin including ``L``, ``nostra`` (for line 18 after ``ignorantia``), and faint numerals.
+- Line 1: ``Q`` drawn over lowercase ``q`` in ``quare``; ``est,`` penciled above ``a)``.
+- Line 5: ``ut sic dicam, b)`` crossed out.
+- Line 8: ``a`` penciled above ``o`` in ``eo`` (*in ea*).
+- Line 9: ``um`` penciled above ``io`` in ``principio`` (*principium*).
+- Line 10: ``autem`` crossed out; bracket before ``Haec``.
+- Line 12: ``et`` crossed out with ``atque`` above.
+- Lines 13 & 15: masculine endings of ``maximus`` and ``Infinitus`` altered in pencil to feminine ``maxima`` / ``Infinita`` (matching feminine *diameter*).
+- Line 17: ``a`` penciled above ``u`` in ``circumferentium`` (*circumferentiam*).
+- Line 18: ``nostra`` inserted via caret after ``ignorantia``; ``a`` struck through in ``incompraehensibile``.
+- Bottom margin: emphatic German collation notes criticizing Rotta's apparatus, including ``Abweichung von α!`` and ``Unglaublich!``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``d)`` compare A, B, C (including Rotta's grammatical justification for masculine *diameter* via Boethius's *Anal. pr.* commentary).
+- Commentary footnote (1) cites Cusa's *De mente* cap. 9 (p. 263) and *De ludo globi* lib. II (p. 232) on *complicatio* and *Nunc*.

@@ -1,0 +1,17 @@
+Folio 0061 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 13 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_06`` — *CAP. VI. Maximum est absoluta necessitas.* (continues from folio 0060; breaks mid-sentence onto folio 0062; footnote ``(2)`` continues onto folio 0062).
+- **Running Header**: ``LIBER I`` (center) / ``13`` (right).
+- **Print Condition**: Clean 1913 letterpress; no printed textual apparatus on this page.
+- **Line-Break Hyphenations Joined**: ``dica-mus``, ``mi-nime``, ``Qualecum-que``, ``nomi-nabile``, ``infi-nitis``.
+- **Orthographic & Textual Preservation**: ``quare nec esse nec minime esse`` (Rotta's print omits ``non`` before ``esse``, which Klibansky supplies in pencil), ``quicquam``, ``quodcunque``, ``Esse``, ``Maximi`` preserved verbatim.
+- **Rotta Italian Commentary Footnotes**:
+  - ``(1)`` (on ``maximo``): Quotes *De visione Dei* p. 204 on the divine intellect as absolute necessity; preserved verbatim as ``[#f0061_1]_``.
+  - ``(2)`` (on ``est``): Traces the unnameability of the First Absolute (Pseudo-Dionysius, Boethius) to *De mente* cap. II pp. 150–151 (continues onto folio 0062); preserved verbatim as ``[#f0061_2]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: even line numbers ``2``–``24``.
+  - Right margin: ``/ ;`` beside line 4 and ``/ v`` beside line 8.
+  - Inline pencil edits: supplies ``non`` above ``nec esse`` (line 8), ``esse`` caret after ``potest`` (line 12), ``d`` above ``c`` in ``quicquam``, lowercase marks on ``Quomodo``, ``Maxime``, ``Qualecumque``, ``Esse``, ``Maximi``.
+- **Diagrams**: None.

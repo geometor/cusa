@@ -1,0 +1,21 @@
+Folio 0069 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 21 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_10`` — *CAP. X. Quomodo intellectus trinitatis in unitate supergreditur omnia.* (continues mid-word ``attin-guntur`` from folio 0068; breaks mid-sentence onto folio 0070).
+- **Running Header**: ``LIBER I`` (center) / ``21`` (right).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``neces-sario``, ``intel-ligens``, ``maxi-mum``, ``cor-relationibus``, ``intel-lectio``, ``immu-tabile``.
+- **Orthographic Preservation**: ``coetera``, ``adiicias``, ``immutabile`` preserved verbatim from 1913 print.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``unum``): *A: ubi omnia sunt unum; B, C: omnia sunt unum.*
+  - ``b)`` (on ``sit``): *A, B, C: et.*
+  - ``c)`` (on ``immutabile``): *A, B, C: immutabili.*
+- **Anticipated Footnote (1) Opening** (typeset at the foot of p. 21 ahead of its callout ``(1)`` on p. 22 line 1 ``dico (1).``; full footnote is attached to ``[#f0070_1]_`` on folio 0070):
+  - ``(1)`` A questa parte del *De docta ignorantia* si riferisce il Cusano nel dialogo *De genesi* (p. 134) colle parole: « De trinitate late in primo doctae ignorantiae libello videre potuisti, ubi nostrum parvulum in-
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Top margin: quotation on rising from mathematical considerations to simplicity of intelligence.
+  - Left margin: even line numbers ``2``–``30``.
+  - Right margin: ``sunt``, ``18``, ``Lum`` (line 17), ``/i/`` (line 29 for ``immutabili``).
+  - Below apparatus: collation sigla ``α, M``, ``A, α, B, C : maximum``, ``E, T, M``.
+- **Diagrams**: None.

@@ -1,16 +1,16 @@
-:order: 1
 :layout: book
 :type: part
+:order: 1
 :title: Liber I — De Maximo Absoluto
-:canonical_id: DI Liber I
 :book_subtitle: The Absolute Maximum & Geometric Transsumption (1440)
 :author: Nicholas of Cusa
 :year: 1440
-:excerpt: Nicholas of Cusa's investigations into the Absolute Maximum, polygon exhaustion, and the three-step method of mathematical transsumption.
+:tracks: English: index | Summary: summary
+:excerpt: Nicholas of Cusa's investigations into the Absolute Maximum, polygon exhaustion, the three-step method of mathematical transsumption, and the coincidence of infinite line, triangle, circle, and sphere.
+:canonical_id: DI Liber I
 
 .. _de-docta-ignorantia-liber-i:
 
-============================
 Liber I — De Maximo Absoluto
 ============================
 

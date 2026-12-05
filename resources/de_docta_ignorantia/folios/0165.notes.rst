@@ -1,0 +1,14 @@
+Archival Notes — Folio 0165 (p. 117)
+====================================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913), McGill University Library Raymond Klibansky Collection copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Pagination & Layout**: Printed page ``117`` (recto); running header ``LIBER II``; no quire signature.
+- **Section**: Continuation of Liber II, Cap. XIII (*De admirabili arte divina in mundi et elementorum creatione*). Continues from p. 116 and runs over to p. 118 (``in numero, pondere, et mensura``).
+- **Print Condition & Diplomatic Notes**: Clean impression. Preserved printed spellings ``aritmeticam`` (lines 1–2), ``fermitatem`` (line 3, 1913 misprint for *firmitatem*), ``condiciones`` (line 4), ``nunquam`` (line 9), ``pars ... resolvantur`` (line 12), and in footnote ``(1)`` ``imagine``, ``nunquam``, ``quantumcunque``, ``quaecunque``.
+- **Rotta Apparatus & Commentary**: Two textual apparatus notes (``a``, ``b``) and one commentary footnote ``(1)`` quoting *Idiota de sapientia* / *De mente* (cap. 13) on the human mind as living image of the divine art.
+- **Klibansky Marginalia (Excluded from Latin Body)**:
+  - Top margin: ``Zum Ausdruck mundi machina cf. Alanus Distinct. 689 D Boethius; ferner der Hymnus``.
+  - Left margin: pencil line numbering (2–16).
+  - Right margin: ``hoc !!`` beside lines 12–13.
+  - Interlinear/text pencil markings: inserts ``h`` above ``aritmeticam`` (line 1), ``i`` over ``e`` in ``fermitatem`` (line 3), ``tes`` over ``s`` in ``pars`` (line 12), ``a`` over ``e`` in ``generetur`` (line 13); underlines ``mundi machinam`` (lines 7–8).
+- **Diagrams**: None.

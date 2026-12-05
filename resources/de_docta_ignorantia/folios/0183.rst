@@ -1,0 +1,43 @@
+:folio: 0183
+:page: 135
+:book: III
+:section: liber_iii/cap_05
+:title: Liber III, Cap. V
+:language: la
+
+CAP. V. Quomodo Christus, conceptus per Spiritum Sanctum, natus est ex Maria virgine.
+-------------------------------------------------------------------------------------
+
+Amplius considerandum, quoniam humanitas perfectissima
+sursum suppositata, cum sit terminalis contracta praecisio, naturae
+illius penitus speciem non exit. Simile autem a simili
+generatur, et hinc [#f0183_1]_ secundum naturae proportionem procedit
+generatum a genitore. Terminus autem cum careat termino,
+caret finitatione et proportione. Quare homo maximus via
+naturae non est generabilis, neque etiam omnino carere potest
+[#f0183_2]_ principio species, cuius ultima perfectio existit. Partim
+igitur secundum humanam naturam procedit, quia homo, et
+quoniam est altissimum principiatum immediatissime principio
+unitum, tunc ipsum principium, a quo est immediatissime,
+est ut creans aut generans, ut pater; et principium
+humanum est ut passivum, materiam receptibilem ministrans;
+quare a matre sine virili semine. Omnis autem operatio ex
+spiritu et amore quodam procedit, uniente [#f0183_3]_ activum passivo,
+ut quodam loco in superioribus ostensum reperitur.
+Et hinc maxima operatio supra omnem naturae proportionem,
+per quam creator unitur creaturae, ex maximo uniente
+amore procedens, non dubie a Sancto Spiritu, qui absolute
+amor est, necessario existit, per quem solum, sine adminiculo
+agentis contracti infra latitudinem speciei, concipere
+potuit mater filium Dei patris; ut sicut Deus pater omnia
+spiritu suo formavit, quae ex non extantibus [#f0183_4]_ ab ipso in
+esse prodierunt, ita principalius [#f0183_5]_ hoc egit eodem sanctissimo
+spiritu, quando perfectissime operatus est. Quasi ut exemplo
+instruatur ignorantia nostra, dum excellentissimus aliquis
+doctor verbum intellectuale ac mentale suum vult discipulis
+
+.. [#f0183_1] *a)* A, B: *hinc*; C: *hic*.
+.. [#f0183_2] *b)* A, B: *potest*; C: *post*.
+.. [#f0183_3] *c)* A, B: *uniente*; C: *unientem*.
+.. [#f0183_4] *d)* A: *quae non extantibus*; B, C: *quae non ex extantibus*.
+.. [#f0183_5] *e)* A, B: *principalius*; C: *principalibus*.

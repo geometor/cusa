@@ -1,0 +1,20 @@
+Folio 0087 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 39 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_17`` — *CAP. XVII. Ex eodem profundissimae doctrinae.* (continues from folio 0086 and concludes Cap. XVII).
+- **Running Header**: ``LIBER I`` (center) / ``39`` (right).
+- **Print Condition**: Clean 1913 letterpress.
+- **Line-Break Hyphenations Joined**: ``simili-tudine``, ``en-titatem``, ``pro-pterea``, ``acce-dere``.
+- **Diplomatic Preservation**: ``metrum et mensura omnium`` (line 15, nominative ``mensura`` for accusative ``mensuram``, noted in margin by Klibansky) and ``incompraehensibile`` preserved verbatim.
+- **Rotta Critical Apparatus**:
+  - ``a)`` (on ``alioquin``): *A: alioquin; B, C: alioqui.*
+  - ``b)`` (on ``ita``): *ita manca in C.*
+- **Rotta Italian Commentary Footnote**:
+  - ``(1)`` (on ``aliquid``): Cites Pseudo-Dionysius *De divinis nominibus* cap. II, § 7; preserved verbatim as ``[#f0087_1]_``.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Left margin: even line numbers ``2``–``32``.
+  - Right margin: ``/ am`` (correcting ``mensura`` -> ``mensuram`` at line 15).
+  - Apparatus: ``falsch!!`` next to ``b) ita manca in C.``.
+  - Inline pencil underlining on key *via negativa* phrases (``per remotionem participationis entium``, ``Sublata igitur... participatione``, ``removeo, nihil``, ``Sacra autem``).
+- **Diagrams**: None.

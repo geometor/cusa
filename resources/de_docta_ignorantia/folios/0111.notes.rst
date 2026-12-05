@@ -1,0 +1,32 @@
+Archival Notes — Folio 0111 (p. 63)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 63.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER I`` (centered) | ``63`` (top right).
+- **Section**: Liber I, Cap. XXVI (continuing from fol. 0110 / p. 62; continues onto fol. 0112 / p. 64).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip impression at top edge.
+- Mid-page hyphenations joined in transcription: ``quid-quam``, ``ne-gativam``, ``di-xit``, ``in-finitas``, ``pos-simus``, ``Spe-cies``.
+- Line 10 prints ``Hilarius Poictavensis`` (verified at pixel level beneath Klibansky's pencil blot on ``o``); preserved verbatim.
+- Lines 11–12 print Hilary's dictum ``In aeterno, inquit, infinitas, species in imagine, usus in munere;`` letterspaced (*Sperrdruck*) without quotation marks.
+- Footnotes (1)–(3) preserve Rotta's verbatim text, including capital ``De Divinis nominibus``, feminine agreement ``essere stata per lui fonte``, ``nel Idiotae de sapientiae``, and missing closing guillemet ``»`` before ``(p. 193).``; line-initial continuation guillemets ``«`` are omitted in reflowed prose.
+- Sentence at bottom of page (``quam infinitas,``) continues onto fol. 0112 (p. 64).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``20`` penciled in the left margin.
+- Line 2: ``, verius`` altered to ``. Verius`` (or ``; Verius``).
+- Line 3 & 6: ``Dionysius`` and ``Rabbi Salomon`` underlined; ``neque`` marked on line 6.
+- Line 10: ``Hilarius Poictavensis`` underlined with ``o`` blackened out, ``!`` and ``cf. PL 95 col. 399`` in right margin, and ``T : Pictavensis / α : "`` in bottom margin.
+- Line 21: ``magis`` crossed out with ``ior`` (*maior*?) written below.
+- Right margin beside note (2): ``PL 42 col. 931`` and ``Hilarius PL 10 col. 51 a``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- No textual variant apparatus on this page.
+- Commentary footnotes (1)–(3) cite Pseudo-Dionysius (*De Divinis nominibus* V, 2; VII, 3), Hilary of Poitiers (*De Trinitate* II, mediated via Augustine *De Trinitate* VI, 10 and Boethius), and Cusa's *De coniecturis*, *Idiota de sapientia*, *De possest*, and *De visione Dei* (capi 13–15, p. 193).

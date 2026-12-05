@@ -1,0 +1,27 @@
+Archival Notes — Folio 0126 (p. 78)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 78.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``78`` (top left) | ``DE DOCTA IGNORANTIA`` (centered).
+- **Section**: Liber II, Cap. III (continuing from fol. 0125 / p. 77; ends at foot of page; Cap. IV begins on fol. 0127 / p. 79).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress.
+- Mid-page hyphenations joined in transcription: ``rema-net``, ``ali-quod``, ``quan-titas``, ``con-sequenti``, ``qui-dem``, ``crea-turam``, ``tri-buere``, ``theo-logia``, ``re-rum``, ``inin-telligibiliter``.
+- Preserved verbatim: lowercase ``nam`` (line 5) and ``et`` (line 17) after question marks, ``ab eo`` (line 12), ``quoad`` solid (line 30), and comma/semicolon ``multiplicationem, non dico ... possit;`` (lines 30–32, verified at pixel level beneath Klibansky's penciled parentheses).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``34`` penciled in left margin; cross-reference ``cf. D. ign. I 21 (50)`` in left margin beside lines 22–23.
+- Line 9: ``est`` crossed out; line 12: ``eo`` altered to ``ea``; line 17: ``et`` altered to ``Et``.
+- Lines 20–28: extensive underlines on ``Deus est in nihilo``, ``eius voluntas omnipotens causa est ... theologia``, ``ipsum in omnibus esse id quod sunt``; ``et`` crossed out on line 24; ``e`` penciled above ``ipsum a)`` on line 27 (``ipse``, matching witness A).
+- Lines 30 & 32: pencil parentheses ``(`` ... ``)`` drawn over printed comma after ``multiplicationem,`` and printed semicolon after ``possit;``.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variant ``a)`` compares A (*ipse*) with B, C (*ipsum*).
+- No numbered commentary footnotes on this page.

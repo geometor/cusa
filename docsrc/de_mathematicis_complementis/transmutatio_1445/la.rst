@@ -4,6 +4,7 @@
 :title: De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius — Latin (1440 / 1514–1913)
 :canonical_id: DGT (1445)
 :original_id: DGT (1445)
+:excerpt: Cusa's 1445 treatise to Toscanelli on isoperimetric extrema and the 5:4 sesquiquartal compass-and-straightedge rectification of the inscribed equilateral triangle.
 :folio: DGT (1445)
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
 

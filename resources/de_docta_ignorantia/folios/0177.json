@@ -1,0 +1,40 @@
+{
+  "folio": "0177",
+  "printed_page": 129,
+  "page_printed": true,
+  "running_header": "LIBER III",
+  "signature": "CUSANO. 9",
+  "book": "III",
+  "section": "liber_iii/cap_03",
+  "sections_present": [
+    "liber_iii/cap_03"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0177_1",
+      "marker": "a)",
+      "text": "A: complicat; B, C: complicet."
+    },
+    {
+      "id": "f0177_2",
+      "marker": "b)",
+      "text": "A, B: hinc; C: huc."
+    },
+    {
+      "id": "f0177_3",
+      "marker": "c)",
+      "text": "A, B: ut contracta; C: contracta."
+    },
+    {
+      "id": "f0177_4",
+      "marker": "(1)",
+      "text": "Cfr. Apocal., XXI, 17."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

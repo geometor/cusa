@@ -1,0 +1,9 @@
+Folio 0014 — Archival Notes
+===========================
+
+- **Witness**: Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860`` (Raymond Klibansky's copy, McGill University Library).
+- **Pagination & Header**: Printed page ``X``; running header ``DE DOCTA IGNORANTIA``.
+- **Continuity**: Final sentence (``L'Erdmann crede l'apologia opera di uno``) continues onto folio 0015.
+- **Typography**: Author surnames in footnotes (1)–(7) and volume numerals ``I`` are set in small capitals in the original print.
+- **Print condition**: Clean impression.
+- **Marginalia**: Handwritten pencil annotation by Raymond Klibansky in the upper-left margin opposite *De dato Patris luminum* reading ``45/46`` (with ``46`` underlined), noting the 1445/46 dating of *De dato Patris luminum*.

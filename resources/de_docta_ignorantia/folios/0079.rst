@@ -1,0 +1,49 @@
+:folio: 0079
+:page: 31
+:book: I
+:section: liber_i/cap_14
+:title: CAP. XIV–XV. Quod ille triangulus sit circulus.
+:language: la
+
+est tres, et tres esse unum. Pariter videri poteris triangulum lineam
+esse, quoniam cum omnia duo latera trianguli quanti simul iuncta tanto
+tertio sunt longiora, quanto angulus, quem faciunt, est duobus rectis
+minor, ut angulus *b a c*, quia duobus rectis multo est minor, hinc
+lineae *b a* et *a c* simul iunctae multo longiores sunt *b c*. Igitur
+quanto angulus ille maior fuerit, ut *b d c*, et superficies minor.
+
+.. figure:: 0079.g1.png
+   :class: archival-plate
+   :alt: Nested isosceles triangles b a c and b d c on common base b c showing flattening apex angle
+
+   Nested triangles *b a c* and *b d c* on shared base *b c* illustrating
+   the flattening of a triangle onto a straight line as the apex angle
+   approaches two right angles (Rotta 1913, p. 31).
+
+Quare si per positionem angulus valeret duos rectas, resolveretur in
+lineam simplicem totus triangulus. Unde cum hac positione, quae in
+quantis impossibilis est, iuvare te potes, ad non quanta ascendendo, in
+quibus quod in quantis est impossibile, vides per omnia necessarium; et
+in hoc patet lineam infinitam esse triangulum maximum, quod erat
+ostendendum.
+
+CAP. XV. Quod ille triangulus sit circulus.
+-------------------------------------------
+
+Deinde clarius videbitur triangulum esse circulum. Nam ponatur quod sit
+triangulus *a b c* creatus per positionem, per circumductionem lineae
+*a b* quousque *b* veniat in *c*, *a* fixo remanente; non habet dubium,
+quando linea *a b* esset infinita et penitus circumduceretur *b*
+quousque rediret ad initium, circulum maximu creari, cuius *b c* est
+portio; et quia est portio arcus infiniti, tunc est linea recta *b c*,
+
+.. figure:: 0079.g2.png
+   :class: archival-plate
+   :alt: Circular sector a b c swept by rotating radius a b about apex a to point c
+
+   Circular sector *a b c* swept by rotating line *a b* around fixed
+   point *a* to point *c* (Rotta 1913, p. 31).
+
+et quoniam omnis pars infiniti est infinita, igitur *b c* non est minor
+integra ambitu circumferentiae infinitae; erit igitur *b c* non tantum
+portio, sed completissima circumferentia. Quare necessarium

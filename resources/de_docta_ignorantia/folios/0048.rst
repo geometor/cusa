@@ -1,0 +1,11 @@
+:folio: 0048
+:page: XLIV
+:section: prefazione
+:role: frontmatter
+:language: it
+
+Prima di chiudere sentiamo profondo il dovere di ringraziare pubblicamente il prof. Gentile per le più che amorevoli cure e per gl'illuminati consigli, di cui ci fu largo per il miglior esito di questa nostra edizione.
+
+Roma, febbraio 1913.
+
+Paolo Rotta.

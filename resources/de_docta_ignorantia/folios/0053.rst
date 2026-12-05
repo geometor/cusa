@@ -1,0 +1,18 @@
+:folio: 0053
+:page: 5
+:book: I
+:section: liber_i/cap_02
+:title: CAP. II. Elucidatio praeambularis subsequentium.
+:language: la
+
+CAP. II. Elucidatio praeambularis subsequentium.
+------------------------------------------------
+
+Tractaturus de maxima ignorantiae doctrina, ipsius maximitatis naturam
+aggredi necesse habeo. Maximum autem hoc dico, quo nihil maius esse
+potest. Abundantia vero uni convenit; coincidit itaque maximitati
+unitas, quae est et entitas. Quod si ipsa talis unitas ab omni respectu
+et contractione universaliter est absoluta, nihil illi opponi manifestum
+est, cum sit maximitas absoluta. Maximum itaque absolutum unum est, quod
+est omnia, in quo omnia, quia maximum. Et quoniam nihil ei opponitur,
+cum eo simul

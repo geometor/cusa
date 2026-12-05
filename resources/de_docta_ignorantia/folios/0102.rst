@@ -1,0 +1,34 @@
+:folio: 0102
+:page: 54
+:book: I
+:section: liber_i/cap_23
+:language: la
+
+apud quem una revolutio octavae sphaerae non est minor,
+quam infinitae, quia finis est omnium motuum, in quo omnis
+motus ut in fine quiescit. Est enim quies maxima, in qua
+omnis motus quies est\ [#f0102_1]_. Ita maxima quies est omnium motuum
+mensura, sicut maxima rectitudo omnium circumferentiarum
+et maxima praesentia sive aeternitas omnium temporum.
+In ipso enim omnes motus naturales ut in fine quiescunt,
+et omnis potentia in ipso perficitur ut in actu infinito.
+Et quia ipse est entitas omnis esse, et omnis motus est ad
+esse; igitur quies motus est ipse, qui est finis motus, scilicet
+forma et actus essendi. Entia igitur omnia ad ipsum tendunt.
+Et quoniam finita sunt et non possunt aequaliter participare
+finem, in comparatione ad se invicem, tunc aliqua participant
+hunc finem per medium aliorum, sicut linea per medium
+trianguli et circuli in sphaeram ducitur, et triangulus per
+medium circuli, et circulus in sphaeram per seipsum.
+
+CAP. XXIV. De nomine Dei et theologia affirmativa.
+--------------------------------------------------
+
+Postquam nunc auxiliante Deo exemplo mathematico studuimus
+in nostra ignorantia circa primum maximum peritiores
+fieri, adhuc pro completiori doctrina de nomine maximi
+investigemus, et ista quidem inquisitio, si recte saepe dicta
+menti habuerimus, facilis adinventionis erit. Nam manifestum
+est, cum maximum sit ipsum maximum simpliciter, cui nihil
+
+.. [#f0102_1] Tra tutti gli argomenti portati dal Cusano per dimostrare che veramente Dio è il luogo, dove tutto si concilia, e dove ogni diversità si annulla perchè tutto si eguaglia nell'*infinitas* di lui, questo del moto e della quiete uguagliantisi in lui è uno dei più ripetuti; se ne parla ed a lungo, per esempio, nel *De visione Dei* (p. 189), e nel *De possest* (p. 251), dov'è detto: « Deus est motus maximus pariter et minimus, seu quietissimus ».

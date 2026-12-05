@@ -1,0 +1,39 @@
+{
+  "folio": "0214",
+  "printed_page": 166,
+  "page_printed": true,
+  "running_header": "DE DOCTA IGNORANTIA",
+  "book": "III",
+  "section": "epistola",
+  "sections_present": [
+    "epistola"
+  ],
+  "language": "la",
+  "witness": "ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "edition": "Paolo Rotta (Bari: Laterza, 1913)",
+  "has_klibansky_marginalia": true,
+  "footnotes": [
+    {
+      "id": "f0214_1",
+      "marker": "a)",
+      "text": "A: redeunte; B, C: rediens."
+    },
+    {
+      "id": "f0214_2",
+      "marker": "b)",
+      "text": "A: amplectetur, amplecterer."
+    },
+    {
+      "id": "f0214_3",
+      "marker": "c)",
+      "text": "A: profundis; B, C: profundus."
+    },
+    {
+      "id": "f0214_4",
+      "marker": "d)",
+      "text": "A: caedunt; B, C: cedunt."
+    }
+  ],
+  "graphics": [],
+  "transcription_blocked": false
+}

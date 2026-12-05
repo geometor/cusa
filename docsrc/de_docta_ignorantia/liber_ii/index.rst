@@ -1,16 +1,16 @@
-:order: 2
 :layout: book
 :type: part
+:order: 2
 :title: Liber II — De Universo et Cosmologia
-:canonical_id: DI Liber II
 :book_subtitle: Centerless Cosmology & the Fabric of the World (1440)
 :author: Nicholas of Cusa
 :year: 1440
+:tracks: English: index | Summary: summary
 :excerpt: Nicholas of Cusa's revolutionary centerless cosmology: motion in the contracted universe, relativity of observers, and the moving Earth as a noble star.
+:canonical_id: DI Liber II
 
 .. _de-docta-ignorantia-liber-ii:
 
-====================================
 Liber II — De Universo et Cosmologia
 ====================================
 

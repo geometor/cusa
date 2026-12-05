@@ -1,0 +1,16 @@
+Folio 0180 Notes (p. 132)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``132`` (top left); running header ``DE DOCTA IGNORANTIA`` (centered). Continues *Liber III, Cap. IV* from folio ``0179`` and continues to folio ``0181`` (both paragraphs begin and end cleanly on this folio).
+- **Print Condition**: Clean verso.
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``ineffabilibus`` (line 5, for ``infallibilibus``), ``in tempore futuro`` (lines 6–7, for ``futurum``), ``tanquam`` (line 10), ``in raptum`` (line 15, for ``raptu``), ``coelis et in terris`` (line 19), ``qui est ipsum principium`` (lines 23–24), ``complacuit patri`` (line 25), and ``in ipsa divinitate Verbo unita est`` (line 30). All preserved diplomatically.
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``32`` in right margin.
+  - Inserts ``h`` over ``iis`` (line 1); strikes ``tibus etiam`` with left margin ``! es`` (line 4); corrects ``ineffabilibus`` -> ``infallibilibus`` (line 5); strikes ``o`` in ``futuro`` with left margin ``! /um`` (line 7); writes ``m`` over ``n`` in ``tanquam`` (line 10); changes ``leges, in quo`` -> ``leges. In quo`` and adds parentheses around ``(secundum ... illuminati)`` (lines 14–15); strikes ``m`` in ``raptum`` (line 15); emends ``omnium`` -> ``omnem`` (line 16); inserts ``V sunt`` in left margin after ``condita`` (line 18); changes ``coelis`` -> ``caelis`` and ``terris`` -> ``terra`` (left margin ``| a``, line 19); changes ``potestates; omnia`` -> ``potestates. Omnia`` (line 21) and ``constant; et`` -> ``constant. Et`` (line 22); strikes ``ipsum`` (line 23), ``patri`` (line 25), and ``est`` (line 29); marks ``divinitate`` -> ``Divinitate`` and ``Verbo`` -> ``verbo`` (line 30); left margin collation notes beside lines 14–27.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``qui`` (line 4): ``A: perhibentes qui; B, C: perhibentibus etiam iis, qui.``
+  - ``b)`` on ``ipsum`` (line 27): ``A: quia in ipso complicavit omnem plenitudinem inhabitare, et per eum ratiocinari omnia in ipsum.``
+  - ``(1)`` on ``Pauli`` (line 15): ``Cfr. PAOLO, Ad Coloss., I, 14-20.``
+- **Diagrams**: None.

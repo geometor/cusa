@@ -38,6 +38,7 @@ class CodexUnitSpec:
     sections: tuple[BilingualSectionData, ...]
     unit_key: str = ""
     legacy_slugs: tuple[str, ...] = ()
+    excerpt: str = ""
 
     @property
     def doc_rel_dir(self) -> str:
@@ -665,6 +666,10 @@ CODEX_UNITS: tuple[CodexUnitSpec, ...] = (
         demo_doc="/demos/index",
         sections=(UNIT_5_SECTIONS[2],),
         legacy_slugs=("scripta-geom-trans-1445",),
+        excerpt=(
+            "Cusa's 1445 treatise to Toscanelli on isoperimetric extrema and the 5:4 "
+            "sesquiquartal compass-and-straightedge rectification of the inscribed equilateral triangle."
+        ),
     ),
     CodexUnitSpec(
         unit_key="complementa_1453",
@@ -695,6 +700,10 @@ CODEX_UNITS: tuple[CodexUnitSpec, ...] = (
         demo_doc="/demos/index",
         sections=(UNIT_5_SECTIONS[3],),
         legacy_slugs=("scripta-math-compl-1453",),
+        excerpt=(
+            "Dedicated to Pope Nicholas V after receiving Cremonensis's Latin Archimedes: "
+            "critiques the spiral postulate and develops the convergence of inradius and circumradius."
+        ),
     ),
     CodexUnitSpec(
         unit_key="perfectio_1458",
@@ -722,6 +731,10 @@ CODEX_UNITS: tuple[CodexUnitSpec, ...] = (
         demo_doc="/demos/index",
         sections=(UNIT_5_SECTIONS[4],),
         legacy_slugs=("scripta-math-perf-1458",),
+        excerpt=(
+            "Grounds fifth-order arc rectification in the intellectual vision where minimal chord "
+            "and minimal arc coincide as the sagitta vanishes."
+        ),
     ),
     CodexUnitSpec(
         unit_key="aurea_propositio_1459",
@@ -735,7 +748,7 @@ CODEX_UNITS: tuple[CodexUnitSpec, ...] = (
         figure_svg="cusa_aurea_propositio_1459.svg",
         figure_caption=(
             "Aurea Propositio in Mathematicis (August 8, 1459) — Exact Q(sqrt(3)) Sector "
-            "(theta = pi/6): Balanced Rectifying Segment I–K–L with |AI| + |AK| + |AL| = 3R "
+            "(theta = pi/6): Balanced Rectifying Segment I–K–L with :math:`|AI| + |AK| + |AL| = 3R` "
             "and Fifth-Order Maclaurin Residual theta^5/180."
         ),
         epigraph_la=(
@@ -751,5 +764,9 @@ CODEX_UNITS: tuple[CodexUnitSpec, ...] = (
         demo_doc="/demos/index",
         sections=(UNIT_5_SECTIONS[5],),
         legacy_slugs=("scripta-aurea-prop-1459",),
+        excerpt=(
+            "Cusa's crowning 1459 Rome theorem equating endpoint ascent and midpoint descent "
+            "across three rays, yielding the fifth-order Cusa–Snellius–Huygens rectification law."
+        ),
     ),
 )

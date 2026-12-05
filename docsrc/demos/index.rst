@@ -86,7 +86,7 @@ In strict accordance with **GEOMETOR's Content / Code Separation**, the historic
    :caption: De Geometricis Transmutationibus (1445, §§9–11): quarter-side ray AE = sqrt(7)/4 extended in 5:4 sesquiquartal ratio to AH = 5*sqrt(7)/16, implying pi ~= 24*sqrt(21)/35 ~= 3.14233762.
 
 .. picture:: /_static/figures/cusa_aurea_propositio_1459.svg
-   :caption: Aurea Propositio in Mathematicis (1459, §§1–2) over Q(sqrt(3)) at theta = pi/6: balanced rectifying segment IKL satisfying |AI| + |AK| + |AL| = 3 and fifth-order Maclaurin accuracy theta^5/180.
+   :caption: Aurea Propositio in Mathematicis (1459, §§1–2) over Q(sqrt(3)) at theta = pi/6: balanced rectifying segment IKL satisfying :math:`|AI| + |AK| + |AL| = 3` and fifth-order Maclaurin accuracy theta^5/180.
 
 * **Exact Symbolic Verification**:
   Verifies (a) monotone radical apothems :math:`r_n = \cos(\pi/n)` across :math:`n \in \{3, 4, 6, 8, 12\}`, (b) Cusa's 1445 *sesquiquartal* equilateral-triangle rectification :math:`\pi_{\text{Cusa},1445} = \frac{24\sqrt{21}}{35}`, and (c) Cusa's 1458–1459 three-ray law :math:`L_{\text{Cusa}}(\theta) = \frac{6\sin\theta}{2 + \cos\theta}` with exact Maclaurin series error :math:`\theta - \frac{3\sin\theta}{2+\cos\theta} = \frac{\theta^5}{180} + \frac{\theta^7}{1512} + \frac{\theta^9}{25920} + O(\theta^{11})`.

@@ -1,0 +1,45 @@
+Folio 0241 — Archival & Philological Notes
+==========================================
+
+- **Witness**: ``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``.
+- **Pagination**: Unnumbered rear flyleaf recto (no printed text). Classified as ``backmatter`` / ``flyleaf_notes`` (``skip: true``).
+- **Content**: Handwritten pencil notes by Raymond Klibansky continuing his survey of Wolfenbüttel (*Herzog August Bibliothek*) Helmstedt codices of Nicholas of Cusa (several noting provenance from Matthias Flacius Illyricus):
+
+  1. **Top margin reference** (partially beneath upper-left page-holder clip):
+     ``Ep. ad Bohem. [320?] auch in Cod. Aug. [?] 126 / 444.``
+
+  2. **Cod. Guelferbyt. Helmst. 376 (411), saec. XV** (*De concordantia catholica*):
+
+     .. code-block:: text
+
+        Cod. Guelferbyt. Helmst. 376 (411)
+                            fol. 13-125
+        < Nicolai de Cusa
+          Finit collectio de concordantia catholica ex
+        variis veterum approbatis scripturis >
+                      (als Titel vom Katalog angegeben!)
+                      dabei ist dies der Schluss
+              Schluss stimmt mit Ausgaben überein) (b)
+        Finit collectio . . . .
+        sc. XV.
+          Früher im Besitz von Flacius
+
+  3. **Helmst. 299.1 (332 [?])** (marked with a heavy left-margin bracket):
+
+     .. code-block:: text
+
+        Für die Gesch. des Cusanus wichtig :
+            299. 1. (332 [?])
+            Helmst.
+            expositio erroris card. Nicol. Cusan.
+
+  4. **Cod. Guelferbyt. Helmst. 354 (389), saec. XV** (*De correctione kalendarii*, separated by a horizontal pencil rule):
+
+     .. code-block:: text
+
+        Cod. Guelferbyt. Helmst. 354 (389)       XV. sc.
+            fol. 111-127v   Nicolai de Cusa tractat. de
+                            correct. Kalendarii
+            Besitz des Flacius
+
+- **Physical Condition**: Toned rear flyleaf; transparent page-holder clips at top-left and bottom-left; sewing visible along left inner gutter.

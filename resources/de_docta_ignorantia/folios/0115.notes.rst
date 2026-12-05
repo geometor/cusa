@@ -1,0 +1,37 @@
+Archival Notes — Folio 0115 (p. 67)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 67.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER II`` (centered) | ``67`` (top right).
+- **Section**: Liber II, Cap. I (continuing from fol. 0114 / p. 66; continues onto fol. 0116 / p. 68).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip impression at top edge.
+- Mid-page hyphenations joined in transcription: ``su-preme``, ``pos-set``, ``har-monia``, ``me-dicina``, ``cor-ruptibili``, ``diver-sitate``.
+- Preserved verbatim:
+  - Line 6: ``Magnam`` (compositor's typo for *Magna*).
+  - Line 13: ``convenirem`` (compositor's typo for *convenire*).
+  - Line 14: ``veritatem`` (for *varietatem*).
+  - Line 16: ``Ex`` after colon and capital ``Quoniam`` after comma (``intelligimus, Quoniam``).
+  - Line 22: opening em-dash ``—`` and ``nunquam`` (contrasted with ``numquam`` on line 20).
+  - Lines 24 & 31: archaic ``coeterae`` / ``coeteris``; line 31 comma before capital ``Hinc`` (``coeteris, Hinc``); line 34 ``habendo in uno``.
+- Sentence at bottom of page (``Ex quo``) continues onto fol. 0116 (p. 68).
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2``–``34`` penciled in right margin; ``L`` and ``Abstand`` in right margin; ``Kein Absatz!`` in bottom margin.
+- Line 1: ``vivens`` corrected to ``vivus`` (matching witness A).
+- Line 6: final ``m`` blackened out in ``Magnam``.
+- Lines 12–16: ``arithmeticae`` underlined; ``m`` crossed out in ``convenirem``; ``a``/``e`` above ``veritatem`` (``varietatem``); ``in`` blackened out with ``ad`` above; ``Ex`` marked with ``e`` in left margin; ``Quoniam`` marked.
+- Lines 17, 20, 22: ``m`` above ``n`` in ``quocunque`` (twice) and ``nunquam``.
+- Lines 24–26: ``o`` struck in ``coeterae``; ``sit`` crossed out; ``medicina`` underlined.
+- Lines 28–34: ``Q`` above ``quoniam``; ``o`` struck in ``coeteris``; ``in`` blackened out with ``de`` above on line 34.
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``c)`` compare A (*vivus*, *haurire*, *alchimia*) with B, C (*vivens*, *hauriri*, *chalcimia*).
+- No numbered commentary footnotes on this page.

@@ -1,0 +1,32 @@
+Archival Notes — Folio 0095 (p. 47)
+===================================
+
+Witness
+-------
+- **Edition**: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), p. 47.
+- **Copy**: McGill University Library, Raymond Klibansky Collection (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Running Header**: ``LIBER I`` (centered) | ``47`` (top right).
+- **Sections Present**: End of Liber I, Cap. XX (lines 1–20) and opening of Liber I, Cap. XXI (lines 21–31).
+
+Print Condition & Typography
+----------------------------
+- Crisp 1913 letterpress; paperclip impression at top edge.
+- Mid-page hyphenations joined in transcription: ``intellige-remus``, ``trini-tatis``, ``veri-tate``, ``quemadmo-dum``, ``tri-niter``, ``trian-gulum``, ``ante-cedit``.
+- Archaic ``ae`` spellings preserved verbatim: ``incompraehensibili`` (line 11), ``caetera`` (line 17), ``appraehensibili`` (line 29).
+- Chapter heading is printed centered across two lines: ``CAP. XXI`` (no period after ``XXI``) over ``Transumptio circuli infiniti ad unitatem.`` (single ``s`` in ``Transumptio``).
+- Sentence at bottom of page (``identitati non opponuntur;``) continues onto fol. 0096 (p. 48) with lowercase ``quare``.
+
+Klibansky Pencil Marginalia (Excluded from ``.rst``)
+----------------------------------------------------
+- Even line numbers ``2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30`` penciled in the left margin; ``L`` in right margin opposite line 12 and line 24.
+- Line 4: ``supra`` crossed out with ``super`` written in right margin.
+- Line 10: ``illo`` crossed out with ``isto`` written above.
+- Lines 11 & 17: ``a`` in ``incompraehensibili`` and ``caetera`` struck through in pencil.
+- Heading: German note above ``CAP. XXI``; second ``s`` inserted above ``Transumptio``.
+- Line 24: pencil transposition/emphasis marks on ``circulo subiungamus`` and dot added above ``.`` to form ``:``; bracket before ``Circulus``.
+- Lines 26–29: punctuation darkened (``, et`` → ``. Et``; ``; quare`` → ``. Quare``; ``; nam`` → ``. Nam``; ``;`` → ``.`` at end of line 31); ``si ita loqui licet`` crossed out (matching witness A in apparatus ``a)``).
+
+Rotta Apparatus & Commentary Footnotes
+--------------------------------------
+- Textual variants ``a)``–``b)`` note the omission of *si ita loqui licet* in A and the dative/ablative variant *unitati*/*unitate*.
+- No numbered commentary footnotes on this page.

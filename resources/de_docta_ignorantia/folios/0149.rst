@@ -1,0 +1,12 @@
+:folio: 0149
+:page: 101
+:book: Liber II
+:section: liber_ii/cap_09
+:language: la
+
+plexionis non est, ut posuerunt Platonici, mens minor gignente, sed est Verbum et Filius aequalis Patri in divinis, et dicitur λόγος, seu ratio, quoniam est ratio omnium. Nihil est ergo illud, quod de imaginationibus formarum Platonici dixerunt, quoniam non est nisi una infinita forma formarum, cuius omnes formae sunt imagines, ut superius quodam loco diximus.
+
+Oportet igitur acute intelligere ista; quoniam anima mundi est consideranda ut quaedam forma universalis in se complicans omnes formas, non tamen existens actu nisi contracte in rebus, quae in qualibet re est forma contracta rei, uti de universo superius dictum est. Est igitur Deus causa efficiens, et finalis, atque formalis omnium, qui efficit in Verbo uno omnia quantuncunque diversa inter se; et nulla potest esse creatura, quae non sit ex contractione diminuta ab isto opere divino, per infinitum cadens; solus enim Deus est absolutus, omnia alia contracta. Nec cadit eo modo medium inter absolutum et contractum, ut illi imaginati sunt, qui animam mundi mentem putarunt post Deum et ante contractionem mundi. Solus enim Deus anima et mens mundi est, eo modo, quo anima quasi quid absolutum, in quo omnes rerum formae actu sunt, consideratur. Philosophi quidem de Verbo divino et maximo absoluto sufficientes instructi non erant; ideo mentem et animam ac necessitatem in quadam explicatione necessitatis absolutae sive contractione considerarunt. Non sunt igitur formae actu nisi in Verbo ipsum Verbum\ [#f0149_a]_, et in rebus contracte. Formae autem, quae sunt in natura intellectuali creata, licet secundum intellectualem naturam sint magis absolutae, tamen sine contractione non sunt, ut est intellectus, cuius operatio est intelligere per similitudinem abstractivam, ut ait Aristoteles; de quo quaedam in libro De Coniecturis\ [#f0149_1]_. Et ista de anima mundi dicta sufficiant.
+
+.. [#f0149_a] *Apparatus (Rotta 1913, a)*: A: *nisi in verbo ipsum verbum*; B, C: *in verbo nisi ipsum verbum*.
+.. [#f0149_1] Spesse volte il Cusano nel *De coniecturis* ritorna su questo argomento riguardante l'attività dell'intelletto nel processo gnoseologico, specialmente nel libro secondo; i luoghi però a cui possiamo *(continued on p. 102)*

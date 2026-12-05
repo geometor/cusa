@@ -1,0 +1,16 @@
+:folio: 0131
+:page: 83
+:book: Liber II
+:section: liber_ii/cap_05
+:language: la
+
+quodlibet. Unde omnia sine pluralitate praecesserunt quodlibet ordine naturae; non sunt igitur plura in quolibet actu, sed omnia sine pluralitate sunt id ipsum.
+
+Non est autem universum nisi contracte in rebus, et omnis res actu existens contrahit universa, ut sit actu id, quod est. Omne autem actu existens in Deo est, quia ipse est actus omnium. Actus autem est perfectio et finis potentiae. Unde, cum universum in quolibet actu existenti\ [#f0131_a]_ sit contractum, patet Deum, qui est in universo, esse in quolibet, et quodlibet actu existens immediate in Deo, sicut universum. Non est ergo aliud dicere quodlibet esse in quolibet, quam Deum per omnia esse in omnibus et omnia per omnia esse in Deo.
+
+Subtili intellectu ista altissima clare compraehenduntur:\ [#f0131_b]_ quomodo Deus est absque diversitate in omnibus, quia quodlibet in quolibet, et omnia in Deo, quia omnia in omnibus. Sed, cum universum ita sit in quolibet, quod quodlibet in ipso, et universum est\ [#f0131_c]_ in quolibet contracte id quod est ipsum contracte, et quodlibet in universo est ipsum universum, quamvis universum in quolibet sit diverse et quodlibet in universo diverse. Vide exemplum: manifestum est lineam infinitam esse lineam, triangulum, circulum et sphaeram. Omnis autem linea finita habet esse suum ab infinita, quae est omne id quod est. Quare in linea finita omne id quod est, est linea infinita; ut autem est linea, triangulus, circulus, sphaera, est linea finita\ [#f0131_d]_. Omnis igitur figura in linea finita est ipsa linea, et non est in ipsa aut triangulus, aut circulus, aut sphaera actu, quoniam ex pluribus actu non fit unum actu, cum quodlibet actu non sit in quolibet, sed triangulus in linea est linea, et circulus in linea est linea, et ita de reliquis. Et, ut clarius videas, linea actu esse nequit nisi in corpore, ut ostendetur alibi. In
+
+.. [#f0131_a] *Apparatus (Rotta 1913, a)*: A: *existens*; B, C: *existenti*.
+.. [#f0131_b] *Apparatus (Rotta 1913, b)*: Leviamo, seguendo l'ediz. A e B, l'*et* che si legge in C.
+.. [#f0131_c] *Apparatus (Rotta 1913, c)*: Manca in A, B, C l'*est* che qui è necessario, perchè logicamente si connette coll'*est* della seconda proposizione dell'apodosi del periodo.
+.. [#f0131_d] *Apparatus (Rotta 1913, d)*: B, C: *Quare in linea finita omne id quod est linea finita ut in linea triangulus, circulus, sphaera est linea finita.*

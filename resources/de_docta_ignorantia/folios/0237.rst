@@ -1,0 +1,23 @@
+.. list-table::
+   :widths: 85 15
+
+   * - CAP. V. Quomodo Christus, conceptus per Spiritum Sanctum, natus est ex Maria virgine
+     - pag. 135
+   * - CAP. VI. Mysterium mortis Iesu Christi
+     - » 138
+   * - CAP. VII. De mysterio resurrectionis
+     - » 141
+   * - CAP. VIII. Christus primitiae dormientium coelos ascendit
+     - » 145
+   * - CAP. IX. Christus iudex est vivorum et mortuorum
+     - » 148
+   * - CAP. X. De sententia iudicis
+     - » 151
+   * - CAP. XI. Mysteria fidei
+     - » 154
+   * - CAP. XII. De Ecclesia
+     - » 160
+   * - Peroratio
+     - » 166
+   * - APPENDICE: Varianti di tre manoscritti del *De docta ignorantia*
+     - » 167

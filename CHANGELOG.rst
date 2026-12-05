@@ -2,6 +2,17 @@
 changelog
 =========
 
+0.2.0 (2026-12-05)
+------------------
+
+- **Source-First Archival Scan Pipeline (*De Docta Ignorantia*, Rotta 1913 — McGill Klibansky Copy)**:
+
+  - Added complete ``resources/de_docta_ignorantia/`` source tree backed by 244 visually vetted archival scans (``0001``–``0244``) from Internet Archive ``McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``, complete with ``folio_map.json``, ``structure_map.json`` (all 244 folios classified, 3 declarative ``.. collection::`` containers, and 21 canonical bilingual units), extracted original GEOMETOR English translations (``en/``), analytical summaries (``summaries/``), editorial commentary (``notes/``), and Latin title page (``apparatus/title-la.rst``).
+  - Implemented deterministic ``src/geometor/cusa/assemble.py`` (discovered automatically by ``publish assemble``) compiling 100% of ``docsrc/de_docta_ignorantia/`` directly from ``resources/de_docta_ignorantia/`` with mid-page chapter slicing, cross-folio de-pagination, multi-page footnote merging (``#f0153_1`` across folios ``0153``–``0154``), footer-only 4-digit ``:folios:`` provenance badges (zero inline ``.. folio::`` directives), and per-unit **Archival Folio Provenance** tables in ``notes.rst``.
+  - Deterministically inverted Cusa's 5 cropped 1913 geometric diagrams (``0076.g1.png``, ``0077.g1.png``, ``0077.g2.png``, ``0079.g1.png``, ``0079.g2.png``) into dark-mode ``archival-plate`` PNGs inside ``liber_i/cap_{13,14,15}/`` alongside the 9 exact symbolic ``.euclid-graphic`` SVGs in ``docsrc/_static/figures/``.
+  - Transparently recorded 4 non-codex folios (``0011``, ``0032`` in Rotta's Italian *Prefazione*; ``0139``, ``0140`` in *Liber II, Caps. VII–VIII*) as ``status: blocked`` (``transcription_blocked: true``) while verifying 100% transcription completeness across all 55 folios of the 21 assembled codex chapters.
+  - Added universal container ``summary.rst`` tracks across both books (``de_docta_ignorantia/{,liber_i/,liber_ii/}summary.rst`` and ``de_mathematicis_complementis/summary.rst``), curated ``:excerpt:`` metadata on all 25 codex units, canonical ``:ref:`Euclid VI.13 <euclid:VI.13>``` InterSphinx linkage in the glossary, live ``docsrc/sources/**/_stats.rst.inc`` assembly metrics, and cold-rebuild byte-for-byte parity tests in ``tests/test_assemble.py``.
+
 0.1.5 (2026-11-15)
 ------------------
 

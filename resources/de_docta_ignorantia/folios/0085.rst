@@ -1,0 +1,50 @@
+:folio: 0085
+:page: 37
+:book: I
+:section: liber_i/cap_17
+:title: CAP. XVII. Ex eodem profundissimae doctrinae.
+:language: la
+
+ostensum; quare finita linea in ratione lineae est indivisibilis.
+Pedalis enim linea non est minus linea quam cubitalis; relinquitur ergo
+quod infinita linea sit ratio lineae finitae. Ita maximum simpliciter
+est omnium ratio, ratio autem est mensura. Quare recte ait in
+Aristoteles in Metaphysicis primum esse metrum et mensuram omnium, quia
+omnium ratio\ [#f0085_1]_.
+
+Adhuc, sicut linea infinita est indivisibilis, quae est ratio lineae
+finitae, et per consequens immutabilis et perpetua, ita et ratio omnium
+rerum quae est Deus benedictus sempiterna et immutabilis est. Et in hoc
+aperitur intellectus magni Dionysii dicentis essentiam rerum
+incorruptibilem\ [#f0085_2]_, et aliorum, qui rationem rerum aeternam
+dixerunt. Sicut ipse divinus Plato, qui, ut refert Calcidius, in
+Phaedone dixit\ [#f0085_3]_
+
+.. [#f0085_1] Molti sono i passi della *Metafisica* di Aristotele
+   (specialmente del libro IX) a cui potrebbe riferirsi l'accenno del
+   Cusano; il più perspicuo però ci pare questo (lib. IX, p. 1052 *b*
+   15-20): Διὸ καὶ τὸ ἑνὶ εἶναι τὸ ἀδιαιρέτῳ ἐστὶν εἶναι, ὅπερ τῷδε
+   ὄντι καὶ ἰδίᾳ χωριστῷ ἢ τόπῳ ἢ εἴδει ἢ διανοίᾳ ἢ [καὶ] τῷ ὅλῳ καὶ
+   ἀδιαιρέτῳ. Μάλιστα δὲ τὸ μέτρον εἶναι πρῶτον ἑκάστου γένους καὶ
+   κυριώτατα τοῦ ποσοῦ, ἐντεῦθεν γὰρ καὶ ἐπὶ τὰ ἄλλα ἐλήλυθεν.
+
+.. [#f0085_2] Il passo, a cui allude il Cusano, è molto probabilmente
+   quello del *De divinis nominibus* (cap. 13, § 3), in cui l'Autore,
+   dopo aver dimostrato che è l'uno l'origine di ogni molteplicità,
+   sostiene che tale unità, essenza di ogni cosa, è incorruttibile;
+   tanto è vero che, se tale unità fosse tolta, le cose tutte
+   perirebbero ben tosto; le opinioni stesse professate intorno alla sua
+   Unità prima assoluta.
+
+.. [#f0085_3] Parecchi sono i passi del *Fedone* che parlano dell'uno e
+   della sua compartecipazione nel molteplice (cfr. XLV, 97, *A-B*;
+   LIII, 104, *D-E*); in tale dialogo però non si trova punto la nozione
+   di *exemplar*, giacchè dell'uno vi si discorre non già in senso
+   cosmogonico, ma solo in senso dialettico, nè più nè meno di quello
+   che avvenga nel *Parmenide* e nel *Sofista*. In quanto a Calcidio,
+   egli nel suo commento al *Timeo* a lungo discorre di quanto pensava
+   Platone sugli esemplari o idee, su cui il demiurgo avrebbe modellate
+   le cose; tale opinione di Platone Calcidio ha cura di mettere in
+   rapporto coll'opinioni analoghe dei filosofi anteriori e posteriori a
+   lui (cfr. CALCIDIO, *In Timaeum Platonis*, cap. 301 e segg.).
+   Sull'interpretazione che il Cusano dà della teoria

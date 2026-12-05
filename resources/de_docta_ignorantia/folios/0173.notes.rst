@@ -1,0 +1,19 @@
+Folio 0173 Notes (p. 125)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``125`` (top right); running header ``LIBER III`` (centered). Chapter transition folio: concludes *Liber III, Cap. I* (lines 1–18) and opens *Cap. II* (centered ``CAP. II`` without final period, two-line rubric, lines 22–32).
+- **Print Condition**: Clean recto; hyphen omitted/unprinted after ``con`` at the right end of line 32 (word splits across to ``tractionis.`` on folio ``0174``; transcribed with trailing hyphen ``con-`` for continuity).
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 prints ``quacunque``, ``pulcritudine``, ``Sampson``, ``coeteris`` (lines 6, 11, 15), ``Bene`` (line 22, where MSS A/B read ``pene``), and ``adiiciam`` (line 24). All preserved diplomatically.
+  - Continues sentence from folio ``0172`` (``sicut in alio, ut | quodlibet per se sit unum...``).
+- **Klibansky Pencil Marginalia**:
+  - Large exclamation heading in top margin: ``De Pace fidei !!`` referencing Cusa's famous 1453 dialogue alongside the lines on religious diversity and concord (lines 7–18, also marked with two long vertical bars ``||`` in the right margin beside lines 15–18).
+  - Even line numbers ``2`` through ``32`` in left margin.
+  - Strikes ``eo`` (line 1); underlines ``Salomon``, ``Absalon``, ``Sampson`` (lines 4–5); right margin insertion ``V ceteros`` (line 4, after ``Salomon``); marks ``coeteris`` -> ``caeteros`` / ``caeteris`` (lines 6, 11); changes ``rari. Tamen`` to ``rari; tamen`` (line 7); crosses out ``ei`` and writes ``sibi`` above (line 14).
+  - Cap. II rubric: inserts caret between ``contractum`` and ``est`` with right-margin ``V pariter`` (for ``Maximum contractum pariter est et absolutum``).
+  - Cap. II body: writes ``P`` over ``B`` in ``Bene`` (line 22); strikes second ``i`` in ``adiiciam`` (line 24); changes ``absolute. Maximum`` to ``absolute; maximum`` (line 29); punctuation slashes ``/`` throughout.
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` on ``valemus`` (line 12): ``A: valeamus; B, C: valemus.``
+  - ``b)`` on ``Bene`` (line 22): ``A, B: pene; C: bene.``
+- **Diagrams**: None.

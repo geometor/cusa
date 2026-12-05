@@ -1,0 +1,13 @@
+:folio: 0151
+:page: 103
+:book: Liber II
+:section: liber_ii/cap_10
+:language: la
+
+et rebus terrenis diffusum considerarunt. Primum atropos\ [#f0151_a]_ quasi sine conversione vocarunt, quia aplanem\ [#f0151_b]_ simplici motu ab oriente in occidens moveri crediderunt. Secundum clotho vocarunt, id est conversio, quoniam planetae per conversionem contra aplanem de occidente in oriens moventur. Tertium lachesim, id est sors, quoniam casus rebus terrenis dominatur. Motus planetarum est ut evolutio primi motus, et motus temporalium et terrenorum est evolutio motus planetarum.
+
+In rebus terrenis latent quaedam eventuum causae ut seges in semine; unde dixerunt, quod ea, quae in anima mundi quasi in glomo sunt complicata, per talem motum explicantur et extenduntur. Quasi\ [#f0151_c]_ sicut artifex qui vult statuam in lapide exculpere, formam statuae in se habens quasi ideam, per quaedam instrumenta quae movet, ipsam formam statuae in figura ideae, et in eius imagine efficit, ita putabant sapientes mentem, sive animam mundi, in se gestare exemplaria rerum, et per motum illa in materia explicare; et hunc motum per omnia diffusum dixerunt sicut animam mundi; quem in aplane, in planetis et rebus terrenis quasi fatum descendens actu et opere a fato in substantiam dixerunt esse explicationem fati in substantia, quoniam res actu ad sic essendum per ipsum talem motum seu spiritum determinatur. Hunc spiritum connexionis procedere ab utroque, scilicet possibilitate et anima mundi, dixerunt; nam materia, cum habeat ex aptitudine sui recipiendi formam quendam appetitum, ut turpe appetit bonum, et privatio habitum, et cum forma desideret esse actu et non possit absolute subsistere, cum non sit suum esse, nec sit Deus, descendit, ut sit contracte in possibilitate; hoc est, ascendente possibilitate versus actu esse, descendit forma, ut sit finiens, perficiens,
+
+.. [#f0151_a] *Apparatus (Rotta 1913, a)*: A: *antropos*; B: *atropos*; C: ἄτροπον.
+.. [#f0151_b] *Apparatus (Rotta 1913, b)*: Tutte le edizioni portano *aplanes*, ma noi preferiamo l'accusativo *aplanem*, che è forma solita nelle scritture medievali.
+.. [#f0151_c] *Apparatus (Rotta 1913, c)*: A, B, C: incominciam così il periodo: *Considerarunt enim sapientes quasi sicut artifex vult* etc.; noi abbiamo introdotto l'indicata modificazione, interponendo più sotto dopo *ita putabant* il soggetto *sapientes*, per rendere intelligibile tutto il periodo.

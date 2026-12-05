@@ -1,0 +1,39 @@
+:folio: 0050
+:page: 2
+:book: I
+:section: liber_i/cap_01
+:title: CAP. I. Quomodo scire est ignorare.
+:language: la
+
+CAP. I. Quomodo scire est ignorare.
+-----------------------------------
+
+Divino munere omnibus in rebus naturale quoddam desiderium inesse
+conspicimus, ut sint meliori quidem modo quo hoc cuiusque naturae
+patitur conditio, atque ad hunc finem ea operari, instrumentaque habere
+opportuna, quibus iudicium cognatum est conveniens proposito cognoscendi,
+ne sit frustra appetitus et ut in amato pondere propriae naturae quietem
+attingere possit. Quod si fortassis secus contingat, hoc ex accidenti
+venire necesse est, ut infirmitas gustum, aut opinio rationem seducit.
+Quamobrem sanum liberum intellectum verum, quod insatiabiliter indito
+discursu cuncta perlustrando attingere cupit, apprehensum amoroso
+amplexu cognoscere dicimus, non dubitantes verissimum illud esse cui
+omnis sana mens nequit dissentire\ [#f0050_1]_. Omnes autem
+investigantes, in comparatione praesuppositi certi proportionabiliter
+incertum iudicant. Comparativa igitur est omnis inquisitio, medio
+proportionis utens, ut dum haec quae inquiruntur, propinqua proportionali
+reductione, praesupposito possint comparari, facile est apprehensionis
+iudicium,
+
+.. [#f0050_1] Opinione simile il C. espone al principio del *De
+   coniecturis* (lib. I, cap. 3, p. 76) e più avanti (lib. II, cap. 17,
+   p. 117). [Il numero delle pagine, qui e avanti, si riferisce
+   all'edizione del 1565, che è la più comune]. Anche nel I libro
+   dell'*Idiotae de sapientia*, p. 139: « Omnis intellectus appetit esse,
+   suum esse est vivere, suum vivere est intelligere, suum intelligere
+   est pasci sapientia et veritate ». Tale sapienza però non è quella
+   che riguarda il finito, ma l'infinito e l'assoluto: « qui non aliud
+   sapientiam putant quam eam quae attingibilis est per eos, hi longe
+   sunt a vera sapientia, aeterna et infinita; sed conversi sunt ad
+   finitum, finibilem quandam comperientes quietem, ubi putant laetitiam
+   vitae esse, sed non est ».

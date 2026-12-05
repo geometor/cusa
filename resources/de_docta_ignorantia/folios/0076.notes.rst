@@ -1,0 +1,16 @@
+Folio 0076 — Archival & Philological Notes
+==========================================
+
+- **Witness**: Nicolai Cusani *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), printed p. 28 (McGill Klibansky copy).
+- **Section**: ``liber_i/cap_13`` — *CAP. XIII. De passionibus lineae maximae et infinitae.* (continues from folio 0075; breaks mid-sentence onto folio 0077).
+- **Running Header**: ``28`` (left) / ``DE DOCTA IGNORANTIA`` (center).
+- **Print Condition**: Clean 1913 letterpress with embedded printed geometric diagram on left margin; carries overflow continuation of folio 0075 footnote ``(2)``.
+- **Line-Break Hyphenations Joined**: ``scru-pulus``, ``quo-modo``, ``cur-vitate``, ``cir-culi``, ``ar-cus``, ``circu-li``, ``vi-detur``, ``rectis-sima``.
+- **Printed Geometric Diagram**:
+  - ``0076.g1.png`` — ``bbox: [357, 625, 708, 385]`` (tight PIL crop of the coaxial tangent-circle diagram showing tangent line *a b*, outer arc *c d*, middle arc *e f*, and innermost semicircle *g h*).
+- **Overflow Continuation of Folio 0075 Footnote (2)** (printed verbatim on bottom half of p. 28):
+  - « dine intueberis omne formabile complicari, et omnium rerum species. Et quomodo ipsa rectitudo est exemplar, praecisio, veritas, mensura seu iustitia, bonitas seu perfectio omnium, quae sunt aut esse possunt, et actualitas praecisa et inconfusa omnium existentium et fieri possibilium, ita quod ad quamcunque speciem seu existens oculos convertis, si mentem ad infinitam rectitudinem elevaveris, reperies ipsam praecisissimam eius veritatem exemplarem neque deficientem ». Più esplicitamente nel *De visione Dei* (cap. 13, p. 194): « Si infinitas esset contrahibilis ad aliquod nominabile, ut est linea aut superficies aut species, ad se attraheret id ad quod contraheretur. Et implicat infinitum esse contrahibile, quia non contraheretur sed attraheret. Si enim dixero infinitum contrahi ad lineam, ut cum dico infinitam lineam, tunc linea attrahitur in infinitum, desinit enim linea esse linea, quando non habet quantitatem et finem. Infinita linea non est linea, sed linea in infinitate est infinitas. Et sicut nihil addi potest infinito, ita infinitum non potest ad aliquod contrahi, ut sit aliud quam infinitum. Infinita bonitas non est bonitas, sed infinitas, infinita quantitas non est quantitas, sed infinitas, et ita de omnibus ». Tale *infinitas* poi conchiude essere Dio, il quale solo è *ipsa absoluta infinitas*.
+- **Klibansky Handwritten Pencil Marginalia**:
+  - Right margin: even line numbers ``2``–``18`` and ``Et ita`` (line 17).
+  - Inline & bottom margin: detects a crucial saut du même au même omission in Rotta's 1913 text at line 13 (after ``minoris circuli,``) — ``V Unterschlagung : et ille plus a curvitate recedit quam arcus gh adhuc minoris circuli ; T, B`` (explaining why arc *g h* appears in the diagram even though Rotta skipped its clause in the text!). Also marks ``in`` beneath ``ipsa maxima`` at line 19.
+- **Diagrams**: 1 diagram cropped to ``0076.g1.png``.

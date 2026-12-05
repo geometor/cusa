@@ -1,0 +1,8 @@
+:folio: 0008
+:section: frontmatter
+:role: frontmatter
+:language: it
+
+| PROPRIETÀ LETTERARIA
+|
+| AGOSTO MCMXIII - 35670

@@ -1,0 +1,3555 @@
+{
+  "schema_version": "1.0.0",
+  "edition": "de_docta_ignorantia",
+  "book_docsrc": "de_docta_ignorantia",
+  "title": "On Learned Ignorance (De Docta Ignorantia, 1440)",
+  "author": "Nicholas of Cusa (Nicolaus Cusanus, 1401–1464)",
+  "year": 1440,
+  "edition_year": 1913,
+  "publisher": "Bari: Gius. Laterza & Figli (ed. Paolo Rotta, Classici della Filosofia Moderna 19)",
+  "source_ia": "McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860",
+  "total_scans": 244,
+  "blocked_folios": [
+    "0011",
+    "0032",
+    "0139",
+    "0140"
+  ],
+  "folios": {
+    "0001": {
+      "page": "",
+      "leaf": 0,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "frontmatter",
+      "section": "frontmatter",
+      "language": "",
+      "signature": ""
+    },
+    "0002": {
+      "page": "",
+      "leaf": 1,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "frontmatter",
+      "section": "frontmatter",
+      "language": "",
+      "signature": ""
+    },
+    "0003": {
+      "page": "",
+      "leaf": 2,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "frontmatter",
+      "section": "frontmatter",
+      "language": "",
+      "signature": ""
+    },
+    "0004": {
+      "page": "",
+      "leaf": 3,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "frontmatter",
+      "section": "frontmatter",
+      "language": "",
+      "signature": ""
+    },
+    "0005": {
+      "page": "",
+      "leaf": 4,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "section": "frontmatter",
+      "language": "it",
+      "signature": ""
+    },
+    "0006": {
+      "page": "",
+      "leaf": 5,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "frontmatter",
+      "section": "frontmatter",
+      "language": "",
+      "signature": ""
+    },
+    "0007": {
+      "page": "",
+      "leaf": 6,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "section": "frontmatter",
+      "language": "it",
+      "signature": "",
+      "graphics": [
+        "0007.g1.png"
+      ]
+    },
+    "0008": {
+      "page": "",
+      "leaf": 7,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "section": "frontmatter",
+      "language": "it",
+      "signature": ""
+    },
+    "0009": {
+      "page": "",
+      "leaf": 8,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "section": "frontmatter",
+      "language": "it",
+      "signature": ""
+    },
+    "0010": {
+      "page": "",
+      "leaf": 9,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "frontmatter",
+      "section": "frontmatter",
+      "language": "",
+      "signature": ""
+    },
+    "0011": {
+      "page": "VII",
+      "leaf": 10,
+      "kind": "frontmatter",
+      "status": "blocked",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": "",
+      "transcription_blocked": true
+    },
+    "0012": {
+      "page": "VIII",
+      "leaf": 11,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0013": {
+      "page": "IX",
+      "leaf": 12,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0014": {
+      "page": "X",
+      "leaf": 13,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0015": {
+      "page": "XI",
+      "leaf": 14,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0016": {
+      "page": "XII",
+      "leaf": 15,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0017": {
+      "page": "XIII",
+      "leaf": 16,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0018": {
+      "page": "XIV",
+      "leaf": 17,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0019": {
+      "page": "XV",
+      "leaf": 18,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0020": {
+      "page": "XVI",
+      "leaf": 19,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0021": {
+      "page": "XVII",
+      "leaf": 20,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": "II"
+    },
+    "0022": {
+      "page": "XVIII",
+      "leaf": 21,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0023": {
+      "page": "XIX",
+      "leaf": 22,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0024": {
+      "page": "XX",
+      "leaf": 23,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0025": {
+      "page": "XXI",
+      "leaf": 24,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0026": {
+      "page": "XXII",
+      "leaf": 25,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0027": {
+      "page": "XXIII",
+      "leaf": 26,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0028": {
+      "page": "XXIV",
+      "leaf": 27,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0029": {
+      "page": "XXV",
+      "leaf": 28,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0030": {
+      "page": "XXVI",
+      "leaf": 29,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0031": {
+      "page": "XXVII",
+      "leaf": 30,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0032": {
+      "page": "XXVIII",
+      "leaf": 31,
+      "kind": "frontmatter",
+      "status": "blocked",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": "",
+      "transcription_blocked": true
+    },
+    "0033": {
+      "page": "XXIX",
+      "leaf": 32,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0034": {
+      "page": "XXX",
+      "leaf": 33,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0035": {
+      "page": "XXXI",
+      "leaf": 34,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0036": {
+      "page": "XXXII",
+      "leaf": 35,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0037": {
+      "page": "XXXIII",
+      "leaf": 36,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": "III"
+    },
+    "0038": {
+      "page": "XXXIV",
+      "leaf": 37,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0039": {
+      "page": "XXXV",
+      "leaf": 38,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0040": {
+      "page": "XXXVI",
+      "leaf": 39,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0041": {
+      "page": "XXXVII",
+      "leaf": 40,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0042": {
+      "page": "XXXVIII",
+      "leaf": 41,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0043": {
+      "page": "XXXIX",
+      "leaf": 42,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0044": {
+      "page": "XL",
+      "leaf": 43,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0045": {
+      "page": "XLI",
+      "leaf": 44,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0046": {
+      "page": "XLII",
+      "leaf": 45,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0047": {
+      "page": "XLIII",
+      "leaf": 46,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0048": {
+      "page": "XLIV",
+      "leaf": 47,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "prefazione",
+      "section": "prefazione",
+      "language": "it",
+      "signature": ""
+    },
+    "0049": {
+      "page": "1",
+      "leaf": 48,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/dedicatio",
+      "section": "dedicatio",
+      "language": "la",
+      "signature": "CUSANO. 1"
+    },
+    "0050": {
+      "page": "2",
+      "leaf": 49,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_01",
+      "section": "liber_i/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0051": {
+      "page": "3",
+      "leaf": 50,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_01",
+      "section": "liber_i/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0052": {
+      "page": "4",
+      "leaf": 51,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_01",
+      "section": "liber_i/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0053": {
+      "page": "5",
+      "leaf": 52,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_02",
+      "section": "liber_i/cap_02",
+      "language": "la",
+      "signature": ""
+    },
+    "0054": {
+      "page": "6",
+      "leaf": 53,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_02",
+      "section": "liber_i/cap_02",
+      "language": "la",
+      "signature": ""
+    },
+    "0055": {
+      "page": "7",
+      "leaf": 54,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_02",
+      "section": "liber_i/cap_02",
+      "language": "la",
+      "signature": "",
+      "units": [
+        "liber_i/cap_02",
+        "liber_i/cap_03"
+      ]
+    },
+    "0056": {
+      "page": "8",
+      "leaf": 55,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_03",
+      "section": "liber_i/cap_03",
+      "language": "la",
+      "signature": "",
+      "units": [
+        "liber_i/cap_03",
+        "liber_i/cap_04"
+      ]
+    },
+    "0057": {
+      "page": "9",
+      "leaf": 56,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_04",
+      "section": "liber_i/cap_04",
+      "language": "la",
+      "signature": ""
+    },
+    "0058": {
+      "page": "10",
+      "leaf": 57,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_04",
+      "section": "liber_i/cap_04",
+      "language": "la",
+      "signature": ""
+    },
+    "0059": {
+      "page": "11",
+      "leaf": 58,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_05",
+      "section": "liber_i/cap_05",
+      "language": "la",
+      "signature": ""
+    },
+    "0060": {
+      "page": "12",
+      "leaf": 59,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_05",
+      "section": "liber_i/cap_05",
+      "language": "la",
+      "signature": ""
+    },
+    "0061": {
+      "page": "13",
+      "leaf": 60,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_06",
+      "section": "liber_i/cap_06",
+      "language": "la",
+      "signature": ""
+    },
+    "0062": {
+      "page": "14",
+      "leaf": 61,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_06",
+      "section": "liber_i/cap_06",
+      "language": "la",
+      "signature": ""
+    },
+    "0063": {
+      "page": "15",
+      "leaf": 62,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_07",
+      "section": "liber_i/cap_07",
+      "language": "la",
+      "signature": ""
+    },
+    "0064": {
+      "page": "16",
+      "leaf": 63,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_07",
+      "section": "liber_i/cap_07",
+      "language": "la",
+      "signature": ""
+    },
+    "0065": {
+      "page": "17",
+      "leaf": 64,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_07",
+      "section": "liber_i/cap_07",
+      "language": "la",
+      "signature": "CUSANO. 2"
+    },
+    "0066": {
+      "page": "18",
+      "leaf": 65,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_08",
+      "section": "liber_i/cap_08",
+      "language": "la",
+      "signature": ""
+    },
+    "0067": {
+      "page": "19",
+      "leaf": 66,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_09",
+      "section": "liber_i/cap_09",
+      "language": "la",
+      "signature": ""
+    },
+    "0068": {
+      "page": "20",
+      "leaf": 67,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_09",
+      "section": "liber_i/cap_09",
+      "language": "la",
+      "signature": ""
+    },
+    "0069": {
+      "page": "21",
+      "leaf": 68,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_10",
+      "section": "liber_i/cap_10",
+      "language": "la",
+      "signature": ""
+    },
+    "0070": {
+      "page": "22",
+      "leaf": 69,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_10",
+      "section": "liber_i/cap_10",
+      "language": "la",
+      "signature": ""
+    },
+    "0071": {
+      "page": "23",
+      "leaf": 70,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_11",
+      "section": "liber_i/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0072": {
+      "page": "24",
+      "leaf": 71,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_11",
+      "section": "liber_i/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0073": {
+      "page": "25",
+      "leaf": 72,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_11",
+      "section": "liber_i/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0074": {
+      "page": "26",
+      "leaf": 73,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_11",
+      "section": "liber_i/cap_11",
+      "language": "la",
+      "signature": "",
+      "units": [
+        "liber_i/cap_11",
+        "liber_i/cap_12"
+      ]
+    },
+    "0075": {
+      "page": "27",
+      "leaf": 74,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_12",
+      "section": "liber_i/cap_12",
+      "language": "la",
+      "signature": "",
+      "units": [
+        "liber_i/cap_12",
+        "liber_i/cap_13"
+      ]
+    },
+    "0076": {
+      "page": "28",
+      "leaf": 75,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_13",
+      "section": "liber_i/cap_13",
+      "language": "la",
+      "signature": "",
+      "graphics": [
+        "0076.g1.png"
+      ]
+    },
+    "0077": {
+      "page": "29",
+      "leaf": 76,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_13",
+      "section": "liber_i/cap_13",
+      "language": "la",
+      "signature": "",
+      "graphics": [
+        "0077.g1.png",
+        "0077.g2.png"
+      ]
+    },
+    "0078": {
+      "page": "30",
+      "leaf": 77,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_14",
+      "section": "liber_i/cap_14",
+      "language": "la",
+      "signature": ""
+    },
+    "0079": {
+      "page": "31",
+      "leaf": 78,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_14",
+      "section": "liber_i/cap_14",
+      "language": "la",
+      "signature": "",
+      "units": [
+        "liber_i/cap_14",
+        "liber_i/cap_15"
+      ],
+      "graphics": [
+        "0079.g1.png",
+        "0079.g2.png"
+      ]
+    },
+    "0080": {
+      "page": "32",
+      "leaf": 79,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_15",
+      "section": "liber_i/cap_15",
+      "language": "la",
+      "signature": "",
+      "units": [
+        "liber_i/cap_15",
+        "liber_i/cap_16"
+      ]
+    },
+    "0081": {
+      "page": "33",
+      "leaf": 80,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_16",
+      "section": "liber_i/cap_16",
+      "language": "la",
+      "signature": "CUSANO. 3"
+    },
+    "0082": {
+      "page": "34",
+      "leaf": 81,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_16",
+      "section": "liber_i/cap_16",
+      "language": "la",
+      "signature": ""
+    },
+    "0083": {
+      "page": "35",
+      "leaf": 82,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_16",
+      "section": "liber_i/cap_16",
+      "language": "la",
+      "signature": ""
+    },
+    "0084": {
+      "page": "36",
+      "leaf": 83,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_16",
+      "section": "liber_i/cap_16",
+      "language": "la",
+      "signature": "",
+      "units": [
+        "liber_i/cap_16",
+        "liber_i/cap_17"
+      ]
+    },
+    "0085": {
+      "page": "37",
+      "leaf": 84,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_17",
+      "section": "liber_i/cap_17",
+      "language": "la",
+      "signature": ""
+    },
+    "0086": {
+      "page": "38",
+      "leaf": 85,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_17",
+      "section": "liber_i/cap_17",
+      "language": "la",
+      "signature": ""
+    },
+    "0087": {
+      "page": "39",
+      "leaf": 86,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_17",
+      "section": "liber_i/cap_17",
+      "language": "la",
+      "signature": ""
+    },
+    "0088": {
+      "page": "40",
+      "leaf": 87,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_18",
+      "section": "liber_i/cap_18",
+      "language": "la",
+      "signature": ""
+    },
+    "0089": {
+      "page": "41",
+      "leaf": 88,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_18",
+      "section": "liber_i/cap_18",
+      "language": "la",
+      "signature": ""
+    },
+    "0090": {
+      "page": "42",
+      "leaf": 89,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_18",
+      "section": "liber_i/cap_18",
+      "language": "la",
+      "signature": "",
+      "units": [
+        "liber_i/cap_18",
+        "liber_i/cap_19"
+      ]
+    },
+    "0091": {
+      "page": "43",
+      "leaf": 90,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_19",
+      "section": "liber_i/cap_19",
+      "language": "la",
+      "signature": ""
+    },
+    "0092": {
+      "page": "44",
+      "leaf": 91,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_19",
+      "section": "liber_i/cap_19",
+      "language": "la",
+      "signature": ""
+    },
+    "0093": {
+      "page": "45",
+      "leaf": 92,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_19",
+      "section": "liber_i/cap_19",
+      "language": "la",
+      "signature": "",
+      "units": [
+        "liber_i/cap_19",
+        "liber_i/cap_20"
+      ]
+    },
+    "0094": {
+      "page": "46",
+      "leaf": 93,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_20",
+      "section": "liber_i/cap_20",
+      "language": "la",
+      "signature": ""
+    },
+    "0095": {
+      "page": "47",
+      "leaf": 94,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_20",
+      "section": "liber_i/cap_20",
+      "language": "la",
+      "signature": "",
+      "units": [
+        "liber_i/cap_20",
+        "liber_i/cap_21"
+      ]
+    },
+    "0096": {
+      "page": "48",
+      "leaf": 95,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_21",
+      "section": "liber_i/cap_21",
+      "language": "la",
+      "signature": ""
+    },
+    "0097": {
+      "page": "49",
+      "leaf": 96,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_21",
+      "section": "liber_i/cap_21",
+      "language": "la",
+      "signature": ""
+    },
+    "0098": {
+      "page": "50",
+      "leaf": 97,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_21",
+      "section": "liber_i/cap_21",
+      "language": "la",
+      "signature": "",
+      "units": [
+        "liber_i/cap_21",
+        "liber_i/cap_22"
+      ]
+    },
+    "0099": {
+      "page": "51",
+      "leaf": 98,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_22",
+      "section": "liber_i/cap_22",
+      "language": "la",
+      "signature": ""
+    },
+    "0100": {
+      "page": "52",
+      "leaf": 99,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_22",
+      "section": "liber_i/cap_22",
+      "language": "la",
+      "signature": "",
+      "units": [
+        "liber_i/cap_22",
+        "liber_i/cap_23"
+      ]
+    },
+    "0101": {
+      "page": "53",
+      "leaf": 100,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_23",
+      "section": "liber_i/cap_23",
+      "language": "la",
+      "signature": ""
+    },
+    "0102": {
+      "page": "54",
+      "leaf": 101,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_23",
+      "section": "liber_i/cap_23",
+      "language": "la",
+      "signature": ""
+    },
+    "0103": {
+      "page": "55",
+      "leaf": 102,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_24",
+      "section": "liber_i/cap_24",
+      "language": "la",
+      "signature": ""
+    },
+    "0104": {
+      "page": "56",
+      "leaf": 103,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_24",
+      "section": "liber_i/cap_24",
+      "language": "la",
+      "signature": ""
+    },
+    "0105": {
+      "page": "57",
+      "leaf": 104,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_24",
+      "section": "liber_i/cap_24",
+      "language": "la",
+      "signature": ""
+    },
+    "0106": {
+      "page": "58",
+      "leaf": 105,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_24",
+      "section": "liber_i/cap_24",
+      "language": "la",
+      "signature": ""
+    },
+    "0107": {
+      "page": "59",
+      "leaf": 106,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_24",
+      "section": "liber_i/cap_24",
+      "language": "la",
+      "signature": ""
+    },
+    "0108": {
+      "page": "60",
+      "leaf": 107,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_25",
+      "section": "liber_i/cap_25",
+      "language": "la",
+      "signature": ""
+    },
+    "0109": {
+      "page": "61",
+      "leaf": 108,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_25",
+      "section": "liber_i/cap_25",
+      "language": "la",
+      "signature": ""
+    },
+    "0110": {
+      "page": "62",
+      "leaf": 109,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_25",
+      "section": "liber_i/cap_25",
+      "language": "la",
+      "signature": ""
+    },
+    "0111": {
+      "page": "63",
+      "leaf": 110,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_26",
+      "section": "liber_i/cap_26",
+      "language": "la",
+      "signature": ""
+    },
+    "0112": {
+      "page": "64",
+      "leaf": 111,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/cap_26",
+      "section": "liber_i/cap_26",
+      "language": "la",
+      "signature": ""
+    },
+    "0113": {
+      "page": "65",
+      "leaf": 112,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_01",
+      "section": "liber_ii/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0114": {
+      "page": "66",
+      "leaf": 113,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_01",
+      "section": "liber_ii/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0115": {
+      "page": "67",
+      "leaf": 114,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_01",
+      "section": "liber_ii/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0116": {
+      "page": "68",
+      "leaf": 115,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_01",
+      "section": "liber_ii/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0117": {
+      "page": "69",
+      "leaf": 116,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_01",
+      "section": "liber_ii/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0118": {
+      "page": "70",
+      "leaf": 117,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_02",
+      "section": "liber_ii/cap_02",
+      "language": "la",
+      "signature": ""
+    },
+    "0119": {
+      "page": "71",
+      "leaf": 118,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_02",
+      "section": "liber_ii/cap_02",
+      "language": "la",
+      "signature": ""
+    },
+    "0120": {
+      "page": "72",
+      "leaf": 119,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_02",
+      "section": "liber_ii/cap_02",
+      "language": "la",
+      "signature": ""
+    },
+    "0121": {
+      "page": "73",
+      "leaf": 120,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_02",
+      "section": "liber_ii/cap_02",
+      "language": "la",
+      "signature": ""
+    },
+    "0122": {
+      "page": "74",
+      "leaf": 121,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_02",
+      "section": "liber_ii/cap_02",
+      "language": "la",
+      "signature": ""
+    },
+    "0123": {
+      "page": "75",
+      "leaf": 122,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_03",
+      "section": "liber_ii/cap_03",
+      "language": "la",
+      "signature": ""
+    },
+    "0124": {
+      "page": "76",
+      "leaf": 123,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_03",
+      "section": "liber_ii/cap_03",
+      "language": "la",
+      "signature": ""
+    },
+    "0125": {
+      "page": "77",
+      "leaf": 124,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_03",
+      "section": "liber_ii/cap_03",
+      "language": "la",
+      "signature": ""
+    },
+    "0126": {
+      "page": "78",
+      "leaf": 125,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_03",
+      "section": "liber_ii/cap_03",
+      "language": "la",
+      "signature": ""
+    },
+    "0127": {
+      "page": "79",
+      "leaf": 126,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_04",
+      "section": "liber_ii/cap_04",
+      "language": "la",
+      "signature": ""
+    },
+    "0128": {
+      "page": "80",
+      "leaf": 127,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_04",
+      "section": "liber_ii/cap_04",
+      "language": "la",
+      "signature": ""
+    },
+    "0129": {
+      "page": "81",
+      "leaf": 128,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_04",
+      "section": "liber_ii/cap_04",
+      "language": "la",
+      "signature": "CUSANO. 6"
+    },
+    "0130": {
+      "page": "82",
+      "leaf": 129,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_05",
+      "section": "liber_ii/cap_05",
+      "language": "la",
+      "signature": ""
+    },
+    "0131": {
+      "page": "83",
+      "leaf": 130,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_05",
+      "section": "liber_ii/cap_05",
+      "language": "la",
+      "signature": ""
+    },
+    "0132": {
+      "page": "84",
+      "leaf": 131,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_05",
+      "section": "liber_ii/cap_05",
+      "language": "la",
+      "signature": ""
+    },
+    "0133": {
+      "page": "85",
+      "leaf": 132,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_06",
+      "section": "liber_ii/cap_06",
+      "language": "la",
+      "signature": ""
+    },
+    "0134": {
+      "page": "86",
+      "leaf": 133,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_06",
+      "section": "liber_ii/cap_06",
+      "language": "la",
+      "signature": ""
+    },
+    "0135": {
+      "page": "87",
+      "leaf": 134,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_06",
+      "section": "liber_ii/cap_06",
+      "language": "la",
+      "signature": ""
+    },
+    "0136": {
+      "page": "88",
+      "leaf": 135,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_07",
+      "section": "liber_ii/cap_07",
+      "language": "la",
+      "signature": ""
+    },
+    "0137": {
+      "page": "89",
+      "leaf": 136,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_07",
+      "section": "liber_ii/cap_07",
+      "language": "la",
+      "signature": ""
+    },
+    "0138": {
+      "page": "90",
+      "leaf": 137,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_07",
+      "section": "liber_ii/cap_07",
+      "language": "la",
+      "signature": ""
+    },
+    "0139": {
+      "page": "91",
+      "leaf": 138,
+      "kind": "body",
+      "status": "blocked",
+      "unit": "liber_ii/cap_08",
+      "section": "liber_ii/cap_08",
+      "language": "la",
+      "signature": "",
+      "transcription_blocked": true
+    },
+    "0140": {
+      "page": "92",
+      "leaf": 139,
+      "kind": "body",
+      "status": "blocked",
+      "unit": "liber_ii/cap_08",
+      "section": "liber_ii/cap_08",
+      "language": "la",
+      "signature": "",
+      "transcription_blocked": true
+    },
+    "0141": {
+      "page": "93",
+      "leaf": 140,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_08",
+      "section": "liber_ii/cap_08",
+      "language": "la",
+      "signature": ""
+    },
+    "0142": {
+      "page": "94",
+      "leaf": 141,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_08",
+      "section": "liber_ii/cap_08",
+      "language": "la",
+      "signature": ""
+    },
+    "0143": {
+      "page": "95",
+      "leaf": 142,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_08",
+      "section": "liber_ii/cap_08",
+      "language": "la",
+      "signature": ""
+    },
+    "0144": {
+      "page": "96",
+      "leaf": 143,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_09",
+      "section": "liber_ii/cap_09",
+      "language": "la",
+      "signature": ""
+    },
+    "0145": {
+      "page": "97",
+      "leaf": 144,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_09",
+      "section": "liber_ii/cap_09",
+      "language": "la",
+      "signature": "CUSANO. 7"
+    },
+    "0146": {
+      "page": "98",
+      "leaf": 145,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_09",
+      "section": "liber_ii/cap_09",
+      "language": "la",
+      "signature": ""
+    },
+    "0147": {
+      "page": "99",
+      "leaf": 146,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_09",
+      "section": "liber_ii/cap_09",
+      "language": "la",
+      "signature": ""
+    },
+    "0148": {
+      "page": "100",
+      "leaf": 147,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_09",
+      "section": "liber_ii/cap_09",
+      "language": "la",
+      "signature": ""
+    },
+    "0149": {
+      "page": "101",
+      "leaf": 148,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_09",
+      "section": "liber_ii/cap_09",
+      "language": "la",
+      "signature": ""
+    },
+    "0150": {
+      "page": "102",
+      "leaf": 149,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_10",
+      "section": "liber_ii/cap_10",
+      "language": "la",
+      "signature": ""
+    },
+    "0151": {
+      "page": "103",
+      "leaf": 150,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_10",
+      "section": "liber_ii/cap_10",
+      "language": "la",
+      "signature": ""
+    },
+    "0152": {
+      "page": "104",
+      "leaf": 151,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_10",
+      "section": "liber_ii/cap_10",
+      "language": "la",
+      "signature": ""
+    },
+    "0153": {
+      "page": "105",
+      "leaf": 152,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_11",
+      "section": "liber_ii/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0154": {
+      "page": "106",
+      "leaf": 153,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_11",
+      "section": "liber_ii/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0155": {
+      "page": "107",
+      "leaf": 154,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_11",
+      "section": "liber_ii/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0156": {
+      "page": "108",
+      "leaf": 155,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_11",
+      "section": "liber_ii/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0157": {
+      "page": "109",
+      "leaf": 156,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_11",
+      "section": "liber_ii/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0158": {
+      "page": "110",
+      "leaf": 157,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_12",
+      "section": "liber_ii/cap_12",
+      "language": "la",
+      "signature": ""
+    },
+    "0159": {
+      "page": "111",
+      "leaf": 158,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_12",
+      "section": "liber_ii/cap_12",
+      "language": "la",
+      "signature": ""
+    },
+    "0160": {
+      "page": "112",
+      "leaf": 159,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_12",
+      "section": "liber_ii/cap_12",
+      "language": "la",
+      "signature": ""
+    },
+    "0161": {
+      "page": "113",
+      "leaf": 160,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_12",
+      "section": "liber_ii/cap_12",
+      "language": "la",
+      "signature": "CUSANO. 8"
+    },
+    "0162": {
+      "page": "114",
+      "leaf": 161,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_12",
+      "section": "liber_ii/cap_12",
+      "language": "la",
+      "signature": ""
+    },
+    "0163": {
+      "page": "115",
+      "leaf": 162,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_12",
+      "section": "liber_ii/cap_12",
+      "language": "la",
+      "signature": ""
+    },
+    "0164": {
+      "page": "116",
+      "leaf": 163,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_12",
+      "section": "liber_ii/cap_13",
+      "language": "la",
+      "signature": ""
+    },
+    "0165": {
+      "page": "117",
+      "leaf": 164,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_13",
+      "section": "liber_ii/cap_13",
+      "language": "la",
+      "signature": ""
+    },
+    "0166": {
+      "page": "118",
+      "leaf": 165,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_13",
+      "section": "liber_ii/cap_13",
+      "language": "la",
+      "signature": ""
+    },
+    "0167": {
+      "page": "119",
+      "leaf": 166,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_13",
+      "section": "liber_ii/cap_13",
+      "language": "la",
+      "signature": ""
+    },
+    "0168": {
+      "page": "120",
+      "leaf": 167,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_ii/cap_13",
+      "section": "liber_ii/cap_13",
+      "language": "la",
+      "signature": ""
+    },
+    "0169": {
+      "page": "121",
+      "leaf": 168,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_01",
+      "section": "liber_iii/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0170": {
+      "page": "122",
+      "leaf": 169,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_01",
+      "section": "liber_iii/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0171": {
+      "page": "123",
+      "leaf": 170,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_01",
+      "section": "liber_iii/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0172": {
+      "page": "124",
+      "leaf": 171,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_01",
+      "section": "liber_iii/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0173": {
+      "page": "125",
+      "leaf": 172,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_01",
+      "section": "liber_iii/cap_01",
+      "language": "la",
+      "signature": ""
+    },
+    "0174": {
+      "page": "126",
+      "leaf": 173,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_02",
+      "section": "liber_iii/cap_02",
+      "language": "la",
+      "signature": ""
+    },
+    "0175": {
+      "page": "127",
+      "leaf": 174,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_02",
+      "section": "liber_iii/cap_02",
+      "language": "la",
+      "signature": ""
+    },
+    "0176": {
+      "page": "128",
+      "leaf": 175,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_03",
+      "section": "liber_iii/cap_03",
+      "language": "la",
+      "signature": ""
+    },
+    "0177": {
+      "page": "129",
+      "leaf": 176,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_03",
+      "section": "liber_iii/cap_03",
+      "language": "la",
+      "signature": "CUSANO. 9"
+    },
+    "0178": {
+      "page": "130",
+      "leaf": 177,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_03",
+      "section": "liber_iii/cap_03",
+      "language": "la",
+      "signature": ""
+    },
+    "0179": {
+      "page": "131",
+      "leaf": 178,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_03",
+      "section": "liber_iii/cap_03",
+      "language": "la",
+      "signature": ""
+    },
+    "0180": {
+      "page": "132",
+      "leaf": 179,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_04",
+      "section": "liber_iii/cap_04",
+      "language": "la",
+      "signature": ""
+    },
+    "0181": {
+      "page": "133",
+      "leaf": 180,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_04",
+      "section": "liber_iii/cap_04",
+      "language": "la",
+      "signature": ""
+    },
+    "0182": {
+      "page": "134",
+      "leaf": 181,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_04",
+      "section": "liber_iii/cap_04",
+      "language": "la",
+      "signature": ""
+    },
+    "0183": {
+      "page": "135",
+      "leaf": 182,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_05",
+      "section": "liber_iii/cap_05",
+      "language": "la",
+      "signature": ""
+    },
+    "0184": {
+      "page": "136",
+      "leaf": 183,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_05",
+      "section": "liber_iii/cap_05",
+      "language": "la",
+      "signature": ""
+    },
+    "0185": {
+      "page": "137",
+      "leaf": 184,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_05",
+      "section": "liber_iii/cap_05",
+      "language": "la",
+      "signature": ""
+    },
+    "0186": {
+      "page": "138",
+      "leaf": 185,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_06",
+      "section": "liber_iii/cap_06",
+      "language": "la",
+      "signature": ""
+    },
+    "0187": {
+      "page": "139",
+      "leaf": 186,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_06",
+      "section": "liber_iii/cap_06",
+      "language": "la",
+      "signature": ""
+    },
+    "0188": {
+      "page": "140",
+      "leaf": 187,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_06",
+      "section": "liber_iii/cap_06",
+      "language": "la",
+      "signature": ""
+    },
+    "0189": {
+      "page": "141",
+      "leaf": 188,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_06",
+      "section": "liber_iii/cap_06",
+      "language": "la",
+      "signature": ""
+    },
+    "0190": {
+      "page": "142",
+      "leaf": 189,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_07",
+      "section": "liber_iii/cap_07",
+      "language": "la",
+      "signature": ""
+    },
+    "0191": {
+      "page": "143",
+      "leaf": 190,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_07",
+      "section": "liber_iii/cap_07",
+      "language": "la",
+      "signature": ""
+    },
+    "0192": {
+      "page": "144",
+      "leaf": 191,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_07",
+      "section": "liber_iii/cap_07",
+      "language": "la",
+      "signature": ""
+    },
+    "0193": {
+      "page": "145",
+      "leaf": 192,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_08",
+      "section": "liber_iii/cap_08",
+      "language": "la",
+      "signature": "CUSANO. 10"
+    },
+    "0194": {
+      "page": "146",
+      "leaf": 193,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_08",
+      "section": "liber_iii/cap_08",
+      "language": "la",
+      "signature": ""
+    },
+    "0195": {
+      "page": "147",
+      "leaf": 194,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_08",
+      "section": "liber_iii/cap_08",
+      "language": "la",
+      "signature": ""
+    },
+    "0196": {
+      "page": "148",
+      "leaf": 195,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_08",
+      "section": "liber_iii/cap_08",
+      "language": "la",
+      "signature": ""
+    },
+    "0197": {
+      "page": "149",
+      "leaf": 196,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_09",
+      "section": "liber_iii/cap_09",
+      "language": "la",
+      "signature": ""
+    },
+    "0198": {
+      "page": "150",
+      "leaf": 197,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_09",
+      "section": "liber_iii/cap_09",
+      "language": "la",
+      "signature": ""
+    },
+    "0199": {
+      "page": "151",
+      "leaf": 198,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_09",
+      "section": "liber_iii/cap_09",
+      "language": "la",
+      "signature": ""
+    },
+    "0200": {
+      "page": "152",
+      "leaf": 199,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_10",
+      "section": "liber_iii/cap_10",
+      "language": "la",
+      "signature": ""
+    },
+    "0201": {
+      "page": "153",
+      "leaf": 200,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_10",
+      "section": "liber_iii/cap_10",
+      "language": "la",
+      "signature": ""
+    },
+    "0202": {
+      "page": "154",
+      "leaf": 201,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_11",
+      "section": "liber_iii/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0203": {
+      "page": "155",
+      "leaf": 202,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_11",
+      "section": "liber_iii/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0204": {
+      "page": "156",
+      "leaf": 203,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_11",
+      "section": "liber_iii/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0205": {
+      "page": "157",
+      "leaf": 204,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_11",
+      "section": "liber_iii/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0206": {
+      "page": "158",
+      "leaf": 205,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_11",
+      "section": "liber_iii/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0207": {
+      "page": "159",
+      "leaf": 206,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_11",
+      "section": "liber_iii/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0208": {
+      "page": "160",
+      "leaf": 207,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_11",
+      "section": "liber_iii/cap_11",
+      "language": "la",
+      "signature": ""
+    },
+    "0209": {
+      "page": "161",
+      "leaf": 208,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_12",
+      "section": "liber_iii/cap_12",
+      "language": "la",
+      "signature": "CUSANO. 11"
+    },
+    "0210": {
+      "page": "162",
+      "leaf": 209,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_12",
+      "section": "liber_iii/cap_12",
+      "language": "la",
+      "signature": ""
+    },
+    "0211": {
+      "page": "163",
+      "leaf": 210,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_12",
+      "section": "liber_iii/cap_12",
+      "language": "la",
+      "signature": ""
+    },
+    "0212": {
+      "page": "164",
+      "leaf": 211,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_12",
+      "section": "liber_iii/cap_12",
+      "language": "la",
+      "signature": ""
+    },
+    "0213": {
+      "page": "165",
+      "leaf": 212,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_iii/cap_12",
+      "section": "liber_iii/cap_12",
+      "language": "la",
+      "signature": ""
+    },
+    "0214": {
+      "page": "166",
+      "leaf": 213,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "liber_i/epistola",
+      "section": "epistola",
+      "language": "la",
+      "signature": ""
+    },
+    "0215": {
+      "page": "167",
+      "leaf": 214,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "it",
+      "signature": ""
+    },
+    "0216": {
+      "page": "168",
+      "leaf": 215,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "it",
+      "signature": ""
+    },
+    "0217": {
+      "page": "169",
+      "leaf": 216,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "it",
+      "signature": ""
+    },
+    "0218": {
+      "page": "170",
+      "leaf": 217,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "it",
+      "signature": ""
+    },
+    "0219": {
+      "page": "171",
+      "leaf": 218,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "it",
+      "signature": ""
+    },
+    "0220": {
+      "page": "172",
+      "leaf": 219,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": ""
+    },
+    "0221": {
+      "page": "173",
+      "leaf": 220,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": ""
+    },
+    "0222": {
+      "page": "174",
+      "leaf": 221,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": ""
+    },
+    "0223": {
+      "page": "175",
+      "leaf": 222,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": ""
+    },
+    "0224": {
+      "page": "176",
+      "leaf": 223,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": ""
+    },
+    "0225": {
+      "page": "177",
+      "leaf": 224,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": "CUSANO. 12"
+    },
+    "0226": {
+      "page": "178",
+      "leaf": 225,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": ""
+    },
+    "0227": {
+      "page": "179",
+      "leaf": 226,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": ""
+    },
+    "0228": {
+      "page": "180",
+      "leaf": 227,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": ""
+    },
+    "0229": {
+      "page": "181",
+      "leaf": 228,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": ""
+    },
+    "0230": {
+      "page": "182",
+      "leaf": 229,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": ""
+    },
+    "0231": {
+      "page": "183",
+      "leaf": 230,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": ""
+    },
+    "0232": {
+      "page": "184",
+      "leaf": 231,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "la",
+      "signature": ""
+    },
+    "0233": {
+      "page": "185",
+      "leaf": 232,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "it",
+      "signature": ""
+    },
+    "0234": {
+      "page": "186",
+      "leaf": 233,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "appendice",
+      "section": "appendice",
+      "language": "it",
+      "signature": ""
+    },
+    "0235": {
+      "page": "187",
+      "leaf": 234,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "indice",
+      "section": "indice",
+      "language": "la",
+      "signature": ""
+    },
+    "0236": {
+      "page": "188",
+      "leaf": 235,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "indice",
+      "section": "indice",
+      "language": "la",
+      "signature": ""
+    },
+    "0237": {
+      "page": "189",
+      "leaf": 236,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "indice",
+      "section": "indice",
+      "language": "la",
+      "signature": ""
+    },
+    "0238": {
+      "page": "190",
+      "leaf": 237,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "backmatter",
+      "section": "backmatter",
+      "language": "de",
+      "signature": ""
+    },
+    "0239": {
+      "page": "191",
+      "leaf": 238,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "backmatter",
+      "section": "backmatter",
+      "language": "la",
+      "signature": ""
+    },
+    "0240": {
+      "page": "192",
+      "leaf": 239,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "backmatter",
+      "section": "backmatter",
+      "language": "de",
+      "signature": ""
+    },
+    "0241": {
+      "page": "[rear flyleaf 1r]",
+      "leaf": 240,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "backmatter",
+      "section": "backmatter",
+      "language": "de",
+      "signature": ""
+    },
+    "0242": {
+      "page": "[rear flyleaf 1v]",
+      "leaf": 241,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "backmatter",
+      "section": "backmatter",
+      "language": "de",
+      "signature": ""
+    },
+    "0243": {
+      "page": "[rear pastedown]",
+      "leaf": 242,
+      "kind": "backmatter",
+      "status": "transcribed",
+      "unit": "backmatter",
+      "section": "backmatter",
+      "language": "de",
+      "signature": ""
+    },
+    "0244": {
+      "page": "[rear cover]",
+      "leaf": 243,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "backmatter",
+      "section": "backmatter",
+      "language": "",
+      "signature": ""
+    }
+  },
+  "collections": [
+    {
+      "path": "",
+      "title": "On Learned Ignorance (De Docta Ignorantia, 1440)",
+      "meta": {
+        "navigation": "header",
+        "order": "1",
+        "nav_title": "Learned Ignorance",
+        "breadcrumb_title": "Learned Ignorance",
+        "layout": "book",
+        "type": "book",
+        "book_title": "On Learned Ignorance (De Docta Ignorantia, 1440)",
+        "book_subtitle": "Nicholas of Cusa (1401–1464) · Rotta 1913 Archival Witness & Original GEOMETOR English Codex",
+        "author": "Nicholas of Cusa",
+        "year": "1440",
+        "edition_year": "1913",
+        "book_theme": "classical-serif",
+        "folio": "0007",
+        "folios": "0007",
+        "tracks": "English: index | Latin: title-la | Summary: summary",
+        "kicker": "Primary Edition · 1440 · Books I & II · 244 Folios · 4 Tracks",
+        "description": "Nicholas of Cusa's landmark 1440 treatise compiled from 244 archival scans of Paolo Rotta's 1913 Laterza edition (Klibansky's McGill copy): Book I ascends from finite ratio to the coincidence of infinite line, triangle, circle, and sphere, and Book II inaugurates centerless cosmology.",
+        "excerpt": "Nicholas of Cusa's 1440 treatise uniting learned ignorance, the coincidence of infinite geometric figures, and centerless cosmology across 4 synchronized tracks.",
+        "card_image": "_static/figures/cusa_circle_line_pencil.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "de-docta-ignorantia"
+      ],
+      "rubric": "*De Docta Ignorantia Libri Tres* — Nicholas of Cusa (Kues, February 12, 1440)",
+      "title_page_lines": [
+        "**Nicholas of Cusa** (*Nicolaus Cusanus*, 1401–1464)",
+        "Cardinal Priest of San Pietro in Vincoli · Bishop of Brixen",
+        "|",
+        "*First Edition*: Paris (Jodocus Badius Ascensius, 1514, ed. Jacques Lefèvre d'Étaples)",
+        "*Archival Scan Witness*: Bari (Paolo Rotta, 1913; Raymond Klibansky's annotated McGill copy, 244 folios)",
+        "*Critical Edition*: Heidelberg (Ernst Hoffmann & Raymond Klibansky, 1932)",
+        "*GEOMETOR Digital Edition*: 100% Original English Translation with Source-First Synchronized Latin Witness"
+      ],
+      "intro": [
+        "**De Docta Ignorantia** presents in a source-first Digital Scriptorium edition the geometric, epistemological, and cosmological core of :person:`Nicholas of Cusa's <cusanus>` *De Docta Ignorantia* (completed at Kues on **February 12, 1440**).",
+        "Every chapter is compiled deterministically across **four synchronized tracks**—**English** (an original GEOMETOR translation rendered directly from the Latin), **Latin (Rotta 1913)** (de-paginated directly from visually vetted scans of :person:`Paolo Rotta's <klibansky>` 1913 edition with :person:`Raymond Klibansky's <klibansky>` marginalia and Cusa's five original geometric diagrams), **Summary**, and **Critical Notes** (pairing interactive ``.euclid-graphic`` SVG constructions with per-folio GitHub and Internet Archive provenance)."
+      ],
+      "separator_before_collection": false,
+      "collection_heading": "Books of the Treatise",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "liber_i",
+      "title": "Liber I — De Maximo Absoluto",
+      "meta": {
+        "order": "1",
+        "layout": "book",
+        "type": "part",
+        "title": "Liber I — De Maximo Absoluto",
+        "canonical_id": "DI Liber I",
+        "book_subtitle": "The Absolute Maximum & Geometric Transsumption (1440)",
+        "author": "Nicholas of Cusa",
+        "year": "1440",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "Nicholas of Cusa's investigations into the Absolute Maximum, polygon exhaustion, the three-step method of mathematical transsumption, and the coincidence of infinite line, triangle, circle, and sphere."
+      },
+      "anchors": [
+        "de-docta-ignorantia-liber-i"
+      ],
+      "rubric": "*De Docta Ignorantia · Liber Primus* — Nicholas of Cusa (1440)",
+      "title_page_lines": [
+        "**Nicholas of Cusa** (*Nicolaus Cusanus*, 1401–1464)",
+        "|",
+        "*Liber Primus: De Maximo Absoluto*",
+        "Dedicated to Cardinal Julian Cesarini (*Dedicatio ad Dominum Iulianum Cardinalem*)",
+        "Completed at Kues on February 12, 1440 (*Epistola Auctoris*)"
+      ],
+      "intro": "Book I investigates the Absolute Maximum—that than which nothing can be greater—which transcends all comparative proportion and in which the superlative Minimum coincides. Through the mathematical transsumption of the straight line, triangle, circle, and sphere, Cusa demonstrates how geometric symbols serve as an incorruptible ladder to intellectual vision.",
+      "separator_before_collection": false,
+      "collection_heading": "Capitula of Book I",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "liber_ii",
+      "title": "Liber II — De Universo et Cosmologia",
+      "meta": {
+        "order": "2",
+        "layout": "book",
+        "type": "part",
+        "title": "Liber II — De Universo et Cosmologia",
+        "canonical_id": "DI Liber II",
+        "book_subtitle": "Centerless Cosmology & the Fabric of the World (1440)",
+        "author": "Nicholas of Cusa",
+        "year": "1440",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "Nicholas of Cusa's revolutionary centerless cosmology: motion in the contracted universe, relativity of observers, and the moving Earth as a noble star."
+      },
+      "anchors": [
+        "de-docta-ignorantia-liber-ii"
+      ],
+      "rubric": "*De Docta Ignorantia · Liber Secundus* — Nicholas of Cusa (1440)",
+      "title_page_lines": [
+        "**Nicholas of Cusa** (*Nicolaus Cusanus*, 1401–1464)",
+        "|",
+        "*Liber Secundus: De Universo et Cosmologia*",
+        "Kinematic Relativity & Astrophysical Homogeneity"
+      ],
+      "intro": "Book II develops the cosmology of the contracted universe. Because exact physical equidistance never occurs in nature, no celestial body can occupy an immobile geometric center, nor do fixed celestial poles exist. The universe is as though having its center everywhere and its circumference nowhere (*quasi habens undique centrum et nullibi circumferentiam*).",
+      "separator_before_collection": false,
+      "collection_heading": "Capitula of Book II",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ],
+  "units": [
+    {
+      "path": "liber_i/dedicatio",
+      "book": "liber_i",
+      "slug": "dedicatio",
+      "unit_key": "di_dedicatio",
+      "order": 10,
+      "canonical_id": "DI Ded.",
+      "locus_summary": "DI Ded. (1440)",
+      "title": "Dedicatory Prologue to Cardinal Julian Cesarini",
+      "subtitle": "De Docta Ignorantia · Dedicatio ad Dominum Iulianum Cardinalem (1440)",
+      "heading_la": "Dedicatio ad Dominum Iulianum Cardinalem",
+      "witness_note": "h I, n. 1 · Paris 1514 fol. 1r · Rotta 1913 p. 1",
+      "excerpt": "Nicholas of Cusa's 1440 dedicatory prologue to Cardinal Julian Cesarini grounding philosophical wonder and the quest for truth in learned ignorance.",
+      "folios": [
+        "0049"
+      ],
+      "pages": "1",
+      "page_first": "1",
+      "start_marker": "^NICOLAUS DE CUSA CARDINALIS",
+      "stop_marker": null,
+      "plates": [],
+      "figure_svg": "",
+      "figure_caption": "",
+      "section_anchor_la": "di-dedicatio-la",
+      "anchors_en": [
+        "dedicatio",
+        "dedicatio-en",
+        "cap_01_04",
+        "cap_01_04-en",
+        "unit-1-maximum-ignorantia",
+        "unit-1-maximum-ignorantia-en"
+      ],
+      "anchors_la": [
+        "dedicatio-la",
+        "cap_01_04-la",
+        "unit-1-maximum-ignorantia-la"
+      ],
+      "anchors_summary": [
+        "dedicatio-summary",
+        "cap_01_04-summary",
+        "unit-1-maximum-ignorantia-summary"
+      ],
+      "anchors_notes": [
+        "dedicatio-notes",
+        "cap_01_04-notes",
+        "unit-1-maximum-ignorantia-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_01",
+      "book": "liber_i",
+      "slug": "cap_01",
+      "unit_key": "di_i_cap_01",
+      "order": 20,
+      "canonical_id": "DI I.1",
+      "locus_summary": "DI I.1 (1440)",
+      "title": "How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum I (1440)",
+      "heading_la": "Liber I, Capitulum I — Quomodo scire est ignorare",
+      "witness_note": "h I, nn. 2–4 · Paris 1514 fol. 1r–1v · Rotta 1913 pp. 2–4",
+      "excerpt": "Every rational inquiry proceeds by comparative proportion from known to unknown; because the infinite escapes all proportion, Socratic learned ignorance is the highest wisdom.",
+      "folios": [
+        "0050",
+        "0051",
+        "0052"
+      ],
+      "pages": "2–4",
+      "page_first": "2",
+      "start_marker": "^CAP\\.\\s+I\\.",
+      "stop_marker": null,
+      "plates": [],
+      "figure_svg": "",
+      "figure_caption": "",
+      "section_anchor_la": "di-bk1-ch1-la",
+      "anchors_en": [
+        "cap_01",
+        "cap_01-en"
+      ],
+      "anchors_la": [
+        "cap_01-la"
+      ],
+      "anchors_summary": [
+        "cap_01-summary"
+      ],
+      "anchors_notes": [
+        "cap_01-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_02",
+      "book": "liber_i",
+      "slug": "cap_02",
+      "unit_key": "di_i_cap_02",
+      "order": 30,
+      "canonical_id": "DI I.2",
+      "locus_summary": "DI I.2 (1440)",
+      "title": "Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum II (1440)",
+      "heading_la": "Liber I, Capitulum II — Elucidatio praeambularis subsequentium",
+      "witness_note": "h I, nn. 5–8 · Paris 1514 fol. 1v–2r · Rotta 1913 pp. 5–6",
+      "excerpt": "Preliminary outline of the three books of De Docta Ignorantia: the Absolute Maximum (God), the Contracted Maximum (the universe), and the Maximum both absolute and contracted.",
+      "folios": [
+        "0053",
+        "0054",
+        "0055"
+      ],
+      "pages": "5–7",
+      "page_first": "5",
+      "start_marker": "^CAP\\.\\s+II\\.",
+      "stop_marker": "^CAP\\.\\s+III\\.",
+      "plates": [],
+      "figure_svg": "",
+      "figure_caption": "",
+      "section_anchor_la": "di-bk1-ch2-la",
+      "anchors_en": [
+        "cap_02",
+        "cap_02-en"
+      ],
+      "anchors_la": [
+        "cap_02-la"
+      ],
+      "anchors_summary": [
+        "cap_02-summary"
+      ],
+      "anchors_notes": [
+        "cap_02-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_03",
+      "book": "liber_i",
+      "slug": "cap_03",
+      "unit_key": "di_i_cap_03",
+      "order": 40,
+      "canonical_id": "DI I.3",
+      "locus_summary": "DI I.3 (1440)",
+      "title": "That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum III (1440)",
+      "heading_la": "Liber I, Capitulum III — Quod praecisa veritas sit incomprehensibilis",
+      "witness_note": "h I, nn. 9–10 · Paris 1514 fol. 2r · Rotta 1913 pp. 7–8",
+      "excerpt": "Because finite intellect stands to indivisible truth as an inscribed polygon stands to a circle, multiplying polygon angles endlessly never attains exact equality with the circle.",
+      "folios": [
+        "0055",
+        "0056"
+      ],
+      "pages": "7–8",
+      "page_first": "7",
+      "start_marker": "^CAP\\.\\s+III\\.",
+      "stop_marker": "^CAP\\.\\s+IV\\.",
+      "plates": [],
+      "figure_svg": "cusa_polygon_exhaustion.svg",
+      "figure_caption": "Book I, Chapter 3 — Inscribed Regular Polygons P_3, P_4, P_6, P_8, P_12 in Unit Circle C: Monotonically Increasing Apothem r_n = cos(pi/n) -> 1 Without Finite Identity Between Polygon and Circle.",
+      "section_anchor_la": "di-bk1-ch3-la",
+      "anchors_en": [
+        "cap_03",
+        "cap_03-en"
+      ],
+      "anchors_la": [
+        "cap_03-la"
+      ],
+      "anchors_summary": [
+        "cap_03-summary"
+      ],
+      "anchors_notes": [
+        "cap_03-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_04",
+      "book": "liber_i",
+      "slug": "cap_04",
+      "unit_key": "di_i_cap_04",
+      "order": 50,
+      "canonical_id": "DI I.4",
+      "locus_summary": "DI I.4 (1440)",
+      "title": "The Absolute Maximum and the Coincidence of Maximum and Minimum",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum IV (1440)",
+      "heading_la": "Liber I, Capitulum IV — Maximum absolutum incomprehensibiliter intelligitur; cum quo minimum coincidit",
+      "witness_note": "h I, nn. 11–12 · Paris 1514 fol. 2r–2v · Rotta 1913 pp. 9–11",
+      "excerpt": "The Absolute Maximum is wholly in act as all that can be; transcending comparative 'more and less', it coincides identically with the Absolute Minimum beyond discursive reason.",
+      "folios": [
+        "0056",
+        "0057",
+        "0058"
+      ],
+      "pages": "8–10",
+      "page_first": "8",
+      "start_marker": "^CAP\\.\\s+IV\\.",
+      "stop_marker": "^CAP\\.\\s+V\\.",
+      "plates": [],
+      "figure_svg": "",
+      "figure_caption": "",
+      "section_anchor_la": "di-bk1-ch4-la",
+      "anchors_en": [
+        "cap_04",
+        "cap_04-en"
+      ],
+      "anchors_la": [
+        "cap_04-la"
+      ],
+      "anchors_summary": [
+        "cap_04-summary"
+      ],
+      "anchors_notes": [
+        "cap_04-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_11",
+      "book": "liber_i",
+      "slug": "cap_11",
+      "unit_key": "di_i_cap_11",
+      "order": 60,
+      "canonical_id": "DI I.11",
+      "locus_summary": "DI I.11 (1440)",
+      "title": "Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XI (1440)",
+      "heading_la": "Liber I, Capitulum XI — Quod mathematica nos iuvet plurimum in diversorum divinorum apprehensione",
+      "witness_note": "h I, nn. 30–32 · Paris 1514 fol. 4v–5r · Rotta 1913 pp. 23–25",
+      "excerpt": "Following Pythagoras, Plato, Boethius, and Augustine, Cusa demonstrates why abstract mathematical signs possess incorruptible certainty as symbols for apprehending divine truth.",
+      "folios": [
+        "0071",
+        "0072",
+        "0073",
+        "0074"
+      ],
+      "pages": "23–26",
+      "page_first": "23",
+      "start_marker": "^CAP\\.\\s+XI\\.",
+      "stop_marker": "^CAP\\.\\s+XII\\.",
+      "plates": [],
+      "figure_svg": "cusa_transsumptio_ascent.svg",
+      "figure_caption": "Book I, Chapters 11–12 — Three-Tier Epistemological Ascent of Transsumptio: (I) Finite Figures in Ratio -> (II) Coincident Infinite Limit in Intellectus -> (III) Transsumption to the Figure-Free Simple Infinite.",
+      "section_anchor_la": "di-bk1-ch11-la",
+      "anchors_en": [
+        "cap_11",
+        "cap_11-en",
+        "cap_11_12",
+        "cap_11_12-en",
+        "unit-2-mathematica-transsumptio",
+        "unit-2-mathematica-transsumptio-en"
+      ],
+      "anchors_la": [
+        "cap_11-la",
+        "cap_11_12-la",
+        "unit-2-mathematica-transsumptio-la"
+      ],
+      "anchors_summary": [
+        "cap_11-summary",
+        "cap_11_12-summary",
+        "unit-2-mathematica-transsumptio-summary"
+      ],
+      "anchors_notes": [
+        "cap_11-notes",
+        "cap_11_12-notes",
+        "unit-2-mathematica-transsumptio-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_12",
+      "book": "liber_i",
+      "slug": "cap_12",
+      "unit_key": "di_i_cap_12",
+      "order": 70,
+      "canonical_id": "DI I.12",
+      "locus_summary": "DI I.12 (1440)",
+      "title": "The Three-Step Method of Mathematical Transsumption",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XII (1440)",
+      "heading_la": "Liber I, Capitulum XII — Quomodo signis mathematicalibus sit utendum in proposito",
+      "witness_note": "h I, nn. 33–34 · Paris 1514 fol. 5r · Rotta 1913 pp. 25–27",
+      "excerpt": "Formulates Cusa's three-step method of mathematical transsumption: inspect finite figures, transfer their ratios to infinite figures, and ascend to the figure-free Simple Infinite.",
+      "folios": [
+        "0074",
+        "0075"
+      ],
+      "pages": "26–27",
+      "page_first": "26",
+      "start_marker": "^CAP\\.\\s+XII\\.",
+      "stop_marker": "^CAP\\.\\s+XIII\\.",
+      "plates": [],
+      "figure_svg": "cusa_transsumptio_ascent.svg",
+      "figure_caption": "Book I, Chapter 12 — Three-Tier Epistemological Ascent of Transsumptio: (I) Finite Figures in Ratio -> (II) Coincident Infinite Limit in Intellectus -> (III) Transsumption to the Figure-Free Simple Infinite.",
+      "section_anchor_la": "di-bk1-ch12-la",
+      "anchors_en": [
+        "cap_12",
+        "cap_12-en"
+      ],
+      "anchors_la": [
+        "cap_12-la"
+      ],
+      "anchors_summary": [
+        "cap_12-summary"
+      ],
+      "anchors_notes": [
+        "cap_12-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_13",
+      "book": "liber_i",
+      "slug": "cap_13",
+      "unit_key": "di_i_cap_13",
+      "order": 80,
+      "canonical_id": "DI I.13",
+      "locus_summary": "DI I.13 (1440)",
+      "title": "Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XIII (1440)",
+      "heading_la": "Liber I, Capitulum XIII — De passionibus lineae maximae et infinitae",
+      "witness_note": "h I, nn. 35–36 · Paris 1514 fol. 5r–5v · Rotta 1913 pp. 27–29 (restoring Klibansky's collation on arc gh)",
+      "excerpt": "Proves that the circumference of an infinite circle has minimal curvature and coincides with its tangent straight line, actualizing the finite line's potency as triangle, circle, and sphere.",
+      "folios": [
+        "0075",
+        "0076",
+        "0077"
+      ],
+      "pages": "27–29",
+      "page_first": "27",
+      "start_marker": "^CAP\\.\\s+XIII\\.",
+      "stop_marker": null,
+      "plates": [
+        "0076.g1.png",
+        "0077.g1.png",
+        "0077.g2.png"
+      ],
+      "figure_svg": "cusa_circle_line_pencil.svg",
+      "figure_caption": "Book I, Chapter 13 — Tangent Circle Pencil C_1, C_2, C_4, C_8 at Origin O = (0, 0) Above Horizon Line AB (y = 0): Exact Radical Secant Sagittae at x = 1 Shrink as 1, 2 - sqrt(3), 4 - sqrt(15), 8 - 3 sqrt(7) -> 0 as Curvature Resolves into Rectitude.",
+      "section_anchor_la": "di-bk1-ch13-la",
+      "anchors_en": [
+        "cap_13",
+        "cap_13-en",
+        "cap_13_15",
+        "cap_13_15-en",
+        "unit-3-coincidentia-figurarum",
+        "unit-3-coincidentia-figurarum-en"
+      ],
+      "anchors_la": [
+        "cap_13-la",
+        "cap_13_15-la",
+        "unit-3-coincidentia-figurarum-la"
+      ],
+      "anchors_summary": [
+        "cap_13-summary",
+        "cap_13_15-summary",
+        "unit-3-coincidentia-figurarum-summary"
+      ],
+      "anchors_notes": [
+        "cap_13-notes",
+        "cap_13_15-notes",
+        "unit-3-coincidentia-figurarum-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_14",
+      "book": "liber_i",
+      "slug": "cap_14",
+      "unit_key": "di_i_cap_14",
+      "order": 90,
+      "canonical_id": "DI I.14",
+      "locus_summary": "DI I.14 (1440)",
+      "title": "That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XIV (1440)",
+      "heading_la": "Liber I, Capitulum XIV — Quod infinita linea sit triangulus",
+      "witness_note": "h I, nn. 37–39 · Paris 1514 fol. 5v–6r · Rotta 1913 pp. 30–31 (restoring Klibansky's collation on bd and dc)",
+      "excerpt": "Demonstrates via flattening triangles on a fixed base that as the apex angle approaches two right angles, area vanishes and the infinite triangle resolves into a single infinite straight line.",
+      "folios": [
+        "0078",
+        "0079"
+      ],
+      "pages": "30–31",
+      "page_first": "30",
+      "start_marker": "^CAP\\.\\s+XIV\\.",
+      "stop_marker": "^CAP\\.\\s+XV\\.",
+      "plates": [
+        "0079.g1.png"
+      ],
+      "figure_svg": "cusa_flattening_triangles.svg",
+      "figure_caption": "Book I, Chapter 14 — Fixed Base BC with Descending Apices A_n = (0, 1/n) for n = 1, 2, 4, 8: Apex Spread s_A = 4n^2/(n^2 + 1)^2 -> 0 and Triple Quad Residual 16/n^2 -> 0 as the Triangle Resolves into Line BC.",
+      "section_anchor_la": "di-bk1-ch14-la",
+      "anchors_en": [
+        "cap_14",
+        "cap_14-en"
+      ],
+      "anchors_la": [
+        "cap_14-la"
+      ],
+      "anchors_summary": [
+        "cap_14-summary"
+      ],
+      "anchors_notes": [
+        "cap_14-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_15",
+      "book": "liber_i",
+      "slug": "cap_15",
+      "unit_key": "di_i_cap_15",
+      "order": 100,
+      "canonical_id": "DI I.15",
+      "locus_summary": "DI I.15 (1440)",
+      "title": "That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XV (1440)",
+      "heading_la": "Liber I, Capitulum XV — Quod ille triangulus sit circulus et sphaera",
+      "witness_note": "h I, nn. 40–41 · Paris 1514 fol. 6r · Rotta 1913 pp. 31–32",
+      "excerpt": "Sweeps an infinite radius to prove that the infinite triangle's arc-chord is simultaneously the complete circumference of the maximal circle and, by revolution, the infinite sphere.",
+      "folios": [
+        "0079",
+        "0080"
+      ],
+      "pages": "31–32",
+      "page_first": "31",
+      "start_marker": "^CAP\\.\\s+XV\\.",
+      "stop_marker": "^CAP\\.\\s+XVI\\.",
+      "plates": [
+        "0079.g2.png"
+      ],
+      "figure_svg": "cusa_mobius_inversion.svg",
+      "figure_caption": "Book I, Chapter 15 — Conformal Circle Inversion of Tangent Pencil C_R in Unit Circle at Pole S = (0, -1): Rational Image Circles Converge to Limit Circle Center (0, -1/2), Radius 1/2.",
+      "section_anchor_la": "di-bk1-ch15-la",
+      "anchors_en": [
+        "cap_15",
+        "cap_15-en"
+      ],
+      "anchors_la": [
+        "cap_15-la"
+      ],
+      "anchors_summary": [
+        "cap_15-summary"
+      ],
+      "anchors_notes": [
+        "cap_15-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_16",
+      "book": "liber_i",
+      "slug": "cap_16",
+      "unit_key": "di_i_cap_16",
+      "order": 110,
+      "canonical_id": "DI I.16",
+      "locus_summary": "DI I.16 (1440)",
+      "title": "The Infinite Line as Universal Essence & Most Adequate Measure",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XVI (1440)",
+      "heading_la": "Liber I, Capitulum XVI — Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas",
+      "witness_note": "h I, nn. 42–46 · Paris 1514 fol. 6r–6v · Rotta 1913 pp. 32–35",
+      "excerpt": "Transfers the maximal infinite line metaphorically to God as universal essence and most adequate measure (mensura adaequatissima) of all finite beings without excess or defect.",
+      "folios": [
+        "0080",
+        "0081",
+        "0082",
+        "0083",
+        "0084"
+      ],
+      "pages": "32–36",
+      "page_first": "32",
+      "start_marker": "^CAP\\.\\s+XVI\\.",
+      "stop_marker": "^CAP\\.\\s+XVII\\.",
+      "plates": [],
+      "figure_svg": "cusa_line_unfolding_sphere.svg",
+      "figure_caption": "Book I, Chapter 16 — The Maximal Infinite Line as Universal Essence and Most Adequate Measure of All Finite Lines.",
+      "section_anchor_la": "di-bk1-ch16-la",
+      "anchors_en": [
+        "cap_16",
+        "cap_16-en",
+        "cap_16_17",
+        "cap_16_17-en",
+        "unit-4-linea-sphaera-infinita",
+        "unit-4-linea-sphaera-infinita-en"
+      ],
+      "anchors_la": [
+        "cap_16-la",
+        "cap_16_17-la",
+        "unit-4-linea-sphaera-infinita-la"
+      ],
+      "anchors_summary": [
+        "cap_16-summary",
+        "cap_16_17-summary",
+        "unit-4-linea-sphaera-infinita-summary"
+      ],
+      "anchors_notes": [
+        "cap_16-notes",
+        "cap_16_17-notes",
+        "unit-4-linea-sphaera-infinita-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_17",
+      "book": "liber_i",
+      "slug": "cap_17",
+      "unit_key": "di_i_cap_17",
+      "order": 120,
+      "canonical_id": "DI I.17",
+      "locus_summary": "DI I.17 (1440)",
+      "title": "Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XVII (1440)",
+      "heading_la": "Liber I, Capitulum XVII — Ex eodem profundissimae doctrinae",
+      "witness_note": "h I, nn. 47–51 · Paris 1514 fol. 6v–7r · Rotta 1913 pp. 35–38",
+      "excerpt": "Draws profound consequences from the indivisibility of the infinite line: because every finite line participates in the indivisible infinite line, the Maximum is wholly in every finite part.",
+      "folios": [
+        "0084",
+        "0085",
+        "0086",
+        "0087"
+      ],
+      "pages": "36–39",
+      "page_first": "36",
+      "start_marker": "^CAP\\.\\s+XVII\\.",
+      "stop_marker": null,
+      "plates": [],
+      "figure_svg": "",
+      "figure_caption": "",
+      "section_anchor_la": "di-bk1-ch17-la",
+      "anchors_en": [
+        "cap_17",
+        "cap_17-en"
+      ],
+      "anchors_la": [
+        "cap_17-la"
+      ],
+      "anchors_summary": [
+        "cap_17-summary"
+      ],
+      "anchors_notes": [
+        "cap_17-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_18",
+      "book": "liber_i",
+      "slug": "cap_18",
+      "unit_key": "di_i_cap_18",
+      "order": 130,
+      "canonical_id": "DI I.18",
+      "locus_summary": "DI I.18 (1440)",
+      "title": "Immediate and Mediate Participation in Rectitude and Beingness",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XVIII (1440)",
+      "heading_la": "Liber I, Capitulum XVIII — Quomodo ex eodem manuducimur ad intellectum participationis entitatis",
+      "witness_note": "h I, nn. 52–54 · Paris 1514 fol. 7r–7v · Rotta 1913 pp. 38–40",
+      "excerpt": "Shows how curved lines participate in infinite rectitude more or less closely according to curvature, illustrating immediate and mediate participation of creatures in divine being.",
+      "folios": [
+        "0088",
+        "0089",
+        "0090"
+      ],
+      "pages": "40–42",
+      "page_first": "40",
+      "start_marker": "^CAP\\.\\s+XVIII\\.",
+      "stop_marker": "^CAP\\.\\s+XIX\\.",
+      "plates": [],
+      "figure_svg": "",
+      "figure_caption": "",
+      "section_anchor_la": "di-bk1-ch18-la",
+      "anchors_en": [
+        "cap_18",
+        "cap_18-en",
+        "cap_18_20",
+        "cap_18_20-en"
+      ],
+      "anchors_la": [
+        "cap_18-la",
+        "cap_18_20-la"
+      ],
+      "anchors_summary": [
+        "cap_18-summary",
+        "cap_18_20-summary"
+      ],
+      "anchors_notes": [
+        "cap_18-notes",
+        "cap_18_20-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_19",
+      "book": "liber_i",
+      "slug": "cap_19",
+      "unit_key": "di_i_cap_19",
+      "order": 140,
+      "canonical_id": "DI I.19",
+      "locus_summary": "DI I.19 (1440)",
+      "title": "Transsumption of the Infinite Triangle to the Maximal Trinity",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XIX (1440)",
+      "heading_la": "Liber I, Capitulum XIX — Transumptio trianguli infiniti ad trinitatem maximam",
+      "witness_note": "h I, nn. 55–58 · Paris 1514 fol. 7v–8r · Rotta 1913 pp. 40–42",
+      "excerpt": "Transsumes the infinite triangle whose three angles coincide in one simple infinite line into the maximal Unitrine Trinity, where unity is trinity without numerical counting.",
+      "folios": [
+        "0090",
+        "0091",
+        "0092",
+        "0093"
+      ],
+      "pages": "42–45",
+      "page_first": "42",
+      "start_marker": "^CAP\\.\\s+XIX\\.",
+      "stop_marker": "^CAP\\.\\s+XX\\.",
+      "plates": [],
+      "figure_svg": "cusa_line_unfolding_sphere.svg",
+      "figure_caption": "Book I, Chapter 19 — Generative Unfolding of the Finite Line AB Through Sector Triangle ABC into the Maximal Triangle Where Three Sides Coincide.",
+      "section_anchor_la": "di-bk1-ch19-la",
+      "anchors_en": [
+        "cap_19",
+        "cap_19-en"
+      ],
+      "anchors_la": [
+        "cap_19-la"
+      ],
+      "anchors_summary": [
+        "cap_19-summary"
+      ],
+      "anchors_notes": [
+        "cap_19-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_20",
+      "book": "liber_i",
+      "slug": "cap_20",
+      "unit_key": "di_i_cap_20",
+      "order": 150,
+      "canonical_id": "DI I.20",
+      "locus_summary": "DI I.20 (1440)",
+      "title": "Why a Quaternity or More Is Impossible: Minimal Polygon Theorem",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XX (1440)",
+      "heading_la": "Liber I, Capitulum XX — Adhuc circa Trinitatem, et quod non sit possibilis quaternitas et ultra in divinis",
+      "witness_note": "h I, nn. 59–62 · Paris 1514 fol. 8r–8v · Rotta 1913 pp. 42–45",
+      "excerpt": "Proves from the geometric minimality of the triangle—since every quadrangle decomposes into triangles—that a quaternity or higher plurality is impossible in the maximal simplicity.",
+      "folios": [
+        "0093",
+        "0094",
+        "0095"
+      ],
+      "pages": "45–47",
+      "page_first": "45",
+      "start_marker": "^CAP\\.\\s+XX\\.",
+      "stop_marker": "^CAP\\.\\s+XXI\\.",
+      "plates": [],
+      "figure_svg": "",
+      "figure_caption": "",
+      "section_anchor_la": "di-bk1-ch20-la",
+      "anchors_en": [
+        "cap_20",
+        "cap_20-en"
+      ],
+      "anchors_la": [
+        "cap_20-la"
+      ],
+      "anchors_summary": [
+        "cap_20-summary"
+      ],
+      "anchors_notes": [
+        "cap_20-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_21",
+      "book": "liber_i",
+      "slug": "cap_21",
+      "unit_key": "di_i_cap_21",
+      "order": 160,
+      "canonical_id": "DI I.21",
+      "locus_summary": "DI I.21 (1440)",
+      "title": "The Infinite Circle Where Center, Diameter & Circumference Coincide",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XXI (1440)",
+      "heading_la": "Liber I, Capitulum XXI — Transumptio circuli infiniti ad unitatem",
+      "witness_note": "h I, nn. 63–66 · Paris 1514 fol. 8v–9r · Rotta 1913 pp. 45–47",
+      "excerpt": "Transsumes the infinite circle in which center, diameter, and circumference coincide identically into circular theology, revealing the Maximum as indivisible origin and perfection of all.",
+      "folios": [
+        "0095",
+        "0096",
+        "0097",
+        "0098"
+      ],
+      "pages": "47–50",
+      "page_first": "47",
+      "start_marker": "^CAP\\.\\s+XXI\\.",
+      "stop_marker": "^CAP\\.\\s+XXII\\.",
+      "plates": [],
+      "figure_svg": "cusa_line_unfolding_sphere.svg",
+      "figure_caption": "Book I, Chapter 21 — Infinite Circle Whose Center, Diameter, and Circumference Coincide in Circular Theology.",
+      "section_anchor_la": "di-bk1-ch21-la",
+      "anchors_en": [
+        "cap_21",
+        "cap_21-en",
+        "cap_21_23",
+        "cap_21_23-en"
+      ],
+      "anchors_la": [
+        "cap_21-la",
+        "cap_21_23-la"
+      ],
+      "anchors_summary": [
+        "cap_21-summary",
+        "cap_21_23-summary"
+      ],
+      "anchors_notes": [
+        "cap_21-notes",
+        "cap_21_23-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_22",
+      "book": "liber_i",
+      "slug": "cap_22",
+      "unit_key": "di_i_cap_22",
+      "order": 170,
+      "canonical_id": "DI I.22",
+      "locus_summary": "DI I.22 (1440)",
+      "title": "How Divine Providence Enfolds & Unites Contradictories",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XXII (1440)",
+      "heading_la": "Liber I, Capitulum XXII — Quomodo Dei providentia contradictoria unit",
+      "witness_note": "h I, nn. 67–69 · Paris 1514 fol. 9r–9v · Rotta 1913 pp. 48–50",
+      "excerpt": "Demonstrates via the coincidence of center and circumference how divine providence enfolds (complicat) all possible and impossible events, uniting contradictories in eternal necessity.",
+      "folios": [
+        "0098",
+        "0099",
+        "0100"
+      ],
+      "pages": "50–52",
+      "page_first": "50",
+      "start_marker": "^CAP\\.\\s+XXII\\.",
+      "stop_marker": "^CAP\\.\\s+XXIII\\.",
+      "plates": [],
+      "figure_svg": "",
+      "figure_caption": "",
+      "section_anchor_la": "di-bk1-ch22-la",
+      "anchors_en": [
+        "cap_22",
+        "cap_22-en"
+      ],
+      "anchors_la": [
+        "cap_22-la"
+      ],
+      "anchors_summary": [
+        "cap_22-summary"
+      ],
+      "anchors_notes": [
+        "cap_22-notes"
+      ]
+    },
+    {
+      "path": "liber_i/cap_23",
+      "book": "liber_i",
+      "slug": "cap_23",
+      "unit_key": "di_i_cap_23",
+      "order": 180,
+      "canonical_id": "DI I.23",
+      "locus_summary": "DI I.23 (1440)",
+      "title": "Transsumption of the Infinite Sphere to the Actual Existence of God",
+      "subtitle": "De Docta Ignorantia · Liber I, Capitulum XXIII (1440)",
+      "heading_la": "Liber I, Capitulum XXIII — Transumptio sphaerae infinitae ad actualem existentiam Dei",
+      "witness_note": "h I, nn. 70–73 · Paris 1514 fol. 9v–10r · Rotta 1913 pp. 50–52",
+      "excerpt": "Transsumes the infinite sphere—where length, breadth, and depth concur in the center—into the actual existence of God as the supreme actuality and rest of all cosmic motions.",
+      "folios": [
+        "0100",
+        "0101",
+        "0102"
+      ],
+      "pages": "52–54",
+      "page_first": "52",
+      "start_marker": "^CAP\\.\\s+XXIII\\.",
+      "stop_marker": "^CAP\\.\\s+XXIV\\.",
+      "plates": [],
+      "figure_svg": "cusa_line_unfolding_sphere.svg",
+      "figure_caption": "Book I, Chapter 23 — Semicircle BD Unfolding into the Infinite Sphere, Where Length, Breadth, and Depth Concur Identically in the Center.",
+      "section_anchor_la": "di-bk1-ch23-la",
+      "anchors_en": [
+        "cap_23",
+        "cap_23-en"
+      ],
+      "anchors_la": [
+        "cap_23-la"
+      ],
+      "anchors_summary": [
+        "cap_23-summary"
+      ],
+      "anchors_notes": [
+        "cap_23-notes"
+      ]
+    },
+    {
+      "path": "liber_i/epistola",
+      "book": "liber_i",
+      "slug": "epistola",
+      "unit_key": "di_epistola",
+      "order": 190,
+      "canonical_id": "DI Ep.",
+      "locus_summary": "DI Ep. (1440)",
+      "title": "Author's Epistolary Colophon: The Sea-Voyage Illumination (1440)",
+      "subtitle": "De Docta Ignorantia · Epistola Auctoris ad Dominum Iulianum Cardinalem (Kues, February 12, 1440)",
+      "heading_la": "Epistola auctoris ad dominum Iulianum cardinalem (Cusa, XII. Februarii 1440)",
+      "witness_note": "h I, nn. 263–264 · Paris 1514 fol. 25v · Rotta 1913 pp. 188–189",
+      "excerpt": "Nicholas of Cusa's epistolary colophon to Cardinal Julian Cesarini (Kues, February 12, 1440) recounting his sea-voyage illumination returning from Greece.",
+      "folios": [
+        "0214"
+      ],
+      "pages": "166",
+      "page_first": "166",
+      "start_marker": "^Epistola auctoris",
+      "stop_marker": null,
+      "plates": [],
+      "figure_svg": "",
+      "figure_caption": "",
+      "section_anchor_la": "di-epistola-la",
+      "anchors_en": [
+        "epistola",
+        "epistola-en"
+      ],
+      "anchors_la": [
+        "epistola-la"
+      ],
+      "anchors_summary": [
+        "epistola-summary"
+      ],
+      "anchors_notes": [
+        "epistola-notes"
+      ]
+    },
+    {
+      "path": "liber_ii/cap_11",
+      "book": "liber_ii",
+      "slug": "cap_11",
+      "unit_key": "di_ii_cap_11",
+      "order": 200,
+      "canonical_id": "DI II.11",
+      "locus_summary": "DI II.11 (1440)",
+      "title": "Corollaries Concerning Motion: Impossibility of Fixed Center or Poles",
+      "subtitle": "De Docta Ignorantia · Liber II, Capitulum XI (1440)",
+      "heading_la": "Liber II, Capitulum XI — Corollaria de motu",
+      "witness_note": "h I, nn. 156–161 · Paris 1514 fol. 18v–19r · Rotta 1913 pp. 113–116",
+      "excerpt": "Derives cosmological corollaries on motion: because exact equidistance never occurs in nature, no body can be an immobile center, no fixed celestial poles exist, and every body moves.",
+      "folios": [
+        "0153",
+        "0154",
+        "0155",
+        "0156",
+        "0157"
+      ],
+      "pages": "105–109",
+      "page_first": "105",
+      "start_marker": "^CAP\\.\\s+XI\\.",
+      "stop_marker": null,
+      "plates": [],
+      "figure_svg": "cusa_cosmic_relativity.svg",
+      "figure_caption": "Book II, Chapter 11 — Centerless Cosmic Relativity Frame: No Physical Body Attains Exact Equidistance or an Immobile Center.",
+      "section_anchor_la": "di-bk2-ch11-la",
+      "anchors_en": [
+        "di_ii_cap_11",
+        "di_ii_cap_11-en",
+        "di_liber_ii_cap_11_12",
+        "di_liber_ii_cap_11_12-en",
+        "unit-5-cosmologia-complementa",
+        "unit-5-cosmologia-complementa-en"
+      ],
+      "anchors_la": [
+        "di_ii_cap_11-la",
+        "di_liber_ii_cap_11_12-la",
+        "unit-5-cosmologia-complementa-la"
+      ],
+      "anchors_summary": [
+        "di_ii_cap_11-summary",
+        "di_liber_ii_cap_11_12-summary",
+        "unit-5-cosmologia-complementa-summary"
+      ],
+      "anchors_notes": [
+        "di_ii_cap_11-notes",
+        "di_liber_ii_cap_11_12-notes",
+        "unit-5-cosmologia-complementa-notes"
+      ]
+    },
+    {
+      "path": "liber_ii/cap_12",
+      "book": "liber_ii",
+      "slug": "cap_12",
+      "unit_key": "di_ii_cap_12",
+      "order": 210,
+      "canonical_id": "DI II.12",
+      "locus_summary": "DI II.12 (1440)",
+      "title": "On the Conditions of the Earth: Kinematic Relativity & the Noble Star",
+      "subtitle": "De Docta Ignorantia · Liber II, Capitulum XII (1440)",
+      "heading_la": "Liber II, Capitulum XII — De condicionibus terrae",
+      "witness_note": "h I, nn. 162–174 · Paris 1514 fol. 19r–20v · Rotta 1913 pp. 116–122",
+      "excerpt": "Overturns Aristotelian geocentrism: the fabric of the world has its center everywhere and its circumference nowhere, motion is perspectivally relative, and the Earth is a noble moving star.",
+      "folios": [
+        "0158",
+        "0159",
+        "0160",
+        "0161",
+        "0162",
+        "0163",
+        "0164"
+      ],
+      "pages": "110–116",
+      "page_first": "110",
+      "start_marker": "^CAP\\.\\s+XII\\.",
+      "stop_marker": "^CAP\\.\\s+XIII\\.",
+      "plates": [],
+      "figure_svg": "cusa_cosmic_relativity.svg",
+      "figure_caption": "Book II, Chapter 12 — Centerless Cosmic Relativity Frame: Observers on Terra (T), Sol (S), Luna (L), and Polus (P) Construct Symmetric Horizon Circles in a Universe Having Its Center Everywhere and Its Circumference Nowhere.",
+      "section_anchor_la": "di-bk2-ch12-la",
+      "anchors_en": [
+        "di_ii_cap_12",
+        "di_ii_cap_12-en"
+      ],
+      "anchors_la": [
+        "di_ii_cap_12-la"
+      ],
+      "anchors_summary": [
+        "di_ii_cap_12-summary"
+      ],
+      "anchors_notes": [
+        "di_ii_cap_12-notes"
+      ]
+    }
+  ]
+}

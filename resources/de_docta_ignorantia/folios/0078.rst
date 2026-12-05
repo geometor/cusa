@@ -1,0 +1,37 @@
+:folio: 0078
+:page: 30
+:book: I
+:section: liber_i/cap_14
+:title: CAP. XIV. Quomodo infinita linea sit triangulus.
+:language: la
+
+CAP. XIV. Quomodo infinita linea sit triangulus.
+------------------------------------------------
+
+Imaginativa, quae genus sensibilium non trascendit, non capit lineam
+posse triangulum esse, cum improportionabiliter ista in quantis
+differant. Erit tamen apud intellectum hoc facile. Nam iam constat non
+nisi unum possibile esse maximum et infinitum. Deinde constat quoniam
+omnia duo latera cuiuslibet trianguli simul iuncta tertio minora esse
+non possunt, trianguli cuius unum latus est infinitum, alia non esse
+minora. Et quia quaelibet pars infiniti est infinita, necessarium est
+omnis trianguli, cuius unum latus est infinitum, alia pariformiter esse
+infinita. Et quoniam plura esse infinita non possunt, transcendenter
+intelligis triangulum infinitum ex pluribus lineis componi non posse,
+licet sit maximus verissimus triangulus, incompositus et simplicissimus.
+Et quia verissimus triangulus est, qui sine tribus lineis esse nequit,
+erit necessarium ipsam unicam infinitam lineam esse tres et tres esse
+unam simplicissimam. Ita de angulis, quoniam non erit nisi angulus unus
+infinitus, et ille est tres anguli et tres anguli unus. Nec erit iste
+maximus triangulus ex lateribus et angulis compositus, sed unum et idem
+est linea infinita et angulus, ita quod et linea est angulus, quia
+triangulus linea.
+
+Adhuc poteris te iuvare ad huius intelligentiam per ascensionem a
+triangulo quanto ad non quantum. Nam omnem triangulum quantum habere
+tres angulos aequales duobus rectis manifestum est, et ita, quanto unus
+angulus est maior, tanto alii minores; et licet angulus unusquisque
+possit augeri usque ad duos rectos exclusive et non maxime secundum
+principium primum nostrum, admittamus tamen quod maxime augeatur usque
+ad duos rectos inclusive, triangulo permanente; tunc manifestum est
+triangulum unum angulum habere, qui

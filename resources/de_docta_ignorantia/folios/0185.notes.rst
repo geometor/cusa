@@ -1,0 +1,17 @@
+Folio 0185 Notes (p. 137)
+=========================
+
+- **Witness**: Nicholas of Cusa, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Laterza, 1913), McGill Klibansky copy (``ia:McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860``).
+- **Page / Layout**: Printed page ``137`` (top right); running header ``LIBER III`` (centered). Concludes *Liber III, Cap. V* cleanly at the bottom of the page.
+- **Print Condition**: Clean recto; initial ``u`` of ``un quod`` failed to print/dropped at the left margin of the second line of footnote ``b)`` (printed as ``n quod``).
+- **Editorial / Orthographic Notes**:
+  - Rotta 1913 misnumbered the inline footnote callouts as ``b)`` (on ``incomparabiles``, line 24) and ``c)`` (on ``omnia``, line 32), while labeling the corresponding apparatus notes ``a)`` and ``b)`` at the foot of the page. Mapped cleanly to ``[#f0185_1]_`` and ``[#f0185_2]_``.
+  - Rotta 1913 prints ``foecunditatis`` / ``foecunditate`` (lines 5, 9, 16, 20), ``lympiditatis`` (line 6), and ``quotidianis`` (line 24). Preserved diplomatically.
+  - Continues sentence from folio ``0184`` (``ad partum virginalem | sine virili semine...``).
+- **Klibansky Pencil Marginalia**:
+  - Even line numbers ``2`` through ``34`` in left margin.
+  - Strikes ``o`` in ``foecunditatis`` / ``foecunditate`` (lines 5, 9, 16, 20); writes ``ac`` over ``et`` (line 6); strikes ``communicavit`` and writes ``participavit`` in right margin (line 9); changes ``perientiis; hinc`` -> ``perientiis. Hinc`` (line 25); strikes ``fuerint`` (line 27); changes ``sapientes; praecisionem`` -> ``sapientes. Praecisionem`` and replaces ``vel`` before ``modi`` with ``aut`` + ``!`` in right margin (line 30); inserts caret after ``omnia`` with right-margin ``V quod`` (line 32).
+- **Rotta Apparatus / Footnotes**:
+  - ``a)`` (called as ``b)`` in text, line 24): ``A: incomparabiles; B, C: incomporabiles.``
+  - ``b)`` (called as ``c)`` in text, line 32): ``Dopo omnia A, B, C hanno [u]n quod che interrompe la frase già cominciata con l'ut, e che omettiamo.`` (printed ``n quod``).
+- **Diagrams**: None.
