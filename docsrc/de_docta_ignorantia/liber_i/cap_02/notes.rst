@@ -1,7 +1,8 @@
 :order: 30
 :layout: book
 :type: notes
-:title: Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum — Notes
+:title: Chapter II. Preliminary Elucidation of What Follows — Notes
+:breadcrumb_title: Chapter II
 :canonical_id: DI I.2
 :original_id: DI I.2
 :excerpt: Preliminary outline of the three books of De Docta Ignorantia: the Absolute Maximum (God), the Contracted Maximum (the universe), and the Maximum both absolute and contracted.
@@ -12,9 +13,9 @@
 
 .. _cap_02-notes:
 
-=====================================================================================================
-Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum — Critical Commentary & Notes
-=====================================================================================================
+===========================================================
+Chapter II. Preliminary Elucidation of What Follows — Notes
+===========================================================
 
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DI I.2 (1440)
 
@@ -27,34 +28,8 @@ I. Classical & Scholastic Reception (`DI I.2`)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter II. Preliminary Elucidation of What Follows** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913; Internet Archive `McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860>`__, Raymond Klibansky's annotated copy, McGill University Library, 244 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 10 10 18 22 40
-
-   * - Folio
-     - 1913 p.
-     - Internet Archive
-     - Diagrams
-     - GitHub Witness Assets
-   * - ``0053``
-     - 5
-     - `leaf n52 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n52/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0053.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0053.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0053.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0053.json>`__
-   * - ``0054``
-     - 6
-     - `leaf n53 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n53/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0054.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0054.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0054.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0054.json>`__
-   * - ``0055``
-     - 7
-     - `leaf n54 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n54/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0055.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0055.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0055.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0055.json>`__
+   **Archival Provenance:** Folios ``0053``–``0055`` (pp. 5–7) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/cusa/tree/main/resources/de_docta_ignorantia/folios>`_ · `Edit this unit <https://github.com/geometor/cusa/tree/main/docsrc/de_docta_ignorantia/liber_i/cap_02>`_.

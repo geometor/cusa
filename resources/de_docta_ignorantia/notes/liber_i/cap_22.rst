@@ -8,4 +8,4 @@ In `I.22`, Cusa applies his signature pair :term:`complicatio et explicatio <com
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **How Divine Providence Enfolds & Unites Contradictories** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter XXII. How God's Providence Unites Contradictories** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

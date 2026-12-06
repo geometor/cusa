@@ -1,7 +1,8 @@
 :order: 30
 :layout: book
 :type: section
-:title: Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum
+:title: Chapter II. Preliminary Elucidation of What Follows
+:breadcrumb_title: Chapter II
 :canonical_id: DI I.2
 :original_id: DI I.2
 :excerpt: Preliminary outline of the three books of De Docta Ignorantia: the Absolute Maximum (God), the Contracted Maximum (the universe), and the Maximum both absolute and contracted.
@@ -13,9 +14,9 @@
 .. _cap_02:
 .. _cap_02-en:
 
-=======================================================================
-Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum
-=======================================================================
+===================================================
+Chapter II. Preliminary Elucidation of What Follows
+===================================================
 
 .. rubric:: De Docta Ignorantia · Liber I, Capitulum II (1440)
 
@@ -28,8 +29,8 @@ Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum
 .. _di-bk1-ch2:
 .. _di-bk1-ch2-en:
 
-Book I, Chapter 2 — Preliminary Elucidation of What Follows
------------------------------------------------------------
+Book I, Chapter II — Preliminary Elucidation of What Follows
+------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 5–8 · Paris 1514 fol. 1v–2r · Rotta 1913 pp. 5–7*
 

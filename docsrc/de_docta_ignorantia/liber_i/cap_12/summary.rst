@@ -1,7 +1,8 @@
 :order: 70
 :layout: book
 :type: summary
-:title: The Three-Step Method of Mathematical Transsumption — Summary
+:title: Chapter XII. How Mathematical Signs Are to Be Used for Our Purpose — Summary
+:breadcrumb_title: Chapter XII
 :canonical_id: DI I.12
 :original_id: DI I.12
 :excerpt: Formulates Cusa's three-step method of mathematical transsumption: inspect finite figures, transfer their ratios to infinite figures, and ascend to the figure-free Simple Infinite.
@@ -12,14 +13,14 @@
 
 .. _cap_12-summary:
 
-=========================================================================
-The Three-Step Method of Mathematical Transsumption — Structural Synopsis
-=========================================================================
+============================================================================
+Chapter XII. How Mathematical Signs Are to Be Used for Our Purpose — Summary
+============================================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.12 (1440)
 
 .. picture:: /_static/figures/cusa_transsumptio_ascent.svg
-   :alt: The Three-Step Method of Mathematical Transsumption
+   :alt: Chapter XII. How Mathematical Signs Are to Be Used for Our Purpose
    :caption: Book I, Chapter 12 — Three-Tier Epistemological Ascent of Transsumptio: (I) Finite Figures in Ratio -> (II) Coincident Infinite Limit in Intellectus -> (III) Transsumption to the Figure-Free Simple Infinite.
 
 I. Argumentative Synopsis

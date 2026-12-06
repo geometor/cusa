@@ -1,7 +1,8 @@
 :order: 50
 :layout: book
 :type: la
-:title: The Absolute Maximum and the Coincidence of Maximum and Minimum — Latin (1440 / 1514–1913)
+:title: Caput IV. Maximum absolutum incompraehensibiliter intelligitur, cum quo minimum coincidit.
+:breadcrumb_title: Caput IV
 :canonical_id: DI I.4
 :original_id: DI I.4
 :excerpt: The Absolute Maximum is wholly in act as all that can be; transcending comparative 'more and less', it coincides identically with the Absolute Minimum beyond discursive reason.
@@ -13,7 +14,7 @@
 .. _cap_04-la:
 
 ==========================================================================================
-The Absolute Maximum and the Coincidence of Maximum and Minimum — Latin (1440 / 1514–1913)
+Caput IV. Maximum absolutum incompraehensibiliter intelligitur, cum quo minimum coincidit.
 ==========================================================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 8–10) · DI I.4 (1440)

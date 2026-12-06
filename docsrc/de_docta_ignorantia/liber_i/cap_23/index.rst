@@ -1,7 +1,8 @@
 :order: 180
 :layout: book
 :type: section
-:title: Transsumption of the Infinite Sphere to the Actual Existence of God
+:title: Chapter XXIII. Transference of the Infinite Sphere to the Actual Existence of God
+:breadcrumb_title: Chapter XXIII
 :canonical_id: DI I.23
 :original_id: DI I.23
 :excerpt: Transsumes the infinite sphere—where length, breadth, and depth concur in the center—into the actual existence of God as the supreme actuality and rest of all cosmic motions.
@@ -13,9 +14,9 @@
 .. _cap_23:
 .. _cap_23-en:
 
-===================================================================
-Transsumption of the Infinite Sphere to the Actual Existence of God
-===================================================================
+=================================================================================
+Chapter XXIII. Transference of the Infinite Sphere to the Actual Existence of God
+=================================================================================
 
 .. rubric:: De Docta Ignorantia · Liber I, Capitulum XXIII (1440)
 
@@ -26,14 +27,14 @@ Transsumption of the Infinite Sphere to the Actual Existence of God
    In the infinite sphere length, breadth, and depth concur in the center; for the center is the sphere itself, and the actuality of that sphere is the rest of all motions. — **De Docta Ignorantia I.23 §1**
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: Transsumption of the Infinite Sphere to the Actual Existence of God
+   :alt: Chapter XXIII. Transference of the Infinite Sphere to the Actual Existence of God
    :caption: Book I, Chapter 23 — Semicircle BD Unfolding into the Infinite Sphere, Where Length, Breadth, and Depth Concur Identically in the Center.
 
 .. _di-bk1-ch23:
 .. _di-bk1-ch23-en:
 
-Book I, Chapter 23 — Transsumption of the Infinite Sphere to the Actual Existence of God
-----------------------------------------------------------------------------------------
+Book I, Chapter XXIII — Transference of the Infinite Sphere to the Actual Existence of God
+------------------------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 70–73 · Paris 1514 fol. 9v–10r · Rotta 1913 pp. 52–54*
 

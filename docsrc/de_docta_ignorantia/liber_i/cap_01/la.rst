@@ -1,7 +1,8 @@
 :order: 20
 :layout: book
 :type: la
-:title: How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance — Latin (1440 / 1514–1913)
+:title: Caput I. Quomodo scire est ignorare.
+:breadcrumb_title: Caput I
 :canonical_id: DI I.1
 :original_id: DI I.1
 :excerpt: Every rational inquiry proceeds by comparative proportion from known to unknown; because the infinite escapes all proportion, Socratic learned ignorance is the highest wisdom.
@@ -12,9 +13,9 @@
 
 .. _cap_01-la:
 
-==================================================================================================
-How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance — Latin (1440 / 1514–1913)
-==================================================================================================
+====================================
+Caput I. Quomodo scire est ignorare.
+====================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 2–4) · DI I.1 (1440)
 

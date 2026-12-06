@@ -13,4 +13,4 @@ I. Why the Maximum Is Triune and Not Quaternary (`DI I.20`)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Why a Quaternity or More Is Impossible: Minimal Polygon Theorem** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter XX. Further Concerning the Trinity, and That Neither a Quaternity Nor More Is Possible in Divine Matters** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

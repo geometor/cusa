@@ -1,6 +1,7 @@
 :order: 240
 :layout: book
-:title: De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision
+:title: On Mathematical Perfection (1458)
+:breadcrumb_title: On Mathematical Perfection
 :canonical_id: DMP (1458)
 :original_id: DMP (1458)
 :excerpt: Grounds fifth-order arc rectification in the intellectual vision where minimal chord and minimal arc coincide as the sagitta vanishes.
@@ -10,11 +11,11 @@
 .. _perfectio_1458:
 .. _perfectio_1458-en:
 
-======================================================================
-De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision
-======================================================================
+=================================
+On Mathematical Perfection (1458)
+=================================
 
-.. rubric:: To Cardinal Antonio Cerdà: Intellectual Vision of the Vanishing Sagitta and the Cusa–Snellius Law (1458)
+.. rubric:: De Mathematica Perfectione · To Cardinal Antonio Cerdà (1458)
 
 .. epigraph::
 
@@ -23,14 +24,14 @@ De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision
    Intellectual vision rises above all discursive reason to where the minimal chord coincides with the minimal arc. — **De Mathematica Perfectione §2**
 
 .. picture:: /_static/figures/cusa_circle_line_pencil.svg
-   :alt: De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision
+   :alt: On Mathematical Perfection (1458)
    :caption: De Mathematica Perfectione (1458) — In Right Triangle abc, as Sagitta Vanishes, Arc Approximates 3*R*sin(theta) / (2*R + R*cos(theta)).
 
 .. _scripta-math-perf-1458:
 .. _scripta-math-perf-1458-en:
 
-De Mathematica Perfectione (1458, Ded. & §§1–7) — To Cardinal Antonio Cerdà: Intellectual Vision of Vanishing Sagitta and the 3 : (2 + cos θ) Law
--------------------------------------------------------------------------------------------------------------------------------------------------
+On Mathematical Perfection (1458, Ded. & §§1–7) — To Cardinal Antonio Cerdà
+---------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h XX, Opuscula Mathematica · Paris 1514 vol. II · Basel 1565 pp. 1110–1114*
 

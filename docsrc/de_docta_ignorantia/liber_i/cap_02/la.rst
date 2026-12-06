@@ -1,7 +1,8 @@
 :order: 30
 :layout: book
 :type: la
-:title: Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum — Latin (1440 / 1514–1913)
+:title: Caput II. Elucidatio praeambularis subsequentium.
+:breadcrumb_title: Caput II
 :canonical_id: DI I.2
 :original_id: DI I.2
 :excerpt: Preliminary outline of the three books of De Docta Ignorantia: the Absolute Maximum (God), the Contracted Maximum (the universe), and the Maximum both absolute and contracted.
@@ -12,9 +13,9 @@
 
 .. _cap_02-la:
 
-==================================================================================================
-Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum — Latin (1440 / 1514–1913)
-==================================================================================================
+=================================================
+Caput II. Elucidatio praeambularis subsequentium.
+=================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 5–7) · DI I.2 (1440)
 

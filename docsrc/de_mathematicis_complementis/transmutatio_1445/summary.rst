@@ -1,7 +1,8 @@
 :order: 220
 :layout: book
 :type: summary
-:title: De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius — Summary
+:title: On Geometric Transmutations (1445) — Summary
+:breadcrumb_title: On Geometric Transmutations
 :canonical_id: DGT (1445)
 :original_id: DGT (1445)
 :excerpt: Cusa's 1445 treatise to Toscanelli on isoperimetric extrema and the 5:4 sesquiquartal compass-and-straightedge rectification of the inscribed equilateral triangle.
@@ -10,14 +11,14 @@
 
 .. _transmutatio_1445-summary:
 
-===========================================================================================================
-De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius — Structural Synopsis
-===========================================================================================================
+============================================
+On Geometric Transmutations (1445) — Summary
+============================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DGT (1445)
 
 .. picture:: /_static/figures/cusa_transmutatio_1445.svg
-   :alt: De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius
+   :alt: On Geometric Transmutations (1445)
    :caption: De Geometricis Transmutationibus (1445, §§9–11) — Equilateral Triangle B–C–D Inscribed in Unit Circle A with Quarter-Point E: Ray AE Extended in 5:4 Sesquiquartal Ratio to H Yields AH = 5*sqrt(7)/16.
 
 I. Argumentative Synopsis

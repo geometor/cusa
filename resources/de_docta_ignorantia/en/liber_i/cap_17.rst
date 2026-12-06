@@ -9,8 +9,8 @@
 .. _di-bk1-ch17:
 .. _di-bk1-ch17-en:
 
-Book I, Chapter 17 — Profoundest Doctrines Drawn from the Same Principle
-------------------------------------------------------------------------
+Book I, Chapter XVII — Very Profound Doctrines from the Same
+------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 47–51 · Paris 1514 fol. 6v–7r · Rotta 1913 pp. 36–39*
 

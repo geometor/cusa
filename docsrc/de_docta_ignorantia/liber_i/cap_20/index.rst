@@ -1,7 +1,8 @@
 :order: 150
 :layout: book
 :type: section
-:title: Why a Quaternity or More Is Impossible: Minimal Polygon Theorem
+:title: Chapter XX. Further Concerning the Trinity, and That Neither a Quaternity Nor More Is Possible in Divine Matters
+:breadcrumb_title: Chapter XX
 :canonical_id: DI I.20
 :original_id: DI I.20
 :excerpt: Proves from the geometric minimality of the triangle—since every quadrangle decomposes into triangles—that a quaternity or higher plurality is impossible in the maximal simplicity.
@@ -13,9 +14,9 @@
 .. _cap_20:
 .. _cap_20-en:
 
-===============================================================
-Why a Quaternity or More Is Impossible: Minimal Polygon Theorem
-===============================================================
+================================================================================================================
+Chapter XX. Further Concerning the Trinity, and That Neither a Quaternity Nor More Is Possible in Divine Matters
+================================================================================================================
 
 .. rubric:: De Docta Ignorantia · Liber I, Capitulum XX (1440)
 
@@ -28,8 +29,8 @@ Why a Quaternity or More Is Impossible: Minimal Polygon Theorem
 .. _di-bk1-ch20:
 .. _di-bk1-ch20-en:
 
-Book I, Chapter 20 — Further on the Trinity, and Why a Quaternity or More Is Impossible in Divine Reality
----------------------------------------------------------------------------------------------------------
+Book I, Chapter XX — Further Concerning the Trinity, and That Neither a Quaternity Nor More Is Possible in Divine Matters
+-------------------------------------------------------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 59–62 · Paris 1514 fol. 8r–8v · Rotta 1913 pp. 45–47*
 

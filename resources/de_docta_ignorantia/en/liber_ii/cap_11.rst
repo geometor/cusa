@@ -7,13 +7,13 @@
    Among physical things no exact equidistance to diverse points is ever found, and therefore neither the earth nor any sphere can be the fixed center of the world. — **De Docta Ignorantia II.11 §2**
 
 .. picture:: /_static/figures/cusa_cosmic_relativity.svg
-   :alt: Corollaries Concerning Motion: Impossibility of Fixed Center or Poles
+   :alt: Chapter XI. Corollaries Concerning Motion
    :caption: Book II, Chapter 11 — Centerless Cosmic Relativity Frame: No Physical Body Attains Exact Equidistance or an Immobile Center.
 
 .. _di-bk2-ch11:
 .. _di-bk2-ch11-en:
 
-Book II, Chapter 11 — Corollaries Concerning Motion
+Book II, Chapter XI — Corollaries Concerning Motion
 ---------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 156–161 · Paris 1514 fol. 18v–19r · Rotta 1913 pp. 105–109*

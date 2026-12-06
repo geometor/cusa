@@ -502,10 +502,8 @@ UNIT_4_SECTIONS: tuple[BilingualSectionData, ...] = (
     BilingualSectionData(
         section_id="di-bk1-ch19",
         folio_prefix="DI I.19",
-        heading_en=(
-            "Book I, Chapter 19 — Transsumption of the Infinite Triangle to the Maximal Trinity"
-        ),
-        heading_la="Liber I, Capitulum XIX — Transumptio trianguli infiniti ad trinitatem maximam",
+        heading_en="Book I, Chapter XIX — Transference of the Triangle to the Maximum Trinity",
+        heading_la="Caput XIX. Transumptio trianguli ad trinitatem maximam.",
         witness_note="h I, nn. 55–58 · Paris 1514 fol. 7v–8r · Rotta 1913 pp. 40–42",
         figure_svg=None,
         figure_caption=None,

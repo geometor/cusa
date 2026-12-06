@@ -1,4 +1,4 @@
-### Aurea Propositio in Mathematicis (Romae, VIII. Augusti 1459, §§1–7 — Textus Integer)
+### Aurea Propositio in Mathematicis (Romae, VIII. Augusti 1459, §§1–7)
 # Witness: h XX, Opuscula Mathematica · Basel 1565 pp. 1145–1146
 
 [APM §1a] Sive tres lineae a centro egressae angulos aequales semirectos aut minores constituentes per arcum seu chordam terminentur, eandem ad terminantem tenent habitudinem.

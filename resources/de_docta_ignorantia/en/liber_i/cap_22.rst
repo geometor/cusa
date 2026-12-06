@@ -9,8 +9,8 @@
 .. _di-bk1-ch22:
 .. _di-bk1-ch22-en:
 
-Book I, Chapter 22 — How the Providence of God Unites Contradictories
----------------------------------------------------------------------
+Book I, Chapter XXII — How God's Providence Unites Contradictories
+------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 67–69 · Paris 1514 fol. 9r–9v · Rotta 1913 pp. 50–52*
 

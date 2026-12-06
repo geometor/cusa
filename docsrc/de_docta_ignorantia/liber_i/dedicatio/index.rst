@@ -1,7 +1,8 @@
 :order: 10
 :layout: book
 :type: section
-:title: Dedicatory Prologue to Cardinal Julian Cesarini
+:title: Dedicatory Prologue to Cardinal Julian
+:breadcrumb_title: Prologue
 :canonical_id: DI Ded.
 :original_id: DI Ded.
 :excerpt: Nicholas of Cusa's 1440 dedicatory prologue to Cardinal Julian Cesarini grounding philosophical wonder and the quest for truth in learned ignorance.
@@ -17,9 +18,9 @@
 .. _unit-1-maximum-ignorantia:
 .. _unit-1-maximum-ignorantia-en:
 
-===============================================
-Dedicatory Prologue to Cardinal Julian Cesarini
-===============================================
+======================================
+Dedicatory Prologue to Cardinal Julian
+======================================
 
 .. rubric:: De Docta Ignorantia · Dedicatio ad Dominum Iulianum Cardinalem (1440)
 
@@ -32,8 +33,8 @@ Dedicatory Prologue to Cardinal Julian Cesarini
 .. _di-dedicatio:
 .. _di-dedicatio-en:
 
-Dedicatory Prologue to Cardinal Julian Cesarini
------------------------------------------------
+Dedicatory Prologue to Cardinal Julian
+--------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, n. 1 · Paris 1514 fol. 1r · Rotta 1913 p. 1*
 

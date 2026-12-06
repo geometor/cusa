@@ -1,7 +1,8 @@
 :order: 250
 :layout: book
 :type: notes
-:title: Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition — Notes
+:title: The Golden Proposition in Mathematics (1459) — Notes
+:breadcrumb_title: The Golden Proposition
 :canonical_id: APM (1459)
 :original_id: APM (1459)
 :excerpt: Cusa's crowning 1459 Rome theorem equating endpoint ascent and midpoint descent across three rays, yielding the fifth-order Cusa–Snellius–Huygens rectification law.
@@ -10,14 +11,14 @@
 
 .. _aurea_propositio_1459-notes:
 
-====================================================================================================================
-Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition — Critical Commentary & Notes
-====================================================================================================================
+====================================================
+The Golden Proposition in Mathematics (1459) — Notes
+====================================================
 
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · APM (1459)
 
 .. picture:: /_static/figures/cusa_aurea_propositio_1459.svg
-   :alt: Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition
+   :alt: The Golden Proposition in Mathematics (1459)
    :caption: Aurea Propositio in Mathematicis (August 8, 1459) — Exact Q(sqrt(3)) Sector (theta = pi/6): Balanced Rectifying Segment I–K–L with :math:`|AI| + |AK| + |AL| = 3R` and Fifth-Order Maclaurin Residual theta^5/180.
 
 I. Exact Algebraic Audit of Aurea Propositio in Mathematicis (1459)
@@ -59,4 +60,4 @@ and :math:`\sin\theta` cancel through third order in the `[1/1]` Padé-type rati
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **The Golden Proposition in Mathematics (1459)** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

@@ -9,4 +9,4 @@ I. Classical & Scholastic Reception (`DI I.1`)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter I. How Knowing Is Not-Knowing** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

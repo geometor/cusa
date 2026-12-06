@@ -238,6 +238,7 @@ def _render_unit_en_rst(unit: CodexUnitSpec, order_num: int) -> str:
         f":order: {order_num}",
         ":layout: book",
         f":title: {unit.title}",
+        *([f":breadcrumb_title: {unit.breadcrumb_title}"] if unit.breadcrumb_title else []),
         f":canonical_id: {unit.canonical_id}",
         f":original_id: {unit.canonical_id}",
         *([f":excerpt: {unit.excerpt}"] if unit.excerpt else []),
@@ -306,12 +307,23 @@ def _render_unit_en_rst(unit: CodexUnitSpec, order_num: int) -> str:
 
 def _render_unit_la_rst(unit: CodexUnitSpec, order_num: int) -> str:
     """Render ``la.rst`` (Latin track)."""
-    heading_main = f"{unit.title} — Latin (1440 / 1514–1913)"
+    heading_main = unit.title_la or unit.unit_number
+    if unit.book_slug == "de_mathematicis_complementis":
+        rubric_la = (
+            f"Textus Latinus Collatis Editionibus Parisiensi (1514), Basileensi (1565) "
+            f"et Heidelbergae (h XX) · {unit.locus_summary}"
+        )
+    else:
+        rubric_la = (
+            f"Textus Latinus Collatis Editionibus Parisiensi (1514), Basileensi (1565) "
+            f"et Rottae (1913) · {unit.locus_summary}"
+        )
     lines = [
         f":order: {order_num}",
         ":layout: book",
         ":type: la",
         f":title: {heading_main}",
+        *([f":breadcrumb_title: {unit.breadcrumb_title_la}"] if unit.breadcrumb_title_la else []),
         f":canonical_id: {unit.canonical_id}",
         f":original_id: {unit.canonical_id}",
         *([f":excerpt: {unit.excerpt}"] if unit.excerpt else []),
@@ -331,15 +343,12 @@ def _render_unit_la_rst(unit: CodexUnitSpec, order_num: int) -> str:
             heading_main,
             "=" * len(heading_main),
             "",
-            (
-                f".. rubric:: Textus Latinus Collatis Editionibus Parisiensi (1514), "
-                f"Basileensi (1565) et Rottae (1913) · {unit.locus_summary}"
-            ),
+            f".. rubric:: {rubric_la}",
             "",
         ]
     )
     if unit.figure_svg and unit.figure_caption:
-        lines.extend(_picture_block(unit.figure_svg, unit.title, unit.figure_caption))
+        lines.extend(_picture_block(unit.figure_svg, heading_main, unit.figure_caption))
 
     for sec in unit.sections:
         lines.extend(
@@ -374,12 +383,13 @@ def _render_unit_la_rst(unit: CodexUnitSpec, order_num: int) -> str:
 
 def _render_unit_summary_rst(unit: CodexUnitSpec, order_num: int) -> str:
     """Render ``summary.rst`` (Summary track)."""
-    heading_main = f"{unit.title} — Structural Synopsis"
+    heading_main = f"{unit.title} — Summary"
     lines = [
         f":order: {order_num}",
         ":layout: book",
         ":type: summary",
-        f":title: {unit.title} — Summary",
+        f":title: {heading_main}",
+        *([f":breadcrumb_title: {unit.breadcrumb_title}"] if unit.breadcrumb_title else []),
         f":canonical_id: {unit.canonical_id}",
         f":original_id: {unit.canonical_id}",
         *([f":excerpt: {unit.excerpt}"] if unit.excerpt else []),
@@ -411,12 +421,13 @@ def _render_unit_summary_rst(unit: CodexUnitSpec, order_num: int) -> str:
 
 def _render_unit_notes_rst(unit: CodexUnitSpec, order_num: int) -> str:
     """Render ``notes.rst`` (Notes track)."""
-    heading_main = f"{unit.title} — Critical Commentary & Notes"
+    heading_main = f"{unit.title} — Notes"
     lines = [
         f":order: {order_num}",
         ":layout: book",
         ":type: notes",
-        f":title: {unit.title} — Notes",
+        f":title: {heading_main}",
+        *([f":breadcrumb_title: {unit.breadcrumb_title}"] if unit.breadcrumb_title else []),
         f":canonical_id: {unit.canonical_id}",
         f":original_id: {unit.canonical_id}",
         *([f":excerpt: {unit.excerpt}"] if unit.excerpt else []),
@@ -530,12 +541,13 @@ def render_de_docta_ignorantia_index_rst() -> str:
 
 def render_liber_i_index_rst() -> str:
     """Render ``docsrc/de_docta_ignorantia/liber_i/index.rst``."""
-    h1 = "Liber I — De Maximo Absoluto"
+    h1 = "Book I: On the Absolute Maximum"
     lines = [
         ":order: 1",
         ":layout: book",
         ":type: part",
         f":title: {h1}",
+        ":breadcrumb_title: Book I",
         ":canonical_id: DI Liber I",
         f":book_title: {h1}",
         ":book_subtitle: The Absolute Maximum & Geometric Transsumption (1440)",
@@ -566,7 +578,7 @@ def render_liber_i_index_rst() -> str:
             "Cusa demonstrates how geometric symbols serve as an incorruptible ladder to intellectual vision."
         ),
         "",
-        "Capitula of Book I",
+        "Chapters of Book I",
         "------------------",
         "",
         ".. collection::",
@@ -588,12 +600,13 @@ def render_liber_i_index_rst() -> str:
 
 def render_liber_ii_index_rst() -> str:
     """Render ``docsrc/de_docta_ignorantia/liber_ii/index.rst``."""
-    h1 = "Liber II — De Universo et Cosmologia"
+    h1 = "Book II: On the Universe"
     lines = [
         ":order: 2",
         ":layout: book",
         ":type: part",
         f":title: {h1}",
+        ":breadcrumb_title: Book II",
         ":canonical_id: DI Liber II",
         f":book_title: {h1}",
         ":book_subtitle: Centerless Cosmology & the Fabric of the World (1440)",
@@ -613,8 +626,8 @@ def render_liber_ii_index_rst() -> str:
         "",
         "   | **Nicholas of Cusa** (*Nicolaus Cusanus*, 1401–1464)",
         "   |",
-        "   | *Liber Secundus: De Universo et Cosmologia*",
-        "   | Kinematic Relativity & Astrophysical Homogeneity",
+        "   | *Liber Secundus: De Universo*",
+        "   | Centerless Cosmology & Kinematic Relativity",
         "",
         (
             "Book II develops the cosmology of the contracted universe. Because exact physical "
@@ -623,7 +636,7 @@ def render_liber_ii_index_rst() -> str:
             "everywhere and its circumference nowhere (*quasi habens undique centrum et nullibi circumferentiam*)."
         ),
         "",
-        "Capitula of Book II",
+        "Chapters of Book II",
         "-------------------",
         "",
         ".. collection::",
@@ -702,7 +715,7 @@ def render_de_mathematicis_complementis_index_rst() -> str:
 
 def render_de_mathematicis_complementis_summary_rst() -> str:
     """Render ``docsrc/de_mathematicis_complementis/summary.rst``."""
-    h1 = "De Mathematicis Complementis (1445–1459) — Synopsis"
+    h1 = "De Mathematicis Complementis — Summary"
     lines = [
         ":layout: book",
         ":type: summary",
@@ -732,24 +745,28 @@ def render_de_mathematicis_complementis_summary_rst() -> str:
         ),
         "",
         (
-            "1. **:doc:`De Geometricis Transmutationibus (1445) </de_mathematicis_complementis/transmutatio_1445/index>`**: "
+            "1. **:doc:`On Geometric Transmutations (1445) </de_mathematicis_complementis/transmutatio_1445/index>`** "
+            "(*De Geometricis Transmutationibus*): "
             "Applies :term:`isoperimetric <isoperimetra>` extrema and the :term:`sesquiquarta <proportio-sesquiquarta>` "
             "(5:4) radial extension to construct a circle nearly equal in perimeter to an inscribed equilateral triangle "
             "(:math:`\\pi_{\\text{Cusa},1445} = \\frac{24\\sqrt{21}}{35}`)."
         ),
         (
-            "2. **:doc:`De Mathematicis Complementis (1453) </de_mathematicis_complementis/complementa_1453/index>`**: "
+            "2. **:doc:`On Mathematical Complements (1453) </de_mathematicis_complementis/complementa_1453/index>`** "
+            "(*De Mathematicis Complementis*): "
             "Dedicated to :person:`Pope Nicholas V <nicholas-v>` upon receiving Latin :person:`Archimedes <archimedes>`, "
             "introduces the :term:`first and second lines <prima-et-secunda-linea>` (inradius and circumradius) of regular "
             "polygons and critiques the kinematic postulate of Archimedes' spiral."
         ),
         (
-            "3. **:doc:`De Mathematica Perfectione (1458) </de_mathematicis_complementis/perfectio_1458/index>`**: "
+            "3. **:doc:`On Mathematical Perfection (1458) </de_mathematicis_complementis/perfectio_1458/index>`** "
+            "(*De Mathematica Perfectione*): "
             "Invokes :term:`intellectual vision <ratio-et-intellectus>` at the vanishing :term:`sagitta <sagitta>` "
             "to relate chord and arc by the harmonic ratio :math:`3\\sin\\theta / (2 + \\cos\\theta)`."
         ),
         (
-            "4. **:doc:`Aurea Propositio in Mathematicis (1459) </de_mathematicis_complementis/aurea_propositio_1459/index>`**: "
+            "4. **:doc:`The Golden Proposition in Mathematics (1459) </de_mathematicis_complementis/aurea_propositio_1459/index>`** "
+            "(*Aurea Propositio in Mathematicis*): "
             "Completes the three-ray radial invariance proof later rediscovered by :person:`Snellius and Huygens <snellius>`, "
             "achieving fifth-order accuracy with residual :math:`\\theta^5 / 180`."
         ),

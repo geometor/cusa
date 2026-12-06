@@ -1,7 +1,8 @@
 :order: 150
 :layout: book
 :type: la
-:title: Why a Quaternity or More Is Impossible: Minimal Polygon Theorem — Latin (1440 / 1514–1913)
+:title: Caput XX. Adhuc circa trinitatem, et quod non sit possibilis quaternitas et ultra in divinis.
+:breadcrumb_title: Caput XX
 :canonical_id: DI I.20
 :original_id: DI I.20
 :excerpt: Proves from the geometric minimality of the triangle—since every quadrangle decomposes into triangles—that a quaternity or higher plurality is impossible in the maximal simplicity.
@@ -12,9 +13,9 @@
 
 .. _cap_20-la:
 
-==========================================================================================
-Why a Quaternity or More Is Impossible: Minimal Polygon Theorem — Latin (1440 / 1514–1913)
-==========================================================================================
+=============================================================================================
+Caput XX. Adhuc circa trinitatem, et quod non sit possibilis quaternitas et ultra in divinis.
+=============================================================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 45–47) · DI I.20 (1440)
 

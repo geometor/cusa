@@ -1,4 +1,4 @@
-### Liber I, Capitulum XV — Quod ille triangulus sit circulus et sphaera
+### Caput XV. Quod ille triangulus sit circulus.
 # Witness: h I, nn. 40–41 · Paris 1514 fol. 6r · Rotta 1913 pp. 31–32
 
 [DI I.15 §1] Deinde clarius videbitur triangulum esse circulum. Nam sit triangulus abc causatus per positionem, per circumductionem lineae ab, quousque b venit in c, a fixo remanente: Non habet dubium, quando linea ab esset infinita et penitus circumduceretur b, quousque rediret ad initium, circulum maximum causari, cuius bc est portio. Et quia est portio arcus infiniti, tunc est linea recta bc. Et quoniam omnis pars infiniti est infinita, igitur bc non est minor integro arcu circumferentiae infinitae. Erit igitur bc non tantum portio, sed completissima circumferentia. Quare necessarium est triangulum abc esse circulum maximum.

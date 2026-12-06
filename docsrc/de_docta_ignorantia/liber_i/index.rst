@@ -1,7 +1,8 @@
 :layout: book
 :type: part
 :order: 1
-:title: Liber I — De Maximo Absoluto
+:breadcrumb_title: Book I
+:title: Book I: On the Absolute Maximum
 :book_subtitle: The Absolute Maximum & Geometric Transsumption (1440)
 :author: Nicholas of Cusa
 :year: 1440
@@ -11,8 +12,8 @@
 
 .. _de-docta-ignorantia-liber-i:
 
-Liber I — De Maximo Absoluto
-============================
+Book I: On the Absolute Maximum
+===============================
 
 .. rubric:: *De Docta Ignorantia · Liber Primus* — Nicholas of Cusa (1440)
 
@@ -26,7 +27,7 @@ Liber I — De Maximo Absoluto
 
 Book I investigates the Absolute Maximum—that than which nothing can be greater—which transcends all comparative proportion and in which the superlative Minimum coincides. Through the mathematical transsumption of the straight line, triangle, circle, and sphere, Cusa demonstrates how geometric symbols serve as an incorruptible ladder to intellectual vision.
 
-Capitula of Book I
+Chapters of Book I
 ------------------
 
 .. collection::

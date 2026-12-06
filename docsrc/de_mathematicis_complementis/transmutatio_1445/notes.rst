@@ -1,7 +1,8 @@
 :order: 220
 :layout: book
 :type: notes
-:title: De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius — Notes
+:title: On Geometric Transmutations (1445) — Notes
+:breadcrumb_title: On Geometric Transmutations
 :canonical_id: DGT (1445)
 :original_id: DGT (1445)
 :excerpt: Cusa's 1445 treatise to Toscanelli on isoperimetric extrema and the 5:4 sesquiquartal compass-and-straightedge rectification of the inscribed equilateral triangle.
@@ -10,14 +11,14 @@
 
 .. _transmutatio_1445-notes:
 
-===================================================================================================================
-De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius — Critical Commentary & Notes
-===================================================================================================================
+==========================================
+On Geometric Transmutations (1445) — Notes
+==========================================
 
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DGT (1445)
 
 .. picture:: /_static/figures/cusa_transmutatio_1445.svg
-   :alt: De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius
+   :alt: On Geometric Transmutations (1445)
    :caption: De Geometricis Transmutationibus (1445, §§9–11) — Equilateral Triangle B–C–D Inscribed in Unit Circle A with Quarter-Point E: Ray AE Extended in 5:4 Sesquiquartal Ratio to H Yields AH = 5*sqrt(7)/16.
 
 I. Exact Algebraic Audit of De Geometricis Transmutationibus (1445)
@@ -51,4 +52,4 @@ that :math:`\frac{24\sqrt{21}}{35} > \pi`; :cite:`regiomontanus:quadratura:1533`
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **On Geometric Transmutations (1445)** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

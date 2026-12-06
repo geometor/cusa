@@ -1,7 +1,8 @@
 :order: 20
 :layout: book
 :type: summary
-:title: How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance — Summary
+:title: Chapter I. How Knowing Is Not-Knowing — Summary
+:breadcrumb_title: Chapter I
 :canonical_id: DI I.1
 :original_id: DI I.1
 :excerpt: Every rational inquiry proceeds by comparative proportion from known to unknown; because the infinite escapes all proportion, Socratic learned ignorance is the highest wisdom.
@@ -12,9 +13,9 @@
 
 .. _cap_01-summary:
 
-=============================================================================================
-How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance — Structural Synopsis
-=============================================================================================
+===============================================
+Chapter I. How Knowing Is Not-Knowing — Summary
+===============================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.1 (1440)
 

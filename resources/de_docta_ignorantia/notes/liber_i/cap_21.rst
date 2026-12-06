@@ -1,7 +1,7 @@
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DI I.21 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: The Infinite Circle Where Center, Diameter & Circumference Coincide
+   :alt: Chapter XXI. Transference of the Infinite Circle to Unity
    :caption: Book I, Chapter 21 — Infinite Circle Whose Center, Diameter, and Circumference Coincide in Circular Theology.
 
 I. Center, Diameter & Circumference in the Infinite Circle (`DI I.21`)
@@ -12,4 +12,4 @@ In `DI I.21 §§3–4`, Cusa demonstrates that in the infinite circle the distin
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **The Infinite Circle Where Center, Diameter & Circumference Coincide** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter XXI. Transference of the Infinite Circle to Unity** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

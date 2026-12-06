@@ -12,7 +12,6 @@ from PIL import Image
 from geometor.cusa.assemble import (
     EDITION_SLUG,
     IA_BASE_URL,
-    PROVENANCE_HEADING,
     assemble_all,
     assemble_edition,
     audit_de_docta_ignorantia_structure,
@@ -126,6 +125,8 @@ def test_compile_unit_la_rst_depagination_footnotes_and_plates() -> None:
 
         assert ".. folio::" not in rst
         assert ".. py_file::" not in rst
+        assert "— Latin (1440 / 1514–1913)" not in rst
+        assert f":title: {unit['title_la']}" in rst
         assert f":folios: {', '.join(unit['folios'])}" in rst
 
         refs = set(re.findall(r"\[#([A-Za-z0-9_]+)\]_", rst))
@@ -171,14 +172,16 @@ def test_assemble_check_mode_zero_diffs_and_footer_only_folios() -> None:
             f"Unexpected inline .. folio:: directive in {rst_file}"
         )
 
-    # Verify Archival Folio Provenance tables and dark-mode plate inversion parity
+    # Verify compact provenance colophons and dark-mode plate inversion parity
     smap = json.loads((ED_DIR / "structure_map.json").read_text(encoding="utf-8"))
     for unit in smap["units"]:
         notes_txt = (DOC_DDI / unit["path"] / "notes.rst").read_text(encoding="utf-8")
-        assert PROVENANCE_HEADING in notes_txt
-        assert IA_BASE_URL in notes_txt
-        for fid in unit["folios"]:
-            assert f"``{fid}``" in notes_txt
+        assert ".. container:: provenance-colophon" in notes_txt
+        assert "**Archival Provenance:**" in notes_txt
+        assert "resources/de_docta_ignorantia/folios" in notes_txt
+        assert ".. list-table::" not in notes_txt
+        assert f"``{unit['folios'][0]}``" in notes_txt
+        assert f"``{unit['folios'][-1]}``" in notes_txt
 
     for upath, plate_names in EXPECTED_PLATES_BY_UNIT.items():
         for pname in plate_names:

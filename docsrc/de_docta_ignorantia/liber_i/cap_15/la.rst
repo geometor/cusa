@@ -1,7 +1,8 @@
 :order: 100
 :layout: book
 :type: la
-:title: That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding — Latin (1440 / 1514–1913)
+:title: Caput XV. Quod ille triangulus sit circulus.
+:breadcrumb_title: Caput XV
 :canonical_id: DI I.15
 :original_id: DI I.15
 :excerpt: Sweeps an infinite radius to prove that the infinite triangle's arc-chord is simultaneously the complete circumference of the maximal circle and, by revolution, the infinite sphere.
@@ -12,14 +13,14 @@
 
 .. _cap_15-la:
 
-=======================================================================================================
-That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding — Latin (1440 / 1514–1913)
-=======================================================================================================
+============================================
+Caput XV. Quod ille triangulus sit circulus.
+============================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 31–32) · DI I.15 (1440)
 
 .. picture:: /_static/figures/cusa_mobius_inversion.svg
-   :alt: That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding
+   :alt: Caput XV. Quod ille triangulus sit circulus.
    :caption: Book I, Chapter 15 — Conformal Circle Inversion of Tangent Pencil C_R in Unit Circle at Pole S = (0, -1): Rational Image Circles Converge to Limit Circle Center (0, -1/2), Radius 1/2.
 
 .. _di-bk1-ch15-la:

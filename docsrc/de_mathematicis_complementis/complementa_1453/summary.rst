@@ -1,7 +1,8 @@
 :order: 230
 :layout: book
 :type: summary
-:title: De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral — Summary
+:title: On Mathematical Complements (1453) — Summary
+:breadcrumb_title: On Mathematical Complements
 :canonical_id: DMC (1453)
 :original_id: DMC (1453)
 :excerpt: Dedicated to Pope Nicholas V after receiving Cremonensis's Latin Archimedes: critiques the spiral postulate and develops the convergence of inradius and circumradius.
@@ -10,14 +11,14 @@
 
 .. _complementa_1453-summary:
 
-===================================================================================================
-De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral — Structural Synopsis
-===================================================================================================
+============================================
+On Mathematical Complements (1453) — Summary
+============================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DMC (1453)
 
 .. picture:: /_static/figures/cusa_polygon_exhaustion.svg
-   :alt: De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral
+   :alt: On Mathematical Complements (1453)
    :caption: De Mathematicis Complementis (1453, §§3–10) — The First Line (Inradius) and Second Line (Circumradius) of Inscribed and Circumscribed Regular Polygons Converging to the Circular Arc.
 
 I. Argumentative Synopsis

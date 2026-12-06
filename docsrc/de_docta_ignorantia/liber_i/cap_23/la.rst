@@ -1,7 +1,8 @@
 :order: 180
 :layout: book
 :type: la
-:title: Transsumption of the Infinite Sphere to the Actual Existence of God — Latin (1440 / 1514–1913)
+:title: Caput XXIII. Transumptio sphaerae infinitae ad actualem existentiam Dei.
+:breadcrumb_title: Caput XXIII
 :canonical_id: DI I.23
 :original_id: DI I.23
 :excerpt: Transsumes the infinite sphere—where length, breadth, and depth concur in the center—into the actual existence of God as the supreme actuality and rest of all cosmic motions.
@@ -12,14 +13,14 @@
 
 .. _cap_23-la:
 
-==============================================================================================
-Transsumption of the Infinite Sphere to the Actual Existence of God — Latin (1440 / 1514–1913)
-==============================================================================================
+========================================================================
+Caput XXIII. Transumptio sphaerae infinitae ad actualem existentiam Dei.
+========================================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 52–54) · DI I.23 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: Transsumption of the Infinite Sphere to the Actual Existence of God
+   :alt: Caput XXIII. Transumptio sphaerae infinitae ad actualem existentiam Dei.
    :caption: Book I, Chapter 23 — Semicircle BD Unfolding into the Infinite Sphere, Where Length, Breadth, and Depth Concur Identically in the Center.
 
 .. _di-bk1-ch23-la:

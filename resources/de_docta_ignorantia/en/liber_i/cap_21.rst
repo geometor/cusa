@@ -7,13 +7,13 @@
    Clearly, therefore, center, diameter, and circumference are identical; thereby our ignorance is taught that the incomprehensible Maximum is that to which the Minimum is not opposed, and that within it the center is the circumference. — **De Docta Ignorantia I.21 §3**
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: The Infinite Circle Where Center, Diameter & Circumference Coincide
+   :alt: Chapter XXI. Transference of the Infinite Circle to Unity
    :caption: Book I, Chapter 21 — Infinite Circle Whose Center, Diameter, and Circumference Coincide in Circular Theology.
 
 .. _di-bk1-ch21:
 .. _di-bk1-ch21-en:
 
-Book I, Chapter 21 — Transsumption of the Infinite Circle to Unity
+Book I, Chapter XXI — Transference of the Infinite Circle to Unity
 ------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 63–66 · Paris 1514 fol. 8v–9r · Rotta 1913 pp. 47–50*

@@ -1,7 +1,8 @@
 :order: 190
 :layout: book
 :type: section
-:title: Author's Epistolary Colophon: The Sea-Voyage Illumination (1440)
+:title: Letter of the Author
+:breadcrumb_title: Letter of the Author
 :canonical_id: DI Ep.
 :original_id: DI Ep.
 :excerpt: Nicholas of Cusa's epistolary colophon to Cardinal Julian Cesarini (Kues, February 12, 1440) recounting his sea-voyage illumination returning from Greece.
@@ -13,9 +14,9 @@
 .. _epistola:
 .. _epistola-en:
 
-================================================================
-Author's Epistolary Colophon: The Sea-Voyage Illumination (1440)
-================================================================
+====================
+Letter of the Author
+====================
 
 .. rubric:: De Docta Ignorantia · Epistola Auctoris ad Dominum Iulianum Cardinalem (Kues, February 12, 1440)
 
@@ -28,8 +29,8 @@ Author's Epistolary Colophon: The Sea-Voyage Illumination (1440)
 .. _di-epistola:
 .. _di-epistola-en:
 
-Author's Epistolary Colophon to Cardinal Julian (Kues, February 12, 1440)
--------------------------------------------------------------------------
+Letter of the Author
+--------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 263–264 · Paris 1514 fol. 25v · Rotta 1913 p. 166*
 

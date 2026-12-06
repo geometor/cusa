@@ -1,7 +1,7 @@
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DI I.19 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: Transsumption of the Infinite Triangle to the Maximal Trinity
+   :alt: Chapter XIX. Transference of the Triangle to the Maximum Trinity
    :caption: Book I, Chapter 19 — Generative Unfolding of the Finite Line AB Through Sector Triangle ABC into the Maximal Triangle Where Three Sides Coincide.
 
 I. Unitrine Theology & the Infinite Triangle (`DI I.19`)
@@ -12,4 +12,4 @@ I. Unitrine Theology & the Infinite Triangle (`DI I.19`)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Transsumption of the Infinite Triangle to the Maximal Trinity** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter XIX. Transference of the Triangle to the Maximum Trinity** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

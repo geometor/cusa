@@ -1,7 +1,7 @@
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.21 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: The Infinite Circle Where Center, Diameter & Circumference Coincide
+   :alt: Chapter XXI. Transference of the Infinite Circle to Unity
    :caption: Book I, Chapter 21 — Infinite Circle Whose Center, Diameter, and Circumference Coincide in Circular Theology.
 
 I. Argumentative Synopsis

@@ -1,7 +1,8 @@
 :order: 110
 :layout: book
 :type: la
-:title: The Infinite Line as Universal Essence & Most Adequate Measure — Latin (1440 / 1514–1913)
+:title: Caput XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.
+:breadcrumb_title: Caput XVI
 :canonical_id: DI I.16
 :original_id: DI I.16
 :excerpt: Transfers the maximal infinite line metaphorically to God as universal essence and most adequate measure (mensura adaequatissima) of all finite beings without excess or defect.
@@ -14,14 +15,14 @@
 .. _cap_16_17-la:
 .. _unit-4-linea-sphaera-infinita-la:
 
-=========================================================================================
-The Infinite Line as Universal Essence & Most Adequate Measure — Latin (1440 / 1514–1913)
-=========================================================================================
+========================================================================================
+Caput XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.
+========================================================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 32–36) · DI I.16 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: The Infinite Line as Universal Essence & Most Adequate Measure
+   :alt: Caput XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.
    :caption: Book I, Chapter 16 — The Maximal Infinite Line as Universal Essence and Most Adequate Measure of All Finite Lines.
 
 .. _di-bk1-ch16-la:

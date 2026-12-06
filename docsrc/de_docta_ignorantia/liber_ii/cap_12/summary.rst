@@ -1,7 +1,8 @@
 :order: 210
 :layout: book
 :type: summary
-:title: On the Conditions of the Earth: Kinematic Relativity & the Noble Star — Summary
+:title: Chapter XII. On the Conditions of the Earth — Summary
+:breadcrumb_title: Chapter XII
 :canonical_id: DI II.12
 :original_id: DI II.12
 :excerpt: Overturns Aristotelian geocentrism: the fabric of the world has its center everywhere and its circumference nowhere, motion is perspectivally relative, and the Earth is a noble moving star.
@@ -12,14 +13,14 @@
 
 .. _di_ii_cap_12-summary:
 
-===========================================================================================
-On the Conditions of the Earth: Kinematic Relativity & the Noble Star — Structural Synopsis
-===========================================================================================
+=====================================================
+Chapter XII. On the Conditions of the Earth — Summary
+=====================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI II.12 (1440)
 
 .. picture:: /_static/figures/cusa_cosmic_relativity.svg
-   :alt: On the Conditions of the Earth: Kinematic Relativity & the Noble Star
+   :alt: Chapter XII. On the Conditions of the Earth
    :caption: Book II, Chapter 12 — Centerless Cosmic Relativity Frame: Observers on Terra (T), Sol (S), Luna (L), and Polus (P) Construct Symmetric Horizon Circles in a Universe Having Its Center Everywhere and Its Circumference Nowhere.
 
 I. Argumentative Synopsis

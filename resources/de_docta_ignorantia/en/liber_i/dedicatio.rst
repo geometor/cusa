@@ -9,8 +9,8 @@
 .. _di-dedicatio:
 .. _di-dedicatio-en:
 
-Dedicatory Prologue to Cardinal Julian Cesarini
------------------------------------------------
+Dedicatory Prologue to Cardinal Julian
+--------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, n. 1 · Paris 1514 fol. 1r · Rotta 1913 p. 1*
 

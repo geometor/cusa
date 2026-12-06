@@ -1,6 +1,7 @@
 :order: 220
 :layout: book
-:title: De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius
+:title: On Geometric Transmutations (1445)
+:breadcrumb_title: On Geometric Transmutations
 :canonical_id: DGT (1445)
 :original_id: DGT (1445)
 :excerpt: Cusa's 1445 treatise to Toscanelli on isoperimetric extrema and the 5:4 sesquiquartal compass-and-straightedge rectification of the inscribed equilateral triangle.
@@ -10,11 +11,11 @@
 .. _transmutatio_1445:
 .. _transmutatio_1445-en:
 
-=====================================================================================
-De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius
-=====================================================================================
+==================================
+On Geometric Transmutations (1445)
+==================================
 
-.. rubric:: To Paolo dal Pozzo Toscanelli: Isoperimetric Extrema and the Sesquiquartal Radius (1445)
+.. rubric:: De Geometricis Transmutationibus · To Paolo dal Pozzo Toscanelli (1445)
 
 .. epigraph::
 
@@ -23,14 +24,14 @@ De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal
    Of all isoperimetric figures the circle has greatest capacity, and the triangle least capacity; between these extremes all other figures are contained. — **De Geometricis Transmutationibus §1**
 
 .. picture:: /_static/figures/cusa_transmutatio_1445.svg
-   :alt: De Geometricis Transmutationibus — Isoperimetric Extrema and the Sesquiquartal Radius
+   :alt: On Geometric Transmutations (1445)
    :caption: De Geometricis Transmutationibus (1445, §§9–11) — Equilateral Triangle B–C–D Inscribed in Unit Circle A with Quarter-Point E: Ray AE Extended in 5:4 Sesquiquartal Ratio to H Yields AH = 5*sqrt(7)/16.
 
 .. _scripta-geom-trans-1445:
 .. _scripta-geom-trans-1445-en:
 
-De Geometricis Transmutationibus (1445, §§1–11) — To Paolo dal Pozzo Toscanelli: Isoperimetric Extrema and the Sesquiquartal Radius
------------------------------------------------------------------------------------------------------------------------------------
+On Geometric Transmutations (1445, §§1–11) — To Paolo dal Pozzo Toscanelli
+--------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h XX, Opuscula Mathematica · Paris 1514 vol. II · Basel 1565 pp. 945–949*
 

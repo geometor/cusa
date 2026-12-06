@@ -1,7 +1,8 @@
 :order: 60
 :layout: book
 :type: summary
-:title: Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths — Summary
+:title: Chapter XI. That Mathematics Aids Us Greatly in Apprehending Various Divine Truths — Summary
+:breadcrumb_title: Chapter XI
 :canonical_id: DI I.11
 :original_id: DI I.11
 :excerpt: Following Pythagoras, Plato, Boethius, and Augustine, Cusa demonstrates why abstract mathematical signs possess incorruptible certainty as symbols for apprehending divine truth.
@@ -14,14 +15,14 @@
 .. _cap_11_12-summary:
 .. _unit-2-mathematica-transsumptio-summary:
 
-====================================================================================================
-Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths — Structural Synopsis
-====================================================================================================
+============================================================================================
+Chapter XI. That Mathematics Aids Us Greatly in Apprehending Various Divine Truths — Summary
+============================================================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.11 (1440)
 
 .. picture:: /_static/figures/cusa_transsumptio_ascent.svg
-   :alt: Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths
+   :alt: Chapter XI. That Mathematics Aids Us Greatly in Apprehending Various Divine Truths
    :caption: Book I, Chapters 11–12 — Three-Tier Epistemological Ascent of Transsumptio: (I) Finite Figures in Ratio -> (II) Coincident Infinite Limit in Intellectus -> (III) Transsumption to the Figure-Free Simple Infinite.
 
 I. Argumentative Synopsis

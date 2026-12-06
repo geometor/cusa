@@ -7,14 +7,14 @@
    In the infinite sphere length, breadth, and depth concur in the center; for the center is the sphere itself, and the actuality of that sphere is the rest of all motions. — **De Docta Ignorantia I.23 §1**
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: Transsumption of the Infinite Sphere to the Actual Existence of God
+   :alt: Chapter XXIII. Transference of the Infinite Sphere to the Actual Existence of God
    :caption: Book I, Chapter 23 — Semicircle BD Unfolding into the Infinite Sphere, Where Length, Breadth, and Depth Concur Identically in the Center.
 
 .. _di-bk1-ch23:
 .. _di-bk1-ch23-en:
 
-Book I, Chapter 23 — Transsumption of the Infinite Sphere to the Actual Existence of God
-----------------------------------------------------------------------------------------
+Book I, Chapter XXIII — Transference of the Infinite Sphere to the Actual Existence of God
+------------------------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 70–73 · Paris 1514 fol. 9v–10r · Rotta 1913 pp. 52–54*
 

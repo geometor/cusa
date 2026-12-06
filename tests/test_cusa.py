@@ -48,7 +48,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 
 def test_version_semver() -> None:
     """Verify package semantic version string."""
-    assert __version__ == "0.2.0"
+    assert __version__ == "0.2.1"
 
 
 @pytest.mark.parametrize(
@@ -273,7 +273,7 @@ def test_nine_euclid_graphic_svgs_valid_xml_and_interactive_refs() -> None:
 
 
 def test_sphinx_ext_latin_track_registration() -> None:
-    """Verify register_latin_track labels -la 'Latin (1440 / 1514–1913)' right after -en."""
+    """Verify register_latin_track labels -la 'Latin' right after -en."""
     mock_book = SimpleNamespace(
         _TRACK_SUFFIX_PATTERNS=[
             (r"^(.+)[._-]en$", "en", "English"),

@@ -19,8 +19,8 @@ UNIT_5_SECTIONS: tuple[BilingualSectionData, ...] = (
     BilingualSectionData(
         section_id="di-bk2-ch11",
         folio_prefix="DI II.11",
-        heading_en="Book II, Chapter 11 — Corollaries Concerning Motion",
-        heading_la="Liber II, Capitulum XI — Corollaria de motu",
+        heading_en="Book II, Chapter XI — Corollaries Concerning Motion",
+        heading_la="Caput XI. Correlaria de motu.",
         witness_note="h I, nn. 156–161 · Paris 1514 fol. 18v–19r · Rotta 1913 pp. 113–116",
         figure_svg=None,
         figure_caption=None,
@@ -238,8 +238,8 @@ UNIT_5_SECTIONS: tuple[BilingualSectionData, ...] = (
     BilingualSectionData(
         section_id="di-bk2-ch12",
         folio_prefix="DI II.12",
-        heading_en="Book II, Chapter 12 — On the Conditions of the Earth",
-        heading_la="Liber II, Capitulum XII — De condicionibus terrae",
+        heading_en="Book II, Chapter XII — On the Conditions of the Earth",
+        heading_la="Caput XII. De conditionibus terrae.",
         witness_note="h I, nn. 162–174 · Paris 1514 fol. 19r–20v · Rotta 1913 pp. 116–122",
         figure_svg=None,
         figure_caption=None,
@@ -617,10 +617,7 @@ UNIT_5_SECTIONS: tuple[BilingualSectionData, ...] = (
     BilingualSectionData(
         section_id="scripta-geom-trans-1445",
         folio_prefix="DGT",
-        heading_en=(
-            "De Geometricis Transmutationibus (1445, §§1–11) — To Paolo dal Pozzo "
-            "Toscanelli: Isoperimetric Extrema and the Sesquiquartal Radius"
-        ),
+        heading_en="On Geometric Transmutations (1445, §§1–11) — To Paolo dal Pozzo Toscanelli",
         heading_la=(
             "De Geometricis Transmutationibus (1445, §§1–11) — Ad Paulum Physicum "
             "Florentinum"
@@ -911,10 +908,7 @@ UNIT_5_SECTIONS: tuple[BilingualSectionData, ...] = (
     BilingualSectionData(
         section_id="scripta-math-compl-1453",
         folio_prefix="DMC",
-        heading_en=(
-            "De Mathematicis Complementis (1453, §§1–10) — To Pope Nicholas V: "
-            "Archimedes' Spiral and the Convergence of Inradius and Circumradius"
-        ),
+        heading_en="On Mathematical Complements (1453, §§1–10) — To Pope Nicholas V",
         heading_la="De Mathematicis Complementis (1453, §§1–10) — Ad Nicolaum Papam Quintum",
         witness_note="h XX, Opuscula Mathematica · Paris 1514 vol. II · Basel 1565 pp. 1005–1010",
         figure_svg=None,
@@ -1197,10 +1191,7 @@ UNIT_5_SECTIONS: tuple[BilingualSectionData, ...] = (
     BilingualSectionData(
         section_id="scripta-math-perf-1458",
         folio_prefix="DMP",
-        heading_en=(
-            "De Mathematica Perfectione (1458, Ded. & §§1–7) — To Cardinal Antonio "
-            "Cerdà: Intellectual Vision of Vanishing Sagitta and the 3 : (2 + cos θ) Law"
-        ),
+        heading_en="On Mathematical Perfection (1458, Ded. & §§1–7) — To Cardinal Antonio Cerdà",
         heading_la=(
             "De Mathematica Perfectione (1458, Ded. & §§1–7) — Ad Dominum Antonium "
             "Cardinalem Sancti Chrysogoni"
@@ -1409,14 +1400,8 @@ UNIT_5_SECTIONS: tuple[BilingualSectionData, ...] = (
     BilingualSectionData(
         section_id="scripta-aurea-prop-1459",
         folio_prefix="APM",
-        heading_en=(
-            "Aurea Propositio in Mathematicis (Rome, August 8, 1459, §§1–7 & Colophon — "
-            "Complete) — Three-Ray Radial Sum Invariance and the Cusa–Snellius–Huygens Law"
-        ),
-        heading_la=(
-            "Aurea Propositio in Mathematicis (Romae, VIII. Augusti 1459, §§1–7 — "
-            "Textus Integer)"
-        ),
+        heading_en="The Golden Proposition in Mathematics (Rome, August 8, 1459, §§1–7)",
+        heading_la="Aurea Propositio in Mathematicis (Romae, VIII. Augusti 1459, §§1–7)",
         witness_note="h XX, Opuscula Mathematica · Basel 1565 pp. 1145–1146",
         figure_svg="cusa_aurea_propositio_1459.svg",
         figure_caption=(

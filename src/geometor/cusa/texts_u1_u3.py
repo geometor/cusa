@@ -36,8 +36,8 @@ UNIT_1_SECTIONS: tuple[BilingualSectionData, ...] = (
     BilingualSectionData(
         section_id="di-dedicatio",
         folio_prefix="DI Ded.",
-        heading_en="Dedicatory Prologue to Cardinal Julian Cesarini",
-        heading_la="Dedicatio ad Dominum Iulianum Cardinalem",
+        heading_en="Dedicatory Prologue to Cardinal Julian",
+        heading_la="Nicolaus de Cusa Cardinalis Reverendissimo Patri Iuliano Cardinali",
         witness_note="h I, n. 1 · Paris 1514 fol. 1r · Rotta 1913 p. 1",
         figure_svg=None,
         figure_caption=None,
@@ -523,8 +523,8 @@ UNIT_1_SECTIONS: tuple[BilingualSectionData, ...] = (
     BilingualSectionData(
         section_id="di-epistola",
         folio_prefix="DI Ep.",
-        heading_en="Author's Epistolary Colophon to Cardinal Julian (Kues, February 12, 1440)",
-        heading_la="Epistola auctoris ad dominum Iulianum cardinalem (Cusa, XII. Februarii 1440)",
+        heading_en="Letter of the Author",
+        heading_la="Epistola auctoris",
         witness_note="h I, nn. 263–264 · Paris 1514 fol. 25v · Rotta 1913 pp. 188–189",
         figure_svg=None,
         figure_caption=None,
@@ -939,8 +939,8 @@ UNIT_3_SECTIONS: tuple[BilingualSectionData, ...] = (
     BilingualSectionData(
         section_id="di-bk1-ch14",
         folio_prefix="DI I.14",
-        heading_en="Book I, Chapter 14 — That the Infinite Line Is a Triangle",
-        heading_la="Liber I, Capitulum XIV — Quod infinita linea sit triangulus",
+        heading_en="Book I, Chapter XIV — How the Infinite Line Is a Triangle",
+        heading_la="Caput XIV. Quomodo infinita linea sit triangulus.",
         witness_note=(
             "h I, nn. 37–39 · Paris 1514 fol. 5v–6r · Rotta 1913 pp. 30–31 "
             "(restoring Klibansky's collation on bd and dc)"
@@ -1048,8 +1048,8 @@ UNIT_3_SECTIONS: tuple[BilingualSectionData, ...] = (
     BilingualSectionData(
         section_id="di-bk1-ch15",
         folio_prefix="DI I.15",
-        heading_en="Book I, Chapter 15 — That That Triangle Is a Circle and a Sphere",
-        heading_la="Liber I, Capitulum XV — Quod ille triangulus sit circulus et sphaera",
+        heading_en="Book I, Chapter XV — That This Triangle Is a Circle",
+        heading_la="Caput XV. Quod ille triangulus sit circulus.",
         witness_note="h I, nn. 40–41 · Paris 1514 fol. 6r · Rotta 1913 pp. 31–32",
         figure_svg="cusa_mobius_inversion.svg",
         figure_caption=(

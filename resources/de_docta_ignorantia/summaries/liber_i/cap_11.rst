@@ -1,7 +1,7 @@
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.11 (1440)
 
 .. picture:: /_static/figures/cusa_transsumptio_ascent.svg
-   :alt: Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths
+   :alt: Chapter XI. That Mathematics Aids Us Greatly in Apprehending Various Divine Truths
    :caption: Book I, Chapters 11–12 — Three-Tier Epistemological Ascent of Transsumptio: (I) Finite Figures in Ratio -> (II) Coincident Infinite Limit in Intellectus -> (III) Transsumption to the Figure-Free Simple Infinite.
 
 I. Argumentative Synopsis

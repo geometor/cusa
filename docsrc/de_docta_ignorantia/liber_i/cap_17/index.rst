@@ -1,7 +1,8 @@
 :order: 120
 :layout: book
 :type: section
-:title: Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure
+:title: Chapter XVII. Very Profound Doctrines from the Same
+:breadcrumb_title: Chapter XVII
 :canonical_id: DI I.17
 :original_id: DI I.17
 :excerpt: Draws profound consequences from the indivisibility of the infinite line: because every finite line participates in the indivisible infinite line, the Maximum is wholly in every finite part.
@@ -13,9 +14,9 @@
 .. _cap_17:
 .. _cap_17-en:
 
-============================================================================
-Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure
-============================================================================
+===================================================
+Chapter XVII. Very Profound Doctrines from the Same
+===================================================
 
 .. rubric:: De Docta Ignorantia · Liber I, Capitulum XVII (1440)
 
@@ -28,8 +29,8 @@ Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure
 .. _di-bk1-ch17:
 .. _di-bk1-ch17-en:
 
-Book I, Chapter 17 — Profoundest Doctrines Drawn from the Same Principle
-------------------------------------------------------------------------
+Book I, Chapter XVII — Very Profound Doctrines from the Same
+------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 47–51 · Paris 1514 fol. 6v–7r · Rotta 1913 pp. 36–39*
 

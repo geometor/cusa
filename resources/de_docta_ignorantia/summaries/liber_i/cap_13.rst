@@ -1,7 +1,7 @@
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.13 (1440)
 
 .. picture:: /_static/figures/cusa_circle_line_pencil.svg
-   :alt: Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude
+   :alt: Chapter XIII. On the Properties of the Maximum and Infinite Line
    :caption: Book I, Chapter 13 — Tangent Circle Pencil C_1, C_2, C_4, C_8 at Origin O = (0, 0) Above Horizon Line AB (y = 0): Exact Radical Secant Sagittae at x = 1 Shrink as 1, 2 - sqrt(3), 4 - sqrt(15), 8 - 3 sqrt(7) -> 0 as Curvature Resolves into Rectitude.
 
 I. Argumentative Synopsis

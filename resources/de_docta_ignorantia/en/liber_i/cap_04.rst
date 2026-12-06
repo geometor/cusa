@@ -9,7 +9,7 @@
 .. _di-bk1-ch4:
 .. _di-bk1-ch4-en:
 
-Book I, Chapter 4 — The Absolute Maximum Is Incomprehensibly Understood, and with It the Minimum Coincides
+Book I, Chapter IV — The Absolute Maximum Is Understood Incomprehensibly, with Which the Minimum Coincides
 ----------------------------------------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 11–12 · Paris 1514 fol. 2r–2v · Rotta 1913 pp. 8–10*

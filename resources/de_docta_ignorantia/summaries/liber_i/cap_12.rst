@@ -1,7 +1,7 @@
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.12 (1440)
 
 .. picture:: /_static/figures/cusa_transsumptio_ascent.svg
-   :alt: The Three-Step Method of Mathematical Transsumption
+   :alt: Chapter XII. How Mathematical Signs Are to Be Used for Our Purpose
    :caption: Book I, Chapter 12 — Three-Tier Epistemological Ascent of Transsumptio: (I) Finite Figures in Ratio -> (II) Coincident Infinite Limit in Intellectus -> (III) Transsumption to the Figure-Free Simple Infinite.
 
 I. Argumentative Synopsis

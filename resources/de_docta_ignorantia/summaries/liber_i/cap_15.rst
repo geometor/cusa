@@ -1,7 +1,7 @@
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.15 (1440)
 
 .. picture:: /_static/figures/cusa_mobius_inversion.svg
-   :alt: That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding
+   :alt: Chapter XV. That This Triangle Is a Circle
    :caption: Book I, Chapter 15 — Conformal Circle Inversion of Tangent Pencil C_R in Unit Circle at Pole S = (0, -1): Rational Image Circles Converge to Limit Circle Center (0, -1/2), Radius 1/2.
 
 I. Argumentative Synopsis

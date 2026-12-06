@@ -7,13 +7,13 @@
    In every triangle two sides joined together are greater than the third; yet if one side is infinite, the remaining sides cannot be smaller. — **De Docta Ignorantia I.14 §1**
 
 .. picture:: /_static/figures/cusa_flattening_triangles.svg
-   :alt: That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit
+   :alt: Chapter XIV. How the Infinite Line Is a Triangle
    :caption: Book I, Chapter 14 — Fixed Base BC with Descending Apices A_n = (0, 1/n) for n = 1, 2, 4, 8: Apex Spread s_A = 4n^2/(n^2 + 1)^2 -> 0 and Triple Quad Residual 16/n^2 -> 0 as the Triangle Resolves into Line BC.
 
 .. _di-bk1-ch14:
 .. _di-bk1-ch14-en:
 
-Book I, Chapter 14 — That the Infinite Line Is a Triangle
+Book I, Chapter XIV — How the Infinite Line Is a Triangle
 ---------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 37–39 · Paris 1514 fol. 5v–6r · Rotta 1913 pp. 30–31 (restoring Klibansky's collation on bd and dc)*

@@ -1,4 +1,4 @@
-### Aurea Propositio in Mathematicis (Rome, August 8, 1459, §§1–7 & Colophon — Complete) — Three-Ray Radial Sum Invariance and the Cusa–Snellius–Huygens Law
+### The Golden Proposition in Mathematics (Rome, August 8, 1459, §§1–7)
 # Witness: h XX, Opuscula Mathematica · Basel 1565 pp. 1145–1146
 
 [APM §1a] Golden Proposition: Whether three lines issuing from a center and forming two equal half-right [45°] or smaller angles are terminated by a circular arc or by a straight chord, the sum of the three rays bears the same ratio to the terminating line.
