@@ -41,8 +41,8 @@
       ],
       "la_source": "resources/cusa/sources/de_docta_ignorantia-liber_i-dedicatio.la.txt",
       "en_source": "resources/cusa/sources/de_docta_ignorantia-liber_i-dedicatio.en.txt",
-      "la_sha256": "d87cc3f04f7cfc341f02d4d53b52094c37fdb89a5bca2cc087ad26d4428e28ac",
-      "en_sha256": "22549977a38e131c1303040d736eb49d4631576c1e81d73d86faf4b715d0ffbf"
+      "la_sha256": "8bdf11eea322e85baa020a102cafd98fcbd9bac4d1967bee41b58c04f0d40479",
+      "en_sha256": "0037163c314d00f0128ff76ebc7b664773bf3d3ad949f8c494b27c4ab7b59b8f"
     },
     {
       "slug": "cap_01",
@@ -241,8 +241,8 @@
       ],
       "la_source": "resources/cusa/sources/de_docta_ignorantia-liber_i-cap_14.la.txt",
       "en_source": "resources/cusa/sources/de_docta_ignorantia-liber_i-cap_14.en.txt",
-      "la_sha256": "7bb4b9284218997140256afc3aa4859d2294bae81f0436f7a5295d53ac0b4d93",
-      "en_sha256": "2e5580c9ee91abf2df5974a908ba2b23a0d9f7fe15db2ac92aa866cddb0aff68"
+      "la_sha256": "af8d30c170a47a954e343710c2baf8300ea91830c856898dc352dbf2120e8ac4",
+      "en_sha256": "11802d453116fc3fb7c1eaa96bd83c5ae4596da9d37c869bb6f96ee10c1c9bc0"
     },
     {
       "slug": "cap_15",
@@ -266,8 +266,8 @@
       ],
       "la_source": "resources/cusa/sources/de_docta_ignorantia-liber_i-cap_15.la.txt",
       "en_source": "resources/cusa/sources/de_docta_ignorantia-liber_i-cap_15.en.txt",
-      "la_sha256": "429e356ad073bd119fa2e68fae00dc8e894c2e11fcd2a9987128ac6ca3ee4c13",
-      "en_sha256": "51be8d43285caf5ef4f68d5470f417b0897418e39739189fb8b302014f0a8988"
+      "la_sha256": "3b6ed4e25628c4dbe4f12ea819fe003c0c029f3b0485c91d1fe29ca0ad82d994",
+      "en_sha256": "e34c9176c50716b610c47d1be86855f2a036e2ba30424d0604e043bb5966af57"
     },
     {
       "slug": "cap_16",
@@ -366,8 +366,8 @@
       ],
       "la_source": "resources/cusa/sources/de_docta_ignorantia-liber_i-cap_19.la.txt",
       "en_source": "resources/cusa/sources/de_docta_ignorantia-liber_i-cap_19.en.txt",
-      "la_sha256": "a7063f2881a75f91f26b52b15c5485237cefcdd2ec4375e6900f5005ff9884b2",
-      "en_sha256": "447698b0d7403b1b24f5371a76c9a4a111135ea429449cba49f1efd60df82c4d"
+      "la_sha256": "f1a6720c9eb4c60146a285423e008ba496fe51015da069acb5ed2b5fd82b94f5",
+      "en_sha256": "bcdd74321ad14cde2e76bb147a1e7c32cda6d8127fe953beafc1aae260f4d9a4"
     },
     {
       "slug": "cap_20",
@@ -491,8 +491,8 @@
       ],
       "la_source": "resources/cusa/sources/de_docta_ignorantia-liber_i-epistola.la.txt",
       "en_source": "resources/cusa/sources/de_docta_ignorantia-liber_i-epistola.en.txt",
-      "la_sha256": "01e36d3af24fbf8049e2de9277312872223f33941a25617347488691b29d361c",
-      "en_sha256": "8c353efeeaeaec07cfbce5969fda321c5329f77f9daa559471214d360ea84561"
+      "la_sha256": "7029dd68ba3c28ec463e3ac3eed4f38799bcf51d151edbf83f8d570c99b91db5",
+      "en_sha256": "3ef1dd15ea57d910f1d601579dee77f3be6827f4898cc5d844c6e25530983659"
     },
     {
       "slug": "cap_11",
@@ -516,8 +516,8 @@
       ],
       "la_source": "resources/cusa/sources/de_docta_ignorantia-liber_ii-cap_11.la.txt",
       "en_source": "resources/cusa/sources/de_docta_ignorantia-liber_ii-cap_11.en.txt",
-      "la_sha256": "24f800fef25813505d0e1f698ee7a6b1450f728dc88672c425e6d2be61111841",
-      "en_sha256": "f45b2b3e570b4c4f61df188522d4643679201022570a9fe4375f1208bbf76113"
+      "la_sha256": "db25922f1cb6680d102799d6f730c6fe63dfa56d4375116ef662d375d94a0073",
+      "en_sha256": "70a87e8a68c0730c9a86311ac327eab7138a4017221cfcdf9917c2eba0898a4e"
     },
     {
       "slug": "cap_12",
@@ -541,8 +541,8 @@
       ],
       "la_source": "resources/cusa/sources/de_docta_ignorantia-liber_ii-cap_12.la.txt",
       "en_source": "resources/cusa/sources/de_docta_ignorantia-liber_ii-cap_12.en.txt",
-      "la_sha256": "6133eea021d128bd94675f4675e1225db956321f6040cac9a54e4474a0aca7b1",
-      "en_sha256": "6737c13c6034e1636e3ac6b696680a38f652dd0226eb3cc4d79c1a14140e230c"
+      "la_sha256": "5d6b9476408bd9f1fb0d81bc60f86a34cb2c9888ee52b28fa1dd341489de1d07",
+      "en_sha256": "820f3e3bb162a2eb9bcd35780f20890354e81478fa2555b993961fef1351f85f"
     },
     {
       "slug": "transmutatio_1445",
@@ -567,7 +567,7 @@
       "la_source": "resources/cusa/sources/de_mathematicis_complementis-transmutatio_1445.la.txt",
       "en_source": "resources/cusa/sources/de_mathematicis_complementis-transmutatio_1445.en.txt",
       "la_sha256": "5eb85ac929f7e858452ad06f3888e0d5438dc810c7b1e8019061163ed966f3af",
-      "en_sha256": "7c860fbe90b62f7702c123df33b4a131e5e7609924d2e4b17558645dc20411b7"
+      "en_sha256": "2a97b00b25800736be04f275a5a3a0530809401d64171901eb45e5efa08f676a"
     },
     {
       "slug": "complementa_1453",
@@ -592,7 +592,7 @@
       "la_source": "resources/cusa/sources/de_mathematicis_complementis-complementa_1453.la.txt",
       "en_source": "resources/cusa/sources/de_mathematicis_complementis-complementa_1453.en.txt",
       "la_sha256": "63872c65ff2e11a86d2d9786aeb31e84ecba6630b968ffefb69963dfb7d72398",
-      "en_sha256": "f88f3bfc25009928b776dd8cfd5c927dca7fbb6ac2cfea635e4f672ac76c191a"
+      "en_sha256": "e5582722e024bd19b330d4bc3888b7100e107091486867c9d96a7aa078698eab"
     },
     {
       "slug": "perfectio_1458",
@@ -617,7 +617,7 @@
       "la_source": "resources/cusa/sources/de_mathematicis_complementis-perfectio_1458.la.txt",
       "en_source": "resources/cusa/sources/de_mathematicis_complementis-perfectio_1458.en.txt",
       "la_sha256": "987208ffa541547d3a230804117587c72b5c3380fffe39d27d5b3ed5a2bd5e4c",
-      "en_sha256": "af879b8f804fb80f29d0e6d53e7068a3a37a9db9f78050f4a0feb87dc29fad3a"
+      "en_sha256": "9f1b015ed9f3808d6eba1fee5030f80b787f4f887b782de3895f2e8d7bdfa4f6"
     },
     {
       "slug": "aurea_propositio_1459",
@@ -641,8 +641,8 @@
       ],
       "la_source": "resources/cusa/sources/de_mathematicis_complementis-aurea_propositio_1459.la.txt",
       "en_source": "resources/cusa/sources/de_mathematicis_complementis-aurea_propositio_1459.en.txt",
-      "la_sha256": "46897f6ea0826642cf20ada4404b163edf9c9cfb268aff97033094cf04922d0e",
-      "en_sha256": "74a3418d7a7d56aed6763562606f6e33c3a7d741e02ff7f2b34391b2c91068f2"
+      "la_sha256": "1c2ddc8710108ee3903d723b79e8227afb13f023dd5054f259d2931f8fca9d03",
+      "en_sha256": "294f9895e87b8d48c979963863fdd572f289b4cb82413ac57731f316526e5522"
     }
   ]
 }

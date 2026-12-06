@@ -1,7 +1,8 @@
 :order: 210
 :layout: book
 :type: la
-:title: On the Conditions of the Earth: Kinematic Relativity & the Noble Star — Latin (1440 / 1514–1913)
+:title: Caput XII. De conditionibus terrae.
+:breadcrumb_title: Caput XII
 :canonical_id: DI II.12
 :original_id: DI II.12
 :excerpt: Overturns Aristotelian geocentrism: the fabric of the world has its center everywhere and its circumference nowhere, motion is perspectivally relative, and the Earth is a noble moving star.
@@ -12,14 +13,14 @@
 
 .. _di_ii_cap_12-la:
 
-================================================================================================
-On the Conditions of the Earth: Kinematic Relativity & the Noble Star — Latin (1440 / 1514–1913)
-================================================================================================
+===================================
+Caput XII. De conditionibus terrae.
+===================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 110–116) · DI II.12 (1440)
 
 .. picture:: /_static/figures/cusa_cosmic_relativity.svg
-   :alt: On the Conditions of the Earth: Kinematic Relativity & the Noble Star
+   :alt: Caput XII. De conditionibus terrae.
    :caption: Book II, Chapter 12 — Centerless Cosmic Relativity Frame: Observers on Terra (T), Sol (S), Luna (L), and Polus (P) Construct Symmetric Horizon Circles in a Universe Having Its Center Everywhere and Its Circumference Nowhere.
 
 .. _di-bk2-ch12-la:

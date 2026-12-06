@@ -8,4 +8,4 @@ I. Classical & Scholastic Context (`DI Ded.`)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Dedicatory Prologue to Cardinal Julian Cesarini** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Dedicatory Prologue to Cardinal Julian** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

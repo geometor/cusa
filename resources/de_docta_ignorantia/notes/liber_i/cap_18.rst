@@ -8,4 +8,4 @@ I. Rectitude as Judge of Straight and Curved (`DI I.18`)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Immediate and Mediate Participation in Rectitude and Beingness** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter XVIII. How from the Same We Are Led to Understand the Participation of Being** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

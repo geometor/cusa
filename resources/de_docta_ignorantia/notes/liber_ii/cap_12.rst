@@ -1,7 +1,7 @@
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DI II.12 (1440)
 
 .. picture:: /_static/figures/cusa_cosmic_relativity.svg
-   :alt: On the Conditions of the Earth: Kinematic Relativity & the Noble Star
+   :alt: Chapter XII. On the Conditions of the Earth
    :caption: Book II, Chapter 12 — Centerless Cosmic Relativity Frame: Observers on Terra (T), Sol (S), Luna (L), and Polus (P) Construct Symmetric Horizon Circles in a Universe Having Its Center Everywhere and Its Circumference Nowhere.
 
 I. Ship-in-Midstream Relativity & Astrophysical Homogeneity (`DI II.12`, 1440)
@@ -13,4 +13,4 @@ I. Ship-in-Midstream Relativity & Astrophysical Homogeneity (`DI II.12`, 1440)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **On the Conditions of the Earth: Kinematic Relativity & the Noble Star** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter XII. On the Conditions of the Earth** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

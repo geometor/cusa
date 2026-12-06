@@ -1,6 +1,7 @@
 :order: 250
 :layout: book
-:title: Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition
+:title: The Golden Proposition in Mathematics (1459)
+:breadcrumb_title: The Golden Proposition
 :canonical_id: APM (1459)
 :original_id: APM (1459)
 :excerpt: Cusa's crowning 1459 Rome theorem equating endpoint ascent and midpoint descent across three rays, yielding the fifth-order Cusa–Snellius–Huygens rectification law.
@@ -10,11 +11,11 @@
 .. _aurea_propositio_1459:
 .. _aurea_propositio_1459-en:
 
-======================================================================================
-Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition
-======================================================================================
+============================================
+The Golden Proposition in Mathematics (1459)
+============================================
 
-.. rubric:: Three-Ray Radial Sum Invariance and the Complete Geometric Proof of the Golden Proposition (August 8, 1459)
+.. rubric:: Aurea Propositio in Mathematicis (Rome, August 8, 1459)
 
 .. epigraph::
 
@@ -23,14 +24,14 @@ Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Pro
    This is the Golden Proposition, wherein through a straight line the circle's circumference is rectified while the sum of the three rays remains equal to three semidiameters. — **Aurea Propositio in Mathematicis §1**
 
 .. picture:: /_static/figures/cusa_aurea_propositio_1459.svg
-   :alt: Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition
+   :alt: The Golden Proposition in Mathematics (1459)
    :caption: Aurea Propositio in Mathematicis (August 8, 1459) — Exact Q(sqrt(3)) Sector (theta = pi/6): Balanced Rectifying Segment I–K–L with :math:`|AI| + |AK| + |AL| = 3R` and Fifth-Order Maclaurin Residual theta^5/180.
 
 .. _scripta-aurea-prop-1459:
 .. _scripta-aurea-prop-1459-en:
 
-Aurea Propositio in Mathematicis (Rome, August 8, 1459, §§1–7 & Colophon — Complete) — Three-Ray Radial Sum Invariance and the Cusa–Snellius–Huygens Law
---------------------------------------------------------------------------------------------------------------------------------------------------------
+The Golden Proposition in Mathematics (Rome, August 8, 1459, §§1–7)
+-------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h XX, Opuscula Mathematica · Basel 1565 pp. 1145–1146*
 

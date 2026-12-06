@@ -1,7 +1,8 @@
 :order: 200
 :layout: book
 :type: la
-:title: Corollaries Concerning Motion: Impossibility of Fixed Center or Poles — Latin (1440 / 1514–1913)
+:title: Caput XI. Correlaria de motu.
+:breadcrumb_title: Caput XI
 :canonical_id: DI II.11
 :original_id: DI II.11
 :excerpt: Derives cosmological corollaries on motion: because exact equidistance never occurs in nature, no body can be an immobile center, no fixed celestial poles exist, and every body moves.
@@ -14,14 +15,14 @@
 .. _di_liber_ii_cap_11_12-la:
 .. _unit-5-cosmologia-complementa-la:
 
-================================================================================================
-Corollaries Concerning Motion: Impossibility of Fixed Center or Poles — Latin (1440 / 1514–1913)
-================================================================================================
+=============================
+Caput XI. Correlaria de motu.
+=============================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 105–109) · DI II.11 (1440)
 
 .. picture:: /_static/figures/cusa_cosmic_relativity.svg
-   :alt: Corollaries Concerning Motion: Impossibility of Fixed Center or Poles
+   :alt: Caput XI. Correlaria de motu.
    :caption: Book II, Chapter 11 — Centerless Cosmic Relativity Frame: No Physical Body Attains Exact Equidistance or an Immobile Center.
 
 .. _di-bk2-ch11-la:

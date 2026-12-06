@@ -7,14 +7,14 @@
    First we must consider finite mathematical figures with their properties and ratios, next transfer those ratios correspondingly to infinite figures of the same kind, and third transsume the ratios of those infinite figures still higher unto the Simple Infinite wholly absolved from every figure. — **De Docta Ignorantia I.12 §1**
 
 .. picture:: /_static/figures/cusa_transsumptio_ascent.svg
-   :alt: The Three-Step Method of Mathematical Transsumption
+   :alt: Chapter XII. How Mathematical Signs Are to Be Used for Our Purpose
    :caption: Book I, Chapter 12 — Three-Tier Epistemological Ascent of Transsumptio: (I) Finite Figures in Ratio -> (II) Coincident Infinite Limit in Intellectus -> (III) Transsumption to the Figure-Free Simple Infinite.
 
 .. _di-bk1-ch12:
 .. _di-bk1-ch12-en:
 
-Book I, Chapter 12 — How Mathematical Signs Ought To Be Used for Our Purpose
-----------------------------------------------------------------------------
+Book I, Chapter XII — How Mathematical Signs Are to Be Used for Our Purpose
+---------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 33–34 · Paris 1514 fol. 5r · Rotta 1913 pp. 26–27*
 

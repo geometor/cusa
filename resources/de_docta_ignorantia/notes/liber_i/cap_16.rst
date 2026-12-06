@@ -1,7 +1,7 @@
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DI I.16 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: The Infinite Line as Universal Essence & Most Adequate Measure
+   :alt: Chapter XVI. How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines
    :caption: Book I, Chapter 16 — The Maximal Infinite Line as Universal Essence and Most Adequate Measure of All Finite Lines.
 
 I. Infinite Transfinite Equivalence & Geometric Measure (`DI I.16`)
@@ -13,4 +13,4 @@ I. Infinite Transfinite Equivalence & Geometric Measure (`DI I.16`)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **The Infinite Line as Universal Essence & Most Adequate Measure** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter XVI. How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

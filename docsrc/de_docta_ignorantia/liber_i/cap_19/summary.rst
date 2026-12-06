@@ -1,7 +1,8 @@
 :order: 140
 :layout: book
 :type: summary
-:title: Transsumption of the Infinite Triangle to the Maximal Trinity — Summary
+:title: Chapter XIX. Transference of the Triangle to the Maximum Trinity — Summary
+:breadcrumb_title: Chapter XIX
 :canonical_id: DI I.19
 :original_id: DI I.19
 :excerpt: Transsumes the infinite triangle whose three angles coincide in one simple infinite line into the maximal Unitrine Trinity, where unity is trinity without numerical counting.
@@ -12,14 +13,14 @@
 
 .. _cap_19-summary:
 
-===================================================================================
-Transsumption of the Infinite Triangle to the Maximal Trinity — Structural Synopsis
-===================================================================================
+==========================================================================
+Chapter XIX. Transference of the Triangle to the Maximum Trinity — Summary
+==========================================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.19 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: Transsumption of the Infinite Triangle to the Maximal Trinity
+   :alt: Chapter XIX. Transference of the Triangle to the Maximum Trinity
    :caption: Book I, Chapter 19 — Generative Unfolding of the Finite Line AB Through Sector Triangle ABC into the Maximal Triangle Where Three Sides Coincide.
 
 I. Argumentative Synopsis

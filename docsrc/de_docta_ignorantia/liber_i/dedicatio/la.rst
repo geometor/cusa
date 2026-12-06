@@ -1,7 +1,8 @@
 :order: 10
 :layout: book
 :type: la
-:title: Dedicatory Prologue to Cardinal Julian Cesarini — Latin (1440 / 1514–1913)
+:title: Nicolaus de Cusa Cardinalis Reverendissimo Patri Iuliano Cardinali
+:breadcrumb_title: Prologus
 :canonical_id: DI Ded.
 :original_id: DI Ded.
 :excerpt: Nicholas of Cusa's 1440 dedicatory prologue to Cardinal Julian Cesarini grounding philosophical wonder and the quest for truth in learned ignorance.
@@ -14,9 +15,9 @@
 .. _cap_01_04-la:
 .. _unit-1-maximum-ignorantia-la:
 
-==========================================================================
-Dedicatory Prologue to Cardinal Julian Cesarini — Latin (1440 / 1514–1913)
-==========================================================================
+==================================================================
+Nicolaus de Cusa Cardinalis Reverendissimo Patri Iuliano Cardinali
+==================================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 1) · DI Ded. (1440)
 

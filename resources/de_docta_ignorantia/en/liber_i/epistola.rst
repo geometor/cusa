@@ -9,8 +9,8 @@
 .. _di-epistola:
 .. _di-epistola-en:
 
-Author's Epistolary Colophon to Cardinal Julian (Kues, February 12, 1440)
--------------------------------------------------------------------------
+Letter of the Author
+--------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 263–264 · Paris 1514 fol. 25v · Rotta 1913 p. 166*
 

@@ -2574,18 +2574,19 @@
     },
     {
       "path": "liber_i",
-      "title": "Liber I — De Maximo Absoluto",
+      "title": "Book I: On the Absolute Maximum",
       "meta": {
         "order": "1",
         "layout": "book",
         "type": "part",
-        "title": "Liber I — De Maximo Absoluto",
+        "title": "Book I: On the Absolute Maximum",
         "canonical_id": "DI Liber I",
         "book_subtitle": "The Absolute Maximum & Geometric Transsumption (1440)",
         "author": "Nicholas of Cusa",
         "year": "1440",
         "tracks": "English: index | Summary: summary",
-        "excerpt": "Nicholas of Cusa's investigations into the Absolute Maximum, polygon exhaustion, the three-step method of mathematical transsumption, and the coincidence of infinite line, triangle, circle, and sphere."
+        "excerpt": "Nicholas of Cusa's investigations into the Absolute Maximum, polygon exhaustion, the three-step method of mathematical transsumption, and the coincidence of infinite line, triangle, circle, and sphere.",
+        "breadcrumb_title": "Book I"
       },
       "anchors": [
         "de-docta-ignorantia-liber-i"
@@ -2600,25 +2601,26 @@
       ],
       "intro": "Book I investigates the Absolute Maximum—that than which nothing can be greater—which transcends all comparative proportion and in which the superlative Minimum coincides. Through the mathematical transsumption of the straight line, triangle, circle, and sphere, Cusa demonstrates how geometric symbols serve as an incorruptible ladder to intellectual vision.",
       "separator_before_collection": false,
-      "collection_heading": "Capitula of Book I",
+      "collection_heading": "Chapters of Book I",
       "collection": {
         "sort": "order"
       }
     },
     {
       "path": "liber_ii",
-      "title": "Liber II — De Universo et Cosmologia",
+      "title": "Book II: On the Universe",
       "meta": {
         "order": "2",
         "layout": "book",
         "type": "part",
-        "title": "Liber II — De Universo et Cosmologia",
+        "title": "Book II: On the Universe",
         "canonical_id": "DI Liber II",
         "book_subtitle": "Centerless Cosmology & the Fabric of the World (1440)",
         "author": "Nicholas of Cusa",
         "year": "1440",
         "tracks": "English: index | Summary: summary",
-        "excerpt": "Nicholas of Cusa's revolutionary centerless cosmology: motion in the contracted universe, relativity of observers, and the moving Earth as a noble star."
+        "excerpt": "Nicholas of Cusa's revolutionary centerless cosmology: motion in the contracted universe, relativity of observers, and the moving Earth as a noble star.",
+        "breadcrumb_title": "Book II"
       },
       "anchors": [
         "de-docta-ignorantia-liber-ii"
@@ -2627,12 +2629,12 @@
       "title_page_lines": [
         "**Nicholas of Cusa** (*Nicolaus Cusanus*, 1401–1464)",
         "|",
-        "*Liber Secundus: De Universo et Cosmologia*",
-        "Kinematic Relativity & Astrophysical Homogeneity"
+        "*Liber Secundus: De Universo*",
+        "Centerless Cosmology & Kinematic Relativity"
       ],
       "intro": "Book II develops the cosmology of the contracted universe. Because exact physical equidistance never occurs in nature, no celestial body can occupy an immobile geometric center, nor do fixed celestial poles exist. The universe is as though having its center everywhere and its circumference nowhere (*quasi habens undique centrum et nullibi circumferentiam*).",
       "separator_before_collection": false,
-      "collection_heading": "Capitula of Book II",
+      "collection_heading": "Chapters of Book II",
       "collection": {
         "sort": "order"
       }
@@ -2647,9 +2649,9 @@
       "order": 10,
       "canonical_id": "DI Ded.",
       "locus_summary": "DI Ded. (1440)",
-      "title": "Dedicatory Prologue to Cardinal Julian Cesarini",
+      "title": "Dedicatory Prologue to Cardinal Julian",
       "subtitle": "De Docta Ignorantia · Dedicatio ad Dominum Iulianum Cardinalem (1440)",
-      "heading_la": "Dedicatio ad Dominum Iulianum Cardinalem",
+      "heading_la": "Nicolaus de Cusa Cardinalis Reverendissimo Patri Iuliano Cardinali",
       "witness_note": "h I, n. 1 · Paris 1514 fol. 1r · Rotta 1913 p. 1",
       "excerpt": "Nicholas of Cusa's 1440 dedicatory prologue to Cardinal Julian Cesarini grounding philosophical wonder and the quest for truth in learned ignorance.",
       "folios": [
@@ -2685,7 +2687,10 @@
         "dedicatio-notes",
         "cap_01_04-notes",
         "unit-1-maximum-ignorantia-notes"
-      ]
+      ],
+      "title_la": "Nicolaus de Cusa Cardinalis Reverendissimo Patri Iuliano Cardinali",
+      "breadcrumb_title": "Prologue",
+      "breadcrumb_title_la": "Prologus"
     },
     {
       "path": "liber_i/cap_01",
@@ -2695,9 +2700,9 @@
       "order": 20,
       "canonical_id": "DI I.1",
       "locus_summary": "DI I.1 (1440)",
-      "title": "How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance",
+      "title": "Chapter I. How Knowing Is Not-Knowing",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum I (1440)",
-      "heading_la": "Liber I, Capitulum I — Quomodo scire est ignorare",
+      "heading_la": "Caput I. Quomodo scire est ignorare.",
       "witness_note": "h I, nn. 2–4 · Paris 1514 fol. 1r–1v · Rotta 1913 pp. 2–4",
       "excerpt": "Every rational inquiry proceeds by comparative proportion from known to unknown; because the infinite escapes all proportion, Socratic learned ignorance is the highest wisdom.",
       "folios": [
@@ -2725,7 +2730,10 @@
       ],
       "anchors_notes": [
         "cap_01-notes"
-      ]
+      ],
+      "title_la": "Caput I. Quomodo scire est ignorare.",
+      "breadcrumb_title": "Chapter I",
+      "breadcrumb_title_la": "Caput I"
     },
     {
       "path": "liber_i/cap_02",
@@ -2735,9 +2743,9 @@
       "order": 30,
       "canonical_id": "DI I.2",
       "locus_summary": "DI I.2 (1440)",
-      "title": "Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum",
+      "title": "Chapter II. Preliminary Elucidation of What Follows",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum II (1440)",
-      "heading_la": "Liber I, Capitulum II — Elucidatio praeambularis subsequentium",
+      "heading_la": "Caput II. Elucidatio praeambularis subsequentium.",
       "witness_note": "h I, nn. 5–8 · Paris 1514 fol. 1v–2r · Rotta 1913 pp. 5–6",
       "excerpt": "Preliminary outline of the three books of De Docta Ignorantia: the Absolute Maximum (God), the Contracted Maximum (the universe), and the Maximum both absolute and contracted.",
       "folios": [
@@ -2765,7 +2773,10 @@
       ],
       "anchors_notes": [
         "cap_02-notes"
-      ]
+      ],
+      "title_la": "Caput II. Elucidatio praeambularis subsequentium.",
+      "breadcrumb_title": "Chapter II",
+      "breadcrumb_title_la": "Caput II"
     },
     {
       "path": "liber_i/cap_03",
@@ -2775,9 +2786,9 @@
       "order": 40,
       "canonical_id": "DI I.3",
       "locus_summary": "DI I.3 (1440)",
-      "title": "That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle",
+      "title": "Chapter III. That Precise Truth Is Incomprehensible",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum III (1440)",
-      "heading_la": "Liber I, Capitulum III — Quod praecisa veritas sit incomprehensibilis",
+      "heading_la": "Caput III. Quod praecisa veritas sit incompraehensibilis.",
       "witness_note": "h I, nn. 9–10 · Paris 1514 fol. 2r · Rotta 1913 pp. 7–8",
       "excerpt": "Because finite intellect stands to indivisible truth as an inscribed polygon stands to a circle, multiplying polygon angles endlessly never attains exact equality with the circle.",
       "folios": [
@@ -2804,7 +2815,10 @@
       ],
       "anchors_notes": [
         "cap_03-notes"
-      ]
+      ],
+      "title_la": "Caput III. Quod praecisa veritas sit incompraehensibilis.",
+      "breadcrumb_title": "Chapter III",
+      "breadcrumb_title_la": "Caput III"
     },
     {
       "path": "liber_i/cap_04",
@@ -2814,9 +2828,9 @@
       "order": 50,
       "canonical_id": "DI I.4",
       "locus_summary": "DI I.4 (1440)",
-      "title": "The Absolute Maximum and the Coincidence of Maximum and Minimum",
+      "title": "Chapter IV. The Absolute Maximum Is Understood Incomprehensibly, with Which the Minimum Coincides",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum IV (1440)",
-      "heading_la": "Liber I, Capitulum IV — Maximum absolutum incomprehensibiliter intelligitur; cum quo minimum coincidit",
+      "heading_la": "Caput IV. Maximum absolutum incompraehensibiliter intelligitur, cum quo minimum coincidit.",
       "witness_note": "h I, nn. 11–12 · Paris 1514 fol. 2r–2v · Rotta 1913 pp. 9–11",
       "excerpt": "The Absolute Maximum is wholly in act as all that can be; transcending comparative 'more and less', it coincides identically with the Absolute Minimum beyond discursive reason.",
       "folios": [
@@ -2844,7 +2858,10 @@
       ],
       "anchors_notes": [
         "cap_04-notes"
-      ]
+      ],
+      "title_la": "Caput IV. Maximum absolutum incompraehensibiliter intelligitur, cum quo minimum coincidit.",
+      "breadcrumb_title": "Chapter IV",
+      "breadcrumb_title_la": "Caput IV"
     },
     {
       "path": "liber_i/cap_11",
@@ -2854,9 +2871,9 @@
       "order": 60,
       "canonical_id": "DI I.11",
       "locus_summary": "DI I.11 (1440)",
-      "title": "Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths",
+      "title": "Chapter XI. That Mathematics Aids Us Greatly in Apprehending Various Divine Truths",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XI (1440)",
-      "heading_la": "Liber I, Capitulum XI — Quod mathematica nos iuvet plurimum in diversorum divinorum apprehensione",
+      "heading_la": "Caput XI. Quod mathematica nos iuvet plurimum in diversorum divinorum appraehensione.",
       "witness_note": "h I, nn. 30–32 · Paris 1514 fol. 4v–5r · Rotta 1913 pp. 23–25",
       "excerpt": "Following Pythagoras, Plato, Boethius, and Augustine, Cusa demonstrates why abstract mathematical signs possess incorruptible certainty as symbols for apprehending divine truth.",
       "folios": [
@@ -2895,7 +2912,10 @@
         "cap_11-notes",
         "cap_11_12-notes",
         "unit-2-mathematica-transsumptio-notes"
-      ]
+      ],
+      "title_la": "Caput XI. Quod mathematica nos iuvet plurimum in diversorum divinorum appraehensione.",
+      "breadcrumb_title": "Chapter XI",
+      "breadcrumb_title_la": "Caput XI"
     },
     {
       "path": "liber_i/cap_12",
@@ -2905,9 +2925,9 @@
       "order": 70,
       "canonical_id": "DI I.12",
       "locus_summary": "DI I.12 (1440)",
-      "title": "The Three-Step Method of Mathematical Transsumption",
+      "title": "Chapter XII. How Mathematical Signs Are to Be Used for Our Purpose",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XII (1440)",
-      "heading_la": "Liber I, Capitulum XII — Quomodo signis mathematicalibus sit utendum in proposito",
+      "heading_la": "Caput XII. Quomodo signis mathematicalibus sit utendum in proposito.",
       "witness_note": "h I, nn. 33–34 · Paris 1514 fol. 5r · Rotta 1913 pp. 25–27",
       "excerpt": "Formulates Cusa's three-step method of mathematical transsumption: inspect finite figures, transfer their ratios to infinite figures, and ascend to the figure-free Simple Infinite.",
       "folios": [
@@ -2934,7 +2954,10 @@
       ],
       "anchors_notes": [
         "cap_12-notes"
-      ]
+      ],
+      "title_la": "Caput XII. Quomodo signis mathematicalibus sit utendum in proposito.",
+      "breadcrumb_title": "Chapter XII",
+      "breadcrumb_title_la": "Caput XII"
     },
     {
       "path": "liber_i/cap_13",
@@ -2944,9 +2967,9 @@
       "order": 80,
       "canonical_id": "DI I.13",
       "locus_summary": "DI I.13 (1440)",
-      "title": "Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude",
+      "title": "Chapter XIII. On the Properties of the Maximum and Infinite Line",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XIII (1440)",
-      "heading_la": "Liber I, Capitulum XIII — De passionibus lineae maximae et infinitae",
+      "heading_la": "Caput XIII. De passionibus lineae maximae et infinitae.",
       "witness_note": "h I, nn. 35–36 · Paris 1514 fol. 5r–5v · Rotta 1913 pp. 27–29 (restoring Klibansky's collation on arc gh)",
       "excerpt": "Proves that the circumference of an infinite circle has minimal curvature and coincides with its tangent straight line, actualizing the finite line's potency as triangle, circle, and sphere.",
       "folios": [
@@ -2988,7 +3011,10 @@
         "cap_13-notes",
         "cap_13_15-notes",
         "unit-3-coincidentia-figurarum-notes"
-      ]
+      ],
+      "title_la": "Caput XIII. De passionibus lineae maximae et infinitae.",
+      "breadcrumb_title": "Chapter XIII",
+      "breadcrumb_title_la": "Caput XIII"
     },
     {
       "path": "liber_i/cap_14",
@@ -2998,9 +3024,9 @@
       "order": 90,
       "canonical_id": "DI I.14",
       "locus_summary": "DI I.14 (1440)",
-      "title": "That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit",
+      "title": "Chapter XIV. How the Infinite Line Is a Triangle",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XIV (1440)",
-      "heading_la": "Liber I, Capitulum XIV — Quod infinita linea sit triangulus",
+      "heading_la": "Caput XIV. Quomodo infinita linea sit triangulus.",
       "witness_note": "h I, nn. 37–39 · Paris 1514 fol. 5v–6r · Rotta 1913 pp. 30–31 (restoring Klibansky's collation on bd and dc)",
       "excerpt": "Demonstrates via flattening triangles on a fixed base that as the apex angle approaches two right angles, area vanishes and the infinite triangle resolves into a single infinite straight line.",
       "folios": [
@@ -3029,7 +3055,10 @@
       ],
       "anchors_notes": [
         "cap_14-notes"
-      ]
+      ],
+      "title_la": "Caput XIV. Quomodo infinita linea sit triangulus.",
+      "breadcrumb_title": "Chapter XIV",
+      "breadcrumb_title_la": "Caput XIV"
     },
     {
       "path": "liber_i/cap_15",
@@ -3039,9 +3068,9 @@
       "order": 100,
       "canonical_id": "DI I.15",
       "locus_summary": "DI I.15 (1440)",
-      "title": "That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding",
+      "title": "Chapter XV. That This Triangle Is a Circle",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XV (1440)",
-      "heading_la": "Liber I, Capitulum XV — Quod ille triangulus sit circulus et sphaera",
+      "heading_la": "Caput XV. Quod ille triangulus sit circulus.",
       "witness_note": "h I, nn. 40–41 · Paris 1514 fol. 6r · Rotta 1913 pp. 31–32",
       "excerpt": "Sweeps an infinite radius to prove that the infinite triangle's arc-chord is simultaneously the complete circumference of the maximal circle and, by revolution, the infinite sphere.",
       "folios": [
@@ -3070,7 +3099,10 @@
       ],
       "anchors_notes": [
         "cap_15-notes"
-      ]
+      ],
+      "title_la": "Caput XV. Quod ille triangulus sit circulus.",
+      "breadcrumb_title": "Chapter XV",
+      "breadcrumb_title_la": "Caput XV"
     },
     {
       "path": "liber_i/cap_16",
@@ -3080,9 +3112,9 @@
       "order": 110,
       "canonical_id": "DI I.16",
       "locus_summary": "DI I.16 (1440)",
-      "title": "The Infinite Line as Universal Essence & Most Adequate Measure",
+      "title": "Chapter XVI. How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XVI (1440)",
-      "heading_la": "Liber I, Capitulum XVI — Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas",
+      "heading_la": "Caput XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.",
       "witness_note": "h I, nn. 42–46 · Paris 1514 fol. 6r–6v · Rotta 1913 pp. 32–35",
       "excerpt": "Transfers the maximal infinite line metaphorically to God as universal essence and most adequate measure (mensura adaequatissima) of all finite beings without excess or defect.",
       "folios": [
@@ -3122,7 +3154,10 @@
         "cap_16-notes",
         "cap_16_17-notes",
         "unit-4-linea-sphaera-infinita-notes"
-      ]
+      ],
+      "title_la": "Caput XVI. Quomodo translative maximum se habeat ad omnia, sicut maxima linea ad lineas.",
+      "breadcrumb_title": "Chapter XVI",
+      "breadcrumb_title_la": "Caput XVI"
     },
     {
       "path": "liber_i/cap_17",
@@ -3132,9 +3167,9 @@
       "order": 120,
       "canonical_id": "DI I.17",
       "locus_summary": "DI I.17 (1440)",
-      "title": "Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure",
+      "title": "Chapter XVII. Very Profound Doctrines from the Same",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XVII (1440)",
-      "heading_la": "Liber I, Capitulum XVII — Ex eodem profundissimae doctrinae",
+      "heading_la": "Caput XVII. Ex eodem profundissimae doctrinae.",
       "witness_note": "h I, nn. 47–51 · Paris 1514 fol. 6v–7r · Rotta 1913 pp. 35–38",
       "excerpt": "Draws profound consequences from the indivisibility of the infinite line: because every finite line participates in the indivisible infinite line, the Maximum is wholly in every finite part.",
       "folios": [
@@ -3163,7 +3198,10 @@
       ],
       "anchors_notes": [
         "cap_17-notes"
-      ]
+      ],
+      "title_la": "Caput XVII. Ex eodem profundissimae doctrinae.",
+      "breadcrumb_title": "Chapter XVII",
+      "breadcrumb_title_la": "Caput XVII"
     },
     {
       "path": "liber_i/cap_18",
@@ -3173,9 +3211,9 @@
       "order": 130,
       "canonical_id": "DI I.18",
       "locus_summary": "DI I.18 (1440)",
-      "title": "Immediate and Mediate Participation in Rectitude and Beingness",
+      "title": "Chapter XVIII. How from the Same We Are Led to Understand the Participation of Being",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XVIII (1440)",
-      "heading_la": "Liber I, Capitulum XVIII — Quomodo ex eodem manuducimur ad intellectum participationis entitatis",
+      "heading_la": "Caput XVIII. Quomodo ex eodem manuducimur ad intellectum participationis entitatis.",
       "witness_note": "h I, nn. 52–54 · Paris 1514 fol. 7r–7v · Rotta 1913 pp. 38–40",
       "excerpt": "Shows how curved lines participate in infinite rectitude more or less closely according to curvature, illustrating immediate and mediate participation of creatures in divine being.",
       "folios": [
@@ -3208,7 +3246,10 @@
       "anchors_notes": [
         "cap_18-notes",
         "cap_18_20-notes"
-      ]
+      ],
+      "title_la": "Caput XVIII. Quomodo ex eodem manuducimur ad intellectum participationis entitatis.",
+      "breadcrumb_title": "Chapter XVIII",
+      "breadcrumb_title_la": "Caput XVIII"
     },
     {
       "path": "liber_i/cap_19",
@@ -3218,9 +3259,9 @@
       "order": 140,
       "canonical_id": "DI I.19",
       "locus_summary": "DI I.19 (1440)",
-      "title": "Transsumption of the Infinite Triangle to the Maximal Trinity",
+      "title": "Chapter XIX. Transference of the Triangle to the Maximum Trinity",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XIX (1440)",
-      "heading_la": "Liber I, Capitulum XIX — Transumptio trianguli infiniti ad trinitatem maximam",
+      "heading_la": "Caput XIX. Transumptio trianguli ad trinitatem maximam.",
       "witness_note": "h I, nn. 55–58 · Paris 1514 fol. 7v–8r · Rotta 1913 pp. 40–42",
       "excerpt": "Transsumes the infinite triangle whose three angles coincide in one simple infinite line into the maximal Unitrine Trinity, where unity is trinity without numerical counting.",
       "folios": [
@@ -3249,7 +3290,10 @@
       ],
       "anchors_notes": [
         "cap_19-notes"
-      ]
+      ],
+      "title_la": "Caput XIX. Transumptio trianguli ad trinitatem maximam.",
+      "breadcrumb_title": "Chapter XIX",
+      "breadcrumb_title_la": "Caput XIX"
     },
     {
       "path": "liber_i/cap_20",
@@ -3259,9 +3303,9 @@
       "order": 150,
       "canonical_id": "DI I.20",
       "locus_summary": "DI I.20 (1440)",
-      "title": "Why a Quaternity or More Is Impossible: Minimal Polygon Theorem",
+      "title": "Chapter XX. Further Concerning the Trinity, and That Neither a Quaternity Nor More Is Possible in Divine Matters",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XX (1440)",
-      "heading_la": "Liber I, Capitulum XX — Adhuc circa Trinitatem, et quod non sit possibilis quaternitas et ultra in divinis",
+      "heading_la": "Caput XX. Adhuc circa trinitatem, et quod non sit possibilis quaternitas et ultra in divinis.",
       "witness_note": "h I, nn. 59–62 · Paris 1514 fol. 8r–8v · Rotta 1913 pp. 42–45",
       "excerpt": "Proves from the geometric minimality of the triangle—since every quadrangle decomposes into triangles—that a quaternity or higher plurality is impossible in the maximal simplicity.",
       "folios": [
@@ -3289,7 +3333,10 @@
       ],
       "anchors_notes": [
         "cap_20-notes"
-      ]
+      ],
+      "title_la": "Caput XX. Adhuc circa trinitatem, et quod non sit possibilis quaternitas et ultra in divinis.",
+      "breadcrumb_title": "Chapter XX",
+      "breadcrumb_title_la": "Caput XX"
     },
     {
       "path": "liber_i/cap_21",
@@ -3299,9 +3346,9 @@
       "order": 160,
       "canonical_id": "DI I.21",
       "locus_summary": "DI I.21 (1440)",
-      "title": "The Infinite Circle Where Center, Diameter & Circumference Coincide",
+      "title": "Chapter XXI. Transference of the Infinite Circle to Unity",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XXI (1440)",
-      "heading_la": "Liber I, Capitulum XXI — Transumptio circuli infiniti ad unitatem",
+      "heading_la": "Caput XXI. Transumptio circuli infiniti ad unitatem.",
       "witness_note": "h I, nn. 63–66 · Paris 1514 fol. 8v–9r · Rotta 1913 pp. 45–47",
       "excerpt": "Transsumes the infinite circle in which center, diameter, and circumference coincide identically into circular theology, revealing the Maximum as indivisible origin and perfection of all.",
       "folios": [
@@ -3335,7 +3382,10 @@
       "anchors_notes": [
         "cap_21-notes",
         "cap_21_23-notes"
-      ]
+      ],
+      "title_la": "Caput XXI. Transumptio circuli infiniti ad unitatem.",
+      "breadcrumb_title": "Chapter XXI",
+      "breadcrumb_title_la": "Caput XXI"
     },
     {
       "path": "liber_i/cap_22",
@@ -3345,9 +3395,9 @@
       "order": 170,
       "canonical_id": "DI I.22",
       "locus_summary": "DI I.22 (1440)",
-      "title": "How Divine Providence Enfolds & Unites Contradictories",
+      "title": "Chapter XXII. How God's Providence Unites Contradictories",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XXII (1440)",
-      "heading_la": "Liber I, Capitulum XXII — Quomodo Dei providentia contradictoria unit",
+      "heading_la": "Caput XXII. Quomodo Dei providentia contradictoria unit.",
       "witness_note": "h I, nn. 67–69 · Paris 1514 fol. 9r–9v · Rotta 1913 pp. 48–50",
       "excerpt": "Demonstrates via the coincidence of center and circumference how divine providence enfolds (complicat) all possible and impossible events, uniting contradictories in eternal necessity.",
       "folios": [
@@ -3375,7 +3425,10 @@
       ],
       "anchors_notes": [
         "cap_22-notes"
-      ]
+      ],
+      "title_la": "Caput XXII. Quomodo Dei providentia contradictoria unit.",
+      "breadcrumb_title": "Chapter XXII",
+      "breadcrumb_title_la": "Caput XXII"
     },
     {
       "path": "liber_i/cap_23",
@@ -3385,9 +3438,9 @@
       "order": 180,
       "canonical_id": "DI I.23",
       "locus_summary": "DI I.23 (1440)",
-      "title": "Transsumption of the Infinite Sphere to the Actual Existence of God",
+      "title": "Chapter XXIII. Transference of the Infinite Sphere to the Actual Existence of God",
       "subtitle": "De Docta Ignorantia · Liber I, Capitulum XXIII (1440)",
-      "heading_la": "Liber I, Capitulum XXIII — Transumptio sphaerae infinitae ad actualem existentiam Dei",
+      "heading_la": "Caput XXIII. Transumptio sphaerae infinitae ad actualem existentiam Dei.",
       "witness_note": "h I, nn. 70–73 · Paris 1514 fol. 9v–10r · Rotta 1913 pp. 50–52",
       "excerpt": "Transsumes the infinite sphere—where length, breadth, and depth concur in the center—into the actual existence of God as the supreme actuality and rest of all cosmic motions.",
       "folios": [
@@ -3415,7 +3468,10 @@
       ],
       "anchors_notes": [
         "cap_23-notes"
-      ]
+      ],
+      "title_la": "Caput XXIII. Transumptio sphaerae infinitae ad actualem existentiam Dei.",
+      "breadcrumb_title": "Chapter XXIII",
+      "breadcrumb_title_la": "Caput XXIII"
     },
     {
       "path": "liber_i/epistola",
@@ -3425,9 +3481,9 @@
       "order": 190,
       "canonical_id": "DI Ep.",
       "locus_summary": "DI Ep. (1440)",
-      "title": "Author's Epistolary Colophon: The Sea-Voyage Illumination (1440)",
+      "title": "Letter of the Author",
       "subtitle": "De Docta Ignorantia · Epistola Auctoris ad Dominum Iulianum Cardinalem (Kues, February 12, 1440)",
-      "heading_la": "Epistola auctoris ad dominum Iulianum cardinalem (Cusa, XII. Februarii 1440)",
+      "heading_la": "Epistola auctoris",
       "witness_note": "h I, nn. 263–264 · Paris 1514 fol. 25v · Rotta 1913 pp. 188–189",
       "excerpt": "Nicholas of Cusa's epistolary colophon to Cardinal Julian Cesarini (Kues, February 12, 1440) recounting his sea-voyage illumination returning from Greece.",
       "folios": [
@@ -3453,7 +3509,10 @@
       ],
       "anchors_notes": [
         "epistola-notes"
-      ]
+      ],
+      "title_la": "Epistola auctoris",
+      "breadcrumb_title": "Letter of the Author",
+      "breadcrumb_title_la": "Epistola auctoris"
     },
     {
       "path": "liber_ii/cap_11",
@@ -3463,9 +3522,9 @@
       "order": 200,
       "canonical_id": "DI II.11",
       "locus_summary": "DI II.11 (1440)",
-      "title": "Corollaries Concerning Motion: Impossibility of Fixed Center or Poles",
+      "title": "Chapter XI. Corollaries Concerning Motion",
       "subtitle": "De Docta Ignorantia · Liber II, Capitulum XI (1440)",
-      "heading_la": "Liber II, Capitulum XI — Corollaria de motu",
+      "heading_la": "Caput XI. Correlaria de motu.",
       "witness_note": "h I, nn. 156–161 · Paris 1514 fol. 18v–19r · Rotta 1913 pp. 113–116",
       "excerpt": "Derives cosmological corollaries on motion: because exact equidistance never occurs in nature, no body can be an immobile center, no fixed celestial poles exist, and every body moves.",
       "folios": [
@@ -3505,7 +3564,10 @@
         "di_ii_cap_11-notes",
         "di_liber_ii_cap_11_12-notes",
         "unit-5-cosmologia-complementa-notes"
-      ]
+      ],
+      "title_la": "Caput XI. Correlaria de motu.",
+      "breadcrumb_title": "Chapter XI",
+      "breadcrumb_title_la": "Caput XI"
     },
     {
       "path": "liber_ii/cap_12",
@@ -3515,9 +3577,9 @@
       "order": 210,
       "canonical_id": "DI II.12",
       "locus_summary": "DI II.12 (1440)",
-      "title": "On the Conditions of the Earth: Kinematic Relativity & the Noble Star",
+      "title": "Chapter XII. On the Conditions of the Earth",
       "subtitle": "De Docta Ignorantia · Liber II, Capitulum XII (1440)",
-      "heading_la": "Liber II, Capitulum XII — De condicionibus terrae",
+      "heading_la": "Caput XII. De conditionibus terrae.",
       "witness_note": "h I, nn. 162–174 · Paris 1514 fol. 19r–20v · Rotta 1913 pp. 116–122",
       "excerpt": "Overturns Aristotelian geocentrism: the fabric of the world has its center everywhere and its circumference nowhere, motion is perspectivally relative, and the Earth is a noble moving star.",
       "folios": [
@@ -3549,7 +3611,10 @@
       ],
       "anchors_notes": [
         "di_ii_cap_12-notes"
-      ]
+      ],
+      "title_la": "Caput XII. De conditionibus terrae.",
+      "breadcrumb_title": "Chapter XII",
+      "breadcrumb_title_la": "Caput XII"
     }
   ]
 }

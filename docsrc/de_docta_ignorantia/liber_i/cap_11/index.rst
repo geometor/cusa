@@ -1,7 +1,8 @@
 :order: 60
 :layout: book
 :type: section
-:title: Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths
+:title: Chapter XI. That Mathematics Aids Us Greatly in Apprehending Various Divine Truths
+:breadcrumb_title: Chapter XI
 :canonical_id: DI I.11
 :original_id: DI I.11
 :excerpt: Following Pythagoras, Plato, Boethius, and Augustine, Cusa demonstrates why abstract mathematical signs possess incorruptible certainty as symbols for apprehending divine truth.
@@ -17,9 +18,9 @@
 .. _unit-2-mathematica-transsumptio:
 .. _unit-2-mathematica-transsumptio-en:
 
-==============================================================================
-Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths
-==============================================================================
+==================================================================================
+Chapter XI. That Mathematics Aids Us Greatly in Apprehending Various Divine Truths
+==================================================================================
 
 .. rubric:: De Docta Ignorantia · Liber I, Capitulum XI (1440)
 
@@ -30,14 +31,14 @@ Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths
    Therefore we employ mathematical signs, which are incorruptible and certain; for corporeal things fluctuate in a certain unstable possibility, whereas mathematical entities, being abstracted, possess the utmost stability for us. — **De Docta Ignorantia I.11 §1**
 
 .. picture:: /_static/figures/cusa_transsumptio_ascent.svg
-   :alt: Incorruptible Certitude of Mathematical Entities in Apprehending Divine Truths
+   :alt: Chapter XI. That Mathematics Aids Us Greatly in Apprehending Various Divine Truths
    :caption: Book I, Chapters 11–12 — Three-Tier Epistemological Ascent of Transsumptio: (I) Finite Figures in Ratio -> (II) Coincident Infinite Limit in Intellectus -> (III) Transsumption to the Figure-Free Simple Infinite.
 
 .. _di-bk1-ch11:
 .. _di-bk1-ch11-en:
 
-Book I, Chapter 11 — That Mathematics Aids Us Most Greatly in Apprehending Diverse Divine Truths
-------------------------------------------------------------------------------------------------
+Book I, Chapter XI — That Mathematics Aids Us Greatly in Apprehending Various Divine Truths
+-------------------------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 30–32 · Paris 1514 fol. 4v–5r · Rotta 1913 pp. 23–26*
 

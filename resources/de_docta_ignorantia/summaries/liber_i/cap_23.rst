@@ -1,7 +1,7 @@
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.23 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: Transsumption of the Infinite Sphere to the Actual Existence of God
+   :alt: Chapter XXIII. Transference of the Infinite Sphere to the Actual Existence of God
    :caption: Book I, Chapter 23 — Semicircle BD Unfolding into the Infinite Sphere, Where Length, Breadth, and Depth Concur Identically in the Center.
 
 I. Argumentative Synopsis

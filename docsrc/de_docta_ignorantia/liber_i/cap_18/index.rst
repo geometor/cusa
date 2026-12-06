@@ -1,7 +1,8 @@
 :order: 130
 :layout: book
 :type: section
-:title: Immediate and Mediate Participation in Rectitude and Beingness
+:title: Chapter XVIII. How from the Same We Are Led to Understand the Participation of Being
+:breadcrumb_title: Chapter XVIII
 :canonical_id: DI I.18
 :original_id: DI I.18
 :excerpt: Shows how curved lines participate in infinite rectitude more or less closely according to curvature, illustrating immediate and mediate participation of creatures in divine being.
@@ -15,9 +16,9 @@
 .. _cap_18_20:
 .. _cap_18_20-en:
 
-==============================================================
-Immediate and Mediate Participation in Rectitude and Beingness
-==============================================================
+====================================================================================
+Chapter XVIII. How from the Same We Are Led to Understand the Participation of Being
+====================================================================================
 
 .. rubric:: De Docta Ignorantia · Liber I, Capitulum XVIII (1440)
 
@@ -30,8 +31,8 @@ Immediate and Mediate Participation in Rectitude and Beingness
 .. _di-bk1-ch18:
 .. _di-bk1-ch18-en:
 
-Book I, Chapter 18 — How from the Same Principle We Are Guided to Understand Participation in Beingness
--------------------------------------------------------------------------------------------------------
+Book I, Chapter XVIII — How from the Same We Are Led to Understand the Participation of Being
+---------------------------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 52–54 · Paris 1514 fol. 7r–7v · Rotta 1913 pp. 40–42*
 

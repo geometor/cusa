@@ -9,8 +9,8 @@
 .. _di-bk1-ch2:
 .. _di-bk1-ch2-en:
 
-Book I, Chapter 2 — Preliminary Elucidation of What Follows
------------------------------------------------------------
+Book I, Chapter II — Preliminary Elucidation of What Follows
+------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 5–8 · Paris 1514 fol. 1v–2r · Rotta 1913 pp. 5–7*
 

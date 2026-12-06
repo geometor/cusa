@@ -1,7 +1,7 @@
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI II.11 (1440)
 
 .. picture:: /_static/figures/cusa_cosmic_relativity.svg
-   :alt: Corollaries Concerning Motion: Impossibility of Fixed Center or Poles
+   :alt: Chapter XI. Corollaries Concerning Motion
    :caption: Book II, Chapter 11 — Centerless Cosmic Relativity Frame: No Physical Body Attains Exact Equidistance or an Immobile Center.
 
 I. Argumentative Synopsis

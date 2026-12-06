@@ -1,7 +1,8 @@
 :order: 20
 :layout: book
 :type: notes
-:title: How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance — Notes
+:title: Chapter I. How Knowing Is Not-Knowing — Notes
+:breadcrumb_title: Chapter I
 :canonical_id: DI I.1
 :original_id: DI I.1
 :excerpt: Every rational inquiry proceeds by comparative proportion from known to unknown; because the infinite escapes all proportion, Socratic learned ignorance is the highest wisdom.
@@ -12,9 +13,9 @@
 
 .. _cap_01-notes:
 
-=====================================================================================================
-How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance — Critical Commentary & Notes
-=====================================================================================================
+=============================================
+Chapter I. How Knowing Is Not-Knowing — Notes
+=============================================
 
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DI I.1 (1440)
 
@@ -27,34 +28,8 @@ I. Classical & Scholastic Reception (`DI I.1`)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **How To Know Is Not-To-Know: Comparative Proportion & Socratic Ignorance** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter I. How Knowing Is Not-Knowing** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913; Internet Archive `McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860>`__, Raymond Klibansky's annotated copy, McGill University Library, 244 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 10 10 18 22 40
-
-   * - Folio
-     - 1913 p.
-     - Internet Archive
-     - Diagrams
-     - GitHub Witness Assets
-   * - ``0050``
-     - 2
-     - `leaf n49 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n49/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0050.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0050.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0050.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0050.json>`__
-   * - ``0051``
-     - 3
-     - `leaf n50 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n50/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0051.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0051.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0051.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0051.json>`__
-   * - ``0052``
-     - 4
-     - `leaf n51 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n51/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0052.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0052.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0052.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0052.json>`__
+   **Archival Provenance:** Folios ``0050``–``0052`` (pp. 2–4) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/cusa/tree/main/resources/de_docta_ignorantia/folios>`_ · `Edit this unit <https://github.com/geometor/cusa/tree/main/docsrc/de_docta_ignorantia/liber_i/cap_01>`_.

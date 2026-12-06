@@ -1,7 +1,8 @@
 :order: 230
 :layout: book
 :type: notes
-:title: De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral — Notes
+:title: On Mathematical Complements (1453) — Notes
+:breadcrumb_title: On Mathematical Complements
 :canonical_id: DMC (1453)
 :original_id: DMC (1453)
 :excerpt: Dedicated to Pope Nicholas V after receiving Cremonensis's Latin Archimedes: critiques the spiral postulate and develops the convergence of inradius and circumradius.
@@ -10,14 +11,14 @@
 
 .. _complementa_1453-notes:
 
-===========================================================================================================
-De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral — Critical Commentary & Notes
-===========================================================================================================
+==========================================
+On Mathematical Complements (1453) — Notes
+==========================================
 
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DMC (1453)
 
 .. picture:: /_static/figures/cusa_polygon_exhaustion.svg
-   :alt: De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral
+   :alt: On Mathematical Complements (1453)
    :caption: De Mathematicis Complementis (1453, §§3–10) — The First Line (Inradius) and Second Line (Circumradius) of Inscribed and Circumscribed Regular Polygons Converging to the Circular Arc.
 
 I. Exact Algebraic Audit of De Mathematicis Complementis (1453)
@@ -33,4 +34,4 @@ purely by Euclidean rectangle-halving.
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **On Mathematical Complements (1453)** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

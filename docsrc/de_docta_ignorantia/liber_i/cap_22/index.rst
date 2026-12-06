@@ -1,7 +1,8 @@
 :order: 170
 :layout: book
 :type: section
-:title: How Divine Providence Enfolds & Unites Contradictories
+:title: Chapter XXII. How God's Providence Unites Contradictories
+:breadcrumb_title: Chapter XXII
 :canonical_id: DI I.22
 :original_id: DI I.22
 :excerpt: Demonstrates via the coincidence of center and circumference how divine providence enfolds (complicat) all possible and impossible events, uniting contradictories in eternal necessity.
@@ -13,9 +14,9 @@
 .. _cap_22:
 .. _cap_22-en:
 
-======================================================
-How Divine Providence Enfolds & Unites Contradictories
-======================================================
+=========================================================
+Chapter XXII. How God's Providence Unites Contradictories
+=========================================================
 
 .. rubric:: De Docta Ignorantia · Liber I, Capitulum XXII (1440)
 
@@ -28,8 +29,8 @@ How Divine Providence Enfolds & Unites Contradictories
 .. _di-bk1-ch22:
 .. _di-bk1-ch22-en:
 
-Book I, Chapter 22 — How the Providence of God Unites Contradictories
----------------------------------------------------------------------
+Book I, Chapter XXII — How God's Providence Unites Contradictories
+------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 67–69 · Paris 1514 fol. 9r–9v · Rotta 1913 pp. 50–52*
 

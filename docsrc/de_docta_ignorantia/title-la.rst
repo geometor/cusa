@@ -54,8 +54,8 @@ Liber I — De Maximo Absoluto
 * Capitulum XXIII: :doc:`Latin <liber_i/cap_23/la>` · :doc:`English <liber_i/cap_23/index>`
 * Epistola Auctoris: :doc:`Latin <liber_i/epistola/la>` · :doc:`English <liber_i/epistola/index>`
 
-Liber II — De Universo et Cosmologia
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Liber II — De Universo
+~~~~~~~~~~~~~~~~~~~~~~
 
 * Capitulum XI: :doc:`Latin <liber_ii/cap_11/la>` · :doc:`English <liber_ii/cap_11/index>`
 * Capitulum XII: :doc:`Latin <liber_ii/cap_12/la>` · :doc:`English <liber_ii/cap_12/index>`

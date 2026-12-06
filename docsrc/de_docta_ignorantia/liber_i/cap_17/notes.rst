@@ -1,7 +1,8 @@
 :order: 120
 :layout: book
 :type: notes
-:title: Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure — Notes
+:title: Chapter XVII. Very Profound Doctrines from the Same — Notes
+:breadcrumb_title: Chapter XVII
 :canonical_id: DI I.17
 :original_id: DI I.17
 :excerpt: Draws profound consequences from the indivisibility of the infinite line: because every finite line participates in the indivisible infinite line, the Maximum is wholly in every finite part.
@@ -12,9 +13,9 @@
 
 .. _cap_17-notes:
 
-==========================================================================================================
-Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure — Critical Commentary & Notes
-==========================================================================================================
+===========================================================
+Chapter XVII. Very Profound Doctrines from the Same — Notes
+===========================================================
 
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DI I.17 (1440)
 
@@ -26,39 +27,8 @@ I. Indivisibility & Exemplary Participation (`DI I.17`)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter XVII. Very Profound Doctrines from the Same** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913; Internet Archive `McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860>`__, Raymond Klibansky's annotated copy, McGill University Library, 244 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 10 10 18 22 40
-
-   * - Folio
-     - 1913 p.
-     - Internet Archive
-     - Diagrams
-     - GitHub Witness Assets
-   * - ``0084``
-     - 36
-     - `leaf n83 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n83/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0084.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0084.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0084.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0084.json>`__
-   * - ``0085``
-     - 37
-     - `leaf n84 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n84/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0085.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0085.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0085.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0085.json>`__
-   * - ``0086``
-     - 38
-     - `leaf n85 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n85/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0086.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0086.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0086.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0086.json>`__
-   * - ``0087``
-     - 39
-     - `leaf n86 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n86/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0087.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0087.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0087.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0087.json>`__
+   **Archival Provenance:** Folios ``0084``–``0087`` (pp. 36–39) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/cusa/tree/main/resources/de_docta_ignorantia/folios>`_ · `Edit this unit <https://github.com/geometor/cusa/tree/main/docsrc/de_docta_ignorantia/liber_i/cap_17>`_.

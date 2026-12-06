@@ -1,7 +1,8 @@
 :order: 180
 :layout: book
 :type: summary
-:title: Transsumption of the Infinite Sphere to the Actual Existence of God — Summary
+:title: Chapter XXIII. Transference of the Infinite Sphere to the Actual Existence of God — Summary
+:breadcrumb_title: Chapter XXIII
 :canonical_id: DI I.23
 :original_id: DI I.23
 :excerpt: Transsumes the infinite sphere—where length, breadth, and depth concur in the center—into the actual existence of God as the supreme actuality and rest of all cosmic motions.
@@ -12,14 +13,14 @@
 
 .. _cap_23-summary:
 
-=========================================================================================
-Transsumption of the Infinite Sphere to the Actual Existence of God — Structural Synopsis
-=========================================================================================
+===========================================================================================
+Chapter XXIII. Transference of the Infinite Sphere to the Actual Existence of God — Summary
+===========================================================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.23 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: Transsumption of the Infinite Sphere to the Actual Existence of God
+   :alt: Chapter XXIII. Transference of the Infinite Sphere to the Actual Existence of God
    :caption: Book I, Chapter 23 — Semicircle BD Unfolding into the Infinite Sphere, Where Length, Breadth, and Depth Concur Identically in the Center.
 
 I. Argumentative Synopsis

@@ -1,7 +1,8 @@
 :order: 90
 :layout: book
 :type: la
-:title: That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit — Latin (1440 / 1514–1913)
+:title: Caput XIV. Quomodo infinita linea sit triangulus.
+:breadcrumb_title: Caput XIV
 :canonical_id: DI I.14
 :original_id: DI I.14
 :excerpt: Demonstrates via flattening triangles on a fixed base that as the apex angle approaches two right angles, area vanishes and the infinite triangle resolves into a single infinite straight line.
@@ -12,14 +13,14 @@
 
 .. _cap_14-la:
 
-========================================================================================================
-That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit — Latin (1440 / 1514–1913)
-========================================================================================================
+=================================================
+Caput XIV. Quomodo infinita linea sit triangulus.
+=================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 30–31) · DI I.14 (1440)
 
 .. picture:: /_static/figures/cusa_flattening_triangles.svg
-   :alt: That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit
+   :alt: Caput XIV. Quomodo infinita linea sit triangulus.
    :caption: Book I, Chapter 14 — Fixed Base BC with Descending Apices A_n = (0, 1/n) for n = 1, 2, 4, 8: Apex Spread s_A = 4n^2/(n^2 + 1)^2 -> 0 and Triple Quad Residual 16/n^2 -> 0 as the Triangle Resolves into Line BC.
 
 .. _di-bk1-ch14-la:

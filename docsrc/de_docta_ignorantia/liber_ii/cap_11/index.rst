@@ -1,7 +1,8 @@
 :order: 200
 :layout: book
 :type: section
-:title: Corollaries Concerning Motion: Impossibility of Fixed Center or Poles
+:title: Chapter XI. Corollaries Concerning Motion
+:breadcrumb_title: Chapter XI
 :canonical_id: DI II.11
 :original_id: DI II.11
 :excerpt: Derives cosmological corollaries on motion: because exact equidistance never occurs in nature, no body can be an immobile center, no fixed celestial poles exist, and every body moves.
@@ -17,9 +18,9 @@
 .. _unit-5-cosmologia-complementa:
 .. _unit-5-cosmologia-complementa-en:
 
-=====================================================================
-Corollaries Concerning Motion: Impossibility of Fixed Center or Poles
-=====================================================================
+=========================================
+Chapter XI. Corollaries Concerning Motion
+=========================================
 
 .. rubric:: De Docta Ignorantia · Liber II, Capitulum XI (1440)
 
@@ -30,13 +31,13 @@ Corollaries Concerning Motion: Impossibility of Fixed Center or Poles
    Among physical things no exact equidistance to diverse points is ever found, and therefore neither the earth nor any sphere can be the fixed center of the world. — **De Docta Ignorantia II.11 §2**
 
 .. picture:: /_static/figures/cusa_cosmic_relativity.svg
-   :alt: Corollaries Concerning Motion: Impossibility of Fixed Center or Poles
+   :alt: Chapter XI. Corollaries Concerning Motion
    :caption: Book II, Chapter 11 — Centerless Cosmic Relativity Frame: No Physical Body Attains Exact Equidistance or an Immobile Center.
 
 .. _di-bk2-ch11:
 .. _di-bk2-ch11-en:
 
-Book II, Chapter 11 — Corollaries Concerning Motion
+Book II, Chapter XI — Corollaries Concerning Motion
 ---------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 156–161 · Paris 1514 fol. 18v–19r · Rotta 1913 pp. 105–109*

@@ -9,4 +9,4 @@ I. Classical & Scholastic Reception (`DI I.2`)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Preliminary Elucidation of the Absolute, Contracted, and Joined Maximum** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter II. Preliminary Elucidation of What Follows** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

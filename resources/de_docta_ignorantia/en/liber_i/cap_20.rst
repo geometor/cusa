@@ -9,8 +9,8 @@
 .. _di-bk1-ch20:
 .. _di-bk1-ch20-en:
 
-Book I, Chapter 20 — Further on the Trinity, and Why a Quaternity or More Is Impossible in Divine Reality
----------------------------------------------------------------------------------------------------------
+Book I, Chapter XX — Further Concerning the Trinity, and That Neither a Quaternity Nor More Is Possible in Divine Matters
+-------------------------------------------------------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 59–62 · Paris 1514 fol. 8r–8v · Rotta 1913 pp. 45–47*
 

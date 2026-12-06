@@ -1,7 +1,8 @@
 :order: 130
 :layout: book
 :type: la
-:title: Immediate and Mediate Participation in Rectitude and Beingness — Latin (1440 / 1514–1913)
+:title: Caput XVIII. Quomodo ex eodem manuducimur ad intellectum participationis entitatis.
+:breadcrumb_title: Caput XVIII
 :canonical_id: DI I.18
 :original_id: DI I.18
 :excerpt: Shows how curved lines participate in infinite rectitude more or less closely according to curvature, illustrating immediate and mediate participation of creatures in divine being.
@@ -13,9 +14,9 @@
 .. _cap_18-la:
 .. _cap_18_20-la:
 
-=========================================================================================
-Immediate and Mediate Participation in Rectitude and Beingness — Latin (1440 / 1514–1913)
-=========================================================================================
+===================================================================================
+Caput XVIII. Quomodo ex eodem manuducimur ad intellectum participationis entitatis.
+===================================================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 40–42) · DI I.18 (1440)
 

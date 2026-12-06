@@ -1,7 +1,8 @@
 :order: 110
 :layout: book
 :type: notes
-:title: The Infinite Line as Universal Essence & Most Adequate Measure — Notes
+:title: Chapter XVI. How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines — Notes
+:breadcrumb_title: Chapter XVI
 :canonical_id: DI I.16
 :original_id: DI I.16
 :excerpt: Transfers the maximal infinite line metaphorically to God as universal essence and most adequate measure (mensura adaequatissima) of all finite beings without excess or defect.
@@ -14,14 +15,14 @@
 .. _cap_16_17-notes:
 .. _unit-4-linea-sphaera-infinita-notes:
 
-============================================================================================
-The Infinite Line as Universal Essence & Most Adequate Measure — Critical Commentary & Notes
-============================================================================================
+======================================================================================================
+Chapter XVI. How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines — Notes
+======================================================================================================
 
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DI I.16 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: The Infinite Line as Universal Essence & Most Adequate Measure
+   :alt: Chapter XVI. How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines
    :caption: Book I, Chapter 16 — The Maximal Infinite Line as Universal Essence and Most Adequate Measure of All Finite Lines.
 
 I. Infinite Transfinite Equivalence & Geometric Measure (`DI I.16`)
@@ -33,44 +34,8 @@ I. Infinite Transfinite Equivalence & Geometric Measure (`DI I.16`)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **The Infinite Line as Universal Essence & Most Adequate Measure** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter XVI. How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913; Internet Archive `McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860>`__, Raymond Klibansky's annotated copy, McGill University Library, 244 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 10 10 18 22 40
-
-   * - Folio
-     - 1913 p.
-     - Internet Archive
-     - Diagrams
-     - GitHub Witness Assets
-   * - ``0080``
-     - 32
-     - `leaf n79 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n79/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0080.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0080.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0080.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0080.json>`__
-   * - ``0081``
-     - 33
-     - `leaf n80 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n80/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0081.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0081.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0081.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0081.json>`__
-   * - ``0082``
-     - 34
-     - `leaf n81 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n81/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0082.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0082.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0082.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0082.json>`__
-   * - ``0083``
-     - 35
-     - `leaf n82 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n82/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0083.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0083.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0083.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0083.json>`__
-   * - ``0084``
-     - 36
-     - `leaf n83 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n83/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0084.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0084.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0084.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0084.json>`__
+   **Archival Provenance:** Folios ``0080``–``0084`` (pp. 32–36) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/cusa/tree/main/resources/de_docta_ignorantia/folios>`_ · `Edit this unit <https://github.com/geometor/cusa/tree/main/docsrc/de_docta_ignorantia/liber_i/cap_16>`_.

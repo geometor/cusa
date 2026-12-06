@@ -9,8 +9,8 @@
 .. _di-bk1-ch18:
 .. _di-bk1-ch18-en:
 
-Book I, Chapter 18 — How from the Same Principle We Are Guided to Understand Participation in Beingness
--------------------------------------------------------------------------------------------------------
+Book I, Chapter XVIII — How from the Same We Are Led to Understand the Participation of Being
+---------------------------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 52–54 · Paris 1514 fol. 7r–7v · Rotta 1913 pp. 40–42*
 

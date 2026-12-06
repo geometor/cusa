@@ -1,7 +1,7 @@
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.19 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: Transsumption of the Infinite Triangle to the Maximal Trinity
+   :alt: Chapter XIX. Transference of the Triangle to the Maximum Trinity
    :caption: Book I, Chapter 19 — Generative Unfolding of the Finite Line AB Through Sector Triangle ABC into the Maximal Triangle Where Three Sides Coincide.
 
 I. Argumentative Synopsis

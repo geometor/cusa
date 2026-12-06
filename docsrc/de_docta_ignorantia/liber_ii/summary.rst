@@ -7,9 +7,9 @@
 
 .. _de-docta-ignorantia-liber-ii-summary:
 
-==========================================================
-Liber II — De Universo et Cosmologia — Structural Synopsis
-==========================================================
+==================================
+Book II: On the Universe — Summary
+==================================
 
 .. rubric:: Centerless Cosmology, Kinematic Relativity & the Noble Moving Earth
 

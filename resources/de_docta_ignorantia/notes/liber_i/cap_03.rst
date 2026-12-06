@@ -1,7 +1,7 @@
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DI I.3 (1440)
 
 .. picture:: /_static/figures/cusa_polygon_exhaustion.svg
-   :alt: That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle
+   :alt: Chapter III. That Precise Truth Is Incomprehensible
    :caption: Book I, Chapter 3 — Inscribed Regular Polygons P_3, P_4, P_6, P_8, P_12 in Unit Circle C: Monotonically Increasing Apothem r_n = cos(pi/n) -> 1 Without Finite Identity Between Polygon and Circle.
 
 I. Exact Symbolic Analysis of Polygon Exhaustion (`DI I.3`)
@@ -28,4 +28,4 @@ Because :math:`r_n < 1` strictly for every finite :math:`n`, the gap between pol
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter III. That Precise Truth Is Incomprehensible** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

@@ -9,7 +9,7 @@
 .. _di-bk1-ch1:
 .. _di-bk1-ch1-en:
 
-Book I, Chapter 1 — How To Know Is Not-To-Know
+Book I, Chapter I — How Knowing Is Not-Knowing
 ----------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 2–4 · Paris 1514 fol. 1r–1v · Rotta 1913 pp. 2–4*

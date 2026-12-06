@@ -1,7 +1,8 @@
 :order: 250
 :layout: book
 :type: summary
-:title: Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition — Summary
+:title: The Golden Proposition in Mathematics (1459) — Summary
+:breadcrumb_title: The Golden Proposition
 :canonical_id: APM (1459)
 :original_id: APM (1459)
 :excerpt: Cusa's crowning 1459 Rome theorem equating endpoint ascent and midpoint descent across three rays, yielding the fifth-order Cusa–Snellius–Huygens rectification law.
@@ -10,14 +11,14 @@
 
 .. _aurea_propositio_1459-summary:
 
-============================================================================================================
-Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition — Structural Synopsis
-============================================================================================================
+======================================================
+The Golden Proposition in Mathematics (1459) — Summary
+======================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · APM (1459)
 
 .. picture:: /_static/figures/cusa_aurea_propositio_1459.svg
-   :alt: Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition
+   :alt: The Golden Proposition in Mathematics (1459)
    :caption: Aurea Propositio in Mathematicis (August 8, 1459) — Exact Q(sqrt(3)) Sector (theta = pi/6): Balanced Rectifying Segment I–K–L with :math:`|AI| + |AK| + |AL| = 3R` and Fifth-Order Maclaurin Residual theta^5/180.
 
 I. Argumentative Synopsis

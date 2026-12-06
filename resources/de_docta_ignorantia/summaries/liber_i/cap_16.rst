@@ -1,7 +1,7 @@
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.16 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: The Infinite Line as Universal Essence & Most Adequate Measure
+   :alt: Chapter XVI. How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines
    :caption: Book I, Chapter 16 — The Maximal Infinite Line as Universal Essence and Most Adequate Measure of All Finite Lines.
 
 I. Argumentative Synopsis

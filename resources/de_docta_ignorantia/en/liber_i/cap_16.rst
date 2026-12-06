@@ -7,14 +7,14 @@
    Therefore the maximal line itself is the most adequate measure of all lines, being neither smaller—since it is not exceeded by any—nor larger, since none exceeds it. — **De Docta Ignorantia I.16 §3**
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: The Infinite Line as Universal Essence & Most Adequate Measure
+   :alt: Chapter XVI. How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines
    :caption: Book I, Chapter 16 — The Maximal Infinite Line as Universal Essence and Most Adequate Measure of All Finite Lines.
 
 .. _di-bk1-ch16:
 .. _di-bk1-ch16-en:
 
-Book I, Chapter 16 — How Metaphorically the Maximum Stands to All Things as the Maximal Line Stands to Lines
-------------------------------------------------------------------------------------------------------------
+Book I, Chapter XVI — How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines
+-------------------------------------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 42–46 · Paris 1514 fol. 6r–6v · Rotta 1913 pp. 32–36*
 

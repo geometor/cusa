@@ -1,7 +1,8 @@
 :order: 130
 :layout: book
 :type: summary
-:title: Immediate and Mediate Participation in Rectitude and Beingness — Summary
+:title: Chapter XVIII. How from the Same We Are Led to Understand the Participation of Being — Summary
+:breadcrumb_title: Chapter XVIII
 :canonical_id: DI I.18
 :original_id: DI I.18
 :excerpt: Shows how curved lines participate in infinite rectitude more or less closely according to curvature, illustrating immediate and mediate participation of creatures in divine being.
@@ -13,9 +14,9 @@
 .. _cap_18-summary:
 .. _cap_18_20-summary:
 
-====================================================================================
-Immediate and Mediate Participation in Rectitude and Beingness — Structural Synopsis
-====================================================================================
+==============================================================================================
+Chapter XVIII. How from the Same We Are Led to Understand the Participation of Being — Summary
+==============================================================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.18 (1440)
 

@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.1 (2026-12-06)
+------------------
+
+- **Publication-Grade Authorial Title Parity & Zero-Table Provenance**: Restored Nicholas of Cusa's exact Latin rubrics from Paolo Rotta's 1913 archival folios (``0049``–``0214``) onto all 21 ``la.rst`` tracks of *De Docta Ignorantia* and all 4 treatises of *De Mathematicis Complementis* (removing English headings and ``— Latin (1440 / 1514–1913)`` suffixes from Latin tracks), paired with faithful direct English translations on ``index.rst`` (moving modern commentary glosses cleanly into ``:excerpt:``, ``summary.rst``, and ``notes.rst``).
+- Upgraded ``geometor.cusa.assemble`` to emit compact zero-table ``.. container:: provenance-colophon`` blocks via ``render_provenance_colophon`` and preserve clean ``docsrc/sources/`` without legacy ``_stats.rst.inc`` includes.
+- Verified with ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` issues), title-parity audit (``0`` issues), ``pytest`` (25 passed), ``ruff`` (0 issues), and clean Sphinx build (0 warnings).
+
 0.2.0 (2026-12-05)
 ------------------
 

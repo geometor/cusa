@@ -8,4 +8,4 @@ I. Coincidence of Maximum & Minimum (`DI I.4`)
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **The Absolute Maximum and the Coincidence of Maximum and Minimum** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter IV. The Absolute Maximum Is Understood Incomprehensibly, with Which the Minimum Coincides** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

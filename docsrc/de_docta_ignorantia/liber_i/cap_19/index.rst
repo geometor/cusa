@@ -1,7 +1,8 @@
 :order: 140
 :layout: book
 :type: section
-:title: Transsumption of the Infinite Triangle to the Maximal Trinity
+:title: Chapter XIX. Transference of the Triangle to the Maximum Trinity
+:breadcrumb_title: Chapter XIX
 :canonical_id: DI I.19
 :original_id: DI I.19
 :excerpt: Transsumes the infinite triangle whose three angles coincide in one simple infinite line into the maximal Unitrine Trinity, where unity is trinity without numerical counting.
@@ -13,9 +14,9 @@
 .. _cap_19:
 .. _cap_19-en:
 
-=============================================================
-Transsumption of the Infinite Triangle to the Maximal Trinity
-=============================================================
+================================================================
+Chapter XIX. Transference of the Triangle to the Maximum Trinity
+================================================================
 
 .. rubric:: De Docta Ignorantia · Liber I, Capitulum XIX (1440)
 
@@ -26,14 +27,14 @@ Transsumption of the Infinite Triangle to the Maximal Trinity
    For when you begin to count the Trinity, you step outside the truth. Unity, therefore, is Trinity, and conversely Trinity is Unity. — **De Docta Ignorantia I.19 §1**
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: Transsumption of the Infinite Triangle to the Maximal Trinity
+   :alt: Chapter XIX. Transference of the Triangle to the Maximum Trinity
    :caption: Book I, Chapter 19 — Generative Unfolding of the Finite Line AB Through Sector Triangle ABC into the Maximal Triangle Where Three Sides Coincide.
 
 .. _di-bk1-ch19:
 .. _di-bk1-ch19-en:
 
-Book I, Chapter 19 — Transsumption of the Infinite Triangle to the Maximal Trinity
-----------------------------------------------------------------------------------
+Book I, Chapter XIX — Transference of the Triangle to the Maximum Trinity
+-------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 55–58 · Paris 1514 fol. 7v–8r · Rotta 1913 pp. 42–45*
 

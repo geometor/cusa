@@ -7,14 +7,14 @@
    Thus the fabric of the world will be as though having its center everywhere and its circumference nowhere, because its circumference and center are God, who is everywhere and nowhere. — **De Docta Ignorantia II.12 §1**
 
 .. picture:: /_static/figures/cusa_cosmic_relativity.svg
-   :alt: On the Conditions of the Earth: Kinematic Relativity & the Noble Star
+   :alt: Chapter XII. On the Conditions of the Earth
    :caption: Book II, Chapter 12 — Centerless Cosmic Relativity Frame: Observers on Terra (T), Sol (S), Luna (L), and Polus (P) Construct Symmetric Horizon Circles in a Universe Having Its Center Everywhere and Its Circumference Nowhere.
 
 .. _di-bk2-ch12:
 .. _di-bk2-ch12-en:
 
-Book II, Chapter 12 — On the Conditions of the Earth
-----------------------------------------------------
+Book II, Chapter XII — On the Conditions of the Earth
+-----------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 162–174 · Paris 1514 fol. 19r–20v · Rotta 1913 pp. 110–116*
 

@@ -1,7 +1,7 @@
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI II.12 (1440)
 
 .. picture:: /_static/figures/cusa_cosmic_relativity.svg
-   :alt: On the Conditions of the Earth: Kinematic Relativity & the Noble Star
+   :alt: Chapter XII. On the Conditions of the Earth
    :caption: Book II, Chapter 12 — Centerless Cosmic Relativity Frame: Observers on Terra (T), Sol (S), Luna (L), and Polus (P) Construct Symmetric Horizon Circles in a Universe Having Its Center Everywhere and Its Circumference Nowhere.
 
 I. Argumentative Synopsis

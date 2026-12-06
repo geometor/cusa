@@ -1,7 +1,8 @@
 :order: 80
 :layout: book
 :type: section
-:title: Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude
+:title: Chapter XIII. On the Properties of the Maximum and Infinite Line
+:breadcrumb_title: Chapter XIII
 :canonical_id: DI I.13
 :original_id: DI I.13
 :excerpt: Proves that the circumference of an infinite circle has minimal curvature and coincides with its tangent straight line, actualizing the finite line's potency as triangle, circle, and sphere.
@@ -17,9 +18,9 @@
 .. _unit-3-coincidentia-figurarum:
 .. _unit-3-coincidentia-figurarum-en:
 
-==========================================================================
-Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude
-==========================================================================
+================================================================
+Chapter XIII. On the Properties of the Maximum and Infinite Line
+================================================================
 
 .. rubric:: De Docta Ignorantia · Liber I, Capitulum XIII (1440)
 
@@ -30,14 +31,14 @@ Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude
    If there were an infinite line, it would be a straight line, a triangle, a circle, and a sphere; nay rather, within that maximal line itself curvature is rectitude. — **De Docta Ignorantia I.13 §§1–2**
 
 .. picture:: /_static/figures/cusa_circle_line_pencil.svg
-   :alt: Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude
+   :alt: Chapter XIII. On the Properties of the Maximum and Infinite Line
    :caption: Book I, Chapter 13 — Tangent Circle Pencil C_1, C_2, C_4, C_8 at Origin O = (0, 0) Above Horizon Line AB (y = 0): Exact Radical Secant Sagittae at x = 1 Shrink as 1, 2 - sqrt(3), 4 - sqrt(15), 8 - 3 sqrt(7) -> 0 as Curvature Resolves into Rectitude.
 
 .. _di-bk1-ch13:
 .. _di-bk1-ch13-en:
 
-Book I, Chapter 13 — On the Properties of the Maximal and Infinite Line
------------------------------------------------------------------------
+Book I, Chapter XIII — On the Properties of the Maximum and Infinite Line
+-------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 35–36 · Paris 1514 fol. 5r–5v · Rotta 1913 pp. 27–29 (restoring Klibansky's collation on arc gh)*
 
