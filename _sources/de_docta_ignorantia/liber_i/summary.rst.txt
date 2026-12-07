@@ -7,9 +7,9 @@
 
 .. _de-docta-ignorantia-liber-i-summary:
 
-==================================================
-Liber I — De Maximo Absoluto — Structural Synopsis
-==================================================
+=========================================
+Book I: On the Absolute Maximum — Summary
+=========================================
 
 .. rubric:: From Finite Proportion to the Infinite Line, Triangle, Circle, and Sphere
 

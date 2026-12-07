@@ -1,7 +1,8 @@
 :order: 120
 :layout: book
 :type: la
-:title: Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure — Latin (1440 / 1514–1913)
+:title: Caput XVII. Ex eodem profundissimae doctrinae.
+:breadcrumb_title: Caput XVII
 :canonical_id: DI I.17
 :original_id: DI I.17
 :excerpt: Draws profound consequences from the indivisibility of the infinite line: because every finite line participates in the indivisible infinite line, the Maximum is wholly in every finite part.
@@ -12,9 +13,9 @@
 
 .. _cap_17-la:
 
-=======================================================================================================
-Profoundest Doctrines Drawn from the Infinite Line: Indivisibility & Measure — Latin (1440 / 1514–1913)
-=======================================================================================================
+==============================================
+Caput XVII. Ex eodem profundissimae doctrinae.
+==============================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 36–39) · DI I.17 (1440)
 

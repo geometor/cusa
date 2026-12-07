@@ -1,7 +1,8 @@
 :order: 160
 :layout: book
 :type: summary
-:title: The Infinite Circle Where Center, Diameter & Circumference Coincide — Summary
+:title: Chapter XXI. Transference of the Infinite Circle to Unity — Summary
+:breadcrumb_title: Chapter XXI
 :canonical_id: DI I.21
 :original_id: DI I.21
 :excerpt: Transsumes the infinite circle in which center, diameter, and circumference coincide identically into circular theology, revealing the Maximum as indivisible origin and perfection of all.
@@ -13,14 +14,14 @@
 .. _cap_21-summary:
 .. _cap_21_23-summary:
 
-=========================================================================================
-The Infinite Circle Where Center, Diameter & Circumference Coincide — Structural Synopsis
-=========================================================================================
+===================================================================
+Chapter XXI. Transference of the Infinite Circle to Unity — Summary
+===================================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.21 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: The Infinite Circle Where Center, Diameter & Circumference Coincide
+   :alt: Chapter XXI. Transference of the Infinite Circle to Unity
    :caption: Book I, Chapter 21 — Infinite Circle Whose Center, Diameter, and Circumference Coincide in Circular Theology.
 
 I. Argumentative Synopsis

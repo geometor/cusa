@@ -110,6 +110,24 @@ Module Contents
 
 
 
+   .. py:attribute:: title_la
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: breadcrumb_title
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: breadcrumb_title_la
+      :type:  str
+      :value: ''
+
+
+
    .. py:property:: doc_rel_dir
       :type: str
 

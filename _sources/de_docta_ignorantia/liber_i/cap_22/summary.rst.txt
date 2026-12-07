@@ -1,7 +1,8 @@
 :order: 170
 :layout: book
 :type: summary
-:title: How Divine Providence Enfolds & Unites Contradictories — Summary
+:title: Chapter XXII. How God's Providence Unites Contradictories — Summary
+:breadcrumb_title: Chapter XXII
 :canonical_id: DI I.22
 :original_id: DI I.22
 :excerpt: Demonstrates via the coincidence of center and circumference how divine providence enfolds (complicat) all possible and impossible events, uniting contradictories in eternal necessity.
@@ -12,9 +13,9 @@
 
 .. _cap_22-summary:
 
-============================================================================
-How Divine Providence Enfolds & Unites Contradictories — Structural Synopsis
-============================================================================
+===================================================================
+Chapter XXII. How God's Providence Unites Contradictories — Summary
+===================================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.22 (1440)
 

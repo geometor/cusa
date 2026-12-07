@@ -1,7 +1,8 @@
 :order: 70
 :layout: book
 :type: la
-:title: The Three-Step Method of Mathematical Transsumption — Latin (1440 / 1514–1913)
+:title: Caput XII. Quomodo signis mathematicalibus sit utendum in proposito.
+:breadcrumb_title: Caput XII
 :canonical_id: DI I.12
 :original_id: DI I.12
 :excerpt: Formulates Cusa's three-step method of mathematical transsumption: inspect finite figures, transfer their ratios to infinite figures, and ascend to the figure-free Simple Infinite.
@@ -12,14 +13,14 @@
 
 .. _cap_12-la:
 
-==============================================================================
-The Three-Step Method of Mathematical Transsumption — Latin (1440 / 1514–1913)
-==============================================================================
+====================================================================
+Caput XII. Quomodo signis mathematicalibus sit utendum in proposito.
+====================================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 26–27) · DI I.12 (1440)
 
 .. picture:: /_static/figures/cusa_transsumptio_ascent.svg
-   :alt: The Three-Step Method of Mathematical Transsumption
+   :alt: Caput XII. Quomodo signis mathematicalibus sit utendum in proposito.
    :caption: Book I, Chapter 12 — Three-Tier Epistemological Ascent of Transsumptio: (I) Finite Figures in Ratio -> (II) Coincident Infinite Limit in Intellectus -> (III) Transsumption to the Figure-Free Simple Infinite.
 
 .. _di-bk1-ch12-la:

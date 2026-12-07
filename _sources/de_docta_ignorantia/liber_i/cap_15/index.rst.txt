@@ -1,7 +1,8 @@
 :order: 100
 :layout: book
 :type: section
-:title: That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding
+:title: Chapter XV. That This Triangle Is a Circle
+:breadcrumb_title: Chapter XV
 :canonical_id: DI I.15
 :original_id: DI I.15
 :excerpt: Sweeps an infinite radius to prove that the infinite triangle's arc-chord is simultaneously the complete circumference of the maximal circle and, by revolution, the infinite sphere.
@@ -13,9 +14,9 @@
 .. _cap_15:
 .. _cap_15-en:
 
-============================================================================
-That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding
-============================================================================
+==========================================
+Chapter XV. That This Triangle Is a Circle
+==========================================
 
 .. rubric:: De Docta Ignorantia · Liber I, Capitulum XV (1440)
 
@@ -26,14 +27,14 @@ That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding
    And since the infinite line is in act all that which the finite line is in potency, it follows that it is a triangle, a circle, and a sphere. — **De Docta Ignorantia I.15 §3**
 
 .. picture:: /_static/figures/cusa_mobius_inversion.svg
-   :alt: That That Triangle Is a Circle and a Sphere: Conformal Inversion & Unfolding
+   :alt: Chapter XV. That This Triangle Is a Circle
    :caption: Book I, Chapter 15 — Conformal Circle Inversion of Tangent Pencil C_R in Unit Circle at Pole S = (0, -1): Rational Image Circles Converge to Limit Circle Center (0, -1/2), Radius 1/2.
 
 .. _di-bk1-ch15:
 .. _di-bk1-ch15-en:
 
-Book I, Chapter 15 — That That Triangle Is a Circle and a Sphere
-----------------------------------------------------------------
+Book I, Chapter XV — That This Triangle Is a Circle
+---------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 40–41 · Paris 1514 fol. 6r · Rotta 1913 pp. 31–32*
 

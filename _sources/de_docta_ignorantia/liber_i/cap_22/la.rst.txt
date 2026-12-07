@@ -1,7 +1,8 @@
 :order: 170
 :layout: book
 :type: la
-:title: How Divine Providence Enfolds & Unites Contradictories — Latin (1440 / 1514–1913)
+:title: Caput XXII. Quomodo Dei providentia contradictoria unit.
+:breadcrumb_title: Caput XXII
 :canonical_id: DI I.22
 :original_id: DI I.22
 :excerpt: Demonstrates via the coincidence of center and circumference how divine providence enfolds (complicat) all possible and impossible events, uniting contradictories in eternal necessity.
@@ -12,9 +13,9 @@
 
 .. _cap_22-la:
 
-=================================================================================
-How Divine Providence Enfolds & Unites Contradictories — Latin (1440 / 1514–1913)
-=================================================================================
+========================================================
+Caput XXII. Quomodo Dei providentia contradictoria unit.
+========================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 50–52) · DI I.22 (1440)
 

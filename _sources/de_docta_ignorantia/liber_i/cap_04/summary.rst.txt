@@ -1,7 +1,8 @@
 :order: 50
 :layout: book
 :type: summary
-:title: The Absolute Maximum and the Coincidence of Maximum and Minimum — Summary
+:title: Chapter IV. The Absolute Maximum Is Understood Incomprehensibly, with Which the Minimum Coincides — Summary
+:breadcrumb_title: Chapter IV
 :canonical_id: DI I.4
 :original_id: DI I.4
 :excerpt: The Absolute Maximum is wholly in act as all that can be; transcending comparative 'more and less', it coincides identically with the Absolute Minimum beyond discursive reason.
@@ -12,9 +13,9 @@
 
 .. _cap_04-summary:
 
-=====================================================================================
-The Absolute Maximum and the Coincidence of Maximum and Minimum — Structural Synopsis
-=====================================================================================
+===========================================================================================================
+Chapter IV. The Absolute Maximum Is Understood Incomprehensibly, with Which the Minimum Coincides — Summary
+===========================================================================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.4 (1440)
 

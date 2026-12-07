@@ -1,7 +1,8 @@
 :order: 240
 :layout: book
 :type: notes
-:title: De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision — Notes
+:title: On Mathematical Perfection (1458) — Notes
+:breadcrumb_title: On Mathematical Perfection
 :canonical_id: DMP (1458)
 :original_id: DMP (1458)
 :excerpt: Grounds fifth-order arc rectification in the intellectual vision where minimal chord and minimal arc coincide as the sagitta vanishes.
@@ -10,14 +11,14 @@
 
 .. _perfectio_1458-notes:
 
-====================================================================================================
-De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision — Critical Commentary & Notes
-====================================================================================================
+=========================================
+On Mathematical Perfection (1458) — Notes
+=========================================
 
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DMP (1458)
 
 .. picture:: /_static/figures/cusa_circle_line_pencil.svg
-   :alt: De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision
+   :alt: On Mathematical Perfection (1458)
    :caption: De Mathematica Perfectione (1458) — In Right Triangle abc, as Sagitta Vanishes, Arc Approximates 3*R*sin(theta) / (2*R + R*cos(theta)).
 
 I. Exact Algebraic Audit of De Mathematica Perfectione (1458)
@@ -31,4 +32,4 @@ relation between chord, sagitta, and arc.
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **De Mathematica Perfectione — Vanishing Sagitta and Intellectual Vision** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **On Mathematical Perfection (1458)** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.

@@ -1,7 +1,8 @@
 :order: 160
 :layout: book
 :type: la
-:title: The Infinite Circle Where Center, Diameter & Circumference Coincide — Latin (1440 / 1514–1913)
+:title: Caput XXI. Transumptio circuli infiniti ad unitatem.
+:breadcrumb_title: Caput XXI
 :canonical_id: DI I.21
 :original_id: DI I.21
 :excerpt: Transsumes the infinite circle in which center, diameter, and circumference coincide identically into circular theology, revealing the Maximum as indivisible origin and perfection of all.
@@ -13,14 +14,14 @@
 .. _cap_21-la:
 .. _cap_21_23-la:
 
-==============================================================================================
-The Infinite Circle Where Center, Diameter & Circumference Coincide — Latin (1440 / 1514–1913)
-==============================================================================================
+====================================================
+Caput XXI. Transumptio circuli infiniti ad unitatem.
+====================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 47–50) · DI I.21 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: The Infinite Circle Where Center, Diameter & Circumference Coincide
+   :alt: Caput XXI. Transumptio circuli infiniti ad unitatem.
    :caption: Book I, Chapter 21 — Infinite Circle Whose Center, Diameter, and Circumference Coincide in Circular Theology.
 
 .. _di-bk1-ch21-la:

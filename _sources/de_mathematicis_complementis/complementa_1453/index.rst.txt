@@ -1,6 +1,7 @@
 :order: 230
 :layout: book
-:title: De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral
+:title: On Mathematical Complements (1453)
+:breadcrumb_title: On Mathematical Complements
 :canonical_id: DMC (1453)
 :original_id: DMC (1453)
 :excerpt: Dedicated to Pope Nicholas V after receiving Cremonensis's Latin Archimedes: critiques the spiral postulate and develops the convergence of inradius and circumradius.
@@ -10,11 +11,11 @@
 .. _complementa_1453:
 .. _complementa_1453-en:
 
-=============================================================================
-De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral
-=============================================================================
+==================================
+On Mathematical Complements (1453)
+==================================
 
-.. rubric:: To Pope Nicholas V: Archimedes' Spiral and the Convergence of Inradius and Circumradius (1453)
+.. rubric:: De Mathematicis Complementis · To Pope Nicholas V (1453)
 
 .. epigraph::
 
@@ -23,14 +24,14 @@ De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral
    The first line is the perpendicular drawn from center to polygon side; the second line is drawn from center to angle. As the number of angles increases, first and second line coincide in the radius of the circle. — **De Mathematicis Complementis §3**
 
 .. picture:: /_static/figures/cusa_polygon_exhaustion.svg
-   :alt: De Mathematicis Complementis — Inradius, Circumradius, and Archimedes' Spiral
+   :alt: On Mathematical Complements (1453)
    :caption: De Mathematicis Complementis (1453, §§3–10) — The First Line (Inradius) and Second Line (Circumradius) of Inscribed and Circumscribed Regular Polygons Converging to the Circular Arc.
 
 .. _scripta-math-compl-1453:
 .. _scripta-math-compl-1453-en:
 
-De Mathematicis Complementis (1453, §§1–10) — To Pope Nicholas V: Archimedes' Spiral and the Convergence of Inradius and Circumradius
--------------------------------------------------------------------------------------------------------------------------------------
+On Mathematical Complements (1453, §§1–10) — To Pope Nicholas V
+---------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h XX, Opuscula Mathematica · Paris 1514 vol. II · Basel 1565 pp. 1005–1010*
 

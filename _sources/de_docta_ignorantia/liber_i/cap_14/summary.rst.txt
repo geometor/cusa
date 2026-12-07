@@ -1,7 +1,8 @@
 :order: 90
 :layout: book
 :type: summary
-:title: That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit — Summary
+:title: Chapter XIV. How the Infinite Line Is a Triangle — Summary
+:breadcrumb_title: Chapter XIV
 :canonical_id: DI I.14
 :original_id: DI I.14
 :excerpt: Demonstrates via flattening triangles on a fixed base that as the apex angle approaches two right angles, area vanishes and the infinite triangle resolves into a single infinite straight line.
@@ -12,14 +13,14 @@
 
 .. _cap_14-summary:
 
-===================================================================================================
-That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit — Structural Synopsis
-===================================================================================================
+==========================================================
+Chapter XIV. How the Infinite Line Is a Triangle — Summary
+==========================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.14 (1440)
 
 .. picture:: /_static/figures/cusa_flattening_triangles.svg
-   :alt: That the Infinite Line Is a Triangle: Flattening Triangle & Triple Quad Limit
+   :alt: Chapter XIV. How the Infinite Line Is a Triangle
    :caption: Book I, Chapter 14 — Fixed Base BC with Descending Apices A_n = (0, 1/n) for n = 1, 2, 4, 8: Apex Spread s_A = 4n^2/(n^2 + 1)^2 -> 0 and Triple Quad Residual 16/n^2 -> 0 as the Triangle Resolves into Line BC.
 
 I. Argumentative Synopsis

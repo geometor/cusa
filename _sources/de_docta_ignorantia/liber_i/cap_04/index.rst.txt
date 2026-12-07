@@ -1,7 +1,8 @@
 :order: 50
 :layout: book
 :type: section
-:title: The Absolute Maximum and the Coincidence of Maximum and Minimum
+:title: Chapter IV. The Absolute Maximum Is Understood Incomprehensibly, with Which the Minimum Coincides
+:breadcrumb_title: Chapter IV
 :canonical_id: DI I.4
 :original_id: DI I.4
 :excerpt: The Absolute Maximum is wholly in act as all that can be; transcending comparative 'more and less', it coincides identically with the Absolute Minimum beyond discursive reason.
@@ -13,9 +14,9 @@
 .. _cap_04:
 .. _cap_04-en:
 
-===============================================================
-The Absolute Maximum and the Coincidence of Maximum and Minimum
-===============================================================
+=================================================================================================
+Chapter IV. The Absolute Maximum Is Understood Incomprehensibly, with Which the Minimum Coincides
+=================================================================================================
 
 .. rubric:: De Docta Ignorantia · Liber I, Capitulum IV (1440)
 
@@ -28,7 +29,7 @@ The Absolute Maximum and the Coincidence of Maximum and Minimum
 .. _di-bk1-ch4:
 .. _di-bk1-ch4-en:
 
-Book I, Chapter 4 — The Absolute Maximum Is Incomprehensibly Understood, and with It the Minimum Coincides
+Book I, Chapter IV — The Absolute Maximum Is Understood Incomprehensibly, with Which the Minimum Coincides
 ----------------------------------------------------------------------------------------------------------
 
 *Original GEOMETOR Translation from the Latin · h I, nn. 11–12 · Paris 1514 fol. 2r–2v · Rotta 1913 pp. 8–10*

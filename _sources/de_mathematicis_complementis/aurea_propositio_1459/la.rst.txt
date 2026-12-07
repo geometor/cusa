@@ -1,7 +1,8 @@
 :order: 250
 :layout: book
 :type: la
-:title: Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition — Latin (1440 / 1514–1913)
+:title: Aurea Propositio in Mathematicis
+:breadcrumb_title: Aurea Propositio in Mathematicis
 :canonical_id: APM (1459)
 :original_id: APM (1459)
 :excerpt: Cusa's crowning 1459 Rome theorem equating endpoint ascent and midpoint descent across three rays, yielding the fifth-order Cusa–Snellius–Huygens rectification law.
@@ -10,20 +11,20 @@
 
 .. _aurea_propositio_1459-la:
 
-=================================================================================================================
-Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition — Latin (1440 / 1514–1913)
-=================================================================================================================
+================================
+Aurea Propositio in Mathematicis
+================================
 
-.. rubric:: Textus Latinus Collatis Editionibus Parisiensi (1514), Basileensi (1565) et Rottae (1913) · APM (1459)
+.. rubric:: Textus Latinus Collatis Editionibus Parisiensi (1514), Basileensi (1565) et Heidelbergae (h XX) · APM (1459)
 
 .. picture:: /_static/figures/cusa_aurea_propositio_1459.svg
-   :alt: Aurea Propositio in Mathematicis — Three-Ray Sum Invariance and the Golden Proposition
+   :alt: Aurea Propositio in Mathematicis
    :caption: Aurea Propositio in Mathematicis (August 8, 1459) — Exact Q(sqrt(3)) Sector (theta = pi/6): Balanced Rectifying Segment I–K–L with :math:`|AI| + |AK| + |AL| = 3R` and Fifth-Order Maclaurin Residual theta^5/180.
 
 .. _scripta-aurea-prop-1459-la:
 
-Aurea Propositio in Mathematicis (Romae, VIII. Augusti 1459, §§1–7 — Textus Integer)
-------------------------------------------------------------------------------------
+Aurea Propositio in Mathematicis (Romae, VIII. Augusti 1459, §§1–7)
+-------------------------------------------------------------------
 
 *h XX, Opuscula Mathematica · Basel 1565 pp. 1145–1146*
 

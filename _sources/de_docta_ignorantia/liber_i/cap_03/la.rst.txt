@@ -1,7 +1,8 @@
 :order: 40
 :layout: book
 :type: la
-:title: That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle — Latin (1440 / 1514–1913)
+:title: Caput III. Quod praecisa veritas sit incompraehensibilis.
+:breadcrumb_title: Caput III
 :canonical_id: DI I.3
 :original_id: DI I.3
 :excerpt: Because finite intellect stands to indivisible truth as an inscribed polygon stands to a circle, multiplying polygon angles endlessly never attains exact equality with the circle.
@@ -12,14 +13,14 @@
 
 .. _cap_03-la:
 
-==================================================================================================
-That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle — Latin (1440 / 1514–1913)
-==================================================================================================
+=========================================================
+Caput III. Quod praecisa veritas sit incompraehensibilis.
+=========================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 7–8) · DI I.3 (1440)
 
 .. picture:: /_static/figures/cusa_polygon_exhaustion.svg
-   :alt: That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle
+   :alt: Caput III. Quod praecisa veritas sit incompraehensibilis.
    :caption: Book I, Chapter 3 — Inscribed Regular Polygons P_3, P_4, P_6, P_8, P_12 in Unit Circle C: Monotonically Increasing Apothem r_n = cos(pi/n) -> 1 Without Finite Identity Between Polygon and Circle.
 
 .. _di-bk1-ch3-la:

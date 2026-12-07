@@ -1,7 +1,8 @@
 :order: 40
 :layout: book
 :type: summary
-:title: That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle — Summary
+:title: Chapter III. That Precise Truth Is Incomprehensible — Summary
+:breadcrumb_title: Chapter III
 :canonical_id: DI I.3
 :original_id: DI I.3
 :excerpt: Because finite intellect stands to indivisible truth as an inscribed polygon stands to a circle, multiplying polygon angles endlessly never attains exact equality with the circle.
@@ -12,14 +13,14 @@
 
 .. _cap_03-summary:
 
-=============================================================================================
-That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle — Structural Synopsis
-=============================================================================================
+=============================================================
+Chapter III. That Precise Truth Is Incomprehensible — Summary
+=============================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.3 (1440)
 
 .. picture:: /_static/figures/cusa_polygon_exhaustion.svg
-   :alt: That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle
+   :alt: Chapter III. That Precise Truth Is Incomprehensible
    :caption: Book I, Chapter 3 — Inscribed Regular Polygons P_3, P_4, P_6, P_8, P_12 in Unit Circle C: Monotonically Increasing Apothem r_n = cos(pi/n) -> 1 Without Finite Identity Between Polygon and Circle.
 
 I. Argumentative Synopsis

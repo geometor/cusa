@@ -1,7 +1,8 @@
 :order: 10
 :layout: book
 :type: summary
-:title: Dedicatory Prologue to Cardinal Julian Cesarini — Summary
+:title: Dedicatory Prologue to Cardinal Julian — Summary
+:breadcrumb_title: Prologue
 :canonical_id: DI Ded.
 :original_id: DI Ded.
 :excerpt: Nicholas of Cusa's 1440 dedicatory prologue to Cardinal Julian Cesarini grounding philosophical wonder and the quest for truth in learned ignorance.
@@ -14,9 +15,9 @@
 .. _cap_01_04-summary:
 .. _unit-1-maximum-ignorantia-summary:
 
-=====================================================================
-Dedicatory Prologue to Cardinal Julian Cesarini — Structural Synopsis
-=====================================================================
+================================================
+Dedicatory Prologue to Cardinal Julian — Summary
+================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI Ded. (1440)
 

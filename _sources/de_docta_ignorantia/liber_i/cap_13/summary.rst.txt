@@ -1,7 +1,8 @@
 :order: 80
 :layout: book
 :type: summary
-:title: Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude — Summary
+:title: Chapter XIII. On the Properties of the Maximum and Infinite Line — Summary
+:breadcrumb_title: Chapter XIII
 :canonical_id: DI I.13
 :original_id: DI I.13
 :excerpt: Proves that the circumference of an infinite circle has minimal curvature and coincides with its tangent straight line, actualizing the finite line's potency as triangle, circle, and sphere.
@@ -14,14 +15,14 @@
 .. _cap_13_15-summary:
 .. _unit-3-coincidentia-figurarum-summary:
 
-================================================================================================
-Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude — Structural Synopsis
-================================================================================================
+==========================================================================
+Chapter XIII. On the Properties of the Maximum and Infinite Line — Summary
+==========================================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.13 (1440)
 
 .. picture:: /_static/figures/cusa_circle_line_pencil.svg
-   :alt: Properties of the Maximal Infinite Line: Curvature Resolves into Rectitude
+   :alt: Chapter XIII. On the Properties of the Maximum and Infinite Line
    :caption: Book I, Chapter 13 — Tangent Circle Pencil C_1, C_2, C_4, C_8 at Origin O = (0, 0) Above Horizon Line AB (y = 0): Exact Radical Secant Sagittae at x = 1 Shrink as 1, 2 - sqrt(3), 4 - sqrt(15), 8 - 3 sqrt(7) -> 0 as Curvature Resolves into Rectitude.
 
 I. Argumentative Synopsis

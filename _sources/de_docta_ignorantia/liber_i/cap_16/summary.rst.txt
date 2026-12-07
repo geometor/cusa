@@ -1,7 +1,8 @@
 :order: 110
 :layout: book
 :type: summary
-:title: The Infinite Line as Universal Essence & Most Adequate Measure — Summary
+:title: Chapter XVI. How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines — Summary
+:breadcrumb_title: Chapter XVI
 :canonical_id: DI I.16
 :original_id: DI I.16
 :excerpt: Transfers the maximal infinite line metaphorically to God as universal essence and most adequate measure (mensura adaequatissima) of all finite beings without excess or defect.
@@ -14,14 +15,14 @@
 .. _cap_16_17-summary:
 .. _unit-4-linea-sphaera-infinita-summary:
 
-====================================================================================
-The Infinite Line as Universal Essence & Most Adequate Measure — Structural Synopsis
-====================================================================================
+========================================================================================================
+Chapter XVI. How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines — Summary
+========================================================================================================
 
 .. rubric:: Argumentative Architecture & Interactive Diagram Guide · DI I.16 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: The Infinite Line as Universal Essence & Most Adequate Measure
+   :alt: Chapter XVI. How Metaphorically the Maximum Relates to All Things as the Maximum Line to Lines
    :caption: Book I, Chapter 16 — The Maximal Infinite Line as Universal Essence and Most Adequate Measure of All Finite Lines.
 
 I. Argumentative Synopsis

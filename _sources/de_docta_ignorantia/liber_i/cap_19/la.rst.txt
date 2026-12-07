@@ -1,7 +1,8 @@
 :order: 140
 :layout: book
 :type: la
-:title: Transsumption of the Infinite Triangle to the Maximal Trinity — Latin (1440 / 1514–1913)
+:title: Caput XIX. Transumptio trianguli ad trinitatem maximam.
+:breadcrumb_title: Caput XIX
 :canonical_id: DI I.19
 :original_id: DI I.19
 :excerpt: Transsumes the infinite triangle whose three angles coincide in one simple infinite line into the maximal Unitrine Trinity, where unity is trinity without numerical counting.
@@ -12,14 +13,14 @@
 
 .. _cap_19-la:
 
-========================================================================================
-Transsumption of the Infinite Triangle to the Maximal Trinity — Latin (1440 / 1514–1913)
-========================================================================================
+=======================================================
+Caput XIX. Transumptio trianguli ad trinitatem maximam.
+=======================================================
 
 .. rubric:: Textus Latinus ex Editione Pauli Rottae (Barii: Laterza, 1913; pp. 42–45) · DI I.19 (1440)
 
 .. picture:: /_static/figures/cusa_line_unfolding_sphere.svg
-   :alt: Transsumption of the Infinite Triangle to the Maximal Trinity
+   :alt: Caput XIX. Transumptio trianguli ad trinitatem maximam.
    :caption: Book I, Chapter 19 — Generative Unfolding of the Finite Line AB Through Sector Triangle ABC into the Maximal Triangle Where Three Sides Coincide.
 
 .. _di-bk1-ch19-la:

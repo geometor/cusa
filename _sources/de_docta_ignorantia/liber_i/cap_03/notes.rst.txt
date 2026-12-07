@@ -1,7 +1,8 @@
 :order: 40
 :layout: book
 :type: notes
-:title: That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle — Notes
+:title: Chapter III. That Precise Truth Is Incomprehensible — Notes
+:breadcrumb_title: Chapter III
 :canonical_id: DI I.3
 :original_id: DI I.3
 :excerpt: Because finite intellect stands to indivisible truth as an inscribed polygon stands to a circle, multiplying polygon angles endlessly never attains exact equality with the circle.
@@ -12,14 +13,14 @@
 
 .. _cap_03-notes:
 
-=====================================================================================================
-That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle — Critical Commentary & Notes
-=====================================================================================================
+===========================================================
+Chapter III. That Precise Truth Is Incomprehensible — Notes
+===========================================================
 
 .. rubric:: Exact Symbolic Reconstruction, Latin Philology & Canon Reception · DI I.3 (1440)
 
 .. picture:: /_static/figures/cusa_polygon_exhaustion.svg
-   :alt: That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle
+   :alt: Chapter III. That Precise Truth Is Incomprehensible
    :caption: Book I, Chapter 3 — Inscribed Regular Polygons P_3, P_4, P_6, P_8, P_12 in Unit Circle C: Monotonically Increasing Apothem r_n = cos(pi/n) -> 1 Without Finite Identity Between Polygon and Circle.
 
 I. Exact Symbolic Analysis of Polygon Exhaustion (`DI I.3`)
@@ -46,29 +47,8 @@ Because :math:`r_n < 1` strictly for every finite :math:`n`, the gap between pol
 IV. Executable Symbolic Verification
 ------------------------------------
 
-In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **That Precise Truth Is Incomprehensible: Polygon Exhaustion & the Circle** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
+In accordance with GEOMETOR's strict content/code separation for historical editions, executable ``geometor.model`` SymPy constructions, Rational Trigonometry proofs, and series-error audits for **Chapter III. That Precise Truth Is Incomprehensible** live in ``src/geometor/cusa/`` and the companion walkthrough :doc:`/demos/index`.
 
-Archival Folio Provenance
--------------------------
+.. container:: provenance-colophon
 
-Primary archival witness: Nicolaus Cusanus, *De docta ignorantia libri tres*, ed. Paolo Rotta (Bari: Gius. Laterza & Figli, 1913; Internet Archive `McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860>`__, Raymond Klibansky's annotated copy, McGill University Library, 244 archival scans).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 10 10 18 22 40
-
-   * - Folio
-     - 1913 p.
-     - Internet Archive
-     - Diagrams
-     - GitHub Witness Assets
-   * - ``0055``
-     - 7
-     - `leaf n54 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n54/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0055.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0055.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0055.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0055.json>`__
-   * - ``0056``
-     - 8
-     - `leaf n55 <https://archive.org/details/McGillLibrary-rbsc_klibansky_nicolai-cusani-de-docta_B765N53D61913-20860/page/n55/mode/1up>`__
-     - —
-     - `Scan (.png) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0056.png>`__ · `Transcription (.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0056.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0056.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/cusa/blob/main/resources/de_docta_ignorantia/folios/0056.json>`__
+   **Archival Provenance:** Folios ``0055``–``0056`` (pp. 7–8) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/cusa/tree/main/resources/de_docta_ignorantia/folios>`_ · `Edit this unit <https://github.com/geometor/cusa/tree/main/docsrc/de_docta_ignorantia/liber_i/cap_03>`_.
