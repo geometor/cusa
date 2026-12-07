@@ -2,13 +2,14 @@
 
 from __future__ import annotations
 
+from typing import TYPE_CHECKING
+
 from geometor.cusa.apparatus import (
     CITATIONS_DATA,
     GLOSSARY_DATA,
     PERSONS_DATA,
     write_apparatus_artifacts,
 )
-from geometor.cusa.assemble import assemble_all, assemble_edition
 from geometor.cusa.coincidentia_circle_line import (
     InversionCircleEntry,
     TangentPencilEntry,
@@ -46,7 +47,21 @@ from geometor.cusa.render import export_all_codex_figures, export_svg, render_sv
 from geometor.cusa.sphinx_ext import register_latin_track
 from geometor.cusa.units import CODEX_UNITS, CodexUnitSpec
 
-__version__ = "0.2.1"
+__version__ = "0.2.2"
+
+if TYPE_CHECKING:
+    from geometor.cusa.assemble import assemble_all, assemble_edition
+
+_LAZY_ASSEMBLE_EXPORTS = frozenset({"assemble_all", "assemble_edition"})
+
+
+def __getattr__(name: str) -> object:
+    """Lazily load build-time assembler exports without importing publish at package init."""
+    if name in _LAZY_ASSEMBLE_EXPORTS:
+        from geometor.cusa import assemble
+
+        return getattr(assemble, name)
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
 
 __all__ = [
     "CITATIONS_DATA",
