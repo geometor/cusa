@@ -2558,8 +2558,8 @@
       "description": "Nicholas of Cusa’s investigations into the Absolute Maximum, polygon exhaustion, the three-step method of mathematical transsumption, and the coincidence of infinite line, triangle, circle, and sphere.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
-      "image": "https://geometor.github.io/cusa/_static/figures/cusa_transsumptio_ascent.svg",
-      "image_alt": "Three-Tier Epistemological Ascent of Mathematical Transsumption",
+      "image": "https://geometor.github.io/cusa/_static/figures/cusa_polygon_exhaustion.svg",
+      "image_alt": "Chapter III. That Precise Truth Is Incomprehensible",
       "facets": {
         "author": "Nicholas of Cusa",
         "year": "1440",
@@ -2814,7 +2814,7 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
       "image": "https://geometor.github.io/cusa/_static/figures/cusa_cosmic_relativity.svg",
-      "image_alt": "Centerless Cosmic Relativity Frame",
+      "image_alt": "Chapter XI. Corollaries Concerning Motion",
       "facets": {
         "author": "Nicholas of Cusa",
         "year": "1440",
@@ -2882,8 +2882,7 @@
       "description": "Dedicatio: Latin · English",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
-      "image": "https://geometor.github.io/cusa/_static/figures/cusa_circle_line_pencil.svg",
-      "image_alt": "Tangent Circle Pencil Approaching the Infinite Straight Line",
+      "image_alt": "De Docta Ignorantia Libri Tres",
       "facets": {
         "author": "Nicolaus Cusanus (1401–1464)",
         "languages": [
@@ -3286,8 +3285,7 @@
       "kicker": "GEOMETOR • cusa",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
-      "image": "https://geometor.github.io/cusa/_static/figures/cusa_aurea_propositio_1459.svg",
-      "image_alt": "Aurea Propositio in Mathematicis (1459) Three-Ray Sector Construction",
+      "image_alt": "De Mathematicis Complementis",
       "facets": {
         "author": "Nicolaus Cusanus (1401–1464)",
         "languages": [
@@ -4314,7 +4312,8 @@
       "description": "Prepared bilingual Latin/English extracts (de_docta_ignorantia and de_mathematicis_complementis) for Cusa’s mathematical treatises.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
-      "image_alt": "De Docta Ignorantia (1440 / Faber Stapulensis 1514 / Heidelberg)",
+      "image": "https://geometor.github.io/cusa/_static/figures/cusa_circle_line_pencil.svg",
+      "image_alt": "On Learned Ignorance (De Docta Ignorantia, 1440) — Sources & Build",
       "facets": {
         "author": "Nicholas of Cusa",
         "year": "1514",
@@ -4343,7 +4342,8 @@
       "description": "Archival scan witness of Paolo Rotta’s 1913 Laterza critical edition of De Docta Ignorantia (Raymond Klibansky’s annotated McGill University Library copy, Internet Archive).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/cusa/_static/medallion.svg",
-      "image_alt": "De Docta Ignorantia (Paolo Rotta, Bari: Laterza, 1913 — McGill Klibansky Copy)",
+      "image": "https://geometor.github.io/cusa/_static/figures/cusa_circle_line_pencil.svg",
+      "image_alt": "On Learned Ignorance (De Docta Ignorantia, 1440) — Sources & Build",
       "facets": {
         "author": "Nicholas of Cusa (ed. Paolo Rotta)",
         "year": "1913",
